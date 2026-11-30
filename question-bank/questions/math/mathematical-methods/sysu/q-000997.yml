@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-000997
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.differential-equations
+concepts:
+- math.boundary-data
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 5 题（5 分）**
+
+
+  弹性均匀细杆作纵振动，其中一端由弹簧连接到固定点．弹簧的作用表现为哪类条件？'
+choices:
+- id: A
+  content: 方程中的非齐次项
+- id: B
+  content: 第一类边界条件
+- id: C
+  content: 第二类边界条件
+- id: D
+  content: 第三类边界条件
+answer:
+  choice: D
+feedback:
+  choices:
+    A: 弹簧通过杆端作用，决定端点的受力关系．
+    B: 弹簧允许杆端移动，题目未直接指定端点位移．
+    C: 端部拉力随位移变化，无法单独预先指定一个位移导数．
+    D: 线性弹簧的端力正比于位移，杆的端应力正比于位移导数，两者给出混合条件．
+  correct: 端部弹簧给出位移与梯度之间的关系．
+  incorrect: 写出端部力平衡，再检查条件里是否同时出现位移和空间导数．
+solution: 端部应力与位移的空间导数成正比，弹簧张力与端部位移成正比．两者平衡，端点条件含位移和法向导数的线性组合．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2012 学年第 1 学期 A 卷，选择题第 5 题（5 分）．卷面见 11a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2012-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:6c477095b9cbf1a90328f57c7b03e32969b0750dd75e32e4a14acc575f3fa661
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:6c477095b9cbf1a90328f57c7b03e32969b0750dd75e32e4a14acc575f3fa661
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:6c477095b9cbf1a90328f57c7b03e32969b0750dd75e32e4a14acc575f3fa661

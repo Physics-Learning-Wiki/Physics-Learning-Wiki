@@ -1,0 +1,71 @@
+schema_version: 3
+id: q-000980
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.contour-evaluation
+type: free_response
+choice_order: fixed
+stem: '**计算题第 1 题（15 分）**
+
+
+  计算 $I=\int_0^{2\pi}\frac{\mathrm d\varphi}{1+2p\cos\varphi+p^2}$，其中 $0<p<1$．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案和主要步骤……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的求解步骤
+    points: 0
+  - id: partial
+    label: 列出部分正确步骤，结论或条件尚有遗漏
+    points: 0.5
+  - id: complete
+    label: 正确变换围线，选出内部极点并计算积分
+    points: 1
+reference_answer: $I=2\pi/(1-p^2)$．
+feedback:
+  correct: 单位圆围线只包围 $-p$，分母的另一根在圆外，由该留数得到实积分．
+  incorrect: 用 $z=e^{\mathrm i\varphi}$ 写出完整的积分微元与两个极点，再根据 $0<p<1$ 选取圆内极点．
+solution: 令 $z=e^{\mathrm i\varphi}$，则 $I=\oint_{|z|=1}\mathrm dz/[\mathrm i(z+p)(1+pz)]$．只有 $-p$ 在单位圆内，其留数为 $1/[\mathrm i(1-p^2)]$．
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 1200
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2010 学年第 1 学期 A 卷，计算题第 1 题（15 分）．卷面见 09a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2010-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:7964fd42699f5efe6e8363f99300f4eaba87e6c89ca413b3d3fa1d35ba8e96f6
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:7964fd42699f5efe6e8363f99300f4eaba87e6c89ca413b3d3fa1d35ba8e96f6
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:7964fd42699f5efe6e8363f99300f4eaba87e6c89ca413b3d3fa1d35ba8e96f6

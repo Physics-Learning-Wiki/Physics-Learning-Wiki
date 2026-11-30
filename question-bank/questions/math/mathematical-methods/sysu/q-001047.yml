@@ -1,0 +1,72 @@
+schema_version: 3
+id: q-001047
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.eigenfunction-greens
+concepts:
+- math.eigenfunction-expansion
+type: free_response
+choice_order: fixed
+stem: '**填空题第 1 题（10 分）**
+
+
+  写出球坐标下轴对称且在极轴上正则的拉普拉斯方程的一般解．若球面 $r=a$ 上给定 $u=u_0\cos 2\theta$，并要求球心正则，求球内解．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案和主要步骤……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的求解步骤
+    points: 0
+  - id: partial
+    label: 列出部分正确步骤，结论或条件尚有遗漏
+    points: 0.5
+  - id: complete
+    label: 写出两支径向解及角函数，并用正则性或远处条件选支、匹配球面数据
+    points: 1
+reference_answer: 一般解为 $u(r,\theta)=\sum_{j=0}^{\infty}(A_jr^j+B_jr^{-j-1})P_j(\cos\theta)$．球内解为 $u=u_0[-1/3+(4/3)(r/a)^2P_2(\cos\theta)]$．
+feedback:
+  correct: 零阶和二阶的径向因子都在球心正则，球面代回后恢复 $u_0\cos 2\theta$．
+  incorrect: 使用 $\cos 2\theta=2\cos^2\theta-1$，注意常量项的负号，再匹配 $r=a$ 处的系数．
+solution: 角向正则性选出勒让德多项式 $P_j$，径向方程给出 $r^j$ 与 $r^{-j-1}$．舍去在原点发散的分支．展开球面数据时用 $P_0=1$、$P_1(s)=s$ 和 $s^2=(1+2P_2(s))/3$．每一阶径向因子归一化为在
+  $r=a$ 处等于 1，系数即球面展开的对应系数．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 600
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2019 学年第 1 学期 A 卷，填空题第 1 题（10 分）．卷面见 19.pdf，同卷另存为19(物院).pdf．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2019-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:7ce8c9444e34b097e570fabead430512658b8deae1720d80ee656fe8efd1dd0e
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:7ce8c9444e34b097e570fabead430512658b8deae1720d80ee656fe8efd1dd0e
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:7ce8c9444e34b097e570fabead430512658b8deae1720d80ee656fe8efd1dd0e

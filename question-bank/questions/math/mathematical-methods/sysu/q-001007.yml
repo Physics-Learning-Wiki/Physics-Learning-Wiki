@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001007
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.singularities
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 4 题（5 分）**
+
+
+  $z=0$ 是 $\cot z/z^2$ 的什么奇点？'
+choices:
+- id: A
+  content: 本性奇点
+- id: B
+  content: 一阶极点
+- id: C
+  content: 二阶极点
+- id: D
+  content: 三阶极点
+answer:
+  choice: D
+feedback:
+  choices:
+    A: 主部只有有限个负幂项，负幂阶数有上界．
+    B: $\cot z$ 本身在零点是一阶极点，再除以 $z^2$ 会加深极点阶数．
+    C: $\cot z$ 还提供一个 $1/z$ 因子，与 $1/z^2$ 合成 $1/z^3$．
+    D: 首项为 $z^{-3}$，因此是三阶极点．
+  correct: 最高阶负幂给出了极点的阶数．
+  incorrect: 先确定 $\cot z$ 的首个非零负幂，再考虑分母的 $z^2$．
+solution: $\cot z=1/z-z/3+O(z^3)$，再除以 $z^2$，最高阶负幂为 $z^{-3}$．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2016 学年第 1 学期 A 卷，选择题第 4 题（5 分）．卷面见 15a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2016-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:ee6e93d3d4cbc44909d23f3d177aa1e15c918b858de3199d5583b1c3047b96a2
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:ee6e93d3d4cbc44909d23f3d177aa1e15c918b858de3199d5583b1c3047b96a2
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:ee6e93d3d4cbc44909d23f3d177aa1e15c918b858de3199d5583b1c3047b96a2

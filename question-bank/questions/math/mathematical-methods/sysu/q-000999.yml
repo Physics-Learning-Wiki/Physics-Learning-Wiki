@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-000999
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.differential-equations
+concepts:
+- math.boundary-data
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 7 题（5 分）**
+
+
+  均匀导热球 $B$ 的球面绝热，体内有与时间无关的热源项 $f(\mathbf r)$，满足 $u_t-a^2\nabla^2u=f$．为了使长时间后的温度分布趋于稳态，需要什么条件？'
+choices:
+- id: A
+  content: $f$ 为常数
+- id: B
+  content: $f$ 为常数且初始温度均匀
+- id: C
+  content: $\int_B f(\mathbf r)\,\mathrm dV=0$
+- id: D
+  content: 仅在 $f\equiv0$ 时才能趋于稳态
+answer:
+  choice: C
+feedback:
+  choices:
+    A: 若热源为非零常数，绝热边界无法排出净热量，平均温度会变化．
+    B: 均匀初温也无法抵消非零常数热源的持续加热或冷却．
+    C: 在稳态，球面净热通量为零，所以体内热源与热汇的积分必须相抵．
+    D: 空间中可以同时有热源与热汇，净积分为零时可形成非均匀稳态．
+  correct: 总热量平衡给出了绝热稳态的相容条件．
+  incorrect: 对整个球体积分热方程，用绝热边界消去表面通量，检查平均温度的变化率．
+solution: 对热方程作体积分，表面热通量为零，故总热量变化率与全域热源积分成正比．热源与热汇可以互相平衡，稳态还可有空间温差．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2012 学年第 1 学期 A 卷，选择题第 7 题（5 分）．卷面见 11a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2012-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:df0d821c9ed5fd690c8f9a7025e7899af6be79df0b637c1516779e4df69ccb82
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:df0d821c9ed5fd690c8f9a7025e7899af6be79df0b637c1516779e4df69ccb82
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:df0d821c9ed5fd690c8f9a7025e7899af6be79df0b637c1516779e4df69ccb82

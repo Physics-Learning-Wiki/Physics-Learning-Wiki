@@ -1,0 +1,34 @@
+schema_version: 1
+id: math.mathematical-methods.sysu-grade-10
+title: 中山大学数学物理方法期末 2010 级资料卷（学年待核）
+description: 依原卷顺序收录 11 题，题面标注原卷分值，交卷后查看解析并自评．
+status: published
+tags:
+- 课程真题
+- 中山大学
+- 数学物理方法
+- 期末考试
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - q-000982
+  - q-000983
+  - q-000984
+  - q-000985
+  - q-000986
+  - q-000987
+  - q-000988
+  - q-000989
+  - q-000990
+  - q-000991
+  - q-000992
+  order: fixed
+provenance:
+  type: adapted
+  note: 用户提供的数学物理方法真题资料（10级.jpg、10增亮.JPG）．
+  source: urn:plw:exam-source:sysu-mathematical-methods:grade-10
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

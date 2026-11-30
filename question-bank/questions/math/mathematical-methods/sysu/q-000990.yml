@@ -1,0 +1,72 @@
+schema_version: 3
+id: q-000990
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.eigenfunction-greens
+concepts:
+- math.green-function
+type: free_response
+choice_order: fixed
+stem: '**填空题第 2 题（12 分）**
+
+
+  在区域 $x>0$、$y>0$、$z\in\mathbb R$ 内，$\nabla^2u=0$，边界数据为 $u|_{x=0}=f(y,z)$、$u|_{y=0}=g(x,z)$．写出相应狄利克雷格林函数的定解问题及表达式．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案和主要步骤……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的求解步骤
+    points: 0
+  - id: partial
+    label: 列出部分正确步骤，结论或条件尚有遗漏
+    points: 0.5
+  - id: complete
+    label: 写出点源方程、齐次边界和符号正确的镜像组合
+    points: 1
+reference_answer: 采用 $-\nabla^2G=\delta(\mathbf r-\mathbf r_0)$，在两段边界上 $G=0$，在无穷远处 $G\to0$．令 $d_0,d_1,d_2,d_{12}$ 为场点到源点、各单次镜像点及双重镜像点的距离，则
+  $G=\Phi(d_0)-\Phi(d_1)-\Phi(d_2)+\Phi(d_{12})$，其中 $\Phi(s)=1/(4\pi s)$．
+feedback:
+  correct: 两次单独反射各取负号，双重反射取正号，四项在两块边界上都能成对相消．
+  incorrect: 写出源点关于 $x=0$、$y=0$ 的单次与双重镜像，并把场点放到每块边界上检查抵消．
+solution: 分别关于 $x=0$ 和 $y=0$ 反射源点．每次反射改变源的符号，在任一边界上等距的两项两两抵消．区域内仅原源点产生 $\delta$．四项相加在远处趋零，二维的对数主项也相消．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 600
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2010 级资料卷（学年待核），填空题第 2 题（12 分）．卷面见 10级.jpg、10增亮.JPG．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:grade-10
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:87eca7e0f2f6762b32dbe95490533e68c9ddc50ada8cc3f40ff29a86527a136c
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:87eca7e0f2f6762b32dbe95490533e68c9ddc50ada8cc3f40ff29a86527a136c
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:87eca7e0f2f6762b32dbe95490533e68c9ddc50ada8cc3f40ff29a86527a136c

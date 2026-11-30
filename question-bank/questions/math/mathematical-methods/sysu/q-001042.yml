@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001042
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.singularities
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 4 题（5 分）**
+
+
+  $z=0$ 是 $1/\sin(1/z)$ 的什么奇点？'
+choices:
+- id: A
+  content: 本性奇点
+- id: B
+  content: 可去奇点
+- id: C
+  content: 单极点
+- id: D
+  content: 非孤立奇点
+answer:
+  choice: D
+feedback:
+  choices:
+    A: 本性奇点须为孤立奇点，零点附近有其他极点累积．
+    B: 任意小的邻域都包含其他极点，无法通过给零点补值实现解析延拓．
+    C: 单极点要求存在一个不含其他奇点的去心邻域，这里极点序列一直延伸到零点附近．
+    D: $1/(j\pi)$ 处的极点聚集到零点，故零点不是孤立奇点．
+  correct: 原点是这些极点的聚点，孤立奇点分类在此不适用．
+  incorrect: 先求出 $\sin(1/z)$ 的零点，检查它们能否与 $z=0$ 保持正距离．
+solution: 在 $z=1/(j\pi)$（非零整数 $j$）处有极点，这些极点聚集于零点．不存在不含其他奇点的去心邻域．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2019 学年第 1 学期 A 卷，选择题第 4 题（5 分）．卷面见 19.pdf，同卷另存为19(物院).pdf．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2019-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:fb0c268c96c93950b5e0c7beedb5602822ed3a6d49a64f7804be975dac22161c
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:fb0c268c96c93950b5e0c7beedb5602822ed3a6d49a64f7804be975dac22161c
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:fb0c268c96c93950b5e0c7beedb5602822ed3a6d49a64f7804be975dac22161c

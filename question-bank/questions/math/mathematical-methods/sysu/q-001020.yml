@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001020
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.differential-equations
+concepts:
+- math.linear-ode
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 5 题（5 分）**
+
+
+  对于 $xy^{\prime\prime}+(b-x)y^\prime-ay=0$，其中常数 $a,b$ 不同时为零，$x=0$ 是什么点？'
+choices:
+- id: A
+  content: 正则奇点
+- id: B
+  content: 常点
+- id: C
+  content: 一阶极点
+- id: D
+  content: 本性奇点
+answer:
+  choice: A
+feedback:
+  choices:
+    A: 至少一个标准化系数在零点奇异，但 $xP$、$x^2Q$ 都解析．
+    B: 参数限制排除了 $a=b=0$，因此 $b/x$ 或 $-a/x$ 至少有一个保留．
+    C: 一阶极点描述的是标准化系数的奇性，题目考查微分方程的正则奇点判据．
+    D: 加权后的两个系数都解析，零点满足微分方程的正则奇点条件．
+  correct: 零点在所给参数条件下属于正则奇点．
+  incorrect: 先确认零点为奇点，再分别检查 $xP$、$x^2Q$ 能否平滑延拓为解析函数．
+solution: 标准化后系数为 $P=b/x-1$、$Q=-a/x$，至少一个不解析，但 $xP$ 和 $x^2Q$ 都解析．若取原题未排除的 $a=b=0$，除去公因子后 $x=0$ 为常点．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2017 学年第 1 学期 A 卷，选择题第 5 题（5 分）．卷面见 16a卷.pdf、16a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2017-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:0f892b722da6bfc0076520a38b5a47449b3628f1ee2b19d2661a59e55d34592e
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:0f892b722da6bfc0076520a38b5a47449b3628f1ee2b19d2661a59e55d34592e
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:0f892b722da6bfc0076520a38b5a47449b3628f1ee2b19d2661a59e55d34592e

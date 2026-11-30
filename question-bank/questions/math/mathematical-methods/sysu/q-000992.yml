@@ -1,0 +1,79 @@
+schema_version: 3
+id: q-000992
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.eigenfunction-greens
+concepts:
+- math.eigenfunction-expansion
+type: free_response
+choice_order: fixed
+stem: '**计算题第 2 题（20 分）**
+
+
+  长度为 $l$ 的柱形管在 $x=l$ 封闭，在 $x=0$ 开放．管外杂质气体浓度恒为 $u_0$，初始时管内无该气体．设扩散系数为 $D>0$，求管内浓度 $u(x,t)$．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案和主要步骤……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的求解步骤
+    points: 0
+  - id: partial
+    label: 列出部分正确步骤，结论或条件尚有遗漏
+    points: 0.5
+  - id: complete
+    label: 正确齐次化边界，求混合边界的谱、展开系数及时间因子
+    points: 1
+reference_answer: '令 $k_n=(n+\tfrac12)\pi/l$，其中 $n=0,1,\ldots$．
+
+
+  $$
+
+  u(x,t)=u_0-\frac{2u_0}{l}\sum_{n=0}^{\infty}\frac{\sin(k_nx)}{k_n}e^{-Dk_n^2t}
+
+  $$'
+feedback:
+  correct: 减去外界浓度后，开口端为零值、封闭端为零梯度，半整数波数对应的模态随时间衰减．
+  incorrect: 先减去稳态浓度，再用两端的齐次混合条件定谱，核对初值的常量投影．
+solution: 从浓度中减去稳态 $u_0$．所得变量在开口端为零，在封闭端的导数为零，故本征函数为 $\sin(k_nx)$．将初值 $-u_0$ 投影，利用 $\cos(k_nl)=0$ 得系数 $-2u_0/(lk_n)$．初值在管内成立，开口端在
+  $t>0$ 立即与外界保持同一浓度．
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 1200
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2010 级资料卷（学年待核），计算题第 2 题（20 分）．卷面见 10级.jpg、10增亮.JPG．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:grade-10
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:30e4f8edbbcf1e7aaf4ee11e6d52aaa56ba384728b2130682ce376f2f36e4889
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:30e4f8edbbcf1e7aaf4ee11e6d52aaa56ba384728b2130682ce376f2f36e4889
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:30e4f8edbbcf1e7aaf4ee11e6d52aaa56ba384728b2130682ce376f2f36e4889

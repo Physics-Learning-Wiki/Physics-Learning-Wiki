@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001008
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.transforms
+concepts:
+- math.fourier-method
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 5 题（5 分）**
+
+
+  对上半平面的拉普拉斯方程 $u_{xx}+u_{yy}=0$ 关于 $x$ 作傅里叶变换，记结果为 $U(k,y)$．变换后得到什么方程？'
+choices:
+- id: A
+  content: $U_{kk}+k^2U=0$
+- id: B
+  content: $U_{kk}-k^2U=0$
+- id: C
+  content: $U_{yy}+k^2U=0$
+- id: D
+  content: $U_{yy}-k^2U=0$
+answer:
+  choice: D
+feedback:
+  choices:
+    A: $y$ 保持为独立变量，二阶导数仍为 $U_{yy}$，空间乘子为 $-k^2$．
+    B: 乘子的符号正确，但未变换的方向是 $y$．
+    C: 带符号的二阶傅里叶乘子是 $(\mathrm ik)^2=-k^2$．
+    D: 只对 $x$ 作变换，故 $u_{yy}$ 变成 $U_{yy}$，$u_{xx}$ 变成 $-k^2U$．
+  correct: 变换后每个波数分别对应一个关于 $y$ 的常微分方程．
+  incorrect: 先标出参加变换的坐标，再用傅里叶核计算二阶导数的乘子．
+solution: 变换仅施于 $x$，有 $\mathcal F_x[u_{xx}]=-k^2U$、$\mathcal F_x[u_{yy}]=U_{yy}$．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2016 学年第 1 学期 A 卷，选择题第 5 题（5 分）．卷面见 15a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2016-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:1950323856de3617b1da6e4ea571a1734dc3cecd5e77a4e6499acaf5504e581b
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:1950323856de3617b1da6e4ea571a1734dc3cecd5e77a4e6499acaf5504e581b
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:1950323856de3617b1da6e4ea571a1734dc3cecd5e77a4e6499acaf5504e581b

@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001041
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.taylor-series
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 3 题（5 分）**
+
+
+  将 $1/\cosh(\pi z)$ 在 $z=0$ 展开为泰勒级数，收敛半径是多少？'
+choices:
+- id: A
+  content: $2$
+- id: B
+  content: $1$
+- id: C
+  content: $1/2$
+- id: D
+  content: $+\infty$
+answer:
+  choice: C
+feedback:
+  choices:
+    A: 在 $z=\pm\mathrm i/2$ 已有极点，半径无法达到 2．
+    B: 距原点最近的零点在虚轴上，模只有 $1/2$．
+    C: $\cosh(\pi z)$ 在 $\pm\mathrm i/2$ 为零，倒数在这两点有最近的一对极点．
+    D: 双曲余弦本身是整函数，它的倒数在分母零点有奇性．
+  correct: 最近的两个奇点在虚轴上，距离相同．
+  incorrect: 先求双曲余弦的零点，再取展开中心到最近零点的距离．
+solution: 分母的零点为 $z=\mathrm i(j+1/2)$，其中 $j\in\mathbb Z$．最近的一对极点距原点均为 $1/2$．《数理方法2019解答.pdf》第 1 页手写选 D，分母的幂级数不能逐项取倒数．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2019 学年第 1 学期 A 卷，选择题第 3 题（5 分）．卷面见 19.pdf，同卷另存为19(物院).pdf．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2019-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:91db0e330c69fcd4d3eeb229f5e6d7a67b4e0cc039a3328ba71ecf728a95ee47
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:91db0e330c69fcd4d3eeb229f5e6d7a67b4e0cc039a3328ba71ecf728a95ee47
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:91db0e330c69fcd4d3eeb229f5e6d7a67b4e0cc039a3328ba71ecf728a95ee47

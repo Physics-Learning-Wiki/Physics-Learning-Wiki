@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001040
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.residue-theorem
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 2 题（5 分）**
+
+
+  给定非负整数 $n$．积分 $\int_1^z (a/\zeta-1/\zeta^{2n+1})\cos\zeta\,\mathrm d\zeta$ 的路径不经过原点，且积分在去心复平面上对 $z$ 单值．对一般的 $n$，$a$ 的取值公式是哪一项？'
+choices:
+- id: A
+  content: $0$
+- id: B
+  content: $(-1)^n/(2n)!$
+- id: C
+  content: $1/(2n)!$
+- id: D
+  content: $(-1)^n(2n)!$
+answer:
+  choice: B
+feedback:
+  choices:
+    A: 余弦级数的偶次项系数不为零，取 $a=0$ 无法消去留数．
+    B: 余弦的 $\zeta^{2n}$ 项给出 $(-1)^n/(2n)!$，和 $a$ 项的留数相消．
+    C: 余弦的偶次幂系数交替变号，此式对奇数 $n$ 符号不对．
+    D: 幂级数中阶乘在分母，不能乘以 $(2n)!$．
+  correct: 该通式对任意题设允许的 $n$ 都消去原点留数．
+  incorrect: 找出余弦展开中乘以 $\zeta^{-2n-1}$ 后形成 $\zeta^{-1}$ 的那一项，再令总留数为零．
+solution: 余弦的 $\zeta^{2n}$ 项系数为 $(-1)^n/(2n)!$，原点留数为 $a-(-1)^n/(2n)!$，由单值性须令其为零．这里选对所有 $n$ 成立的通式；在个别 $n$ 上选项数值可能重合．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2019 学年第 1 学期 A 卷，选择题第 2 题（5 分）．卷面见 19.pdf，同卷另存为19(物院).pdf．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2019-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:7a3b9f92adbf6a6b3f1d295cbd837c0fddae86a363dc122c757a38005a52548d
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:7a3b9f92adbf6a6b3f1d295cbd837c0fddae86a363dc122c757a38005a52548d
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:7a3b9f92adbf6a6b3f1d295cbd837c0fddae86a363dc122c757a38005a52548d

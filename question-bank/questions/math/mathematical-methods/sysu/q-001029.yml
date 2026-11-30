@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001029
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.contour-integral
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 2 题（5 分）**
+
+
+  已知 $f(z)$ 在复平面只有 $z=0$ 一个奇点，所列圆周皆取逆时针方向．下列哪项必然成立？'
+choices:
+- id: A
+  content: $\oint_{|z|=1}f(z)\,\mathrm dz=0$
+- id: B
+  content: $\oint_{|z|=1}f(z)\,\mathrm dz=\oint_{|z|=2}f(z)\,\mathrm dz$
+- id: C
+  content: $\oint_{|z|=1}f(z)\,\mathrm dz\ne0$
+- id: D
+  content: $\oint_{|z|=1}\frac{f(z)}{z}\,\mathrm dz=2\pi\mathrm if(0)$
+answer:
+  choice: B
+feedback:
+  choices:
+    A: 若 $f(z)=1/z$，单位圆积分为 $2\pi\mathrm i$．
+    B: 两条同向圆周之间没有奇点，柯西定理使它们的积分相等．
+    C: 若 $f(z)=1/z^2$，原点虽为极点，留数却为零．
+    D: 原点为奇点，不能直接套用要求圆盘内解析的柯西积分公式．
+  correct: 关键是两条围线之间的区域全解析．
+  incorrect: 把两圆之间的环域作为积分区域，并核对边界的方向．
+solution: 两条圆周之间无奇点，圆环的正向边界为外圆逆时针与内圆顺时针，因此两个逆时针积分相等．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2018 学年第 1 学期 A 卷，选择题第 2 题（5 分）．卷面见 17a卷.pdf、17a卷.jpg，同卷另存为数理方法2018.pdf．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2018-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:c6e44f84401d309b6546641a9bd25f40fd2d5e5f56450440f870fe8d5bb221a4
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:c6e44f84401d309b6546641a9bd25f40fd2d5e5f56450440f870fe8d5bb221a4
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:c6e44f84401d309b6546641a9bd25f40fd2d5e5f56450440f870fe8d5bb221a4

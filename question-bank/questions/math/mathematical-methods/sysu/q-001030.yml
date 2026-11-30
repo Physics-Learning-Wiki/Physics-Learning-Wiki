@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001030
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.taylor-series
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 3 题（5 分）**
+
+
+  将 $1/\cos(z-1)$ 在 $z=0$ 展开为泰勒级数，收敛半径是多少？'
+choices:
+- id: A
+  content: $1$
+- id: B
+  content: $\pi/2+1$
+- id: C
+  content: $\pi/2-1$
+- id: D
+  content: $-\pi/2+1$
+answer:
+  choice: C
+feedback:
+  choices:
+    A: 点 $1-\pi/2$ 到原点的距离小于 1．
+    B: $1+\pi/2$ 也是极点，但 $1-\pi/2$ 更靠近原点．
+    C: 最近的分母零点是 $1-\pi/2$，收敛半径为其绝对值．
+    D: $1-\pi/2$ 是最近极点的坐标，半径应取该坐标的绝对值．
+  correct: 半径由负实轴上最近的极点确定．
+  incorrect: 先列出 $\cos(z-1)$ 的零点，再取到展开中心的最短距离．
+solution: 极点为 $z=1+\pi/2+j\pi$，其中 $j\in\mathbb Z$．距原点最近的是 $1-\pi/2$．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2018 学年第 1 学期 A 卷，选择题第 3 题（5 分）．卷面见 17a卷.pdf、17a卷.jpg，同卷另存为数理方法2018.pdf．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2018-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:daea9b1a394f151a676b58101c512611acb2418eaf80d6fd836816bf0cd5373c
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:daea9b1a394f151a676b58101c512611acb2418eaf80d6fd836816bf0cd5373c
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:daea9b1a394f151a676b58101c512611acb2418eaf80d6fd836816bf0cd5373c

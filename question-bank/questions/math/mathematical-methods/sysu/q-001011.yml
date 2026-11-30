@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001011
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.eigenfunction-greens
+concepts:
+- math.eigenfunction-expansion
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 8 题（5 分）**
+
+
+  在 $0<a<x<b$ 上，$y^{\prime\prime}+2y^\prime/x+\lambda y=0$，且 $y(a)=y(b)=0$．不同本征值对应的本征函数满足什么关系？'
+choices:
+- id: A
+  content: $\int_a^b x^2y_my_n\,\mathrm dx=0$
+- id: B
+  content: $\int_a^b xy_my_n\,\mathrm dx=0$
+- id: C
+  content: $\int_a^b y_my_n\,\mathrm dx=0$
+- id: D
+  content: 不一定正交
+answer:
+  choice: A
+feedback:
+  choices:
+    A: 乘以 $x^2$ 后得到自伴形式，本征值项的权重是 $x^2$．
+    B: 乘 $x$ 无法把导数两项合成一个全导数，权重需要由自伴形式确定．
+    C: 原式的一阶导数项意味着权重须经变换确定，不能直接用常权．
+    D: 写成自伴形式后，齐次端点条件使分部积分的边界项为零，导出带权正交．
+  correct: 加权内积由微分方程的自伴形式确定．
+  incorrect: 寻找使两个导数项合并为一个全导数的因子，再读出本征值项的系数．
+solution: 乘以 $x^2$ 后得 $(x^2y^\prime)^\prime+\lambda x^2y=0$，权函数为 $x^2$．两个本征方程交叉相减并积分，端点项因 $y=0$ 而消失．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2016 学年第 1 学期 A 卷，选择题第 8 题（5 分）．卷面见 15a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2016-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:ced821448b2c63590c06802a9af0b9861dfdaed04429041313241502f1ed5eb7
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:ced821448b2c63590c06802a9af0b9861dfdaed04429041313241502f1ed5eb7
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:ced821448b2c63590c06802a9af0b9861dfdaed04429041313241502f1ed5eb7

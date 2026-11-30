@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001005
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.residue-theorem
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 2 题（5 分）**
+
+
+  在去心复平面上，变上限积分 $\int_{z_0}^{z}\frac{e^\zeta+a\cos\zeta}{\zeta}\,\mathrm d\zeta$ 是 $z$ 的单值函数．$a$ 应为多少？'
+choices:
+- id: A
+  content: $1$
+- id: B
+  content: $-1$
+- id: C
+  content: $0$
+- id: D
+  content: 任意常数
+answer:
+  choice: B
+feedback:
+  choices:
+    A: $a=1$ 使原点留数为 2，绕原点一周会改变积分值．
+    B: $a=-1$ 使分子的常数项消失，原点可去，积分与路径无关．
+    C: $a=0$ 留下 $e^\zeta/\zeta$ 在原点的留数 1．
+    D: 绕原点一周的积分随 $1+a$ 变化，只有它为零时才有单值性．
+  correct: 环绕原点的积分为零，变上限积分因此单值．
+  incorrect: 把两条积分路径之差写成闭合积分，检查原点留数是否为零．
+solution: 两条路径之差是闭合积分．绕原点一周的积分为 $2\pi\mathrm i(1+a)$，由单值性得 $1+a=0$．此时奇点可去，原函数存在．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2016 学年第 1 学期 A 卷，选择题第 2 题（5 分）．卷面见 15a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2016-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:29a588e943f6e877a75c30ab855c971cbd86eba3ab9fa3c1a186c74846596c1f
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:29a588e943f6e877a75c30ab855c971cbd86eba3ab9fa3c1a186c74846596c1f
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:29a588e943f6e877a75c30ab855c971cbd86eba3ab9fa3c1a186c74846596c1f

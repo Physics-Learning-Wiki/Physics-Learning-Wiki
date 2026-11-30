@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001035
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.transforms
+concepts:
+- math.fourier-method
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 8 题（5 分）**
+
+
+  对无界弦的自由振动方程 $u_{tt}-a^2u_{xx}=0$ 关于 $x$ 作傅里叶变换，记结果为 $U(k,t)$．变换后得到什么方程？'
+choices:
+- id: A
+  content: $U_{tt}+k^2a^2U=0$
+- id: B
+  content: $U_{tt}-k^2a^2U=0$
+- id: C
+  content: $U_{kk}+k^2a^2U=0$
+- id: D
+  content: $U_{kk}-k^2a^2U=0$
+answer:
+  choice: A
+feedback:
+  choices:
+    A: 对空间变换带来 $-k^2$，与原方程的负号相乘为 $+a^2k^2$，这是振动模态方程．
+    B: 空间二阶导数对应负的平方波数，移入原方程后该项为正．
+    C: 只对 $x$ 变换，时间二阶导数仍为 $U_{tt}$．
+    D: 这里仍对时间求二阶导数，且空间项对应 $+a^2k^2U$．
+  correct: 非零波数对应角频率 $a|k|$ 的振动模．
+  incorrect: 保留时间二阶导数，检查每个空间波数是否得到振动方程．
+solution: $u_{xx}$ 变换为 $-k^2U$，而时间二阶导数仍为 $U_{tt}$．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2018 学年第 1 学期 A 卷，选择题第 8 题（5 分）．卷面见 17a卷.pdf、17a卷.jpg，同卷另存为数理方法2018.pdf．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2018-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:82394d9c86ab4865fddc8f555bd580ce8edc7ea4de5ecfb464a461ddd23072d6
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:82394d9c86ab4865fddc8f555bd580ce8edc7ea4de5ecfb464a461ddd23072d6
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:82394d9c86ab4865fddc8f555bd580ce8edc7ea4de5ecfb464a461ddd23072d6

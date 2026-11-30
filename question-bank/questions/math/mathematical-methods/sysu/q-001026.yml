@@ -1,0 +1,71 @@
+schema_version: 3
+id: q-001026
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.contour-evaluation
+type: free_response
+choice_order: fixed
+stem: '**计算题第 1 题（15 分）**
+
+
+  计算 $I=\int_0^\infty\frac{\mathrm dx}{x^{2n}+a^{2n}}$，其中 $a>0$，$n$ 为正整数．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案和主要步骤……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的求解步骤
+    points: 0
+  - id: partial
+    label: 列出部分正确步骤，结论或条件尚有遗漏
+    points: 0.5
+  - id: complete
+    label: 选对扇形边界及其相位，计算内部极点的留数并化简
+    points: 1
+reference_answer: $I=\frac{\pi a^{1-2n}}{2n}\csc\!\frac{\pi}{2n}$．
+feedback:
+  correct: 两条径向边的相位差和夹角内唯一的极点共同给出积分，尺度因子为 $a^{1-2n}$．
+  incorrect: 检查扇形夹角 $\pi/n$、第二条径向边的反向积分与复微元相位，再计算扇形内部的留数．
+solution: 取夹角 $\pi/n$ 的扇形围道．圆弧积分趋零，两条径向边的积分和趋于 $(1-e^{\mathrm i\pi/n})I$．内部只有 $z_0=ae^{\mathrm i\pi/(2n)}$，留数为 $1/(2nz_0^{2n-1})=-z_0/(2na^{2n})$．代入留数定理并约分即得结果．
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 1200
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2017 学年第 1 学期 A 卷，计算题第 1 题（15 分）．卷面见 16a卷.pdf、16a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2017-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:fd8c07f0480d50ac654eb117647f832c49814e410aef1ac71e29b8880531f0c8
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:fd8c07f0480d50ac654eb117647f832c49814e410aef1ac71e29b8880531f0c8
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:fd8c07f0480d50ac654eb117647f832c49814e410aef1ac71e29b8880531f0c8

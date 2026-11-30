@@ -1,0 +1,82 @@
+schema_version: 3
+id: q-001003
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.eigenfunction-greens
+concepts:
+- math.eigenfunction-expansion
+type: free_response
+choice_order: fixed
+stem: '**计算题第 2 题（20 分）**
+
+
+  长为 $l$ 的均匀导热杆侧面绝热，左端恒温零度，右端绝热．热方程为 $u_t-a^2u_{xx}=f_0\sin(\pi x/(2l))e^{-\alpha t}$，其中 $\alpha>0$ 且 $\alpha\ne(a\pi/(2l))^2$．初温为
+  $u_0\sin(3\pi x/(2l))$．求 $t>0$ 的温度．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案和主要步骤……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的求解步骤
+    points: 0
+  - id: partial
+    label: 列出部分正确步骤，结论或条件尚有遗漏
+    points: 0.5
+  - id: complete
+    label: 写出混合边界的谱并分别求出初始模态和受迫模态
+    points: 1
+reference_answer: '令 $\beta=(a\pi/(2l))^2$．
+
+
+  $$
+
+  u(x,t)=u_0e^{-9\beta t}\sin\frac{3\pi x}{2l}
+
+  +f_0\frac{e^{-\alpha t}-e^{-\beta t}}{\beta-\alpha}\sin\frac{\pi x}{2l}
+
+  $$'
+feedback:
+  correct: 初温只激发第二个混合边界模态，指数热源只驱动第一个模态，受迫项的初值为零．
+  incorrect: 写出满足左端零温和右端绝热的正弦谱，分别核对初温与热源的模态编号及衰减率．
+solution: 混合边界的本征函数为 $\sin((2n+1)\pi x/(2l))$，其中 $n=0,1,\ldots$．初始数据只激发第二个模态，其衰减率为 $9\beta$．热源只激发第一个模态，振幅满足 $T^\prime+\beta
+  T=f_0e^{-\alpha t}$ 和 $T(0)=0$．用积分因子即可得到结果．
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 1200
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2012 学年第 1 学期 A 卷，计算题第 2 题（20 分）．卷面见 11a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2012-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:ef40cc8ea9f16431fbd4ca663f0f1c36181cbd2c88436b6a438d68afd3c06a6d
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:ef40cc8ea9f16431fbd4ca663f0f1c36181cbd2c88436b6a438d68afd3c06a6d
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:ef40cc8ea9f16431fbd4ca663f0f1c36181cbd2c88436b6a438d68afd3c06a6d

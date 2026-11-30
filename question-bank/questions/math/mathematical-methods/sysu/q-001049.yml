@@ -1,0 +1,72 @@
+schema_version: 3
+id: q-001049
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.contour-evaluation
+type: free_response
+choice_order: fixed
+stem: '**计算题第 1 题（15 分）**
+
+
+  计算 $I=\int_0^\pi\frac{\cos(n\varphi)}{1+2p\cos\varphi+p^2}\,\mathrm d\varphi$，其中 $0<p<1$ 且 $n$ 为非负整数．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案和主要步骤……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的求解步骤
+    points: 0
+  - id: partial
+    label: 列出部分正确步骤，结论或条件尚有遗漏
+    points: 0.5
+  - id: complete
+    label: 正确处理半区间与偶性，然后用单位圆内极点求出积分
+    points: 1
+reference_answer: $I=\pi(-p)^n/(1-p^2)$．
+feedback:
+  correct: 偶性使半区间积分等于整周期复指数积分的一半，圆内 $-p$ 的留数给出 $(-p)^n$．
+  incorrect: 将区间扩展到 $[-\pi,\pi]$，核对倍数与 $z^n$ 的来源，并检查 $n=0$ 的结果．
+solution: 用偶性写成 $[-\pi,\pi]$ 上复指数积分的一半，正弦部分积分为零．取 $z=e^{\mathrm i\varphi}$，得 $2I=\oint z^n\,\mathrm dz/[\mathrm i(z+p)(1+pz)]$．圈内仅有
+  $z=-p$，留数为 $(-p)^n/[\mathrm i(1-p^2)]$．
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 1200
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2019 学年第 1 学期 A 卷，计算题第 1 题（15 分）．卷面见 19.pdf，同卷另存为19(物院).pdf．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2019-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:df68a55b81835734fdb7ad429ca470e9244ed2b8b3fa1a332be2579755fe571e
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:df68a55b81835734fdb7ad429ca470e9244ed2b8b3fa1a332be2579755fe571e
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:df68a55b81835734fdb7ad429ca470e9244ed2b8b3fa1a332be2579755fe571e

@@ -1,0 +1,83 @@
+schema_version: 3
+id: q-001027
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.eigenfunction-greens
+concepts:
+- math.eigenfunction-expansion
+type: free_response
+choice_order: fixed
+stem: '**计算题第 2 题（20 分）**
+
+
+  均匀导热杆长 $l$，侧面绝热，左端保持零温，右端满足 $u_x(l,t)=qe^{-\alpha t}$，其中 $q,\alpha$ 为常数．初温为零．以 $\kappa>0$ 表示热扩散率，求 $u(x,t)$．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案和主要步骤……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的求解步骤
+    points: 0
+  - id: partial
+    label: 列出部分正确步骤，结论或条件尚有遗漏
+    points: 0.5
+  - id: complete
+    label: 齐次化时变通量边界，正确投影初值与源项，并写出零分母情形也适用的时间因子
+    points: 1
+reference_answer: '令 $k_n=(n+\tfrac12)\pi/l$、$\beta_n=\kappa k_n^2$、$c_n=2q(-1)^n/(lk_n^2)$，其中 $n=0,1,\ldots$．
+
+
+  $$
+
+  u(x,t)=qxe^{-\alpha t}+
+
+  \sum_{n=0}^{\infty}c_n\sin(k_nx)
+
+  \left[-e^{-\beta_n t}+\alpha\int_0^t e^{-\beta_n(t-s)-\alpha s}\,\mathrm ds\right]
+
+  $$'
+feedback:
+  correct: 用一个线性空间函数齐次化右端通量，模态卷积在时间衰减率重合时仍然适用．
+  incorrect: 减去 $qxe^{-\alpha t}$ 后分别重算初值和源项，若用商式请补上两个衰减率相同时的极限．
+solution: 令 $v=u-qxe^{-\alpha t}$，则 $v(0,t)=v_x(l,t)=0$，初值为 $-qx$，源项为 $\alpha qxe^{-\alpha t}$．混合边界正弦基下，$qx$ 的系数为 $c_n$．对每一模态解一阶受迫方程．卷积在
+  $\alpha=\beta_n$ 时也适用，此时积分为 $te^{-\beta_n t}$．当 $q\ne0$ 时初温的导数与右端初始通量在角点不相容，边界条件取 $t>0$．
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 1200
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2017 学年第 1 学期 A 卷，计算题第 2 题（20 分）．卷面见 16a卷.pdf、16a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2017-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:c381d5b926e63cbde7d65b9f511f01b4823b278d065d2b33317570f63f06819a
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:c381d5b926e63cbde7d65b9f511f01b4823b278d065d2b33317570f63f06819a
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:c381d5b926e63cbde7d65b9f511f01b4823b278d065d2b33317570f63f06819a

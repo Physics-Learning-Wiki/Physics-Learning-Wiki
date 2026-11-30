@@ -1,0 +1,71 @@
+schema_version: 3
+id: q-000978
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.taylor-series
+type: free_response
+choice_order: fixed
+stem: '**填空题第 1 题（15 分）**
+
+
+  将 $f(z)=e^{1/(2-z)}$ 在 $z=0$ 展开到 $z^3$ 项，并给出收敛半径．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案和主要步骤……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的求解步骤
+    points: 0
+  - id: partial
+    label: 列出部分正确步骤，结论或条件尚有遗漏
+    points: 0.5
+  - id: complete
+    label: 正确展开至三次项，并由最近奇点确定收敛半径
+    points: 1
+reference_answer: $f(z)=e^{1/2}(1+z/4+5z^2/32+37z^3/384+O(z^4))$，收敛半径为 $2$．
+feedback:
+  correct: 三次项既包含指数本身的三次项，也包含展开指数函数时各低次项的乘积，最近奇点给出半径 2．
+  incorrect: 先展开 $1/(2-z)$，再展开指数函数，复查三次项的三个来源及收敛半径．
+solution: 先展开指数 $1/(2-z)=1/2+z/4+z^2/8+z^3/16+O(z^4)$，再用指数函数的幂级数．例如三次项系数来自 $1/16+(1/4)(1/8)+(1/4)^3/6$．最近的奇点为 $z=2$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 600
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2010 学年第 1 学期 A 卷，填空题第 1 题（15 分）．卷面见 09a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2010-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:ecff480d5394114c8a55394a009c2c6172485824afbf4b29f60393aed31190b9
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:ecff480d5394114c8a55394a009c2c6172485824afbf4b29f60393aed31190b9
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:ecff480d5394114c8a55394a009c2c6172485824afbf4b29f60393aed31190b9

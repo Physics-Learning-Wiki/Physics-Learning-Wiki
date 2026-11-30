@@ -1,0 +1,68 @@
+schema_version: 3
+id: q-001044
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.eigenfunction-greens
+concepts:
+- math.eigenfunction-expansion
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 6 题（5 分）**
+
+
+  在 $0<x<a$ 上，$y^{\prime\prime}+2y^\prime/x+(\lambda-2/x^2)y=0$，要求 $y(0)=y(a)=0$，其中原点取连续极限．不同本征值对应的本征函数满足什么关系？'
+choices:
+- id: A
+  content: $\int_0^a y_my_n\,\mathrm dx=0$
+- id: B
+  content: $\int_0^a xy_my_n\,\mathrm dx=0$
+- id: C
+  content: $\int_0^a x^2y_my_n\,\mathrm dx=0$
+- id: D
+  content: $\int_0^a x^{-2}y_my_n\,\mathrm dx=0$
+answer:
+  choice: C
+feedback:
+  choices:
+    A: 一阶导数项要求按自伴形式确定带权积分，常权不适用．
+    B: 整理导数项需用 $x^2$，乘 $x$ 后还会有剩余的一阶导数项．
+    C: 乘以 $x^2$ 后，本征值项是 $\lambda x^2y$，正则性使零端的边界项也消失．
+    D: 原式的 $-2/x^2$ 项属于势项，权重由自伴形式中乘在 $\lambda$ 前的系数决定．
+  correct: 自伴权重和两端边界项共同确定了正交关系．
+  incorrect: 把方程化为自伴形式，再检查奇异端 $x=0$ 的正则解是否令边界项消失．
+solution: 乘以 $x^2$ 得 $(x^2y^\prime)^\prime+(\lambda x^2-2)y=0$．零点指标方程为 $s(s-1)+2s-2=0$，正则支为 $O(x)$，发散支 $O(x^{-2})$ 被排除．交叉相减后
+  $x^2(y_ny_m^\prime-y_my_n^\prime)$ 在两端均为零，权函数为 $x^2$．《数理方法2019解答.pdf》第 2 页手写选 A，末页补推了以 $x^2$ 为权的结果．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2019 学年第 1 学期 A 卷，选择题第 6 题（5 分）．卷面见 19.pdf，同卷另存为19(物院).pdf．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2019-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:05e94a0f4468181db5731a574123fa2bb2d18e1c924ea693ee75255e9483c211
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:05e94a0f4468181db5731a574123fa2bb2d18e1c924ea693ee75255e9483c211
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:05e94a0f4468181db5731a574123fa2bb2d18e1c924ea693ee75255e9483c211

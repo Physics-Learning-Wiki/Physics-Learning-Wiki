@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001017
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.residue-theorem
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 2 题（5 分）**
+
+
+  设 $n>1$ 为整数．若 $\int_{z_0}^{z}e^\zeta(1/\zeta+a/\zeta^n)\,\mathrm d\zeta$ 在去心复平面上对 $z$ 单值，则 $a$ 必须为多少？'
+choices:
+- id: A
+  content: $-n!$
+- id: B
+  content: $n!$
+- id: C
+  content: $-(n-1)!$
+- id: D
+  content: $(n-1)!$
+answer:
+  choice: C
+feedback:
+  choices:
+    A: 指数展开中贡献留数的是 $\zeta^{n-1}$，其系数含 $(n-1)!$．
+    B: 两项的留数必须抵消，这个值的符号和阶乘都不能使留数为零．
+    C: 令 $1+a/(n-1)!=0$，绕原点的积分便为零．
+    D: 指数级数系数为正，须取负的 $a$ 才能抵消第一项的留数．
+  correct: 所求系数消去了唯一可能产生路径差的留数．
+  incorrect: 在乘入 $\zeta^{-n}$ 后寻找恰好成为 $\zeta^{-1}$ 的指数项，再令总留数为零．
+solution: 原点留数为 $1+a/(n-1)!$．单值性要求绕原点一周的积分为零，故该留数为零．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2017 学年第 1 学期 A 卷，选择题第 2 题（5 分）．卷面见 16a卷.pdf、16a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2017-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:f5aa13ece040b0b1d7dbdd7a1962300b956ed98eaa7d6e6dfd1c4df672322ba1
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:f5aa13ece040b0b1d7dbdd7a1962300b956ed98eaa7d6e6dfd1c4df672322ba1
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:f5aa13ece040b0b1d7dbdd7a1962300b956ed98eaa7d6e6dfd1c4df672322ba1

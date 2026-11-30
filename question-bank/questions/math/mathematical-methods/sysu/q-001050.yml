@@ -1,0 +1,83 @@
+schema_version: 3
+id: q-001050
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.eigenfunction-greens
+concepts:
+- math.eigenfunction-expansion
+type: free_response
+choice_order: fixed
+stem: '**计算题第 2 题（20 分）**
+
+
+  长为 $l$ 的均匀导热杆侧面绝热，左端保持零温，右端温度为 $At$，其中 $A$ 为常数．初温为零．热扩散率为 $\kappa>0$．求 $u(x,t)$．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案和主要步骤……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的求解步骤
+    points: 0
+  - id: partial
+    label: 列出部分正确步骤，结论或条件尚有遗漏
+    points: 0.5
+  - id: complete
+    label: 正确齐次化边界，求出线性源项的正弦系数和各模态的时间因子
+    points: 1
+reference_answer: '令 $k_n=n\pi/l$．
+
+
+  $$
+
+  u(x,t)=\frac{Atx}{l}+
+
+  \sum_{n=1}^{\infty}\frac{2A(-1)^n}{n\pi\kappa k_n^2}
+
+  \left(1-e^{-\kappa k_n^2t}\right)\sin(k_nx)
+
+  $$'
+feedback:
+  correct: 减去线性插值后两端边界齐次，剩余常源项的正弦模从零初值逐步趋于稳态振幅．
+  incorrect: 对 $Atx/l$ 求时间导数，确定剩余方程源项的符号，再检查正弦投影和各模态的零初值．
+solution: 令 $v=u-Atx/l$，使两端和初始条件齐次．则 $v_t-\kappa v_{xx}=-Ax/l$．其正弦系数为 $2A(-1)^n/(n\pi)$．各模态从零出发，在恒定驱动下演化，给出 $(1-e^{-\kappa
+  k_n^2t})/(\kappa k_n^2)$．
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 1200
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2019 学年第 1 学期 A 卷，计算题第 2 题（20 分）．卷面见 19.pdf，同卷另存为19(物院).pdf．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2019-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:11bbd17a203dbf86ab1671cd6aeda0e7b0509b77f238a8c8ddfdf2e389555c3f
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:11bbd17a203dbf86ab1671cd6aeda0e7b0509b77f238a8c8ddfdf2e389555c3f
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:11bbd17a203dbf86ab1671cd6aeda0e7b0509b77f238a8c8ddfdf2e389555c3f

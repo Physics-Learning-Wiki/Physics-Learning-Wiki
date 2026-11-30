@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-000984
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.differential-equations
+concepts:
+- math.linear-ode
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 3 题（5 分）**
+
+
+  对于 $(1-x)xy^{\prime\prime}+3xy^\prime+(1-x^2)y=0$，$x=0$ 是什么点？'
+choices:
+- id: A
+  content: 常点
+- id: B
+  content: 正则奇点
+- id: C
+  content: 非正则奇点
+- id: D
+  content: 可去奇点
+answer:
+  choice: B
+feedback:
+  choices:
+    A: 标准化后的 $y$ 项系数为 $(1+x)/x$，在零点有极点．
+    B: 标准化后有 $xP$ 和 $x^2Q$ 在零点解析，符合正则奇点的判据．
+    C: 非正则分类需要加权系数 $xP$ 或 $x^2Q$ 在零点仍奇异．
+    D: $y$ 项系数保留 $1/x$ 项，零点的发散不能通过补一个值消除．
+  correct: 奇点处仍可使用正则奇点的级数方法．
+  incorrect: 分别检查标准化系数 $P,Q$ 及其加权乘积 $xP,x^2Q$．
+solution: 标准化后 $P=3/(1-x)$，$Q=(1+x)/x$．$Q$ 在零点有极点，但 $xP$ 和 $x^2Q$ 解析，故为正则奇点．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2010 级资料卷（学年待核），选择题第 3 题（5 分）．卷面见 10级.jpg、10增亮.JPG．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:grade-10
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:7ae04fc05e5b80d567456ece4c87c5750dd08b9927f9e970ee320e12e9217ebe
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:7ae04fc05e5b80d567456ece4c87c5750dd08b9927f9e970ee320e12e9217ebe
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:7ae04fc05e5b80d567456ece4c87c5750dd08b9927f9e970ee320e12e9217ebe

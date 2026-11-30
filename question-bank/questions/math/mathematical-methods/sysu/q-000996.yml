@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-000996
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.cauchy-integral-formula
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 4 题（5 分）**
+
+
+  已知 $f(z)$ 在 $0<|z|<4$ 内解析，下面的圆周均取逆时针方向．下列哪项必然成立？'
+choices:
+- id: A
+  content: $\oint_{|z|=1} f(z)\,\mathrm dz\ne0$
+- id: B
+  content: $f(0)=\frac{1}{2\pi\mathrm i}\oint_{|z|=1}\frac{f(z)}{z}\,\mathrm dz$
+- id: C
+  content: $f(2)=\frac{1}{2\pi\mathrm i}\oint_{|z-2|=1}\frac{f(z)}{z-2}\,\mathrm dz$
+- id: D
+  content: $\oint_{|z|=1} f(z)\,\mathrm dz=0$
+answer:
+  choice: C
+feedback:
+  choices:
+    A: 取 $f(z)=1$，满足题设但闭合积分为零．
+    B: 解析域挖去了原点，题设未保证 $f(0)$ 存在．
+    C: 以 2 为圆心、半径 1 的闭圆盘包含于解析域，可以用柯西积分公式．
+    D: 取 $f(z)=1/z$，绕零点一圈的积分为 $2\pi\mathrm i$．
+  correct: 所选圆周允许直接应用柯西积分公式．
+  incorrect: 对每条圆周检查它围起来的圆盘是否完全包含在解析域内．
+solution: 以 $2$ 为圆心、半径 $1$ 的闭圆盘完全位于解析域内，可用柯西积分公式．绕原点积分取决于原点留数，且题设未保证 $f(0)$ 有定义．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2012 学年第 1 学期 A 卷，选择题第 4 题（5 分）．卷面见 11a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2012-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:e9aefc9031f3e49119720ce48cc08ce4801568b58e3f05215e05bb0718b12625
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:e9aefc9031f3e49119720ce48cc08ce4801568b58e3f05215e05bb0718b12625
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:e9aefc9031f3e49119720ce48cc08ce4801568b58e3f05215e05bb0718b12625

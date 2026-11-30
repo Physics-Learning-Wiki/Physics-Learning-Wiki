@@ -1,0 +1,72 @@
+schema_version: 3
+id: q-001002
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.contour-evaluation
+type: free_response
+choice_order: fixed
+stem: '**计算题第 1 题（15 分）**
+
+
+  计算 $I=\int_0^{2\pi}\frac{\mathrm d\varphi}{1+2p\sin\varphi+p^2}$，其中 $0<p<1$．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案和主要步骤……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的求解步骤
+    points: 0
+  - id: partial
+    label: 列出部分正确步骤，结论或条件尚有遗漏
+    points: 0.5
+  - id: complete
+    label: 正确平移积分并利用周期性，从单位圆内的极点求出结果
+    points: 1
+reference_answer: $I=2\pi/(1-p^2)$．
+feedback:
+  correct: 平移角度后余弦形式的被积函数仍覆盖完整周期，围线中只需计入 $-p$ 的留数．
+  incorrect: 检查角变量平移后的积分端点，利用周期性回到一个完整周期，再区分内外两个极点．
+solution: 用 $\theta=\varphi-\pi/2$ 化为余弦形式，被积函数周期为 $2\pi$．令 $z=e^{\mathrm i\theta}$，分母化为 $(z+p)(1+pz)/z$．单位圆内只有极点 $-p$，留数为
+  $1/[\mathrm i(1-p^2)]$．
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 1200
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2012 学年第 1 学期 A 卷，计算题第 1 题（15 分）．卷面见 11a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2012-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:769b65076e3b0bcae42343c951b61ddf7fea5390646f060808ef034f3d02ba3a
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:769b65076e3b0bcae42343c951b61ddf7fea5390646f060808ef034f3d02ba3a
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:769b65076e3b0bcae42343c951b61ddf7fea5390646f060808ef034f3d02ba3a

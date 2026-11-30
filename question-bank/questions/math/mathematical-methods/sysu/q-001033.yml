@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001033
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.eigenfunction-greens
+concepts:
+- math.eigenfunction-expansion
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 6 题（5 分）**
+
+
+  在 $0<a<x<b$ 上，$y^{\prime\prime}+y^\prime/x+\lambda y=0$，且 $y(a)=y(b)=0$．不同本征值对应的本征函数满足什么关系？'
+choices:
+- id: A
+  content: $\int_a^b y_my_n\,\mathrm dx=0$
+- id: B
+  content: $\int_a^b x^{-1}y_my_n\,\mathrm dx=0$
+- id: C
+  content: $\int_a^b xy_my_n\,\mathrm dx=0$
+- id: D
+  content: 不一定正交
+answer:
+  choice: C
+feedback:
+  choices:
+    A: 一阶导数项要求先改写成自伴形式，得到的内积含权重．
+    B: $x^{-1}$ 是原方程中一阶导数的系数，需要对它积分再取指数才能得到权重．
+    C: 乘以 $x$ 后导数项合并为 $(xy^\prime)^\prime$，本征值的权重是 $x$．
+    D: 齐次端点条件使交叉相减后的边界项消失，保证带权正交．
+  correct: 本征函数的内积使用权重 $x$．
+  incorrect: 乘以合适的函数把导数项写成全导数，从本征值项读出权重．
+solution: 乘以 $x$ 后得 $(xy^\prime)^\prime+\lambda xy=0$．两式交叉相减并积分，齐次边界令边界项为零，所以权函数是 $x$．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2018 学年第 1 学期 A 卷，选择题第 6 题（5 分）．卷面见 17a卷.pdf、17a卷.jpg，同卷另存为数理方法2018.pdf．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2018-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:9ea3c8ab7724decde4383f427fd1543e6ee15643b3133aaf48ca2e1c3fa4b5af
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:9ea3c8ab7724decde4383f427fd1543e6ee15643b3133aaf48ca2e1c3fa4b5af
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:9ea3c8ab7724decde4383f427fd1543e6ee15643b3133aaf48ca2e1c3fa4b5af

@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-000987
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.singularities
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 6 题（5 分）**
+
+
+  $z=1$ 是 $f(z)=e^{1/(z-1)}$ 的什么奇点？'
+choices:
+- id: A
+  content: 一阶极点
+- id: B
+  content: 可去奇点
+- id: C
+  content: 非孤立奇点
+- id: D
+  content: 本性奇点
+answer:
+  choice: D
+feedback:
+  choices:
+    A: 一阶极点的最低幂指数为 $-1$，这里指数展开中的负幂指数没有下界．
+    B: 沿实轴从右侧趋向 1 时函数值发散，不能解析延拓．
+    C: 充分小的去心邻域内处处解析，$z=1$ 是孤立奇点．
+    D: 在 $z=1$ 的洛朗级数有无穷个非零负幂项，因而是本性奇点．
+  correct: 正确按洛朗主部的负幂项判定了奇点类型．
+  incorrect: 在 $z=1$ 展开指数函数，按洛朗主部的负幂项分类．
+solution: 指数的洛朗展开具有所有阶的非零负幂项，且该点附近其余点解析．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2010 级资料卷（学年待核），选择题第 6 题（5 分）．卷面见 10级.jpg、10增亮.JPG．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:grade-10
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:c670abcfb0700ad333621726c75de2e76bf0677dac2453a644007b1a08598289
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:c670abcfb0700ad333621726c75de2e76bf0677dac2453a644007b1a08598289
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:c670abcfb0700ad333621726c75de2e76bf0677dac2453a644007b1a08598289

@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001045
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.differential-equations
+concepts:
+- math.boundary-data
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 7 题（5 分）**
+
+
+  弹性均匀细杆作纵振动，其中一端受到已知拉力 $F(t)$．该拉力表现为何种条件？'
+choices:
+- id: A
+  content: 第一类边界条件
+- id: B
+  content: 第二类边界条件
+- id: C
+  content: 第三类边界条件
+- id: D
+  content: 方程中的非齐次项
+answer:
+  choice: B
+feedback:
+  choices:
+    A: 端部位移并未给定，题设给出的是力和相应的端面应力．
+    B: 给定端部应力通过线弹性关系固定该端的位移梯度．
+    C: 端力直接给定，无须额外的位移项与导数项相耦合．
+    D: 这个力作用于细杆的一端，应该进入端点的受力条件．
+  correct: 已知端力固定的是端部应力与位移梯度．
+  incorrect: 从给定力求端面应力，再识别它固定的是位移还是位移的法向导数．
+solution: 端部拉力确定端面应力，线弹性应力与位移的空间导数成正比，所以给出的是第二类边界条件．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2019 学年第 1 学期 A 卷，选择题第 7 题（5 分）．卷面见 19.pdf，同卷另存为19(物院).pdf．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2019-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:ca1f36bbf0d22fb709ef4fffec1978182049089faae9a9e24c6489cb02e2b4d8
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:ca1f36bbf0d22fb709ef4fffec1978182049089faae9a9e24c6489cb02e2b4d8
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:ca1f36bbf0d22fb709ef4fffec1978182049089faae9a9e24c6489cb02e2b4d8

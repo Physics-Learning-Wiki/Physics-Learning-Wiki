@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-000976
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.eigenfunction-greens
+concepts:
+- math.green-function
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 6 题（5 分）**
+
+
+  区域 $D$ 内 $\nabla^2u=0$，且 $u|_{\partial D}=\varphi$．按 $-\nabla^2$ 的基本解约定，狄利克雷格林函数 $G(\mathbf r,\mathbf r_0)$ 满足什么方程和边界条件？'
+choices:
+- id: A
+  content: $\nabla^2G=-\delta(\mathbf r-\mathbf r_0)$，$G|_{\partial D}=-\delta(\mathbf r-\mathbf r_0)$
+- id: B
+  content: $\nabla^2G=-\delta(\mathbf r-\mathbf r_0)$，$G|_{\partial D}=0$
+- id: C
+  content: $\nabla^2G=0$，$G|_{\partial D}=-\delta(\mathbf r-\mathbf r_0)$
+- id: D
+  content: $\nabla^2G=0$，$G|_{\partial D}=0$
+answer:
+  choice: B
+feedback:
+  choices:
+    A: 单位点源位于区域内部，格林函数取齐次边界值．
+    B: 此约定将单位点源写为 $\nabla^2G=-\delta$，狄利克雷格林函数在边界为零．
+    C: 格林函数必须在源点产生规定的狄拉克分布．
+    D: 齐次边界正确，方程还须包含内部点源．
+  correct: 正确定位了点源，也给出了齐次狄利克雷边界．
+  incorrect: 分别检查格林函数在源点产生的分布和在边界上取的值．
+solution: 格林函数在域内承受单位点源，在边界取齐次值．给定的 $\varphi$ 通过边界积分进入最终解．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2010 学年第 1 学期 A 卷，选择题第 6 题（5 分）．卷面见 09a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2010-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:6cc7f14c2b27c2adf794229f7a66a842effae58aa8f19f752713e40bec9c8fd3
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:6cc7f14c2b27c2adf794229f7a66a842effae58aa8f19f752713e40bec9c8fd3
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:6cc7f14c2b27c2adf794229f7a66a842effae58aa8f19f752713e40bec9c8fd3

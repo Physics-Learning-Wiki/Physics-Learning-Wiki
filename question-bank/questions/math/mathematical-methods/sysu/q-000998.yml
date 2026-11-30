@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-000998
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.transforms
+concepts:
+- math.fourier-method
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 6 题（5 分）**
+
+
+  对长直细管的扩散方程 $u_t-a^2u_{xx}=0$ 关于 $x$ 作傅里叶变换，记结果为 $U(k,t)$．变换后得到什么方程？'
+choices:
+- id: A
+  content: $U_k+k^2a^2U=0$
+- id: B
+  content: $U_t+k^2a^2U=0$
+- id: C
+  content: $U_k-k^2a^2U=0$
+- id: D
+  content: $U_t-k^2a^2U=0$
+answer:
+  choice: B
+feedback:
+  choices:
+    A: 这里变换的是 $x$，演化方程仍以 $t$ 为自变量求导．
+    B: 二阶空间导数对应乘子 $-k^2$，时间导数保持为 $U_t$．
+    C: $U_k$ 不能替代 $u_t$ 的变换，原式的空间项也应变成正的扩散系数乘 $U$．
+    D: $\mathcal F_x[u_{xx}]=-k^2U$，与原方程的负号相乘得到 $+a^2k^2U$．
+  correct: 变换后的各空间模态分别满足一阶时间方程．
+  incorrect: 先把 $u_{xx}$ 换成 $-k^2U$，保留时间导数，再整理符号．
+solution: 空间二阶导数对应乘子 $-k^2$，时间导数仍为 $U_t$．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2012 学年第 1 学期 A 卷，选择题第 6 题（5 分）．卷面见 11a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2012-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:309bf434ba2d04ad8e7d8e45d4dca6274b9c7c2a22beaaae43cd8753f84f5b97
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:309bf434ba2d04ad8e7d8e45d4dca6274b9c7c2a22beaaae43cd8753f84f5b97
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:309bf434ba2d04ad8e7d8e45d4dca6274b9c7c2a22beaaae43cd8753f84f5b97

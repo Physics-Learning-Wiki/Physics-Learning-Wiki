@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-000974
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.transforms
+concepts:
+- math.fourier-method
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 4 题（5 分）**
+
+
+  对无界细杆的热方程 $u_t-a^2u_{xx}=0$ 关于 $x$ 作傅里叶变换，记 $U(k,t)=\mathcal F_x[u](k,t)$．变换后得到什么方程？'
+choices:
+- id: A
+  content: $U_t+k^2a^2U=0$
+- id: B
+  content: $U_t-k^2a^2U=0$
+- id: C
+  content: $U_k+k^2a^2U=0$
+- id: D
+  content: $U_k-k^2a^2U=0$
+answer:
+  choice: A
+feedback:
+  choices:
+    A: 空间二阶导数变为 $-k^2U$，与热方程原有的负号相乘得到正号．
+    B: 傅里叶核对 $x$ 的二阶导数带来负号，移入原方程后扩散项为 $+k^2a^2U$．
+    C: 时间仍是独立变量，变换保留 $U_t$．
+    D: 变换保留 $U_t$，且把 $-a^2u_{xx}$ 变为 $+a^2k^2U$．
+  correct: 各非零波数模态都会随时间衰减．
+  incorrect: 分别追踪时间导数和空间二阶导数，再检查各波数模态是否随时间衰减．
+solution: 空间二阶导数变为乘子 $(\mathrm ik)^2=-k^2$，时间导数仍为 $U_t$．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2010 学年第 1 学期 A 卷，选择题第 4 题（5 分）．卷面见 09a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2010-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:7f358dfc68ab4e5b9aa8fbd828ea1e762a599fe23a56fcb2e43ccf5d4c98a38c
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:7f358dfc68ab4e5b9aa8fbd828ea1e762a599fe23a56fcb2e43ccf5d4c98a38c
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:7f358dfc68ab4e5b9aa8fbd828ea1e762a599fe23a56fcb2e43ccf5d4c98a38c

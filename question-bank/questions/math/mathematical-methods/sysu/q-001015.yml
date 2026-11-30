@@ -1,0 +1,81 @@
+schema_version: 3
+id: q-001015
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.eigenfunction-greens
+concepts:
+- math.eigenfunction-expansion
+type: free_response
+choice_order: fixed
+stem: '**计算题第 2 题（20 分）**
+
+
+  均匀导热薄板为半径 $a$ 的四分之一圆盘，板面绝热，两条直边保持零温，圆弧保持恒温 $u_0$．取 $0<\phi<\pi/2$，求稳态温度 $u(\rho,\phi)$．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案和主要步骤……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的求解步骤
+    points: 0
+  - id: partial
+    label: 列出部分正确步骤，结论或条件尚有遗漏
+    points: 0.5
+  - id: complete
+    label: 用正确的极坐标算子分离变量，选取有界径向解并展开圆弧边值
+    points: 1
+reference_answer: '在扇形内部，
+
+
+  $$
+
+  u(\rho,\phi)=\sum_{\substack{n\ge1\\ n\ \mathrm{为奇数}}}\frac{4u_0}{n\pi}
+
+  \left(\frac{\rho}{a}\right)^{2n}\sin(2n\phi)
+
+  $$'
+feedback:
+  correct: 两条零温直边固定角向正弦基，径向因子在原点有界，圆弧上的恒温用该基展开．
+  incorrect: 核对极坐标算子的角向系数 $\rho^{-2}$、开角 $\pi/2$ 给出的谱，以及圆弧常值的正弦展开．
+solution: 平面极坐标的拉普拉斯算子为 $\rho^{-1}\partial_\rho(\rho\partial_\rho)+\rho^{-2}\partial_\phi^2$，原卷给出的算子在角向项漏写 $\rho^{-2}$．两条直边为零，角函数为
+  $\sin(2n\phi)$．径向因子取原点有界的 $\rho^{2n}$．在圆弧上展开常数 $u_0$，得到系数 $2u_0[1-(-1)^n]/(n\pi)$．两类边界数据在圆弧与直边的接点各沿本边理解．
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 1200
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2016 学年第 1 学期 A 卷，计算题第 2 题（20 分）．卷面见 15a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2016-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:b30ab5e3ed448708fc37372a1e49ec5944b0bf0aaa0515f3f2c76215b4c414b9
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:b30ab5e3ed448708fc37372a1e49ec5944b0bf0aaa0515f3f2c76215b4c414b9
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:b30ab5e3ed448708fc37372a1e49ec5944b0bf0aaa0515f3f2c76215b4c414b9

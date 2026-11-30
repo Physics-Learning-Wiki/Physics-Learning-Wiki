@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001032
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.differential-equations
+concepts:
+- math.linear-ode
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 5 题（5 分）**
+
+
+  $x=1$ 是勒让德方程 $(1-x^2)y^{\prime\prime}-2xy^\prime+\lambda y=0$ 的什么点？'
+choices:
+- id: A
+  content: 常点
+- id: B
+  content: 正则奇点
+- id: C
+  content: 单极点
+- id: D
+  content: 本性奇点
+answer:
+  choice: B
+feedback:
+  choices:
+    A: 除以 $1-x^2$ 后，一阶导数的系数在 $x=1$ 处奇异．
+    B: 标准化后 $(x-1)P$ 与 $(x-1)^2Q$ 在 $x=1$ 处都解析．
+    C: 一阶导数的系数有单极点，但方程的点分类由两个系数的加权解析性确定．
+    D: 此题问方程的点分类，乘以适当幂次后系数均可解析延拓．
+  correct: 归一化后的系数满足正则奇点判据．
+  incorrect: 检查标准化后的 $P,Q$，再按正则奇点判据乘上 $x-1$ 的适当幂次．
+solution: 标准化后，$P=-2x/(1-x^2)$ 在 $1$ 处有一阶极点；$(x-1)P$ 与 $(x-1)^2Q$ 在 $1$ 附近解析．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2018 学年第 1 学期 A 卷，选择题第 5 题（5 分）．卷面见 17a卷.pdf、17a卷.jpg，同卷另存为数理方法2018.pdf．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2018-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:c77efda1c2a54635963ce18b402d137c74d7d9765b31f4d6148cca446b737b83
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:c77efda1c2a54635963ce18b402d137c74d7d9765b31f4d6148cca446b737b83
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:c77efda1c2a54635963ce18b402d137c74d7d9765b31f4d6148cca446b737b83

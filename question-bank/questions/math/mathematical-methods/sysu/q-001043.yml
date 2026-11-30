@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001043
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.differential-equations
+concepts:
+- math.linear-ode
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 5 题（5 分）**
+
+
+  设 $a,b,c$ 为非零常数．对于 $x(1-x)y^{\prime\prime}+[c-(a+b+1)x]y^\prime-aby=0$，$x=0$ 是什么点？'
+choices:
+- id: A
+  content: 单极点
+- id: B
+  content: 本性奇点
+- id: C
+  content: 常点
+- id: D
+  content: 正则奇点
+answer:
+  choice: D
+feedback:
+  choices:
+    A: 系数函数有一阶极点，方程的点分类需检查加权后的两个系数．
+    B: 标准化系数在零点具有有限阶极点，乘以判据指定的幂次后都解析．
+    C: 标准化时要除以 $x(1-x)$，零点处不能消去标准化系数的极点．
+    D: $xP$、$x^2Q$ 在零点解析，同时至少一个原系数奇异，故为正则奇点．
+  correct: 归一化系数的奇性满足正则奇点的两条限制．
+  incorrect: 把最高阶系数归一化，再检查 $xP$ 和 $x^2Q$ 的解析性．
+solution: 标准化系数 $P=[c-(a+b+1)x]/[x(1-x)]$ 与 $Q=-ab/[x(1-x)]$ 在零点不解析，但 $xP$ 和 $x^2Q$ 解析．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2019 学年第 1 学期 A 卷，选择题第 5 题（5 分）．卷面见 19.pdf，同卷另存为19(物院).pdf．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2019-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:c7dce0127504b3bc346aa3cfd20191e5ebfae81414d21481258e7c607bf60ec0
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:c7dce0127504b3bc346aa3cfd20191e5ebfae81414d21481258e7c607bf60ec0
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:c7dce0127504b3bc346aa3cfd20191e5ebfae81414d21481258e7c607bf60ec0

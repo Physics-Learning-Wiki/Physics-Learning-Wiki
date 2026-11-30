@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001010
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.differential-equations
+concepts:
+- math.boundary-data
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 7 题（5 分）**
+
+
+  长为 $l$ 的均匀导热杆两端及侧面绝热，满足 $u_t-a^2u_{xx}=f_0\sin(\lambda x)$，其中 $f_0\ne0$．下列哪个条件允许温度分布在长时间后趋于稳态？'
+choices:
+- id: A
+  content: $\lambda l=\pi$
+- id: B
+  content: $\lambda l=2\pi$
+- id: C
+  content: $\lambda l=\pi/2$
+- id: D
+  content: $\lambda l=3\pi/2$
+answer:
+  choice: B
+feedback:
+  choices:
+    A: 半个正弦周期的净热源不为零．
+    B: 一整个正弦周期的热源积分为零，符合绝热稳态的总热量条件．
+    C: 此时 $1-\cos(\lambda l)=1$，热源积分仍非零．
+    D: 覆盖四分之三个周期时 $1-\cos(\lambda l)=1$，净热源仍非零．
+  correct: 热源和热汇的净贡献在整周期相抵．
+  incorrect: 对杆长积分热方程，利用两端绝热消去边界通量，再检查热源积分．
+solution: 端点没有热通量，稳态要求热源积分为零．对所列非零 $\lambda$，积分与 $1-\cos(\lambda l)$ 成正比，只有 $2\pi$ 符合．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2016 学年第 1 学期 A 卷，选择题第 7 题（5 分）．卷面见 15a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2016-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:bce2fc79d0194e33c69c29b9bbc4f0341fb604eddd2190a8b1c837fd475404f4
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:bce2fc79d0194e33c69c29b9bbc4f0341fb604eddd2190a8b1c837fd475404f4
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:bce2fc79d0194e33c69c29b9bbc4f0341fb604eddd2190a8b1c837fd475404f4

@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-000982
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.laurent-series
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 1 题（5 分）**
+
+
+  解析函数 $f$ 在挖去本性奇点 $z_0$ 的环域内解析．以环域内的一点 $z_1$ 为中心，在足够小的去心邻域内作洛朗展开．展开有怎样的负幂项？'
+choices:
+- id: A
+  content: 没有负幂项
+- id: B
+  content: 有有限个负幂项
+- id: C
+  content: 有无限个负幂项
+- id: D
+  content: 级数不收敛
+answer:
+  choice: A
+feedback:
+  choices:
+    A: $z_1$ 有完全位于解析域内的小圆盘，在那里作泰勒展开即可．
+    B: 有限个非零负幂项对应极点，展开中心 $z_1$ 处解析．
+    C: 无穷个非零负幂项描述以本性奇点为中心的局部展开，这里的中心是 $z_1$．
+    D: 解析性保证在以 $z_1$ 为中心的充分小圆盘内有收敛的幂级数．
+  correct: 展开中心的局部解析性使洛朗主部为空．
+  incorrect: 先标出展开中心 $z_1$，再检查该点是否属于解析域．
+solution: $z_1$ 位于解析域内，可选整个位于域内的小圆盘．其洛朗展开与泰勒展开一致．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2010 级资料卷（学年待核），选择题第 1 题（5 分）．卷面见 10级.jpg、10增亮.JPG．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:grade-10
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:60dcb6823df563ecbdbfd484579747ad8a9a9c45d46fabad4ee49671b8af2dc3
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:60dcb6823df563ecbdbfd484579747ad8a9a9c45d46fabad4ee49671b8af2dc3
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:60dcb6823df563ecbdbfd484579747ad8a9a9c45d46fabad4ee49671b8af2dc3

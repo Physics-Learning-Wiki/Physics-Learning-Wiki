@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001028
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.cauchy-riemann
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 1 题（5 分）**
+
+
+  考察 $e^x\cos y$、$e^x\sin y$、$e^{-x}\cos y$、$e^{-x}\sin y$ 四个实函数．哪些可作为某个解析函数的实部？'
+choices:
+- id: A
+  content: 四者都可以
+- id: B
+  content: 只有第一和第二可以
+- id: C
+  content: 只有第一和第三可以
+- id: D
+  content: 只有第一可以
+answer:
+  choice: A
+feedback:
+  choices:
+    A: 四者分别可由 $e^z$、$-\mathrm ie^z$、$e^{-z}$、$\mathrm ie^{-z}$ 取实部得到．
+    B: 后两项也可以通过 $e^{-z}$ 及其乘以 $\mathrm i$ 的形式得到．
+    C: 乘以适当的纯虚常数能把指数函数的正弦虚部变成实部．
+    D: 后三项都能从 $e^{\pm z}$ 的实部或虚部构造出来．
+  correct: 四个候选实部都可用解析的指数函数构造．
+  incorrect: 写出 $e^z$、$e^{-z}$ 的实部与虚部，再用乘以 $\pm\mathrm i$ 构造另外两项．
+solution: 四者依次是 $e^z$、$-\mathrm ie^z$、$e^{-z}$、$\mathrm ie^{-z}$ 的实部．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2018 学年第 1 学期 A 卷，选择题第 1 题（5 分）．卷面见 17a卷.pdf、17a卷.jpg，同卷另存为数理方法2018.pdf．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2018-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:715445e21749fbc59161837210f5a10b5176048a33119e8e3b32630be64ba742
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:715445e21749fbc59161837210f5a10b5176048a33119e8e3b32630be64ba742
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:715445e21749fbc59161837210f5a10b5176048a33119e8e3b32630be64ba742

@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001006
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.taylor-series
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 3 题（5 分）**
+
+
+  将 $1/(1-z-z^2)$ 以 $-1/2$ 为中心展开为泰勒级数，收敛半径是多少？'
+choices:
+- id: A
+  content: $1$
+- id: B
+  content: $\sqrt7/2$
+- id: C
+  content: $\sqrt5/2$
+- id: D
+  content: $\sqrt3/2$
+answer:
+  choice: C
+feedback:
+  choices:
+    A: 两个分母根都距展开中心超过 1，半径还可以继续增大．
+    B: 分母对应的二次方程判别式为 5，由此得到两根离中心的距离．
+    C: 两极点是 $-1/2\pm\sqrt5/2$，距中心均为 $\sqrt5/2$．
+    D: 距离必须由 $z^2+z-1=0$ 的两个根计算，这个值小于最近的极点距离．
+  correct: 两侧等距的极点共同确定收敛半径．
+  incorrect: 先求分母的根，再计算每一个根到 $-1/2$ 的距离．
+solution: 两个极点为 $(-1\pm\sqrt5)/2$，都距展开中心 $\sqrt5/2$．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2016 学年第 1 学期 A 卷，选择题第 3 题（5 分）．卷面见 15a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2016-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:b9376b0df7c12301f2e5a0f972d1ae842370cda0ce32bdc613e908368227fa41
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:b9376b0df7c12301f2e5a0f972d1ae842370cda0ce32bdc613e908368227fa41
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:b9376b0df7c12301f2e5a0f972d1ae842370cda0ce32bdc613e908368227fa41

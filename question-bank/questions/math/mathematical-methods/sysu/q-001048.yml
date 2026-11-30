@@ -1,0 +1,83 @@
+schema_version: 3
+id: q-001048
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.eigenfunction-greens
+concepts:
+- math.green-function
+type: free_response
+choice_order: fixed
+stem: '**填空题第 2 题（15 分）**
+
+
+  设球内 $|\mathbf r|<a$ 有 $\nabla^2u=0$，球面上 $u=f(\theta,\phi)$．写出狄利克雷格林函数满足的定解问题，并求 $G(\mathbf r,\mathbf r_0)$．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案和主要步骤……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的求解步骤
+    points: 0
+  - id: partial
+    label: 列出部分正确步骤，结论或条件尚有遗漏
+    points: 0.5
+  - id: complete
+    label: 写出点源和齐次球面条件，正确确定镜像的位置、权重及球心极限
+    points: 1
+reference_answer: '采用 $-\nabla^2G=\delta(\mathbf r-\mathbf r_0)$ 且 $G|_{r=a}=0$．当 $0<r_0=|\mathbf r_0|<a$ 时，
+
+
+  $$
+
+  G(\mathbf r,\mathbf r_0)=\frac{1}{4\pi}\left[\frac{1}{|\mathbf r-\mathbf r_0|}
+
+  -\frac{a}{r_0}\frac{1}{|\mathbf r-(a/r_0)^2\mathbf r_0|}\right]
+
+  $$
+
+
+  当 $\mathbf r_0=0$ 时，取 $G=(1/r-1/a)/(4\pi)$．'
+feedback:
+  correct: 球外反演点与原源点的球面距离比例决定负像源的权重，球心源可由极限处理．
+  incorrect: 先用球面上的等比距离检验反演项是否使 $G=0$，再单独取源点趋于球心的极限．
+solution: 原源点处的基本解给出所需的 $\delta$ 奇性．反演镜像位于球外，其贡献在球内调和．球面上两距离之比为 $a/r_0$，故乘以 $-a/r_0$ 后正好抵消．源位于球心时，第二项连续取极限为常数 $1/a$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 600
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2019 学年第 1 学期 A 卷，填空题第 2 题（15 分）．卷面见 19.pdf，同卷另存为19(物院).pdf．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2019-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:3253c453e257f616c301c6fdd2cb1c3b018dd3548033756dce3e26bbced164ba
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:3253c453e257f616c301c6fdd2cb1c3b018dd3548033756dce3e26bbced164ba
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:3253c453e257f616c301c6fdd2cb1c3b018dd3548033756dce3e26bbced164ba

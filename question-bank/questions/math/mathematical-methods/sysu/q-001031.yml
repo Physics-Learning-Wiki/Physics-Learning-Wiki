@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001031
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.singularities
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 4 题（5 分）**
+
+
+  $z=0$ 是 $(\sin z-z)/z^3$ 的什么奇点？'
+choices:
+- id: A
+  content: 三阶极点
+- id: B
+  content: 二阶极点
+- id: C
+  content: 一阶极点
+- id: D
+  content: 可去奇点
+answer:
+  choice: D
+feedback:
+  choices:
+    A: 分子在零点是三阶零点，正好消掉分母的 $z^3$．
+    B: 分子的一次项也被减去，实际最低非零项为三次项．
+    C: 将 $\sin z-z$ 展开至首个非零项，约分后没有 $z^{-1}$ 项．
+    D: 首项的比值为 $-1/6$，留在零点的奇性可去．
+  correct: 函数可在零点解析延拓，延拓值为 $-1/6$．
+  incorrect: 先求分子的零点阶数，再与分母阶数比较．
+solution: 分子的最低非零项为 $-z^3/6$，所以商可解析延拓，延拓值为 $-1/6$．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2018 学年第 1 学期 A 卷，选择题第 4 题（5 分）．卷面见 17a卷.pdf、17a卷.jpg，同卷另存为数理方法2018.pdf．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2018-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:86af8a27a8f0d4c95de65fd1e0a1be7fd36417c44c198c8f00cdb35752cabaad
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:86af8a27a8f0d4c95de65fd1e0a1be7fd36417c44c198c8f00cdb35752cabaad
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:86af8a27a8f0d4c95de65fd1e0a1be7fd36417c44c198c8f00cdb35752cabaad

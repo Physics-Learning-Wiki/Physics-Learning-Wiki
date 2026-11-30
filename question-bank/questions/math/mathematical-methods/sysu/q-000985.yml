@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-000985
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.differential-equations
+concepts:
+- math.boundary-data
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 4 题（5 分）**
+
+
+  均匀导热细杆两端绝热，其中点始终与恒温物体充分接触．将细杆在接触点分段时，恒温物体给出哪类条件？'
+choices:
+- id: A
+  content: 第一类边界条件
+- id: B
+  content: 第二类边界条件
+- id: C
+  content: 第三类边界条件
+- id: D
+  content: 初始条件
+answer:
+  choice: A
+feedback:
+  choices:
+    A: 充分接触给定了接触点的温度，它是左右两段各自的温度边值．
+    B: 第二类条件给定热通量，恒温物体在题设中给定温度．
+    C: 第三类条件描述温度与热通量的关系，这里接触点温度已由恒温物体固定．
+    D: 初始条件只固定初始时刻的温度，题中的接触对所有时刻有效．
+  correct: 接触点对分开的两段提供同一个温度边值．
+  incorrect: 把接触点当成两段杆的共同端点，识别题目直接指定的量．
+solution: 接触点温度直接由恒温物体给定．对左右两段细杆，该点都是温度已知的端点．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2010 级资料卷（学年待核），选择题第 4 题（5 分）．卷面见 10级.jpg、10增亮.JPG．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:grade-10
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:a88f303f1e89866a4626bfb9278e07b591024729f35640f633df4380fc84add1
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:a88f303f1e89866a4626bfb9278e07b591024729f35640f633df4380fc84add1
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:a88f303f1e89866a4626bfb9278e07b591024729f35640f633df4380fc84add1

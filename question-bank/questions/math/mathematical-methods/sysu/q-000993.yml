@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-000993
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.cauchy-riemann
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 1 题（5 分）**
+
+
+  已知解析函数的实部为 $u(x,y)=e^{-x}\cos y$，虚部可能是哪一项？'
+choices:
+- id: A
+  content: $e^x\sin y$
+- id: B
+  content: $-e^x\sin y$
+- id: C
+  content: $e^{-x}\sin y+1$
+- id: D
+  content: $-e^{-x}\sin y+2$
+answer:
+  choice: D
+feedback:
+  choices:
+    A: $v_y=e^x\cos y$，与要求的 $u_x=-e^{-x}\cos y$ 不符．
+    B: $v_y=-e^x\cos y$，指数因子应由 $u_x$ 给出为 $e^{-x}$．
+    C: 这一项的 $v_y=e^{-x}\cos y$，与 $u_x$ 符号相反，添加常数也不改变导数．
+    D: $e^{-z}$ 的虚部为 $-e^{-x}\sin y$，再加实常数 2 仍满足柯西–黎曼方程．
+  correct: 虚部可在所得表达式上加任意实常数．
+  incorrect: 先由 $v_y=u_x$ 确定虚部的指数因子和符号，再核对另一个偏导条件．
+solution: $e^{-z}=e^{-x}(\cos y-\mathrm i\sin y)$．同一实部对应的解析函数在连通区域内相差一个纯虚常数．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2012 学年第 1 学期 A 卷，选择题第 1 题（5 分）．卷面见 11a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2012-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:5cb58ab3aaf19f244ab3f5990b9d1ad616908c0b968941ee568bf267be16f9ec
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:5cb58ab3aaf19f244ab3f5990b9d1ad616908c0b968941ee568bf267be16f9ec
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:5cb58ab3aaf19f244ab3f5990b9d1ad616908c0b968941ee568bf267be16f9ec

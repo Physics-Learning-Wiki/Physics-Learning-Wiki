@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001019
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.taylor-series
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 4 题（5 分）**
+
+
+  将 $(z-3)(z-4)/[(z-1)(z-2)]$ 在 $z=0$ 展开为泰勒级数，收敛半径是多少？'
+choices:
+- id: A
+  content: $1$
+- id: B
+  content: $2$
+- id: C
+  content: $3$
+- id: D
+  content: $4$
+answer:
+  choice: A
+feedback:
+  choices:
+    A: 最近的未被约掉的极点在 $z=1$，距展开中心为 1．
+    B: $z=2$ 也是极点，但 $z=1$ 更靠近展开中心．
+    C: $z=3$ 是分子的零点，泰勒收敛范围先受到 $z=1$ 的限制．
+    D: $z=4$ 是分子的零点，第一个奇点出现在 $z=1$．
+  correct: 分子的两个零点均为正则点，收敛半径由最近的极点确定．
+  incorrect: 只把未被约去的分母零点计为候选奇点，再求与原点的最小距离．
+solution: 在 $z=1,2$ 分母为零，且分子不消去这两个零点．最近的极点是 $1$．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2017 学年第 1 学期 A 卷，选择题第 4 题（5 分）．卷面见 16a卷.pdf、16a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2017-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:0efa71c20d201f45e968c84bf8b328a9375d8788f7aca57440d022badc54ef78
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:0efa71c20d201f45e968c84bf8b328a9375d8788f7aca57440d022badc54ef78
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:0efa71c20d201f45e968c84bf8b328a9375d8788f7aca57440d022badc54ef78

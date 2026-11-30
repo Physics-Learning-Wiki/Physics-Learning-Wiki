@@ -1,0 +1,71 @@
+schema_version: 3
+id: q-000991
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.eigenfunction-greens
+concepts:
+- math.eigenfunction-expansion
+type: free_response
+choice_order: fixed
+stem: '**计算题第 1 题（15 分）**
+
+
+  求半径为 $a$ 的球内满足 $\nabla^2u=0$、$u|_{r=a}=\cos^2\theta$ 且在球心正则的解．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案和主要步骤……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的求解步骤
+    points: 0
+  - id: partial
+    label: 列出部分正确步骤，结论或条件尚有遗漏
+    points: 0.5
+  - id: complete
+    label: 将边值分解为第零阶与第二阶，并写出球心正则的径向解
+    points: 1
+reference_answer: $u(r,\theta)=1/3+(2/3)(r/a)^2P_2(\cos\theta)$．
+feedback:
+  correct: 边界的第零阶对应常数，第二阶带 $r^2$ 的正则径向因子．
+  incorrect: 先用 $P_0$、$P_2$ 展开 $\cos^2\theta$，再选择球心有限的径向支并匹配系数．
+solution: 边值展开为 $P_0/3+2P_2/3$．正则径向解对第零阶为常数，对第二阶为 $r^2$．取系数使 $r=a$ 时还原边值．
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 1200
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2010 级资料卷（学年待核），计算题第 1 题（15 分）．卷面见 10级.jpg、10增亮.JPG．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:grade-10
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:287ba72fbdd0bc4c91f33d590f9d41f3c3c3caf017df40c6eff04278409b421d
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:287ba72fbdd0bc4c91f33d590f9d41f3c3c3caf017df40c6eff04278409b421d
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:287ba72fbdd0bc4c91f33d590f9d41f3c3c3caf017df40c6eff04278409b421d

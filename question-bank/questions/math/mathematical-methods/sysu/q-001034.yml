@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001034
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.differential-equations
+concepts:
+- math.boundary-data
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 7 题（5 分）**
+
+
+  长为 $l$ 的均匀导热杆两端和侧面绝热，满足 $u_t-a^2u_{xx}=f_0\sin(kx)$，其中 $f_0\ne0$．下列哪个条件允许长时间后达到稳态？'
+choices:
+- id: A
+  content: $kl=\pi/2$
+- id: B
+  content: $kl=\pi$
+- id: C
+  content: $kl=3\pi/2$
+- id: D
+  content: $kl=2\pi$
+answer:
+  choice: D
+feedback:
+  choices:
+    A: $\cos(kl)=0$，所以净热源等于 $f_0/k$，平均温度持续变化．
+    B: 此时覆盖半个正弦周期，净热源与 $2f_0/k$ 成正比．
+    C: 在这个值处 $\cos(kl)=0$，绝热边界仍无法维持恒定均温．
+    D: 整周期的正负热源积分抵消，满足绝热稳态的可解条件．
+  correct: 该热源的空间平均为零，常量模没有持续驱动．
+  incorrect: 检查杆上的热源平均值，尤其留意绝热问题中随热量累积变化的常量模．
+solution: 全杆热源积分为 $f_0(1-\cos kl)/k$．绝热边界的稳态要求它为零，所列只有 $kl=2\pi$ 符合．《数理方法2018解答.pdf》第 2 页手写选 A，此时全杆热源积分非零，均温将随时间改变．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2018 学年第 1 学期 A 卷，选择题第 7 题（5 分）．卷面见 17a卷.pdf、17a卷.jpg，同卷另存为数理方法2018.pdf．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2018-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:fcd4ae43175ea06171751c47973bf800ea059b448fdaab6cab3ca24a85ebb1f8
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:fcd4ae43175ea06171751c47973bf800ea059b448fdaab6cab3ca24a85ebb1f8
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:fcd4ae43175ea06171751c47973bf800ea059b448fdaab6cab3ca24a85ebb1f8

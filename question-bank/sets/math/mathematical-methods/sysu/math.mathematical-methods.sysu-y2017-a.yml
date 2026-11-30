@@ -1,0 +1,35 @@
+schema_version: 1
+id: math.mathematical-methods.sysu-y2017-a
+title: 中山大学数学物理方法期末 2017 学年第 1 学期 A 卷
+description: 依原卷顺序收录 12 题，题面标注原卷分值，交卷后查看解析并自评．
+status: published
+tags:
+- 课程真题
+- 中山大学
+- 数学物理方法
+- 期末考试
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - q-001016
+  - q-001017
+  - q-001018
+  - q-001019
+  - q-001020
+  - q-001021
+  - q-001022
+  - q-001023
+  - q-001024
+  - q-001025
+  - q-001026
+  - q-001027
+  order: fixed
+provenance:
+  type: adapted
+  note: 用户提供的数学物理方法真题资料（16a卷.pdf、16a卷.jpg）．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2017-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

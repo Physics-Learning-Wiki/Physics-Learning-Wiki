@@ -1,0 +1,68 @@
+schema_version: 3
+id: q-000977
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.eigenfunction-greens
+concepts:
+- math.green-function
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 7 题（5 分）**
+
+
+  半径 $a$ 的接地球面内，点电荷 $q_0$ 位于 $\mathbf r_0$，且 $0<r_0=|\mathbf r_0|<a$．在 $\mathbf r_0^\prime=(a/r_0)^2\mathbf r_0$ 放置像电荷 $Q$．$Q$
+  是多少？'
+choices:
+- id: A
+  content: $-q_0$
+- id: B
+  content: $-(r_0/a)q_0$
+- id: C
+  content: $-(a/r_0)q_0$
+- id: D
+  content: 前三项均不成立
+answer:
+  choice: C
+feedback:
+  choices:
+    A: 等量异号只有在场点到两电荷等距时才能逐点抵消球面电势．
+    B: 球面到像点的距离较大，抵消电势需要增大像电荷的绝对值．
+    C: 球面到像点的距离是到原电荷距离的 $a/r_0$ 倍，电荷也须按这个倍数并反号．
+    D: 用球面上的距离比例代入两项电势即可找到满足零边值的选项．
+  correct: 像电荷的符号与大小同时由球面零势条件确定．
+  incorrect: 把任一球面点到原电荷和像电荷的距离代入电势叠加式，检查能否抵消．
+solution: 对球面上的场点有 $|\mathbf r-\mathbf r_0^\prime|=(a/r_0)|\mathbf r-\mathbf r_0|$．令两电荷产生的球面电势相消，得 $Q=-(a/r_0)q_0$．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2010 学年第 1 学期 A 卷，选择题第 7 题（5 分）．卷面见 09a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2010-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:3be39d98b0ce6867f67a0831be2fb2c8335647379022a77bc5b96c5e3a1148c5
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:3be39d98b0ce6867f67a0831be2fb2c8335647379022a77bc5b96c5e3a1148c5
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:3be39d98b0ce6867f67a0831be2fb2c8335647379022a77bc5b96c5e3a1148c5

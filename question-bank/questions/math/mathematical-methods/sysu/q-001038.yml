@@ -1,0 +1,85 @@
+schema_version: 3
+id: q-001038
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.eigenfunction-greens
+concepts:
+- math.eigenfunction-expansion
+type: free_response
+choice_order: fixed
+stem: '**计算题第 2 题（20 分）**
+
+
+  均匀导热杆长 $l$，侧面和左端绝热，右端满足恒定通量条件 $u_x(l,t)=q$．初温 $\varphi(x)=qx^2/(2l)+2u_0\cos^2(\pi x/l)$．热扩散率为 $\kappa>0$．求 $u(x,t)$，并说明
+  $t\to\infty$ 时的行为及其物理原因（原卷给物理解释附加 2 分，总成绩至多 100 分）．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案和主要步骤……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的求解步骤
+    points: 0
+  - id: partial
+    label: 列出部分正确步骤，结论或条件尚有遗漏
+    points: 0.5
+  - id: complete
+    label: 满足初值及两端通量，并用能量收支解释常量模与长期行为
+    points: 1
+reference_answer: '温度为
+
+
+  $$
+
+  u(x,t)=\frac{qx^2}{2l}+\frac{\kappa q}{l}t
+
+  +u_0+u_0 e^{-\kappa(2\pi/l)^2t}\cos\frac{2\pi x}{l}
+
+  $$
+
+
+  当 $q\ne0$ 时，剖面的空间形状趋于固定，整体温度以速率 $\kappa q/l$ 变化．当 $q=0$ 时，温度趋于常数 $u_0$．'
+feedback:
+  correct: 二次空间项满足稳态形状的通量差，线性时间项反映净热流持续改变平均温度．
+  incorrect: 从热方程沿杆积分推导平均温度的变化率，再把初温减去二次项，确认剩余常量与余弦模态．
+solution: 先减去满足原热方程与端点导数的特解 $qx^2/(2l)+\kappa qt/l$．余下是齐次诺伊曼问题，只含常量模和第二余弦模．对原热方程积分得 $\mathrm d(\int_0^l u\,\mathrm dx)/\mathrm
+  dt=\kappa q$，即有恒定净热流时总热量持续变化．
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 1200
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2018 学年第 1 学期 A 卷，计算题第 2 题（20 分）．卷面见 17a卷.pdf、17a卷.jpg，同卷另存为数理方法2018.pdf．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2018-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:bd4121c279b730e6175f0a346b75c33412c2432cee7c0c74c58e9f854f4d34f2
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:bd4121c279b730e6175f0a346b75c33412c2432cee7c0c74c58e9f854f4d34f2
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:bd4121c279b730e6175f0a346b75c33412c2432cee7c0c74c58e9f854f4d34f2

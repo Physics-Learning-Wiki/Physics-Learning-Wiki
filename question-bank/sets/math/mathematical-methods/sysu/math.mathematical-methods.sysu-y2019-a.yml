@@ -1,0 +1,35 @@
+schema_version: 1
+id: math.mathematical-methods.sysu-y2019-a
+title: 中山大学数学物理方法期末 2019 学年第 1 学期 A 卷
+description: 依原卷顺序收录 12 题，题面标注原卷分值，交卷后查看解析并自评．
+status: published
+tags:
+- 课程真题
+- 中山大学
+- 数学物理方法
+- 期末考试
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - q-001039
+  - q-001040
+  - q-001041
+  - q-001042
+  - q-001043
+  - q-001044
+  - q-001045
+  - q-001046
+  - q-001047
+  - q-001048
+  - q-001049
+  - q-001050
+  order: fixed
+provenance:
+  type: adapted
+  note: 用户提供的数学物理方法真题资料（19.pdf，同卷另存为19(物院).pdf）．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2019-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001039
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.cauchy-riemann
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 1 题（5 分）**
+
+
+  已知解析函数的实部为 $u(x,y)=2x-y$，该函数可能是哪一项？'
+choices:
+- id: A
+  content: $(2+\mathrm i)z+3\mathrm i$
+- id: B
+  content: $(2-\mathrm i)z$
+- id: C
+  content: $2z+\mathrm i\bar z+2\mathrm i$
+- id: D
+  content: $2z-\mathrm i\bar z$
+answer:
+  choice: A
+feedback:
+  choices:
+    A: 展开后实部为 $2x-y$，虚部为 $x+2y+3$，且复函数解析．
+    B: $(2-\mathrm i)z$ 的实部为 $2x+y$，符号与给定实部不同．
+    C: $\bar z$ 项使这个函数不解析，且实部为 $2x+y$．
+    D: 实部虽为 $2x-y$，但 $\bar z$ 项使该函数不解析．
+  correct: 同时核对了实部、虚部与复解析性．
+  incorrect: 用柯西–黎曼方程从给定实部推出虚部，也检查候选表达式是否含 $\bar z$ 项．
+solution: 柯西–黎曼方程给出 $v_y=2$、$v_x=1$，故 $v=x+2y+C$，对应 $(2+\mathrm i)z+\mathrm iC$．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2019 学年第 1 学期 A 卷，选择题第 1 题（5 分）．卷面见 19.pdf，同卷另存为19(物院).pdf．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2019-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:4e70025358eee135c35863975c9bc48ce0e116581fcee1f0ab6c789fa133ea2a
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:4e70025358eee135c35863975c9bc48ce0e116581fcee1f0ab6c789fa133ea2a
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:4e70025358eee135c35863975c9bc48ce0e116581fcee1f0ab6c789fa133ea2a

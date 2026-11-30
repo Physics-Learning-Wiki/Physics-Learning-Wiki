@@ -1,0 +1,68 @@
+schema_version: 3
+id: q-001021
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.transforms
+concepts:
+- math.fourier-method
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 6 题（5 分）**
+
+
+  采用 $F(k)=(2\pi)^{-1/2}\int_{-\infty}^{\infty} f(x)e^{-\mathrm ikx}\,\mathrm dx$．令 $g(x)=\int_{-\infty}^x f(\xi)\,\mathrm
+  d\xi$，且 $g(+\infty)=0$，假定变换存在．对 $k\ne0$，$G(k)=\mathcal F[g](k)$ 是多少？'
+choices:
+- id: A
+  content: $\mathrm ikF(k)$
+- id: B
+  content: $F(k)/(\mathrm ik)$
+- id: C
+  content: $-\mathrm ikF(k)$
+- id: D
+  content: $-F(k)/(\mathrm ik)$
+answer:
+  choice: B
+feedback:
+  choices:
+    A: 这个乘子用于由 $G$ 求 $F$，题目要反过来求原函数的变换．
+    B: 分部积分给出 $F(k)=\mathrm ikG(k)$，所以对非零频率除以 $\mathrm ik$．
+    C: 负指数核下，一次导数的乘子是 $+\mathrm ik$，并且本题要求反解 $G$．
+    D: 按给定的负指数核分部积分，$F=\mathrm ikG$ 中没有额外负号．
+  correct: 得到的是可在非零频率上使用的积分对应式．
+  incorrect: 利用 $g^\prime=f$ 和边界项为零，先推导两者的变换关系，再解出 $G$．
+solution: 由 $g^\prime=f$ 且 $g$ 两端趋零，分部积分得 $F(k)=\mathrm ikG(k)$．若 $G$ 连续，可用极限给出零频值．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2017 学年第 1 学期 A 卷，选择题第 6 题（5 分）．卷面见 16a卷.pdf、16a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2017-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:8b5cd7bdb42c3739017bed2c32598ce60d32277cc4e1655f31edc1f0e6a17bec
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:8b5cd7bdb42c3739017bed2c32598ce60d32277cc4e1655f31edc1f0e6a17bec
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:8b5cd7bdb42c3739017bed2c32598ce60d32277cc4e1655f31edc1f0e6a17bec

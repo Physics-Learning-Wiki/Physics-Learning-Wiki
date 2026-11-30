@@ -1,11 +1,10 @@
 ---
+title: 数学物理方法课程路线
 status: review
 author: Physics Learning Wiki Team
 description: 面向大学物理及理工科本科生的数学物理方法课程学习路线，以复分析、积分变换、偏微分方程定解、Sturm–Liouville 特征理论、特殊函数与格林函数为主干，串联四大力学数学接口．
 page_id: courses.mathematical-methods-for-physics
 ---
-
-# 数学物理方法课程路线
 
 《数学物理方法》（Mathematical Methods for Physics）是物理学及相关理工科专业本科阶段承上启下的 **核心中轴课程**．它向上承接高等数学与线性代数，向下直接支撑理论力学、电动力学、量子力学以及热力学与统计物理（「四大力学」）．
 
@@ -124,6 +123,8 @@ flowchart TD
 ***
 
 ## 学习建议与常见思维误区
+
+复习完复分析和定解问题后，可按学年选卷，并根据做题结果回查相关主题．试卷清单与本地预览见[中山大学数学物理方法期末真题集](sysu-mathematical-methods-exams.md)．
 
 ### 留数计算的训练顺序
 

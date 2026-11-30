@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-000971
+version: 1
+status: published
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.cauchy-integral-formula
+type: single_choice
+choice_order: fixed
+stem: '**选择题第 1 题（5 分）**
+
+
+  设 $f(z)$ 在整个复平面解析．下列结论哪项必然成立？'
+choices:
+- id: A
+  content: $f(z)$ 为常数
+- id: B
+  content: $|f(z)|$ 为常数
+- id: C
+  content: 当 $z\to\infty$ 时，$f(z)\to\infty$
+- id: D
+  content: 对任意闭合围线 $C$，$\oint_C f(z)\,\mathrm dz=0$
+answer:
+  choice: D
+feedback:
+  choices:
+    A: 整函数可以随 $z$ 变化，例如 $f(z)=z$．
+    B: $f(z)=z$ 在整个复平面解析，模随到原点的距离变化．
+    C: 取 $f(z)=e^z$，沿负实轴趋向无穷远时函数值趋于零．
+    D: 复平面单连通，整函数在其中有原函数，闭合围线积分为零．
+  correct: 全平面解析性足以确定闭合积分．
+  incorrect: 区分整函数的解析范围与函数值的大小，检查哪个结论只需要全平面解析．
+solution: 整函数在单连通的复平面上有原函数，沿闭曲线的积分为零．整函数可取 $f(z)=z$ 或 $f(z)=e^z$，无须为常数，也无须在每个方向上都趋于无穷．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学数学物理方法期末 2010 学年第 1 学期 A 卷，选择题第 1 题（5 分）．卷面见 09a卷.jpg．参考解答重新推导．
+  source: urn:plw:exam-source:sysu-mathematical-methods:2010-a
+  permission: 卷面及第三方参考解答的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学试卷
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:6891d43f50bc1c775dc7a02da6c4c6837847c8e5ac7b8696b3a6dbf38d64777d
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:6891d43f50bc1c775dc7a02da6c4c6837847c8e5ac7b8696b3a6dbf38d64777d
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:6891d43f50bc1c775dc7a02da6c4c6837847c8e5ac7b8696b3a6dbf38d64777d
