@@ -198,21 +198,32 @@ def attest(
     reviewed_on: str | None = None,
 ) -> Path:
     path, data = find_question(root, question_id)
-    fingerprint = question_content_fingerprint(data, root)
+    updated = _with_attestation(
+        data, dimensions, reviewer, reviewed_on or date.today().isoformat(),
+        question_content_fingerprint(data, root),
+    )
+    _write_yaml(path, updated)
+    return path
+
+
+def _with_attestation(
+    data: dict[str, Any], dimensions: list[str], reviewer: str, reviewed_on: str,
+    content_fingerprint: str,
+) -> dict[str, Any]:
+    """Return updated question data without changing the loaded document."""
     attestation = {
         "github": reviewer,
-        "reviewed_on": reviewed_on or date.today().isoformat(),
+        "reviewed_on": reviewed_on,
         "question_version": data["version"],
-        "content_fingerprint": fingerprint,
+        "content_fingerprint": content_fingerprint,
     }
-    review = data.setdefault("review", {})
+    review = data.get("review", {}).copy()
     for dimension in dimensions:
         if dimension not in {"physics", "pedagogy", "copyright"}:
             raise ValueError(f"unknown review dimension {dimension}")
         existing = [item for item in review.get(dimension, []) if item.get("github") != reviewer]
         review[dimension] = [*existing, attestation.copy()]
-    _write_yaml(path, data)
-    return path
+    return {**data, "review": review}
 
 
 def find_set(root: Path, set_id: str) -> tuple[Path, dict[str, Any]]:

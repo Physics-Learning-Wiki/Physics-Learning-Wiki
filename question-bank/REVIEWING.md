@@ -62,7 +62,7 @@ uv run python -m scripts.question_bank publish --id <QUESTION_ID>
 
 ### 批量记录已完成的人工审核
 
-可以使用专门的 [Python 批量工具](../scripts/question_bank/batch_review.py)，把审核者已经完成的审核统一写入题库。工具分为生成清单和执行签署两步；`plan` 不修改题目，`apply` 必须由实际审核者在核对清单后亲自执行。请在仓库根目录运行，并将 `YOUR-GITHUB-NAME` 替换为你的 GitHub 用户名。
+可以使用专门的 [Python 批量工具](../scripts/question_bank/batch_review.py)，把审核者已经完成的审核统一写入题库。`plan` 用于生成清单，`preflight` 用于只读检查清单和发布内容。`apply` 由实际审核者在核对清单后亲自执行。请在仓库根目录运行，并将 `YOUR-GITHUB-NAME` 替换为你的 GitHub 用户名。
 
 本次留数题目（`q-000050`–`q-000089`）的操作示例：
 
@@ -70,11 +70,14 @@ uv run python -m scripts.question_bank publish --id <QUESTION_ID>
 # 1. 冻结本次 40 道题的版本、内容指纹及 7 个关联题集
 uv run python -m scripts.question_bank.batch_review plan --id-range q-000050:q-000089 --reviewer YOUR-GITHUB-NAME --output reports/residue-review-plan.json
 
+# 可选：只读检查题目与关联题集能否通过发布内容校验
+uv run python -m scripts.question_bank.batch_review preflight --plan reports/residue-review-plan.json --publish-sets
+
 # 2. 核对清单，完成所列三个维度的人工审核后，亲自执行签署
 uv run python -m scripts.question_bank.batch_review apply --plan reports/residue-review-plan.json --confirm-human-review
 ```
 
-第二步默认只写审核标记，题目仍为草稿。若还要将题目和清单中的关联题集一并正式发布，在第二步添加 `--publish --publish-sets`：
+`apply` 默认只写审核标记，题目仍为草稿。若还要将题目和清单中的关联题集一并正式发布，在 `apply` 中添加 `--publish --publish-sets`：
 
 ```powershell
 uv run python -m scripts.question_bank.batch_review apply --plan reports/tmp-review-plan.json --confirm-human-review --publish --publish-sets
@@ -99,7 +102,9 @@ uv run mkdocs build --clean
 
 默认签署维度为 `physics`、`pedagogy`、`copyright`；若只完成了某一维度，生成清单时使用例如 `--dimension physics`，多个维度可重复指定。默认审核日期取北京时间当天，也可以用 `--reviewed-on 2026-10-12` 明确填写实际审核日期。不同审核者可各自生成清单、记录自己完成的维度；正式发布仍要求当前版本具备完整三维签署。
 
-清单输出必须是题库目录外的新文件。题面、解析、反馈、元数据、版本或受管图片变化会使清单失效，工具会在写入前停止；需要重新生成清单并核对变更。使用 `--publish` 时，脚本先按已发布题目的要求检查内容字段和分类引用，缺少 `feedback` 等字段会在写审核标记之前报错；三维审核签署仍由签署后的完整校验确认。若后续发布校验失败或操作过程中出现可捕获异常，整批选中资源会恢复到运行前的原始文件内容。审核标记不等于部署，网站更新仍需执行现有构建或部署流程。
+清单输出必须是题库目录外的新文件。题面、解析、反馈、元数据、版本或受管图片变化会使清单失效，需要重新生成清单并核对变更。`preflight` 核对清单指纹，按发布要求检查题目内容及分类引用。加上 `--publish-sets` 后，它也检查关联题集的结构和题目引用。缺少 `feedback` 等问题会直接列出具体文件与字段。三维签署由 `apply` 写入后的完整校验确认。
+
+`apply --publish` 在写入前执行同样的内容预检，并实时报告清单核对、资源写入和最终校验进度。批量发布将签署与发布状态合并写入每份题目。后续校验失败或操作过程中出现可捕获异常时，批量工具会恢复本次尝试写入的文件。回滚时发现文件在本次写入后又被修改，会提示冲突并保留该文件的当前内容。网站更新仍需执行现有构建或部署流程。
 
 ---
 

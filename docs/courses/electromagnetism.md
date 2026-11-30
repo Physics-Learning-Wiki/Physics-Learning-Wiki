@@ -31,3 +31,5 @@ description: 面向物理专业本科初学者的静电学五章课程路线，�
 
 后续依次建设 [恒定电流与电路](../electromagnetism/dc-circuit.md)、[恒定磁场](../electromagnetism/magnetostatics.md)、[电磁感应](../electromagnetism/induction.md)、[交流电路](../electromagnetism/ac-circuit.md)及[麦克斯韦方程组与电磁波](../electromagnetism/maxwell.md)．静态、稳恒与时变条件须分别说明；电路将作为连续场在相应条件下的近似引入．
 
+中山大学物理学院的 3 套期中和期末试卷见[中山大学电磁学历年真题集](sysu-electromagnetism-exams.md)．
+
