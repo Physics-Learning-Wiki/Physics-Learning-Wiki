@@ -1,0 +1,77 @@
+schema_version: 3
+id: q-001097
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.maxwell-waves
+concepts:
+- waves.poynting-vector
+related_pages:
+- courses.sysu-electromagnetism-exams
+- electromagnetism.electrostatics.chapter-4.capacitor-networks
+- electromagnetism.electrostatics.chapter-4.field-energy
+type: free_response
+choice_order: fixed
+stem: '**填空题第 31 题**
+
+
+  两平板电容器 $A,B$ 的极板均为半径 $0.3\,\mathrm m$ 的圆盘，板距 $1.6\,\mathrm{mm}$．$A$ 内为空气，$B$ 内介质的相对介电常数为 $4.9$．先分别给二者充电，每个电容器正极板电荷量均为 $0.5\,\mathrm{\mu
+  C}$．填出此时 $A$ 的电能，以及断开电源后正极接正极、负极接负极达到平衡时的总电能．另考虑以 $0.2\,\mathrm A$ 恒流单独给 $A$ 充电，当其正极板电荷量为 $0.5\,\mathrm{\mu C}$ 时，填出极板边缘处磁感应强度和能流密度的大小．对场量使用平板近似及板间由内侧趋近边缘的值．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 4
+  placeholder: 按题目顺序写下结果，注明单位或方向……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 分别用电荷守恒处理并联，用位移电流和坡印廷矢量处理板间磁场与能流
+    points: 1
+reference_answer: 依次约为 $7.99\times10^{-5}\,\mathrm J$、$5.42\times10^{-5}\,\mathrm J$、$1.33\times10^{-7}\,\mathrm T$、$2.12\times10^4\,\mathrm{W/m^2}$．充电时能流径向向内．
+solution: 设 $A$ 的电容为 $C=\varepsilon_0\pi a^2/d$，孤立并联后正极侧总电荷为 $2Q$，总电容为 $5.9C$．两次电能分别为 $Q^2/(2C)$ 和 $(2Q)^2/(2\times5.9C)$．单独充电时，取板间半径趋近
+  $a$ 的圆形环路，所包围的位移电流趋于充电电流 $I$，所以 $B=\mu_0 I/(2\pi a)$．由 $E=Q/(\varepsilon_0\pi a^2)$ 及两场正交，得能流密度大小 $EB/\mu_0$．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是分别用电荷守恒处理并联，用位移电流和坡印廷矢量处理板间磁场与能流．
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 480
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2019 学年第 2 学期期末 A 卷，填空题第 31 题．卷面见《2019电磁学期末试题.pdf》PDF 第 5 页．参考答案与解析由本站根据题意独立推导．
+  source: urn:plw:exam-source:sysu-electromagnetism:2019-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:2f0c52e3f5b1732730c15a75dad77d7e51a1b9dcc69e656640bae8100054a3d2
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:2f0c52e3f5b1732730c15a75dad77d7e51a1b9dcc69e656640bae8100054a3d2
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:2f0c52e3f5b1732730c15a75dad77d7e51a1b9dcc69e656640bae8100054a3d2

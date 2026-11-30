@@ -165,3 +165,43 @@ electrostatics.dielectric-energy:
   title: 介质储能与受力
   topics:
   - electromagnetism.electrostatics
+circuits.ohmic-conduction:
+  title: 电流密度与局域欧姆定律
+  topics:
+  - electromagnetism.circuits
+circuits.rc-transient:
+  title: RC 电路的充放电暂态
+  topics:
+  - electromagnetism.circuits
+magnetostatics.biot-savart:
+  title: 毕奥–萨伐尔定律
+  topics:
+  - electromagnetism.magnetostatics
+magnetostatics.ampere-law:
+  title: 稳恒磁场的安培环路定律
+  topics:
+  - electromagnetism.magnetostatics
+magnetostatics.magnetic-energy:
+  title: 稳恒电流的磁场能
+  topics:
+  - electromagnetism.magnetostatics
+magnetostatics.magnetic-media:
+  title: 磁化、磁介质与界面条件
+  topics:
+  - electromagnetism.magnetostatics
+magnetostatics.magnetic-force:
+  title: 磁场对运动电荷和载流导体的力
+  topics:
+  - electromagnetism.magnetostatics
+magnetostatics.hall-effect:
+  title: 霍尔效应
+  topics:
+  - electromagnetism.magnetostatics
+induction.self-inductance:
+  title: 自感、磁链与储能
+  topics:
+  - electromagnetism.induction
+waves.displacement-current:
+  title: 位移电流与安培–麦克斯韦定律
+  topics:
+  - electromagnetism.maxwell-waves

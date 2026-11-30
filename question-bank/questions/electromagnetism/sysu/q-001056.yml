@@ -1,0 +1,74 @@
+schema_version: 3
+id: q-001056
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.circuits
+concepts:
+- circuits.ohmic-conduction
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: '**第 6 题（12 分）**
+
+
+  从左至右依次为高电导率导体、厚度 $d_1$ 且电导率 $\sigma_1$ 的均匀导电介质、厚度 $d_2$ 且电导率 $\sigma_2$ 的均匀导电介质和另一高电导率导体．各层有效横截面积为 $S$，外侧两导体的电势差大小为 $U$．忽略边缘效应和外侧导体的压降，求稳恒电流大小
+  $I$．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案、主要推导和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 用等电流密度和串联压降求出电流
+    points: 1
+reference_answer: $I=US/(d_1/\sigma_1+d_2/\sigma_2)$．
+solution: 稳恒时界面不持续积累电荷，各层有同一个电流密度大小 $J=I/S$．由局域欧姆定律 $E_i=J/\sigma_i$，总压降为 $U=J(d_1/\sigma_1+d_2/\sigma_2)$，等价于两层电阻串联．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是用等电流密度和串联压降求出电流．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 720
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2017 学年春季期中，第 6 题（12 分）．卷面见《电磁学2017期中试题.pdf》PDF 第 1–2 页．已对照同卷附解并复算．
+  source: urn:plw:exam-source:sysu-electromagnetism:2017-spring-midterm
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:d519fea41ef242754997679b06b6ea9b405f2a2a933f61db32e92bb61c7b791b
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:d519fea41ef242754997679b06b6ea9b405f2a2a933f61db32e92bb61c7b791b
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:d519fea41ef242754997679b06b6ea9b405f2a2a933f61db32e92bb61c7b791b

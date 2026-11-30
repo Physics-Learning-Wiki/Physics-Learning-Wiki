@@ -1,0 +1,73 @@
+schema_version: 3
+id: q-001066
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.maxwell-waves
+concepts:
+- waves.poynting-vector
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: '**第 8 题（12 分）**
+
+
+  真空中一单色、正弦线偏振平面电磁波，电场振幅为 $1.0\,\mathrm{V/m}$，波长为 $400\,\mathrm{nm}$．求垂直于传播方向的平面上，单位面积单位时间通过的平均光子数．可用 $E=cB$，单个光子能量为 $hc/\lambda$．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案、主要推导和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 正确取周期平均，再用光子能量将能流换成光子流
+    points: 1
+reference_answer: 平均光子流密度约为 $2.7\times10^{16}\,\mathrm{m^{-2}\,s^{-1}}$．
+solution: 瞬时能流密度大小为 $EB/\mu_0=E^2/(\mu_0c)$．正弦场的平方取周期平均得到 $E_0^2/2$，故平均能流密度为 $E_0^2/(2\mu_0c)$．再除以单个光子的能量，得到 $E_0^2\lambda/(2h\mu_0c^2)$．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是正确取周期平均，再用光子能量将能流换成光子流．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 720
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2018 学年第 2 学期期末 A 卷，第 8 题（12 分）．卷面见《2018级电磁学期末A卷和答案.pdf》PDF 第 3–4 页．已对照附解并复算．
+  source: urn:plw:exam-source:sysu-electromagnetism:2018-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:4cae685068a1226655946ac5e90e8a9a8ff8da3a6a6b37474fe4c3db95d96efc
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:4cae685068a1226655946ac5e90e8a9a8ff8da3a6a6b37474fe4c3db95d96efc
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:4cae685068a1226655946ac5e90e8a9a8ff8da3a6a6b37474fe4c3db95d96efc

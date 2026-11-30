@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "D:\\Programs\\Physics-Learning-Wiki",
   "reviewer": "Leafuke",
-  "reviewed_on": "2026-11-20",
+  "reviewed_on": "2026-11-30",
   "dimensions": [
     "physics",
     "pedagogy",
@@ -10,1072 +10,300 @@
   ],
   "questions": [
     {
-      "id": "q-000801",
+      "id": "q-001051",
       "version": 1,
-      "content_fingerprint": "sha256:dac4a234468bd225640232a0a23941d1a3ff1994673640cc8ec5ca7117819e9c",
-      "path": "question-bank/questions/math/calculus/sysu/2015-2016-term1-a/q-000801.yml"
+      "content_fingerprint": "sha256:cddddcbccba944a5de7ff92faf3ddffdf4ba893de220d5e2865795db8cc516cb",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001051.yml"
     },
     {
-      "id": "q-000802",
+      "id": "q-001052",
       "version": 1,
-      "content_fingerprint": "sha256:8b20c43ac27b4710b5e00df1030f3e51f5463d20e53d6fc7aeb939611592ac2e",
-      "path": "question-bank/questions/math/calculus/sysu/2015-2016-term1-a/q-000802.yml"
+      "content_fingerprint": "sha256:703b08ba43ca6f13ef691b7773213ee6aeefd5ae71d1f4fb91c7a9b9da4365f4",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001052.yml"
     },
     {
-      "id": "q-000803",
+      "id": "q-001053",
       "version": 1,
-      "content_fingerprint": "sha256:36555726837968ad9bcf7c845508cc384b8b63cbc5e536d5d9889d2afeb8dc96",
-      "path": "question-bank/questions/math/calculus/sysu/2015-2016-term1-a/q-000803.yml"
+      "content_fingerprint": "sha256:e0ab64745918055c2a5dadd739231e99f4d3a9fdec44a1f414564b7da6180bce",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001053.yml"
     },
     {
-      "id": "q-000804",
+      "id": "q-001054",
       "version": 1,
-      "content_fingerprint": "sha256:57863e24652e76e9d6e5ad7256547a18da6e40491513a08d36d0b9081dcf1843",
-      "path": "question-bank/questions/math/calculus/sysu/2015-2016-term1-a/q-000804.yml"
+      "content_fingerprint": "sha256:a5fd37e55cc5b10b19687053137bd0d6cc575b096b7d4e7021fd01298ddf3db4",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001054.yml"
     },
     {
-      "id": "q-000805",
+      "id": "q-001055",
       "version": 1,
-      "content_fingerprint": "sha256:1408db5f6d867b30cf58c4a988694b1d0e181884bbbc2a0372304dbb3471393b",
-      "path": "question-bank/questions/math/calculus/sysu/2015-2016-term1-a/q-000805.yml"
+      "content_fingerprint": "sha256:5c051cc90d8f40115e64b9da30b362bb1278ff224f3f9f776f60d45f54599fff",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001055.yml"
     },
     {
-      "id": "q-000806",
+      "id": "q-001056",
       "version": 1,
-      "content_fingerprint": "sha256:89a75f366f55745dfad04ac6216b28a58daf1628c5499a388bd8b780145caa3c",
-      "path": "question-bank/questions/math/calculus/sysu/2015-2016-term1-a/q-000806.yml"
+      "content_fingerprint": "sha256:d519fea41ef242754997679b06b6ea9b405f2a2a933f61db32e92bb61c7b791b",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001056.yml"
     },
     {
-      "id": "q-000807",
+      "id": "q-001057",
       "version": 1,
-      "content_fingerprint": "sha256:0c8461fc917846dcc3c424ff8b515b13711cc9a4ce6a175e936a2e222eacad3a",
-      "path": "question-bank/questions/math/calculus/sysu/2015-2016-term1-a/q-000807.yml"
+      "content_fingerprint": "sha256:3ee74b1efeedaf077914b50e40112b3bebb59b974511d96259bef39d5e2e6c75",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001057.yml"
     },
     {
-      "id": "q-000808",
+      "id": "q-001058",
       "version": 1,
-      "content_fingerprint": "sha256:4ec76ee7a71fa3c02bb60d32f232bf2184115de3b6c61fd4b9b9115a5ea5074e",
-      "path": "question-bank/questions/math/calculus/sysu/2015-2016-term1-a/q-000808.yml"
+      "content_fingerprint": "sha256:04101d53b27c100688e72159e820f35b55bc1edfc4abe09231b0f04389ef0ff7",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001058.yml"
     },
     {
-      "id": "q-000809",
+      "id": "q-001059",
       "version": 1,
-      "content_fingerprint": "sha256:0f11af47352e8b6cde99369565535d685afddbc664994e8c241d0fdca6cbd34e",
-      "path": "question-bank/questions/math/calculus/sysu/2015-2016-term1-a/q-000809.yml"
+      "content_fingerprint": "sha256:6109535341b415f9c8c84a709ce605fef592c400395b760e6b95441f4666a473",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001059.yml"
     },
     {
-      "id": "q-000810",
+      "id": "q-001060",
       "version": 1,
-      "content_fingerprint": "sha256:9b13e4d3205497b1b9c1a3e8b561981eeddd8d57afaa233ea04f332e5b62dbf0",
-      "path": "question-bank/questions/math/calculus/sysu/2015-2016-term1-a/q-000810.yml"
+      "content_fingerprint": "sha256:0675bab5a65d0f638ff302d26d1d0222c5ce108ba2b0127b346c8130a5344ce1",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001060.yml"
     },
     {
-      "id": "q-000811",
+      "id": "q-001061",
       "version": 1,
-      "content_fingerprint": "sha256:60027a33e853790b5a2f6d6c316c738600830ae8d6fd903c13969c3a79bb7211",
-      "path": "question-bank/questions/math/calculus/sysu/2015-2016-term1-a/q-000811.yml"
+      "content_fingerprint": "sha256:ae4fc5602f1671e19c132f4a7e20737ab1d99f7f8d7aaaadc98ceaf398dc0305",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001061.yml"
     },
     {
-      "id": "q-000812",
+      "id": "q-001062",
       "version": 1,
-      "content_fingerprint": "sha256:6205c203c0f417e9c7a1469885a99ecc2608cef8b3f3c3a777d6840b12f395f2",
-      "path": "question-bank/questions/math/calculus/sysu/2015-2016-term1-a/q-000812.yml"
+      "content_fingerprint": "sha256:bc3ee36182388189d56042773b9e929c5b86500c58e296351ed6d998556d29c3",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001062.yml"
     },
     {
-      "id": "q-000813",
+      "id": "q-001063",
       "version": 1,
-      "content_fingerprint": "sha256:6e9a56ee172ec628b6e8525e6079114df874b9f5c84c75246950111f19e4c7ba",
-      "path": "question-bank/questions/math/calculus/sysu/2015-2016-term1-a/q-000813.yml"
+      "content_fingerprint": "sha256:30488b6ba342adf6d4d1bb67e8276e480435a0e45ac145b1d089f67a98636c3c",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001063.yml"
     },
     {
-      "id": "q-000814",
+      "id": "q-001064",
       "version": 1,
-      "content_fingerprint": "sha256:70d75212528c69590580693bfa9eb9df0b3a6974721db26ea7ac9c5ebac3678f",
-      "path": "question-bank/questions/math/calculus/sysu/2015-2016-term1-a/q-000814.yml"
+      "content_fingerprint": "sha256:870f9fe197294f85f3fee7ef41c93d589d593562a9547557daddcafc0b4912e2",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001064.yml"
     },
     {
-      "id": "q-000815",
+      "id": "q-001065",
       "version": 1,
-      "content_fingerprint": "sha256:54bd591e0a34dcad7e551045e89aff03e70cd2545d15cbbc2d68dc809425bc4a",
-      "path": "question-bank/questions/math/calculus/sysu/2016-2017-term1-a/q-000815.yml"
+      "content_fingerprint": "sha256:83b2ca4bcf5a277e12335c6113b851477b3da119484e487f02089f37c43cdee5",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001065.yml"
     },
     {
-      "id": "q-000816",
+      "id": "q-001066",
       "version": 1,
-      "content_fingerprint": "sha256:f8bc7dc619e289765e925e8f9762571394d32144c3832f3358ee2cb8f9c7067d",
-      "path": "question-bank/questions/math/calculus/sysu/2016-2017-term1-a/q-000816.yml"
+      "content_fingerprint": "sha256:4cae685068a1226655946ac5e90e8a9a8ff8da3a6a6b37474fe4c3db95d96efc",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001066.yml"
     },
     {
-      "id": "q-000817",
+      "id": "q-001067",
       "version": 1,
-      "content_fingerprint": "sha256:04405763cd989a7d2d8ad9b923db574f14c901d1915fe8fdb1dbc5792600303c",
-      "path": "question-bank/questions/math/calculus/sysu/2016-2017-term1-a/q-000817.yml"
+      "content_fingerprint": "sha256:7d4b80c5403e2a0527aa54b156f9877b674919e7ece5481cba06292f38054ac9",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001067.yml"
     },
     {
-      "id": "q-000818",
+      "id": "q-001068",
       "version": 1,
-      "content_fingerprint": "sha256:edeb776b13126b069eac101fab27b7b778ddbdcb68240a1908b92c948d2b1e53",
-      "path": "question-bank/questions/math/calculus/sysu/2016-2017-term1-a/q-000818.yml"
+      "content_fingerprint": "sha256:78fa8b4fd8fb4939cd59ace3982289a75ac03d6863a14a98444d3bec302701b7",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001068.yml"
     },
     {
-      "id": "q-000819",
+      "id": "q-001069",
       "version": 1,
-      "content_fingerprint": "sha256:55f3ddcb6d6fbec0a99bb197e9648e2c4b114733715921aa197ffe7be83d2d2a",
-      "path": "question-bank/questions/math/calculus/sysu/2016-2017-term1-a/q-000819.yml"
+      "content_fingerprint": "sha256:8ff338c56e454121e4dbd5cc399198d126e194a8d6c4899115d696856ab31aef",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001069.yml"
     },
     {
-      "id": "q-000820",
+      "id": "q-001070",
       "version": 1,
-      "content_fingerprint": "sha256:67798f3293b84afa3034f94092e1ede9429d86569703712a130ceddd9359a414",
-      "path": "question-bank/questions/math/calculus/sysu/2016-2017-term1-a/q-000820.yml"
+      "content_fingerprint": "sha256:79ebe539dca5b5b7a61b9f31fa2e96d4f76dcddbf0d7b62d45521f06f5d9af74",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001070.yml"
     },
     {
-      "id": "q-000821",
+      "id": "q-001071",
       "version": 1,
-      "content_fingerprint": "sha256:5512d42ff9b0c6e1d922dfa789e8cc9656dbac9d7c0c47c3a88ac4b7c7865f0a",
-      "path": "question-bank/questions/math/calculus/sysu/2016-2017-term1-a/q-000821.yml"
+      "content_fingerprint": "sha256:fd7f2f965f3a4a6849f8a41e8b5c2731019c6757c751eb99ab7419cbd55e954b",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001071.yml"
     },
     {
-      "id": "q-000822",
+      "id": "q-001072",
       "version": 1,
-      "content_fingerprint": "sha256:4adef0057a555cc1b30eb51b5e19d3b9aa331a761cb202d6506c03ef26ca7d85",
-      "path": "question-bank/questions/math/calculus/sysu/2016-2017-term1-a/q-000822.yml"
+      "content_fingerprint": "sha256:bdb4a6cf6fb4f1b6d56d86c36a7a702ade47bec5c67dc9f68567999d07e44f94",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001072.yml"
     },
     {
-      "id": "q-000823",
+      "id": "q-001073",
       "version": 1,
-      "content_fingerprint": "sha256:664a786bbc2b4e346d506c85fa47b40ce26f45765067608ddf944babfc23c61a",
-      "path": "question-bank/questions/math/calculus/sysu/2016-2017-term1-a/q-000823.yml"
+      "content_fingerprint": "sha256:b3bb6648ab3723eaa3034fc1030a86195b55ba1ebc1ad92c35c7f1a01a772cb7",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001073.yml"
     },
     {
-      "id": "q-000824",
+      "id": "q-001074",
       "version": 1,
-      "content_fingerprint": "sha256:54fe628e68a8722bbf68c1838a50c328d96fde533cc652a8b0ff39107828858e",
-      "path": "question-bank/questions/math/calculus/sysu/2016-2017-term1-a/q-000824.yml"
+      "content_fingerprint": "sha256:4e1d34c0d2530be71edd4059535c22a4c5cb4fb3c05268b9dc0ec35f795b76e6",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001074.yml"
     },
     {
-      "id": "q-000825",
+      "id": "q-001075",
       "version": 1,
-      "content_fingerprint": "sha256:11f92ac1d3bc939ffc99248b39505d067236b981635cbcad5b2ead199d068092",
-      "path": "question-bank/questions/math/calculus/sysu/2016-2017-term1-a/q-000825.yml"
+      "content_fingerprint": "sha256:91621e7571e0b706f4c06e5724bd6447002e7d36f0720a4ae3cb78a5144503d5",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001075.yml"
     },
     {
-      "id": "q-000826",
+      "id": "q-001076",
       "version": 1,
-      "content_fingerprint": "sha256:8ba966a8023e11a9f03bafc48c17e953788734d56cad45bdc17c6765ae3f024f",
-      "path": "question-bank/questions/math/calculus/sysu/2016-2017-term1-a/q-000826.yml"
+      "content_fingerprint": "sha256:2c2d21f521d851853d0cb72d562a9605ab5f65f50fef9a9a6924696ee27e5269",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001076.yml"
     },
     {
-      "id": "q-000827",
+      "id": "q-001077",
       "version": 1,
-      "content_fingerprint": "sha256:05372201d053692c78e044e9c1d7f0a802636a3b6bfdba180c4bd74b9f1887a0",
-      "path": "question-bank/questions/math/calculus/sysu/2016-2017-term1-a/q-000827.yml"
+      "content_fingerprint": "sha256:f47d8a2a0079962617e3ae863b15d6eb9762f07a686476709a96464877ccc975",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001077.yml"
     },
     {
-      "id": "q-000828",
+      "id": "q-001078",
       "version": 1,
-      "content_fingerprint": "sha256:5ddb03cf7a0a7aa31f7ef3e2168b6cad5a4580bf852d4586131d8b9e19215163",
-      "path": "question-bank/questions/math/calculus/sysu/2016-2017-term1-a/q-000828.yml"
+      "content_fingerprint": "sha256:01b47c9b95962f26d94b11c48f8e9a89807e602d5c3e5ce84ac0424544d79090",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001078.yml"
     },
     {
-      "id": "q-000829",
+      "id": "q-001079",
       "version": 1,
-      "content_fingerprint": "sha256:8fec4b6172e973e22e1bc22c743dfbed0ae7f809bec5dfb997329402673d9382",
-      "path": "question-bank/questions/math/calculus/sysu/2017-2018-term1-a/q-000829.yml"
+      "content_fingerprint": "sha256:688d8d5ad3bf0a6d8ef90c0aab48ead2aabccd70ea301d9c85c758a05e9b7b88",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001079.yml"
     },
     {
-      "id": "q-000830",
+      "id": "q-001080",
       "version": 1,
-      "content_fingerprint": "sha256:482ae410df6b2d33bcb31b9711a592f2adf0faf4a7561a27fc4b2bdafc210155",
-      "path": "question-bank/questions/math/calculus/sysu/2017-2018-term1-a/q-000830.yml"
+      "content_fingerprint": "sha256:b07e4f03ee0a6214264966fd3ea40298f8d381b9190dd943303a295ba869adef",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001080.yml"
     },
     {
-      "id": "q-000831",
+      "id": "q-001081",
       "version": 1,
-      "content_fingerprint": "sha256:2307a11f0fce724f5a490e1f84368adc4ad85cc8d38302e022568eb442865169",
-      "path": "question-bank/questions/math/calculus/sysu/2017-2018-term1-a/q-000831.yml"
+      "content_fingerprint": "sha256:7cfafe185190cd6b65f5571491ecbdb7c298a5b9797b58cd135a869a5caf0d75",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001081.yml"
     },
     {
-      "id": "q-000832",
+      "id": "q-001082",
       "version": 1,
-      "content_fingerprint": "sha256:e1dc2c9104e51551a6adf15e64ca9c2e82de2aabeaf5b3e9d0ab57604a0083bb",
-      "path": "question-bank/questions/math/calculus/sysu/2017-2018-term1-a/q-000832.yml"
+      "content_fingerprint": "sha256:648afd385714d37bf672db82bcbe0eb542f3fa8fdf9090bc7e2aa5f89c0c2490",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001082.yml"
     },
     {
-      "id": "q-000833",
+      "id": "q-001083",
       "version": 1,
-      "content_fingerprint": "sha256:0c5b571461bd42609ebd87cf8ec5aa513cf1074b90706cf8f5e0344c5a26301f",
-      "path": "question-bank/questions/math/calculus/sysu/2017-2018-term1-a/q-000833.yml"
+      "content_fingerprint": "sha256:053c11f31d815a6a749773f9c73605a2f23b5ab9108fb6cdac59ab17a3950814",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001083.yml"
     },
     {
-      "id": "q-000834",
+      "id": "q-001084",
       "version": 1,
-      "content_fingerprint": "sha256:0654a3afbbf8b6c3dfefab41225a98edcec5653d1b4b3ff67519c940fae03c6a",
-      "path": "question-bank/questions/math/calculus/sysu/2017-2018-term1-a/q-000834.yml"
+      "content_fingerprint": "sha256:f8fdd52a2711811f8bee177042838d49d5243085e311d7792444018e896b7b40",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001084.yml"
     },
     {
-      "id": "q-000835",
+      "id": "q-001085",
       "version": 1,
-      "content_fingerprint": "sha256:b481e559c72e95b977b3bd636c9c0a7b534da4eca8fc0fa8ef83f0eb69f8f076",
-      "path": "question-bank/questions/math/calculus/sysu/2017-2018-term1-a/q-000835.yml"
+      "content_fingerprint": "sha256:3fce08dd19f7ca92c78dbf7c70f689f7e262160aed4eed9d9da45135ae748e83",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001085.yml"
     },
     {
-      "id": "q-000836",
+      "id": "q-001086",
       "version": 1,
-      "content_fingerprint": "sha256:251832228b21d626ff3b410a2838d4fbe0ed38a52f6e658a80a5564364451280",
-      "path": "question-bank/questions/math/calculus/sysu/2017-2018-term1-a/q-000836.yml"
+      "content_fingerprint": "sha256:5de2141e0c5d21bed46515c215a61756c8657cb3bc5f6eb552bfdd6438404ed9",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001086.yml"
     },
     {
-      "id": "q-000837",
+      "id": "q-001087",
       "version": 1,
-      "content_fingerprint": "sha256:0e96004d8d142083a559d8750c7f62282258921dc3edb5e93ca52e51eb319fd5",
-      "path": "question-bank/questions/math/calculus/sysu/2017-2018-term1-a/q-000837.yml"
+      "content_fingerprint": "sha256:36443cc00579151285e0cd71af9ed7eb70e2c06b8393df916f0e293239317009",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001087.yml"
     },
     {
-      "id": "q-000838",
+      "id": "q-001088",
       "version": 1,
-      "content_fingerprint": "sha256:4c314db798825765d321e069b590c678a0d511eca4ea2c35200f1452e7e49f62",
-      "path": "question-bank/questions/math/calculus/sysu/2017-2018-term1-a/q-000838.yml"
+      "content_fingerprint": "sha256:ea7ca6d81a32e8eebd9d346c9d3c51b5bf1ba231dbefabcea66ce32e132a513e",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001088.yml"
     },
     {
-      "id": "q-000839",
+      "id": "q-001089",
       "version": 1,
-      "content_fingerprint": "sha256:2e99d5b85a6287ffe9741febad92a86b02556f13b9908e158bc66d6fe7d970ad",
-      "path": "question-bank/questions/math/calculus/sysu/2017-2018-term1-a/q-000839.yml"
+      "content_fingerprint": "sha256:6d73b5b77eba1d756daa0a9cc99428408a956283e85737d5f5eca3428491236c",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001089.yml"
     },
     {
-      "id": "q-000840",
+      "id": "q-001090",
       "version": 1,
-      "content_fingerprint": "sha256:4c22bab8888a1b7c484e910955ec6aace75e4e8a1e329c3845c39cf64fa36a08",
-      "path": "question-bank/questions/math/calculus/sysu/2017-2018-term1-a/q-000840.yml"
+      "content_fingerprint": "sha256:19fb6d817bc19878da4d3c053dfcc541e62cb20f4be1370e6477fa133af83df7",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001090.yml"
     },
     {
-      "id": "q-000841",
+      "id": "q-001091",
       "version": 1,
-      "content_fingerprint": "sha256:a1ec4420b152c06015b4677c5a320e459138de925afdeb69801798d9a7ea260e",
-      "path": "question-bank/questions/math/calculus/sysu/2017-2018-term1-a/q-000841.yml"
+      "content_fingerprint": "sha256:232c9d457658560077413891ab6225cd8643a0d9a86b1471485f0afc9866fbbb",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001091.yml"
     },
     {
-      "id": "q-000842",
+      "id": "q-001092",
       "version": 1,
-      "content_fingerprint": "sha256:51e30fdb6d5d17f1fc8c7f7682560a6aad874fbbed5811b8cc53eb45b0491603",
-      "path": "question-bank/questions/math/calculus/sysu/2017-2018-term1-a/q-000842.yml"
+      "content_fingerprint": "sha256:9c5975b61557fa3480caa31e67191bdf56b7368b00d1183f06ae8c01b1539e0a",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001092.yml"
     },
     {
-      "id": "q-000843",
+      "id": "q-001093",
       "version": 1,
-      "content_fingerprint": "sha256:cccaa7f040b2f85a31cf7301a5aa5a004f651b4ccbe4bd0e2302302b2a66a85e",
-      "path": "question-bank/questions/math/calculus/sysu/2018-2019-term1-a/q-000843.yml"
+      "content_fingerprint": "sha256:edad56ea23bdc4dabbe85d8adcb37261f65d3c085374774389609270b6773d95",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001093.yml"
     },
     {
-      "id": "q-000844",
+      "id": "q-001094",
       "version": 1,
-      "content_fingerprint": "sha256:607fce3a115b4ca3d72e5e8426c6cccdea000985d10ddb0b72867514b5f6f5b9",
-      "path": "question-bank/questions/math/calculus/sysu/2018-2019-term1-a/q-000844.yml"
+      "content_fingerprint": "sha256:fd09008817a81389190c29325c903b5eb6266b9983453ed1901502c67241ffb9",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001094.yml"
     },
     {
-      "id": "q-000845",
+      "id": "q-001095",
       "version": 1,
-      "content_fingerprint": "sha256:887dab1fc870996db35fb177e66031ebe011c3a10a47b9fe36b8e1aa0f273a4f",
-      "path": "question-bank/questions/math/calculus/sysu/2018-2019-term1-a/q-000845.yml"
+      "content_fingerprint": "sha256:dbb8cd5b7d5e24ca9a6ca0e2ff857b40e747c2cb855a46f6b415f206379c0769",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001095.yml"
     },
     {
-      "id": "q-000846",
+      "id": "q-001096",
       "version": 1,
-      "content_fingerprint": "sha256:214a71bcec449394d1c90ffddeb73e8c6a851f5e2e8d414948e5842aa5298edf",
-      "path": "question-bank/questions/math/calculus/sysu/2018-2019-term1-a/q-000846.yml"
+      "content_fingerprint": "sha256:4bea68ab04aef27017d71c2a82c325b7c8eaa9b9f8b4e331726507e8331ca762",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001096.yml"
     },
     {
-      "id": "q-000847",
+      "id": "q-001097",
       "version": 1,
-      "content_fingerprint": "sha256:8bb48b6677c0ce09ed5bc5485e5fadd1666d011fb3f891d4c90f836f746db1ee",
-      "path": "question-bank/questions/math/calculus/sysu/2018-2019-term1-a/q-000847.yml"
-    },
-    {
-      "id": "q-000848",
-      "version": 1,
-      "content_fingerprint": "sha256:8affb0a339b022d81d10d4221c936780537dcee133e9252b9faba7d6e8976bf5",
-      "path": "question-bank/questions/math/calculus/sysu/2018-2019-term1-a/q-000848.yml"
-    },
-    {
-      "id": "q-000849",
-      "version": 1,
-      "content_fingerprint": "sha256:f8073e7f5f66ecfc0799c6240d2556a464526014590d1bdb00f325f04d31bfa1",
-      "path": "question-bank/questions/math/calculus/sysu/2018-2019-term1-a/q-000849.yml"
-    },
-    {
-      "id": "q-000850",
-      "version": 1,
-      "content_fingerprint": "sha256:c12adad6c340f1a97fadc127b8f5b1e7c68bc6752900dd82bd420b2958580f17",
-      "path": "question-bank/questions/math/calculus/sysu/2018-2019-term1-a/q-000850.yml"
-    },
-    {
-      "id": "q-000851",
-      "version": 1,
-      "content_fingerprint": "sha256:f52e2803ce27f23d064396c517756a592f26d0a28410b17eaf0e2ccf6a550b55",
-      "path": "question-bank/questions/math/calculus/sysu/2018-2019-term1-a/q-000851.yml"
-    },
-    {
-      "id": "q-000852",
-      "version": 1,
-      "content_fingerprint": "sha256:f5b7162933892104e005a59f8beaa0d5ff3870635137d4655cb6c747f5754a4d",
-      "path": "question-bank/questions/math/calculus/sysu/2018-2019-term1-a/q-000852.yml"
-    },
-    {
-      "id": "q-000853",
-      "version": 1,
-      "content_fingerprint": "sha256:e75a949a464b416f37819b45d2748aa27d8a119df5d955217cf32f7c94d4adcf",
-      "path": "question-bank/questions/math/calculus/sysu/2018-2019-term1-a/q-000853.yml"
-    },
-    {
-      "id": "q-000854",
-      "version": 1,
-      "content_fingerprint": "sha256:7cc4a0fe0aa244bbbd8f9dd40ab9d83716e23e22f680b7f3cb172a4fe7469b48",
-      "path": "question-bank/questions/math/calculus/sysu/2018-2019-term1-a/q-000854.yml"
-    },
-    {
-      "id": "q-000855",
-      "version": 1,
-      "content_fingerprint": "sha256:05572b65063f3990c37076657c27ddaa0f29d93d2117a86e0e50af1743266f21",
-      "path": "question-bank/questions/math/calculus/sysu/2018-2019-term1-a/q-000855.yml"
-    },
-    {
-      "id": "q-000856",
-      "version": 1,
-      "content_fingerprint": "sha256:e9023048af212ec749e4414636243cb8e0fdd041f5a5511a3799d85f1d1b7e98",
-      "path": "question-bank/questions/math/calculus/sysu/2019-2020-term1-a/q-000856.yml"
-    },
-    {
-      "id": "q-000857",
-      "version": 1,
-      "content_fingerprint": "sha256:0cfead9c86f7e2bdf03691f0f430632a7cae94397f86574f0b575a70ae703f1b",
-      "path": "question-bank/questions/math/calculus/sysu/2019-2020-term1-a/q-000857.yml"
-    },
-    {
-      "id": "q-000858",
-      "version": 1,
-      "content_fingerprint": "sha256:b8fa99ee593d08560ec80fd6784fce2eef5071a401525e4698d4472a50601442",
-      "path": "question-bank/questions/math/calculus/sysu/2019-2020-term1-a/q-000858.yml"
-    },
-    {
-      "id": "q-000859",
-      "version": 1,
-      "content_fingerprint": "sha256:cb601552bc2be4773063a6d853db83331a93066680a49d84f75ae1eff4d1aae9",
-      "path": "question-bank/questions/math/calculus/sysu/2019-2020-term1-a/q-000859.yml"
-    },
-    {
-      "id": "q-000860",
-      "version": 1,
-      "content_fingerprint": "sha256:46d2b583888c3e06462091f304d9e20f9b18b94e0a1e4821cf77a2aa8f4d719b",
-      "path": "question-bank/questions/math/calculus/sysu/2019-2020-term1-a/q-000860.yml"
-    },
-    {
-      "id": "q-000861",
-      "version": 1,
-      "content_fingerprint": "sha256:14c3ad4689eb5f489edbcf88a58203cdd1f012cb23729aff72a6cbdf6fb8d1c9",
-      "path": "question-bank/questions/math/calculus/sysu/2019-2020-term1-a/q-000861.yml"
-    },
-    {
-      "id": "q-000862",
-      "version": 1,
-      "content_fingerprint": "sha256:f8b0edafcc416237d481750c66a79fc49143b7f730c3382addda47fcca17c3ee",
-      "path": "question-bank/questions/math/calculus/sysu/2019-2020-term1-a/q-000862.yml"
-    },
-    {
-      "id": "q-000863",
-      "version": 1,
-      "content_fingerprint": "sha256:2244dcdcdd2dad955e9d9ffda8b1e50293fea7edfb3e064efe7eb5eb4a55c27d",
-      "path": "question-bank/questions/math/calculus/sysu/2019-2020-term1-a/q-000863.yml"
-    },
-    {
-      "id": "q-000864",
-      "version": 1,
-      "content_fingerprint": "sha256:b33897788be4644348bce2353ad22e78d98b628ee214bfd583f9340bd892f031",
-      "path": "question-bank/questions/math/calculus/sysu/2019-2020-term1-a/q-000864.yml"
-    },
-    {
-      "id": "q-000865",
-      "version": 1,
-      "content_fingerprint": "sha256:ae28d6f7dcd5e6de1575e9b0b1112cd4dd95fe7b31456d33dfabe4de4ed6d6d6",
-      "path": "question-bank/questions/math/calculus/sysu/2019-2020-term1-a/q-000865.yml"
-    },
-    {
-      "id": "q-000866",
-      "version": 1,
-      "content_fingerprint": "sha256:c09059893e72b1b12dc6f52d7b09b7a3afd3369bed46ca3a57d3267c08c30c01",
-      "path": "question-bank/questions/math/calculus/sysu/2019-2020-term1-a/q-000866.yml"
-    },
-    {
-      "id": "q-000867",
-      "version": 1,
-      "content_fingerprint": "sha256:f619c7fb63ac821fc14192c05931fa683d2951c88c6d5c400aadd25cc4f67caf",
-      "path": "question-bank/questions/math/calculus/sysu/2019-2020-term1-a/q-000867.yml"
-    },
-    {
-      "id": "q-000868",
-      "version": 1,
-      "content_fingerprint": "sha256:e886d5bd94572979ef93b8fc77bf3e5e692573c847e715baa4415bc1708afcd6",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-south/q-000868.yml"
-    },
-    {
-      "id": "q-000869",
-      "version": 1,
-      "content_fingerprint": "sha256:56746061990b27920801cbc36bfa78682dabdcde846b870193b62bd1ee707a83",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-south/q-000869.yml"
-    },
-    {
-      "id": "q-000870",
-      "version": 1,
-      "content_fingerprint": "sha256:7c4e58c0b9b892d84fda776258f506cdfb980c0c1babcdb66d91e7ce53c2c3a5",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-south/q-000870.yml"
-    },
-    {
-      "id": "q-000871",
-      "version": 1,
-      "content_fingerprint": "sha256:d79a507867ee8b9b393113ef52f1c6ef823b8d0d0222dbd9d74c769aa887c6a2",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-south/q-000871.yml"
-    },
-    {
-      "id": "q-000872",
-      "version": 1,
-      "content_fingerprint": "sha256:9f677628b0387f253c6afacaec36a0be3a6685b06cd80aea3c8f690e533eed01",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-south/q-000872.yml"
-    },
-    {
-      "id": "q-000873",
-      "version": 1,
-      "content_fingerprint": "sha256:866130f7ca591d5ae2f11687642403a0a644cde4309fa4d5b5cd6036c719eca0",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-south/q-000873.yml"
-    },
-    {
-      "id": "q-000874",
-      "version": 1,
-      "content_fingerprint": "sha256:8090cbc3b23d7f6c802da07eb6652bfb3b00283ea60e34a966db148ad8b5d1c8",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-south/q-000874.yml"
-    },
-    {
-      "id": "q-000875",
-      "version": 1,
-      "content_fingerprint": "sha256:da1efa6fd71ace6fdf9f3300fc0326d10f2249901347a0dbe3d5dd2fa2b2eef5",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-south/q-000875.yml"
-    },
-    {
-      "id": "q-000876",
-      "version": 1,
-      "content_fingerprint": "sha256:4c4bfb0468815d84bced8484d7a02536f53d32d3f618ed3ba5fc7a0550fa01bd",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-south/q-000876.yml"
-    },
-    {
-      "id": "q-000877",
-      "version": 1,
-      "content_fingerprint": "sha256:9d1bc81780e82dc5d414db85a6077f228b3144d6c436a8c30c66abcf807b609a",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-south/q-000877.yml"
-    },
-    {
-      "id": "q-000878",
-      "version": 1,
-      "content_fingerprint": "sha256:34b09b6e56ad9a2a76c631a832af635c8a6ac2e0c44859d2d76af906dd4b201c",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-south/q-000878.yml"
-    },
-    {
-      "id": "q-000879",
-      "version": 1,
-      "content_fingerprint": "sha256:850d07137c4866aac66831fa24655ee0fc9349b7386775db487aaab8bf46c5a1",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-south/q-000879.yml"
-    },
-    {
-      "id": "q-000880",
-      "version": 1,
-      "content_fingerprint": "sha256:e305a7d8a6e7290d7501ea3bc48ecdaa8da075d04f7e4033e56b5e5496e984f8",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-south/q-000880.yml"
-    },
-    {
-      "id": "q-000881",
-      "version": 1,
-      "content_fingerprint": "sha256:18c5312e40c3c501e1415aa3b7626cd2be29a739e69958f1b01161439d7b3a8b",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-south/q-000881.yml"
-    },
-    {
-      "id": "q-000882",
-      "version": 1,
-      "content_fingerprint": "sha256:88ab2ec035e97ed7f26ba5b26f4407bec9593179b28eb228aa4ceb9f91e816df",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-south/q-000882.yml"
-    },
-    {
-      "id": "q-000883",
-      "version": 1,
-      "content_fingerprint": "sha256:239200fe2f08b0331bc6cd4b9baa5e1216088bc2d3cc3d748b666ad10eb2f7b8",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-zhuhai/q-000883.yml"
-    },
-    {
-      "id": "q-000884",
-      "version": 1,
-      "content_fingerprint": "sha256:781e472f6e6c12560dcf4ba64f85acb67b5ec02b9d95605d14f7e37f166d6a6a",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-zhuhai/q-000884.yml"
-    },
-    {
-      "id": "q-000886",
-      "version": 1,
-      "content_fingerprint": "sha256:5c809b74913f62b008a53cba40f69a6d78e9642f0294b92b15bc4c4941199bd4",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-zhuhai/q-000886.yml"
-    },
-    {
-      "id": "q-000887",
-      "version": 1,
-      "content_fingerprint": "sha256:61740f3933b3750aabfef61265fff939b5a4ae7287981885a62bfc42bf8039ba",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-zhuhai/q-000887.yml"
-    },
-    {
-      "id": "q-000888",
-      "version": 1,
-      "content_fingerprint": "sha256:3abf16f9f364b4c3a86871fc40285ab813bab61a996952450ef7a020fd7813ce",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-zhuhai/q-000888.yml"
-    },
-    {
-      "id": "q-000889",
-      "version": 1,
-      "content_fingerprint": "sha256:b34dd214208fd2fcd3040cd9e9c4e58529cf519d87682d4dea294b83d94a7694",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-zhuhai/q-000889.yml"
-    },
-    {
-      "id": "q-000890",
-      "version": 1,
-      "content_fingerprint": "sha256:cb09bbcb18c3c85df5088a1202e66b249a0fbaf45a917840c77050bba970aa4a",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-zhuhai/q-000890.yml"
-    },
-    {
-      "id": "q-000891",
-      "version": 1,
-      "content_fingerprint": "sha256:46a8490be78d4da23a5afad515f0c36cd7cfc4376d1bec543d05c6ce992c5322",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-zhuhai/q-000891.yml"
-    },
-    {
-      "id": "q-000892",
-      "version": 1,
-      "content_fingerprint": "sha256:b756db546f924137f8d64ff1e96b39ca5c1142d862b195943bda9d614d9ba020",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-zhuhai/q-000892.yml"
-    },
-    {
-      "id": "q-000893",
-      "version": 1,
-      "content_fingerprint": "sha256:1e955d2f099ce6cb8573a419886de375650c7182dd0093b69c4e0d91477e662a",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-zhuhai/q-000893.yml"
-    },
-    {
-      "id": "q-000894",
-      "version": 1,
-      "content_fingerprint": "sha256:1aa584ff450df5790d409e9fbb06c935ca40c463e45d03c28d3619133b499776",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-makeup/q-000894.yml"
-    },
-    {
-      "id": "q-000895",
-      "version": 1,
-      "content_fingerprint": "sha256:35bad42590f071ddbde3e150bdee969b8c114568d49bb1c97ed31d7afa1bba09",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-makeup/q-000895.yml"
-    },
-    {
-      "id": "q-000896",
-      "version": 1,
-      "content_fingerprint": "sha256:f130510817e109221f7513fff7c98d88a5d99fe209c19eef7b81aa3e5b9f86e7",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-makeup/q-000896.yml"
-    },
-    {
-      "id": "q-000897",
-      "version": 1,
-      "content_fingerprint": "sha256:24abeddbc1bd467d934c8a2f5afb28ccfa5b37b5d5721ece31fda302b01ae90b",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-makeup/q-000897.yml"
-    },
-    {
-      "id": "q-000898",
-      "version": 1,
-      "content_fingerprint": "sha256:1b4598e808d57af9cb4aaf4f0bddd859ed0053469fd8ea127cc1ccdbfd498826",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-makeup/q-000898.yml"
-    },
-    {
-      "id": "q-000899",
-      "version": 1,
-      "content_fingerprint": "sha256:f0bf729cf10244f35797b215c07369b15699a46b643bf9a4710d48a8cb83a207",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-makeup/q-000899.yml"
-    },
-    {
-      "id": "q-000900",
-      "version": 1,
-      "content_fingerprint": "sha256:55e941c4c8d56c03675f62be7801fab790f338a3a9507a387877879846cededc",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-makeup/q-000900.yml"
-    },
-    {
-      "id": "q-000901",
-      "version": 1,
-      "content_fingerprint": "sha256:119995f24bfd4d27f0bd2e994a3ee8dad4f9e1b601c6fc2060216fa755a735ff",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-makeup/q-000901.yml"
-    },
-    {
-      "id": "q-000902",
-      "version": 1,
-      "content_fingerprint": "sha256:56f3e3627cba8984c0948a103f35cc7a0ec3242f34e6d4429844f0ed30eba2f9",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-makeup/q-000902.yml"
-    },
-    {
-      "id": "q-000903",
-      "version": 1,
-      "content_fingerprint": "sha256:e0b622608238f862b806ad142e4b19f941433dd06a0e6faa40a646a538289c1b",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-makeup/q-000903.yml"
-    },
-    {
-      "id": "q-000904",
-      "version": 1,
-      "content_fingerprint": "sha256:73775ddb39efc8e5fe37d8209ced874770810c369b9fde488656d7e7f8179d72",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-makeup/q-000904.yml"
-    },
-    {
-      "id": "q-000905",
-      "version": 1,
-      "content_fingerprint": "sha256:2a7d656ef01d5631d7b34a4f605e211b4295e29a805ca65bfea4995f6ac39b3a",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-makeup/q-000905.yml"
-    },
-    {
-      "id": "q-000906",
-      "version": 1,
-      "content_fingerprint": "sha256:2ab0755169d399c202123d9d471aeed3dc150dc83dc1869a6f16dc315ab66aeb",
-      "path": "question-bank/questions/math/calculus/sysu/2020-2021-term1-makeup/q-000906.yml"
-    },
-    {
-      "id": "q-000907",
-      "version": 1,
-      "content_fingerprint": "sha256:0643aaa39ec08b7d01d0bc260f8a5f15e35a41814941be3016e8972cef7b7e71",
-      "path": "question-bank/questions/math/calculus/sysu/2021-2022-term1-a/q-000907.yml"
-    },
-    {
-      "id": "q-000908",
-      "version": 1,
-      "content_fingerprint": "sha256:ace9aab3f3ff3f7e391e6032ea95d0c59d10070a974ffe349f11b4abe4f37a3b",
-      "path": "question-bank/questions/math/calculus/sysu/2021-2022-term1-a/q-000908.yml"
-    },
-    {
-      "id": "q-000909",
-      "version": 1,
-      "content_fingerprint": "sha256:33e418233386a1c29247fbe59671862c4bf53b8427108c85f24e52972e4e0af6",
-      "path": "question-bank/questions/math/calculus/sysu/2021-2022-term1-a/q-000909.yml"
-    },
-    {
-      "id": "q-000910",
-      "version": 1,
-      "content_fingerprint": "sha256:d71e7b605191c31b639f97d84c9769df55a21ec1dc3e95bda70baf4b2dc40c0f",
-      "path": "question-bank/questions/math/calculus/sysu/2021-2022-term1-a/q-000910.yml"
-    },
-    {
-      "id": "q-000911",
-      "version": 1,
-      "content_fingerprint": "sha256:25349631d9dbdf59b0171b36c7b2edf279e76651cf8d73a90cf1ca218eb621e4",
-      "path": "question-bank/questions/math/calculus/sysu/2021-2022-term1-a/q-000911.yml"
-    },
-    {
-      "id": "q-000912",
-      "version": 1,
-      "content_fingerprint": "sha256:2c3b8f742e85a83681bfb80b37bc7aa1c8a2a388b416b4622a1422de57390d09",
-      "path": "question-bank/questions/math/calculus/sysu/2021-2022-term1-a/q-000912.yml"
-    },
-    {
-      "id": "q-000913",
-      "version": 1,
-      "content_fingerprint": "sha256:de5f95880af9caff6bc763e88238c8f85aac830b2d4b7f6032dcaf2d91933749",
-      "path": "question-bank/questions/math/calculus/sysu/2021-2022-term1-a/q-000913.yml"
-    },
-    {
-      "id": "q-000914",
-      "version": 1,
-      "content_fingerprint": "sha256:5a602ba1b01683d982fbb633f0e504f28355e1e6592af4eff64d2134304198fa",
-      "path": "question-bank/questions/math/calculus/sysu/2021-2022-term1-a/q-000914.yml"
-    },
-    {
-      "id": "q-000915",
-      "version": 1,
-      "content_fingerprint": "sha256:56050b850465260aedb88e4e7d7ac675c5ea94facecd2bd8d1ef6640812db41b",
-      "path": "question-bank/questions/math/calculus/sysu/2021-2022-term1-a/q-000915.yml"
-    },
-    {
-      "id": "q-000916",
-      "version": 1,
-      "content_fingerprint": "sha256:ed15a1645f4eed3a935332e60e1901f02063d0ec6f020c629aa0ac37ac8e4ff5",
-      "path": "question-bank/questions/math/calculus/sysu/2021-2022-term1-a/q-000916.yml"
-    },
-    {
-      "id": "q-000917",
-      "version": 1,
-      "content_fingerprint": "sha256:c902618de29ae2700eba261033ea79416ae8019cbaddf1b8cf9bbd0cd4a8d518",
-      "path": "question-bank/questions/math/calculus/sysu/2021-2022-term1-a/q-000917.yml"
-    },
-    {
-      "id": "q-000918",
-      "version": 1,
-      "content_fingerprint": "sha256:5e25dc17811813e5e8e0b3a4b4d6f2354c4aecace4bb8505f3d7115f47930598",
-      "path": "question-bank/questions/math/calculus/sysu/2021-2022-term1-a/q-000918.yml"
-    },
-    {
-      "id": "q-000919",
-      "version": 1,
-      "content_fingerprint": "sha256:3589dbb76469d6a8b0c42fd2932db52d2620c47e7c9573d53b405719d083754a",
-      "path": "question-bank/questions/math/calculus/sysu/2021-2022-term1-a/q-000919.yml"
-    },
-    {
-      "id": "q-000920",
-      "version": 1,
-      "content_fingerprint": "sha256:65aae0b259cbe9f1e70aec67ec9b37e6a9b629ba4729de8bba3c44b82b42b268",
-      "path": "question-bank/questions/math/calculus/sysu/2021-2022-term1-a/q-000920.yml"
-    },
-    {
-      "id": "q-000921",
-      "version": 1,
-      "content_fingerprint": "sha256:85622a8fee8a7bb5e609faa5897235d92f66b0aa04e47ce0ba9ba3532079c677",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term1-a/q-000921.yml"
-    },
-    {
-      "id": "q-000922",
-      "version": 1,
-      "content_fingerprint": "sha256:a86de536616fdfc2bd8349c759b1cd62eb5395cffd5ac451c7a2c3e7cb0f5b3e",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term1-a/q-000922.yml"
-    },
-    {
-      "id": "q-000923",
-      "version": 1,
-      "content_fingerprint": "sha256:150bac3a02f3677f70511c0c536f90431c7e2d56ec912b3e8004efbec48c3287",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term1-a/q-000923.yml"
-    },
-    {
-      "id": "q-000924",
-      "version": 1,
-      "content_fingerprint": "sha256:f8eb5d31838a969533854772b2ee53906f2a7e25e290836a228770de529e9d19",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term1-a/q-000924.yml"
-    },
-    {
-      "id": "q-000925",
-      "version": 1,
-      "content_fingerprint": "sha256:98f73e7e9d0bf55c4609f5b3938827afcd69971fa63c824ff2fc427d6440e175",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term1-a/q-000925.yml"
-    },
-    {
-      "id": "q-000926",
-      "version": 1,
-      "content_fingerprint": "sha256:3a7e34fc9ac0f23b5d56827fdc76559ecef1adcd68bc2277fd13ed2a9123a42f",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term1-a/q-000926.yml"
-    },
-    {
-      "id": "q-000927",
-      "version": 1,
-      "content_fingerprint": "sha256:29d85412392549ca915fd908c98d7cf64b21e103a99b5602f660288cf967dbf0",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term1-a/q-000927.yml"
-    },
-    {
-      "id": "q-000928",
-      "version": 1,
-      "content_fingerprint": "sha256:9a285f757e17b1b4e290a0134bd8d35feba7993cc5eb3bc95363394691ba4e05",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term1-a/q-000928.yml"
-    },
-    {
-      "id": "q-000929",
-      "version": 1,
-      "content_fingerprint": "sha256:07866502b9c7ddefac926e9fae8d086d4caae7d1c1c8f7685057580f033e098a",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term1-a/q-000929.yml"
-    },
-    {
-      "id": "q-000930",
-      "version": 1,
-      "content_fingerprint": "sha256:c8f58c3733525f03fad84f2abf5b951009cc27aa073237cdcf3665aaf4d6174e",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term1-a/q-000930.yml"
-    },
-    {
-      "id": "q-000931",
-      "version": 1,
-      "content_fingerprint": "sha256:ad2f7acc5b80554117f1bb8b4961d16919c46346645aa90359e5717ebe938198",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term1-a/q-000931.yml"
-    },
-    {
-      "id": "q-000932",
-      "version": 1,
-      "content_fingerprint": "sha256:9362665679335ae37f8fec523f9edd640bfec5ee690c54ee4ffcbdb411a45eca",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term2-a/q-000932.yml"
-    },
-    {
-      "id": "q-000933",
-      "version": 1,
-      "content_fingerprint": "sha256:4c635ea060f577c7732e159cc22f4401ad802644a29c1d1304ec68798191ab8c",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term2-a/q-000933.yml"
-    },
-    {
-      "id": "q-000934",
-      "version": 1,
-      "content_fingerprint": "sha256:6e1b2dc1ed2003f7f6de8d1d44a703b1f48987ff1750d00bee7d48cdb069c6ef",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term2-a/q-000934.yml"
-    },
-    {
-      "id": "q-000935",
-      "version": 1,
-      "content_fingerprint": "sha256:22943cd0ee0db391a90441c384d08e0494316c221d4ea61bab65928e46dc7916",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term2-a/q-000935.yml"
-    },
-    {
-      "id": "q-000936",
-      "version": 1,
-      "content_fingerprint": "sha256:c51f24ae555b58d9624482eb6ec770cac8d4b1fc5a0b41bbd1530c6a19dce2d3",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term2-a/q-000936.yml"
-    },
-    {
-      "id": "q-000937",
-      "version": 1,
-      "content_fingerprint": "sha256:e5d8463745311e40f3aa162b80c462ba3c5eca5b199bebaeeb929d0b099c6d7e",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term2-a/q-000937.yml"
-    },
-    {
-      "id": "q-000938",
-      "version": 1,
-      "content_fingerprint": "sha256:441c1e922cbbcf259b4624e7db25dbd62ff2438959a6ea5e870e46f5c786bf37",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term2-a/q-000938.yml"
-    },
-    {
-      "id": "q-000939",
-      "version": 1,
-      "content_fingerprint": "sha256:cac39ca2eb4af2c6ac3676b304dc3afde3f9b756504d0411161cd05a1959fd68",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term2-a/q-000939.yml"
-    },
-    {
-      "id": "q-000940",
-      "version": 1,
-      "content_fingerprint": "sha256:882fceba739eedaf7f8031a8749a263cb9bc3e0f2d4a7b99c76861ea033ce653",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term2-a/q-000940.yml"
-    },
-    {
-      "id": "q-000941",
-      "version": 1,
-      "content_fingerprint": "sha256:3196cb989cd3996b24b69f9963b5cfcc3d4ee6d1244062c6e9384c9598b48ddb",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term2-a/q-000941.yml"
-    },
-    {
-      "id": "q-000942",
-      "version": 1,
-      "content_fingerprint": "sha256:bda6d1adb38621d8281beab708602d988e59f26da3576000d6462fcadb5fdd9b",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term2-a/q-000942.yml"
-    },
-    {
-      "id": "q-000943",
-      "version": 1,
-      "content_fingerprint": "sha256:104e9a0b64a8c53dca0d227270808adada762bda74a2e106e6826bafa453e02a",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term2-a/q-000943.yml"
-    },
-    {
-      "id": "q-000944",
-      "version": 1,
-      "content_fingerprint": "sha256:6ef489fa1c9d1b7f4c3a38e76c9d2f1fe85aa4750595ccdb7b8d21a05bce75e9",
-      "path": "question-bank/questions/math/calculus/sysu/2022-2023-term2-a/q-000944.yml"
-    },
-    {
-      "id": "q-000945",
-      "version": 1,
-      "content_fingerprint": "sha256:266163c027455a6f5bd2ec31a169f1fa31bb89acbb9007967f6f560c1e53e48f",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term1-a/q-000945.yml"
-    },
-    {
-      "id": "q-000946",
-      "version": 1,
-      "content_fingerprint": "sha256:81b8e3f3f72f7b5de199e21898e51227afdaa941fcfe2e3ae88823100e9b1ee1",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term1-a/q-000946.yml"
-    },
-    {
-      "id": "q-000947",
-      "version": 1,
-      "content_fingerprint": "sha256:a87be73676e38c6aae74bbfd4bcbebf82dd82913f6efff593aadcf7d28d6c9bb",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term1-a/q-000947.yml"
-    },
-    {
-      "id": "q-000948",
-      "version": 1,
-      "content_fingerprint": "sha256:c667768414c5b0c706e50a37088bf43496bd47fe721a6a96f598f6958c27c64f",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term1-a/q-000948.yml"
-    },
-    {
-      "id": "q-000949",
-      "version": 1,
-      "content_fingerprint": "sha256:f46717b40d2abcfc58167cab717716b188897627a161a3fe1c4a53c74192a972",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term1-a/q-000949.yml"
-    },
-    {
-      "id": "q-000950",
-      "version": 1,
-      "content_fingerprint": "sha256:02570855b0970aaf5b8988a0960f3461dfc06902e7f30a8ed16f1708e86c5e36",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term1-a/q-000950.yml"
-    },
-    {
-      "id": "q-000951",
-      "version": 1,
-      "content_fingerprint": "sha256:248c608abd35730055db8b814741f8ae29c02bac5ec7a68f280703d56bcdfb80",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term1-a/q-000951.yml"
-    },
-    {
-      "id": "q-000952",
-      "version": 1,
-      "content_fingerprint": "sha256:815d423a6c5935406af89bd044f224a1e6c5823af2b0007c277ca8258f37c55b",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term1-a/q-000952.yml"
-    },
-    {
-      "id": "q-000953",
-      "version": 1,
-      "content_fingerprint": "sha256:1c104fc28f564756fe27a771d2ec1d6b67a0038915b697ce0aa4b19ba984cb98",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term1-a/q-000953.yml"
-    },
-    {
-      "id": "q-000954",
-      "version": 1,
-      "content_fingerprint": "sha256:bf56d4ecfdde3beaff081e15d26a8a0d16e6f5777c7384be6f58c1e366ae2402",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term1-a/q-000954.yml"
-    },
-    {
-      "id": "q-000955",
-      "version": 1,
-      "content_fingerprint": "sha256:6c2b57068c9227c02c6da238c10e702dd72fc35b7b31148cca5d04642cadb33e",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term1-a/q-000955.yml"
-    },
-    {
-      "id": "q-000956",
-      "version": 1,
-      "content_fingerprint": "sha256:d64746f201186ae9be0df4571b9fdf5477be1115c3891bac495a628bafb3bd64",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term1-a/q-000956.yml"
-    },
-    {
-      "id": "q-000957",
-      "version": 1,
-      "content_fingerprint": "sha256:81b1a5eb399917e6322f68f2cd9bac6c5264d3fae8eb5a989c57e5302529ff40",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term1-a/q-000957.yml"
-    },
-    {
-      "id": "q-000958",
-      "version": 1,
-      "content_fingerprint": "sha256:48546076a9ec88952e4a1c88b78dfa320b856b2eebaffec9b1858236747bd4b0",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term2-a/q-000958.yml"
-    },
-    {
-      "id": "q-000959",
-      "version": 1,
-      "content_fingerprint": "sha256:b36c09936f3d0ab2fd945038964a817b04c80b8e5559ea27ddadacb5728fe0b6",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term2-a/q-000959.yml"
-    },
-    {
-      "id": "q-000960",
-      "version": 1,
-      "content_fingerprint": "sha256:28f6aba3b7ddd4004fc6a3233ed5f21b554c2ef2f759d2de62be0fb45f48a5cd",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term2-a/q-000960.yml"
-    },
-    {
-      "id": "q-000961",
-      "version": 1,
-      "content_fingerprint": "sha256:12c0bdb2280653e1f8ac4fb37a7a0ff4582877afaf6ad74691c3254d589d96d9",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term2-a/q-000961.yml"
-    },
-    {
-      "id": "q-000962",
-      "version": 1,
-      "content_fingerprint": "sha256:c5273b571b37886cf431b15a51ff7d3ca74b95599d74ae838578cc2089be0bb5",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term2-a/q-000962.yml"
-    },
-    {
-      "id": "q-000963",
-      "version": 1,
-      "content_fingerprint": "sha256:febd18bb8d363423f9c3a266880d2bf32c14a380648cf51994ff429ca2a49918",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term2-a/q-000963.yml"
-    },
-    {
-      "id": "q-000964",
-      "version": 1,
-      "content_fingerprint": "sha256:3662c9c68d74c01d5b4aa511d195114aafbbc96f5e0ee58956072932a9f4ef5a",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term2-a/q-000964.yml"
-    },
-    {
-      "id": "q-000965",
-      "version": 1,
-      "content_fingerprint": "sha256:3f732c0e976543207b513800f0c5591cd405938c624718733922eb584dfd55da",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term2-a/q-000965.yml"
-    },
-    {
-      "id": "q-000966",
-      "version": 1,
-      "content_fingerprint": "sha256:b19142d56221a00a0c68cf85242db0a54b5077582fbd60192c790c726bcc42df",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term2-a/q-000966.yml"
-    },
-    {
-      "id": "q-000967",
-      "version": 1,
-      "content_fingerprint": "sha256:b34eb3999b1ffad37b83f9e827d1e2095a89f53e893f5668f84bb665234ac929",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term2-a/q-000967.yml"
-    },
-    {
-      "id": "q-000968",
-      "version": 1,
-      "content_fingerprint": "sha256:e9e6787b60875e5c0ca1f7f7c5b8434175ae4bc5fb75be39e028464e5d674335",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term2-a/q-000968.yml"
-    },
-    {
-      "id": "q-000969",
-      "version": 1,
-      "content_fingerprint": "sha256:58b8cfcdeb9e633b556ff0a0315f38d492f74fc0e63933b651bee2c62bb3a026",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term2-a/q-000969.yml"
-    },
-    {
-      "id": "q-000970",
-      "version": 1,
-      "content_fingerprint": "sha256:8a3fd9b4905b496342f6866377d46fda55cdeac461daa2da689304a3b7fee1c2",
-      "path": "question-bank/questions/math/calculus/sysu/2023-2024-term2-a/q-000970.yml"
+      "content_fingerprint": "sha256:2f0c52e3f5b1732730c15a75dad77d7e51a1b9dcc69e656640bae8100054a3d2",
+      "path": "question-bank/questions/electromagnetism/sysu/q-001097.yml"
     }
   ],
   "related_sets": [
     {
-      "id": "math.calculus.sysu-2015-2016-term1-a",
-      "fingerprint": "sha256:a7a23e3eb816c345ad68f24426fd048b4a0fed41fd27e14620201593b2230ebc"
+      "id": "electromagnetism.sysu-2017-spring-midterm",
+      "fingerprint": "sha256:517312084b66cab40ea456a8cb37654fdd8df52a54a5ad6b9f996b59bdb76532"
     },
     {
-      "id": "math.calculus.sysu-2016-2017-term1-a",
-      "fingerprint": "sha256:dc6a9df7f9fae0ecbe89f9cd9e546ac47f1bb3745b0419e870fb77d3d53ec176"
+      "id": "electromagnetism.sysu-2018-term2-final-a",
+      "fingerprint": "sha256:7b645484c680a40268f870c3a037fbeb8b7fa6b7d4af5ceef1568fedfdc5af7e"
     },
     {
-      "id": "math.calculus.sysu-2017-2018-term1-a",
-      "fingerprint": "sha256:bfbc4e937cc7535996c91246be6ef26d3cc3588b994cd9458d72ccb9cf90af53"
-    },
-    {
-      "id": "math.calculus.sysu-2018-2019-term1-a",
-      "fingerprint": "sha256:ec2bed77deb71c3d95dabefdd93295910f08b376fd5cc7b43febc6be807320ba"
-    },
-    {
-      "id": "math.calculus.sysu-2019-2020-term1-a",
-      "fingerprint": "sha256:6568d9fa920064e456d0982f8b919969dd9e0b84bb212a5b0cc7116e6b82da81"
-    },
-    {
-      "id": "math.calculus.sysu-2020-2021-term1-makeup",
-      "fingerprint": "sha256:0f542ac408e78d6b4aedaf524e45cf6bd5e0ab7a93e34c8fc65299cf3b5bf7a0"
-    },
-    {
-      "id": "math.calculus.sysu-2020-2021-term1-south",
-      "fingerprint": "sha256:7a748fabf3cfde82985985fe041ff081b0add2cbbc03c19e90c1655c6653056f"
-    },
-    {
-      "id": "math.calculus.sysu-2020-2021-term1-zhuhai",
-      "fingerprint": "sha256:a2d94f58fc48d7afb19aa91ab3f8d300f7486788a980ac5cdebea8ca96f7e04e"
-    },
-    {
-      "id": "math.calculus.sysu-2021-2022-term1-a",
-      "fingerprint": "sha256:095533a0cc348b10e63827b258f5556ea89d877f4780b0d6f3b8cd9f7d1c3f8d"
-    },
-    {
-      "id": "math.calculus.sysu-2022-2023-term1-a",
-      "fingerprint": "sha256:0c11292fca3e2817eca8983b0fa2b33948abcc640524a742be4e885ca13986b2"
-    },
-    {
-      "id": "math.calculus.sysu-2022-2023-term2-a",
-      "fingerprint": "sha256:8d1a8eed0a6d778ccefce2105128d5546b8ea5cd016269d70620804762937dee"
-    },
-    {
-      "id": "math.calculus.sysu-2023-2024-term1-a",
-      "fingerprint": "sha256:00ab14e3bb121ee8dd38a4d7218266a3d9c6b515e7bf687de7ac485e3cef9118"
-    },
-    {
-      "id": "math.calculus.sysu-2023-2024-term2-a",
-      "fingerprint": "sha256:2fcadfe9d084284d459b3f8ad6a4f4c27cde3732e45df2b253c4169014582046"
+      "id": "electromagnetism.sysu-2019-term2-final-a",
+      "fingerprint": "sha256:02b5d20162039b0ecbc97ff9a5979436681957e2d9f54d116e1b30d0f4012647"
     }
   ]
 }

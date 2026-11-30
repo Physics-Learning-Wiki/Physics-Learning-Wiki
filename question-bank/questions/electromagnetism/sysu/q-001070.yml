@@ -1,0 +1,84 @@
+schema_version: 3
+id: q-001070
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.induction
+concepts:
+- induction.faraday-law
+- induction.lenz-law
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: '**填空题第 4 题**
+
+
+  长直导线与矩形单匝回路 $ABCD$ 共面，回路位于导线右侧．沿长直导线向上为电流正向，$i(t)=(1.0\,\mathrm A)\sin[(9\,\mathrm{s^{-1}})t]$．矩形与导线平行的边长为 $l=0.2\,\mathrm
+  m$，近边 $AD$、远边 $BC$ 到导线分别为 $a=0.5\,\mathrm m$、$b=1.0\,\mathrm m$．取 $A\to B\to C\to D\to A$ 的顺时针方向为回路正向．在 $t=2\,\mathrm s$
+  时，依次填出磁通、回路静止时的感应电动势、电阻为 $64\,\Omega$ 且忽略自感时的受力大小及方向，以及回路改为以 $4.6\,\mathrm{m/s}$ 向右平移时的感应电动势．
+
+
+  ![长直导线在左，向上为正电流方向。矩形回路在右，四角从左上顺时针为 A、B、C、D。近边距线 a，远边距线 b，两条竖边长 l。](asset:wire-rectangle)'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 4
+  placeholder: 按题目顺序写下结果，注明单位或方向……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 用同一正向得到磁通和两个电动势，正确比较近边和远边受力
+    points: 1
+reference_answer: 依次约为 $-2.08\times10^{-8}\,\mathrm{Wb}$、$-1.65\times10^{-7}\,\mathrm V$、$7.73\times10^{-17}\,\mathrm N$、向左（朝长直导线）、$-3.03\times10^{-7}\,\mathrm
+  V$．
+solution: 正法向入纸面，故 $\Phi=Ki$，其中 $K=\mu_0 l\ln(b/a)/(2\pi)$．静止时 $\mathcal E=-K\dot i$．此刻 $i<0$ 且 $\mathcal E<0$，近边的实际电流向下，与直导线同向，近边所受吸引较强．上下边力相消，净力大小为
+  $\mu_0l|i\mathcal E| (1/a-1/b)/(2\pi R)$，其中 $R$ 为回路电阻．平移时两边距离均以速率 $v$ 增大，故须再计入 $-i\dot K$，其中 $\dot K=\mu_0lv(1/b-1/a)/(2\pi)$．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是用同一正向得到磁通和两个电动势，正确比较近边和远边受力．
+difficulty: 3
+cognitive_level: analyze
+style: graphical
+estimated_seconds: 480
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2019 学年第 2 学期期末 A 卷，填空题第 4 题．卷面见《2019电磁学期末试题.pdf》PDF 第 1–2 页．参考答案与解析由本站根据题意独立推导．沿用原图的端点、距离和电流方向，补明磁通与电动势正向，题图重绘．
+  source: urn:plw:exam-source:sysu-electromagnetism:2019-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+assets:
+- id: wire-rectangle
+  path: electromagnetism/sysu/wire-rectangle.svg
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:79ebe539dca5b5b7a61b9f31fa2e96d4f76dcddbf0d7b62d45521f06f5d9af74
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:79ebe539dca5b5b7a61b9f31fa2e96d4f76dcddbf0d7b62d45521f06f5d9af74
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:79ebe539dca5b5b7a61b9f31fa2e96d4f76dcddbf0d7b62d45521f06f5d9af74

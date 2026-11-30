@@ -1,0 +1,79 @@
+schema_version: 3
+id: q-001051
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.displacement
+- electrostatics.dielectric-energy
+related_pages:
+- courses.sysu-electromagnetism-exams
+- electromagnetism.electrostatics.chapter-5.displacement
+- electromagnetism.electrostatics.chapter-5.dielectric-energy
+type: free_response
+choice_order: fixed
+stem: '**第 1 题（16 分）**
+
+
+  平行板电容器的极板面积为 $S$、板距为 $d$．板间沿法向分成等厚的两层，一层为真空，另一层均匀介质的相对介电常数为 $\varepsilon_r$．两板电压大小为 $U$，忽略边缘效应．求两层的电场强度大小（10 分）及储存的静电能（6
+  分）．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案、主要推导和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 用界面条件与总电压求出两层场强，并求对储能
+    points: 1
+reference_answer: 真空层 $E_0=2U\varepsilon_r/[d(1+\varepsilon_r)]$，介质层 $E_{\rm d}=2U/[d(1+\varepsilon_r)]$，静电能 $W=\varepsilon_0\varepsilon_r
+  SU^2/[d(1+\varepsilon_r)]$．
+solution: 介质界面无自由电荷，电位移的法向分量 $D$ 在两层相同．由 $U=(E_0+E_{\rm d})d/2$ 及 $E_0=D/\varepsilon_0$、$E_{\rm d}=D/(\varepsilon_0\varepsilon_r)$
+  求出两层场强．极板自由电荷量为 $DS$，所以 $W=DSU/2$．当 $\varepsilon_r=1$ 时，结果还原为真空平板电容器．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是用界面条件与总电压求出两层场强，并求对储能．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 960
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2017 学年春季期中，第 1 题（16 分）．卷面见《电磁学2017期中试题.pdf》PDF 第 1 页．已对照同卷附解并复算．
+  source: urn:plw:exam-source:sysu-electromagnetism:2017-spring-midterm
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:cddddcbccba944a5de7ff92faf3ddffdf4ba893de220d5e2865795db8cc516cb
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:cddddcbccba944a5de7ff92faf3ddffdf4ba893de220d5e2865795db8cc516cb
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:cddddcbccba944a5de7ff92faf3ddffdf4ba893de220d5e2865795db8cc516cb

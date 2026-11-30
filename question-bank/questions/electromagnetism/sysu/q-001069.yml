@@ -1,0 +1,75 @@
+schema_version: 3
+id: q-001069
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.induction
+concepts:
+- induction.self-inductance
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: '**填空题第 3 题**
+
+
+  矩形截面螺绕环的外径 $D_1=1.0\,\mathrm m$、内径 $D_2=0.7\,\mathrm m$、截面高度 $h=0.7\,\mathrm m$，共有 $2418$ 匝．按空气芯理想螺绕环计算，截面中心的磁感应强度为 $0.7\,\mathrm
+  T$．依次填出导线电流和自感．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 4
+  placeholder: 按题目顺序写下结果，注明单位或方向……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 用中心半径求电流，对截面磁场积分求自感
+    points: 1
+reference_answer: $I\simeq6.15\times10^2\,\mathrm A$，$L\simeq0.292\,\mathrm H$．
+solution: 在中心半径 $r_m=(D_1+D_2)/4$ 处用 $B(r_m)=\mu_0 NI/(2\pi r_m)$ 求电流．求磁链时保留 $B(r)$ 的径向变化，每匝磁通为 $\int_{D_2/2}^{D_1/2}B(r)h\,\mathrm
+  dr$．因此 $L=N\Phi/I=\mu_0N^2h\ln(D_1/D_2)/(2\pi)$．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是用中心半径求电流，对截面磁场积分求自感．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 240
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2019 学年第 2 学期期末 A 卷，填空题第 3 题．卷面见《2019电磁学期末试题.pdf》PDF 第 1 页．参考答案与解析由本站根据题意独立推导．
+  source: urn:plw:exam-source:sysu-electromagnetism:2019-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:8ff338c56e454121e4dbd5cc399198d126e194a8d6c4899115d696856ab31aef
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:8ff338c56e454121e4dbd5cc399198d126e194a8d6c4899115d696856ab31aef
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:8ff338c56e454121e4dbd5cc399198d126e194a8d6c4899115d696856ab31aef

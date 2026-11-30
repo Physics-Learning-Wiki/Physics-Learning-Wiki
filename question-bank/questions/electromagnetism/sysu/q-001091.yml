@@ -1,0 +1,80 @@
+schema_version: 3
+id: q-001091
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.displacement
+- electrostatics.bound-charge
+- electrostatics.dielectric-energy
+related_pages:
+- courses.sysu-electromagnetism-exams
+- electromagnetism.electrostatics.chapter-5.displacement
+- electromagnetism.electrostatics.chapter-5.bound-charge
+- electromagnetism.electrostatics.chapter-5.dielectric-energy
+type: free_response
+choice_order: fixed
+stem: '**填空题第 25 题**
+
+
+  两平行极板的面积为 $2.5\,\mathrm{m^2}$，间距为 $3.1\,\mathrm{mm}$，中间填满相对介电常数为 $2.2$ 的均匀介质．极板带等量异号自由电荷，每板电荷量大小为 $38\,\mathrm{\mu C}$，略去边缘效应．依次填出介质中的场强和电位移大小、两板电势差大小、介质表面极化电荷面密度的绝对值及储能．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 4
+  placeholder: 按题目顺序写下结果，注明单位或方向……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 由自由电荷决定电位移，正确填写电场、电压、极化电荷及储能
+    points: 1
+reference_answer: 约为 $7.81\times10^5\,\mathrm{V/m}$、$1.52\times10^{-5}\,\mathrm{C/m^2}$、$2.42\times10^3\,\mathrm V$、$8.29\times10^{-6}\,\mathrm{C/m^2}$、$4.60\times10^{-2}\,\mathrm
+  J$．
+solution: 从自由电荷求得 $D=Q/S$，用 $E=D/(\varepsilon_0\varepsilon_r)$、$U=Ed$ 得到场和电压．极化大小 $P=D-\varepsilon_0E$，极板平行的两个介质表面有 $|\sigma_{\rm
+  p}|=P$．最后用 $W=QU/2$，也可用 $ED/2$ 乘体积．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是由自由电荷决定电位移，正确填写电场、电压、极化电荷及储能．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 240
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2019 学年第 2 学期期末 A 卷，填空题第 25 题．卷面见《2019电磁学期末试题.pdf》PDF 第 4 页．参考答案与解析由本站根据题意独立推导．
+  source: urn:plw:exam-source:sysu-electromagnetism:2019-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:232c9d457658560077413891ab6225cd8643a0d9a86b1471485f0afc9866fbbb
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:232c9d457658560077413891ab6225cd8643a0d9a86b1471485f0afc9866fbbb
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:232c9d457658560077413891ab6225cd8643a0d9a86b1471485f0afc9866fbbb

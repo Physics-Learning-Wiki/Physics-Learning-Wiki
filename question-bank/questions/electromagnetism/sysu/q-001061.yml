@@ -1,0 +1,75 @@
+schema_version: 3
+id: q-001061
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.induction
+concepts:
+- induction.faraday-law
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: '**第 3 题（20 分）**
+
+
+  一半径为 $R$ 的导体圆盘在匀强磁场中绕垂直盘面的轴转动，角速度 $\boldsymbol\omega$ 与磁感应强度 $\boldsymbol B$ 同向．求开路时盘边与盘心的电势差（10 分）．当 $R=15\,\mathrm{cm}$、$B=0.60\,\mathrm
+  T$、转速为每秒 $30$ 圈时求其值（5 分）．判断哪处电势高（3 分），以及反向转动后高低是否对换（2 分）．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案、主要推导和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 明确开路条件，给出积分和 1.3 V，并正确判断两种转向
+    points: 1
+reference_answer: $V_{\text{边}}-V_{\text{心}}=B\omega R^2/2\simeq1.3\,\mathrm V$．盘边电势较高，反向转动后盘心电势较高．
+solution: 磁力项 $\boldsymbol v\times\boldsymbol B$ 指向径向外侧，大小为 $\omega r B$．开路稳态中 $\boldsymbol E=-\boldsymbol v\times\boldsymbol
+  B$，故 $V_{\text{边}}-V_{\text{心}}=-\int_0^R E_r\,\mathrm dr=B\omega R^2/2$．代入 $\omega=2\pi(30\,\mathrm{s^{-1}})$．磁场不变、转向反转时电势差反号．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是明确开路条件，给出积分和 1.3 V，并正确判断两种转向．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 1200
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2018 学年第 2 学期期末 A 卷，第 3 题（20 分）．卷面见《2018级电磁学期末A卷和答案.pdf》PDF 第 2 页．已对照附解并复算．
+  source: urn:plw:exam-source:sysu-electromagnetism:2018-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:ae4fc5602f1671e19c132f4a7e20737ab1d99f7f8d7aaaadc98ceaf398dc0305
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:ae4fc5602f1671e19c132f4a7e20737ab1d99f7f8d7aaaadc98ceaf398dc0305
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:ae4fc5602f1671e19c132f4a7e20737ab1d99f7f8d7aaaadc98ceaf398dc0305

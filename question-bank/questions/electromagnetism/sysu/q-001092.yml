@@ -1,0 +1,80 @@
+schema_version: 3
+id: q-001092
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.displacement
+- electrostatics.polarization
+- electrostatics.charge-conservation
+related_pages:
+- courses.sysu-electromagnetism-exams
+- electromagnetism.electrostatics.chapter-5.displacement
+- electromagnetism.electrostatics.chapter-5.polarization
+- electromagnetism.electrostatics.chapter-4.capacitor-networks
+type: free_response
+choice_order: fixed
+stem: '**填空题第 26 题**
+
+
+  平板电容器极板面积为 $3.2\,\mathrm{m^2}$，板距为 $0.8\,\mathrm{mm}$．真空间隙时接上 $21\,\mathrm V$ 电源，随后断开电源，并沿极板法向填满两层介质．介质一厚 $0.2\,\mathrm{mm}$，相对介电常数为
+  $6.4$；介质二填满剩余间隙，相对介电常数为 $4.2$．忽略边缘效应，依次填出介质一的极化强度和电场强度大小，以及最终两极板电势差大小．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 4
+  placeholder: 按题目顺序写下结果，注明单位或方向……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 以断电后的固定自由电荷为约束，得到第一层极化和电场以及最终电压
+    points: 1
+reference_answer: 约为 $1.96\times10^{-7}\,\mathrm{C/m^2}$、$4.10\times10^3\,\mathrm{V/m}$、$4.57\,\mathrm V$．
+solution: 断开电源后极板自由电荷不变，故插入介质后的 $D$ 仍为 $\varepsilon_0U_0/d$，并在两层相同．用 $E_i=D/(\varepsilon_0\varepsilon_{ri})$ 分别求场，$P_1=D-\varepsilon_0
+  E_1$．最终电势差为 $E_1d_1+E_2d_2$，小于初始电压．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是以断电后的固定自由电荷为约束，得到第一层极化和电场以及最终电压．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 240
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2019 学年第 2 学期期末 A 卷，填空题第 26 题．卷面见《2019电磁学期末试题.pdf》PDF 第 4 页．参考答案与解析由本站根据题意独立推导．
+  source: urn:plw:exam-source:sysu-electromagnetism:2019-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:9c5975b61557fa3480caa31e67191bdf56b7368b00d1183f06ae8c01b1539e0a
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:9c5975b61557fa3480caa31e67191bdf56b7368b00d1183f06ae8c01b1539e0a
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:9c5975b61557fa3480caa31e67191bdf56b7368b00d1183f06ae8c01b1539e0a

@@ -1,0 +1,80 @@
+schema_version: 3
+id: q-001064
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.maxwell-waves
+concepts:
+- waves.poynting-vector
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: '**第 6 题（8 分）**
+
+
+  两个等量异号电荷上下排列，正电荷在上．用连接两电荷的竖直直导线使其放电，导线上产生焦耳热．在准静态近似下，图中电场取自放电初期的偶极场．判断纸面内 $A$、$B$ 两点的能流密度方向，可用文字描述或自行画箭头后自评．
+
+
+  ![竖直直导线连接上方正电荷与下方负电荷。A 在两电荷连线中点右方，局部电场向下。B 在正电荷左上方，局部电场向左上。](asset:dipole-discharge)'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案、主要推导和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 分别判断两点的电场和磁场，再以叉乘得出两个方向
+    points: 1
+reference_answer: $A$ 点向左，$B$ 点斜向左下．
+solution: 放电时约定电流从上方的正电荷流向下方的负电荷．右手定则给出 $A$ 点的 $\boldsymbol H$ 出纸面、$B$ 点的 $\boldsymbol H$ 入纸面．偶极场在 $A$ 向下，在 $B$ 向左上．分别用 $\boldsymbol
+  S=\boldsymbol E\times\boldsymbol H$ 可得 $A$ 向左、$B$ 向左下．原卷未画导线路径；这里按两电荷直连的通常读法明确几何．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是分别判断两点的电场和磁场，再以叉乘得出两个方向．
+difficulty: 2
+cognitive_level: apply
+style: graphical
+estimated_seconds: 480
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2018 学年第 2 学期期末 A 卷，第 6 题（8 分）．卷面见《2018级电磁学期末A卷和答案.pdf》PDF 第 3 页．参考答案与解析由本站根据题意独立推导．附解未给本题答案；直导线按放电的准静态模型补明，题图据原题信息重绘．
+  source: urn:plw:exam-source:sysu-electromagnetism:2018-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+assets:
+- id: dipole-discharge
+  path: electromagnetism/sysu/dipole-discharge.svg
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:870f9fe197294f85f3fee7ef41c93d589d593562a9547557daddcafc0b4912e2
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:870f9fe197294f85f3fee7ef41c93d589d593562a9547557daddcafc0b4912e2
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:870f9fe197294f85f3fee7ef41c93d589d593562a9547557daddcafc0b4912e2

@@ -1,0 +1,74 @@
+schema_version: 3
+id: q-001085
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.hall-effect
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: '**填空题第 19 题**
+
+
+  一块厚 $0.5\,\mathrm{mm}$ 的铜片在垂直片面的 $1.5\,\mathrm T$ 匀强磁场中，沿片面通有电流 $75\,\mathrm A$．每立方厘米铜有 $8.4\times10^{22}$ 个自由电子．用单一载流子模型，填出铜片横向两边的霍尔电势差大小．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 4
+  placeholder: 按题目顺序写下结果，注明单位或方向……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 从漂移速度及霍尔平衡得到正确电势差，并使用片厚和正确的数密度单位
+    points: 1
+reference_answer: $|U_H|\simeq1.67\times10^{-5}\,\mathrm V$，即约 $16.7\,\mathrm{\mu V}$．
+solution: 设片宽为 $w$、厚度为 $d$，则漂移速率为 $I/(newd)$．横向电场与磁力平衡，故 $|U_H|=w v_{\rm d} B=IB/(ned)$，片宽抵消．其中 $n=8.4\times10^{28}\,\mathrm{m^{-3}}$．若需判断极性，沿电子的
+  $\boldsymbol v_{\rm d}$ 用 $-e\boldsymbol v_{\rm d}\times\boldsymbol B$ 找到积累负电的低电势边．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是从漂移速度及霍尔平衡得到正确电势差，并使用片厚和正确的数密度单位．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 240
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2019 学年第 2 学期期末 A 卷，填空题第 19 题．卷面见《2019电磁学期末试题.pdf》PDF 第 3 页．参考答案与解析由本站根据题意独立推导．
+  source: urn:plw:exam-source:sysu-electromagnetism:2019-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:3fce08dd19f7ca92c78dbf7c70f689f7e262160aed4eed9d9da45135ae748e83
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:3fce08dd19f7ca92c78dbf7c70f689f7e262160aed4eed9d9da45135ae748e83
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:3fce08dd19f7ca92c78dbf7c70f689f7e262160aed4eed9d9da45135ae748e83

@@ -1,0 +1,74 @@
+schema_version: 3
+id: q-001089
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.magnetic-media
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: '**填空题第 23 题**
+
+
+  一直径为 $24\,\mathrm{mm}$、长为 $74\,\mathrm{mm}$ 的圆柱磁棒均匀沿轴线磁化，总磁矩为 $18319\,\mathrm{A\,m^2}$．按原卷给定数值计算棒侧表面上的磁化面电流密度大小，并说明其方向．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 4
+  placeholder: 按题目顺序写下结果，注明单位或方向……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 用磁矩除以体积，并正确给出磁化面电流的大小、单位和方向
+    points: 1
+reference_answer: $K_{\rm m}\simeq5.47\times10^8\,\mathrm{A/m}$，沿圆周按磁化方向的右手定则环绕．
+solution: 均匀磁化时 $M=m/(\pi a^2l)$，其中 $m$ 为总磁矩．侧表面法向沿径向，故面电流 $\boldsymbol K_{\rm m}=\boldsymbol M\times\hat{\boldsymbol n}$
+  的大小是 $M$，方向为周向．按原卷数值计算得到很大的量级；题面未交代磁棒材料，保留给定数据．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是用磁矩除以体积，并正确给出磁化面电流的大小、单位和方向．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 240
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2019 学年第 2 学期期末 A 卷，填空题第 23 题．卷面见《2019电磁学期末试题.pdf》PDF 第 4 页．参考答案与解析由本站根据题意独立推导．按沿轴均匀磁化的圆柱棒解释，保留原卷磁矩数据．
+  source: urn:plw:exam-source:sysu-electromagnetism:2019-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:6d73b5b77eba1d756daa0a9cc99428408a956283e85737d5f5eca3428491236c
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:6d73b5b77eba1d756daa0a9cc99428408a956283e85737d5f5eca3428491236c
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:6d73b5b77eba1d756daa0a9cc99428408a956283e85737d5f5eca3428491236c

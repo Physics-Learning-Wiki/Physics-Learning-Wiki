@@ -1,0 +1,78 @@
+schema_version: 3
+id: q-001052
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.displacement
+- electrostatics.bound-charge
+related_pages:
+- courses.sysu-electromagnetism-exams
+- electromagnetism.electrostatics.chapter-5.displacement
+- electromagnetism.electrostatics.chapter-5.bound-charge
+type: free_response
+choice_order: fixed
+stem: '**第 2 题（15 分）**
+
+
+  半径为 $R$ 的金属球带电 $Q$，外面同心包有外半径 $R''$ 的均匀介质层，相对介电常数为 $\varepsilon_r$．求介质内的电场分布（8 分）和介质外表面的极化电荷面密度（7 分）．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案、主要推导和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 给出介质内场的方向和适用范围，以及带符号的外表面极化电荷密度
+    points: 1
+reference_answer: 介质中 $\boldsymbol E=Q\hat{\boldsymbol r}/(4\pi\varepsilon_0\varepsilon_r r^2)$，其中 $R<r<R'$．介质外表面 $\sigma_{\rm
+  p}=(1-1/\varepsilon_r)Q/(4\pi R'^2)$．
+solution: 以球心为中心取球形高斯面，包围的自由电荷为 $Q$，故 $D_r=Q/(4\pi r^2)$．用 $\boldsymbol D=\varepsilon_0\varepsilon_r\boldsymbol E$ 求介质内场．外表面的介质外法向为
+  $\hat{\boldsymbol r}$，故 $\sigma_{\rm p}=\boldsymbol P\cdot\hat{\boldsymbol r}=D_r-\varepsilon_0E_r$，取 $r\to R'^-$ 的值．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是给出介质内场的方向和适用范围，以及带符号的外表面极化电荷密度．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 900
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2017 学年春季期中，第 2 题（15 分）．卷面见《电磁学2017期中试题.pdf》PDF 第 1 页．已对照同卷附解并复算．
+  source: urn:plw:exam-source:sysu-electromagnetism:2017-spring-midterm
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:703b08ba43ca6f13ef691b7773213ee6aeefd5ae71d1f4fb91c7a9b9da4365f4
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:703b08ba43ca6f13ef691b7773213ee6aeefd5ae71d1f4fb91c7a9b9da4365f4
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:703b08ba43ca6f13ef691b7773213ee6aeefd5ae71d1f4fb91c7a9b9da4365f4

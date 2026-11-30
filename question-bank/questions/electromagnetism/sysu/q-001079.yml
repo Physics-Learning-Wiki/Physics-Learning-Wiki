@@ -1,0 +1,78 @@
+schema_version: 3
+id: q-001079
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.cylindrical-symmetry
+- electrostatics.displacement
+related_pages:
+- courses.sysu-electromagnetism-exams
+- electromagnetism.electrostatics.chapter-1.gauss-law
+- electromagnetism.electrostatics.chapter-5.displacement
+type: free_response
+choice_order: fixed
+stem: '**填空题第 13 题**
+
+
+  半径为 $0.9\,\mathrm m$ 的无限长圆柱导线外覆厚 $0.9\,\mathrm m$ 的均匀介质，介电常数为 $5.8\times10^{-11}\,\mathrm{F/m}$．导线带有线电荷密度 $1.0\,\mathrm{\mu
+  C/m}$．将原卷的距离按到导线轴线计，填出距轴 $1.6\,\mathrm m$ 处的电场，以及介质内表面相对外表面的电势差．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 4
+  placeholder: 按题目顺序写下结果，注明单位或方向……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 按到轴距离辨认场点所在介质，并用正确积分区间计算电势差
+    points: 1
+reference_answer: 场强大小约为 $1.72\times10^3\,\mathrm{V/m}$，径向向外；介质内表面电势高约 $1.90\times10^3\,\mathrm V$．
+solution: 高斯柱面给出 $D_r=\lambda/(2\pi r)$，介质内 $E_r=\lambda/(2\pi\varepsilon r)$．求压差时从 $0.9\,\mathrm m$ 到 $1.8\,\mathrm m$ 对
+  $E_r$ 积分．若原文的距离指从导线表面量起，则该点距轴 $2.5\,\mathrm m$、已在介质外，且需指定外部介质；若外部为真空，场强约为 $7.19\times10^3\,\mathrm{V/m}$．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是按到轴距离辨认场点所在介质，并用正确积分区间计算电势差．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 240
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2019 学年第 2 学期期末 A 卷，填空题第 13 题．卷面见《2019电磁学期末试题.pdf》PDF 第 3 页．参考答案与解析由本站根据题意独立推导．明确距离从轴线量起；解析说明若从表面量起的情况．
+  source: urn:plw:exam-source:sysu-electromagnetism:2019-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:688d8d5ad3bf0a6d8ef90c0aab48ead2aabccd70ea301d9c85c758a05e9b7b88
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:688d8d5ad3bf0a6d8ef90c0aab48ead2aabccd70ea301d9c85c758a05e9b7b88
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:688d8d5ad3bf0a6d8ef90c0aab48ead2aabccd70ea301d9c85c758a05e9b7b88

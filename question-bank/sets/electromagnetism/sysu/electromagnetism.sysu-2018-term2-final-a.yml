@@ -1,0 +1,31 @@
+schema_version: 1
+id: electromagnetism.sysu-2018-term2-final-a
+title: 中山大学电磁学 2018 学年第 2 学期期末 A 卷
+description: 按原卷题序收录 8 道解答题，原卷 100 分．整卷提交后按参考答案自评．
+status: published
+tags:
+- 课程真题
+- 中山大学
+- 电磁学
+- 期末考试
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - q-001059
+  - q-001060
+  - q-001061
+  - q-001062
+  - q-001063
+  - q-001064
+  - q-001065
+  - q-001066
+  order: fixed
+provenance:
+  type: adapted
+  note: 卷面见《2018级电磁学期末A卷和答案.pdf》．卷头标注 2018 学年第 2 学期及 18 级物理学．
+  source: urn:plw:exam-source:sysu-electromagnetism:2018-term2-final-a
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

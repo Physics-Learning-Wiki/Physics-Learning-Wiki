@@ -1,0 +1,31 @@
+schema_version: 1
+id: electromagnetism.sysu-2017-spring-midterm
+title: 中山大学电磁学 2017 学年春季期中
+description: 按原卷题序收录 8 道解答题，卷面各题标分合计 103 分．整卷提交后按参考答案自评．
+status: published
+tags:
+- 课程真题
+- 中山大学
+- 电磁学
+- 期中考试
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - q-001051
+  - q-001052
+  - q-001053
+  - q-001054
+  - q-001055
+  - q-001056
+  - q-001057
+  - q-001058
+  order: fixed
+provenance:
+  type: adapted
+  note: 卷面见《电磁学2017期中试题.pdf》．同卷附解见《电磁学2017期中试题和答案.pdf》．
+  source: urn:plw:exam-source:sysu-electromagnetism:2017-spring-midterm
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

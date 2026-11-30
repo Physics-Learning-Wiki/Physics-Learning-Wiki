@@ -1,0 +1,74 @@
+schema_version: 3
+id: q-001093
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.ampere-law
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: '**填空题第 27 题**
+
+
+  一直螺线管长 $2.0\,\mathrm m$、直径为 $1.5\,\mathrm{cm}$，均匀密绕 $870$ 匝，电流为 $0.3\,\mathrm A$．视作空气芯，填出螺线管中心的磁感应强度大小．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 4
+  placeholder: 按题目顺序写下结果，注明单位或方向……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 给出正确数量级并说明长螺线管近似，或使用有限长度中心场
+    points: 1
+reference_answer: $B\simeq1.64\times10^{-4}\,\mathrm T$．
+solution: 长度远大于直径，所以长螺线管近似 $B\simeq\mu_0NI/l$ 已足够．把均匀密绕线圈看作一系列圆环并积分，也可得中心场 $B=\mu_0NI/\sqrt{l^2+D^2}$，其中 $D$ 为直径．这里的有限长度修正小于
+  $0.003\%$．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是给出正确数量级并说明长螺线管近似，或使用有限长度中心场．
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2019 学年第 2 学期期末 A 卷，填空题第 27 题．卷面见《2019电磁学期末试题.pdf》PDF 第 4 页．参考答案与解析由本站根据题意独立推导．
+  source: urn:plw:exam-source:sysu-electromagnetism:2019-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:edad56ea23bdc4dabbe85d8adcb37261f65d3c085374774389609270b6773d95
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:edad56ea23bdc4dabbe85d8adcb37261f65d3c085374774389609270b6773d95
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:edad56ea23bdc4dabbe85d8adcb37261f65d3c085374774389609270b6773d95

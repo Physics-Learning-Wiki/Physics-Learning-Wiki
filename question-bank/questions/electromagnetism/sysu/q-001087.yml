@@ -1,0 +1,76 @@
+schema_version: 3
+id: q-001087
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.cylindrical-symmetry
+- electrostatics.capacitance
+related_pages:
+- courses.sysu-electromagnetism-exams
+- electromagnetism.electrostatics.chapter-1.gauss-law
+- electromagnetism.electrostatics.chapter-4.capacitance
+type: free_response
+choice_order: fixed
+stem: '**填空题第 21 题**
+
+
+  圆柱形电容器由外侧直圆筒和同轴直导线构成．圆筒的内直径为 $4.5\,\mathrm{cm}$，导线直径为 $3.7\,\mathrm{mm}$．筒与导线间充满相对介电常数为 $4.6$ 的均匀介质，介质击穿场强为 $172125\,\mathrm{V/m}$．忽略端部效应，填出电容器能承受的最高电压．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 4
+  placeholder: 按题目顺序写下结果，注明单位或方向……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 定位最大场强所在并用两个半径积分求击穿电压
+    points: 1
+reference_answer: $U_{\max}\simeq7.96\times10^2\,\mathrm V$．
+solution: 柱对称场随 $1/r$ 衰减，内导线外缘 $r=a$ 最先达到击穿场强．临界时 $E(r)=E_{\rm bd}a/r$，从导线半径 $a$ 积分到圆筒内半径 $b$，得到 $U_{\max}=E_{\rm bd}a\ln(b/a)$．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是定位最大场强所在并用两个半径积分求击穿电压．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 240
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2019 学年第 2 学期期末 A 卷，填空题第 21 题．卷面见《2019电磁学期末试题.pdf》PDF 第 4 页．参考答案与解析由本站根据题意独立推导．
+  source: urn:plw:exam-source:sysu-electromagnetism:2019-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:36443cc00579151285e0cd71af9ed7eb70e2c06b8393df916f0e293239317009
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:36443cc00579151285e0cd71af9ed7eb70e2c06b8393df916f0e293239317009
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:36443cc00579151285e0cd71af9ed7eb70e2c06b8393df916f0e293239317009

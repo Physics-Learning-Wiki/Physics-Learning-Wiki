@@ -1,0 +1,78 @@
+schema_version: 3
+id: q-001083
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.maxwell-waves
+concepts:
+- waves.displacement-current
+related_pages:
+- courses.sysu-electromagnetism-exams
+- electromagnetism.electrostatics.chapter-5.displacement
+type: free_response
+choice_order: fixed
+stem: '**填空题第 17 题**
+
+
+  同心球形电容器的内球半径为 $38\,\mathrm{cm}$，外球壳内、外半径为 $49\,\mathrm{cm}$、$50\,\mathrm{cm}$．球间填充相对介电常数为 $6.0$、电导率为 $2.6\times10^{-4}\,\mathrm{S/m}$
+  的均匀漏电介质．充电后断开电源．在原卷指定的某时刻 $t=8.5\,\mathrm s$，向外漏电电流的大小给为 $7.3\,\mathrm A$．依次填出按此时刻的瞬时关系得到的内球电荷量，以及距球心 $47\,\mathrm{cm}$
+  处位移电流密度和传导电流密度的大小．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 4
+  placeholder: 按题目顺序写下结果，注明单位或方向……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 用瞬时漏电电流求电荷和两个电流密度，并区分两者方向
+    points: 1
+reference_answer: $Q\simeq1.49\,\mathrm{\mu C}$，$|J_{\rm d}|\simeq2.63\,\mathrm{A/m^2}$，$|J_{\rm c}|\simeq2.63\,\mathrm{A/m^2}$．位移电流向内，传导电流向外．
+solution: 由球对称，$D_r=Q/(4\pi r^2)$，而 $J_{\rm c}=\sigma E=I/(4\pi r^2)$，故 $Q=(\varepsilon/\sigma)I$．断开电源后 $\dot Q=-I$，于是 $J_{\rm
+  d}=\partial D_r/\partial t=-I/(4\pi r^2)$．这些关系只用瞬时数据．若把 $8.5\,\mathrm s$ 理解为断电后的耗时，该介质的弛豫时间 $\varepsilon/\sigma\simeq2.04\times10^{-7}\,\mathrm
+  s$，与「缓慢漏电」的说法不符，按原数值回推会得到不现实的初始电荷．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是用瞬时漏电电流求电荷和两个电流密度，并区分两者方向．
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 480
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2019 学年第 2 学期期末 A 卷，填空题第 17 题．卷面见《2019电磁学期末试题.pdf》PDF 第 3 页．参考答案与解析由本站根据题意独立推导．保留原卷时间和漏电参数，解析说明时间尺度疑点．
+  source: urn:plw:exam-source:sysu-electromagnetism:2019-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:053c11f31d815a6a749773f9c73605a2f23b5ab9108fb6cdac59ab17a3950814
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:053c11f31d815a6a749773f9c73605a2f23b5ab9108fb6cdac59ab17a3950814
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:053c11f31d815a6a749773f9c73605a2f23b5ab9108fb6cdac59ab17a3950814

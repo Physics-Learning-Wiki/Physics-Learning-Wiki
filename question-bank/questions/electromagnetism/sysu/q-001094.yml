@@ -1,0 +1,76 @@
+schema_version: 3
+id: q-001094
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.magnetic-media
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: '**填空题第 28 题**
+
+
+  环形铁芯的横截面积为 $0.4\,\mathrm{cm^2}$、中心线半径为 $2.0\,\mathrm m$，线圈有 $1093$ 匝．铁芯相对磁导率视为恒定 $256$．当线圈电流为 $1.7\,\mathrm{mA}$ 时，依次填出铁芯中的磁化强度、磁感应强度和磁化率．再填出将铁环锯开一个
+  $0.4\,\mathrm{mm}$ 的空气隙后，使气隙内磁感应强度达到 $0.7\,\mathrm T$ 所需的电流．忽略气隙边缘效应和漏磁．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 4
+  placeholder: 按题目顺序写下结果，注明单位或方向……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 求对完整铁环的三个材料或场量，以及含空气隙的安培环路电流
+    points: 1
+reference_answer: $M\simeq37.7\,\mathrm{A/m}$，$B\simeq4.76\times10^{-5}\,\mathrm T$，$\chi_m=255$；开气隙后所需电流约为 $25.2\,\mathrm
+  A$．
+solution: 完整铁环上用 $H=NI/l$，$l=2\pi r_m$，并代入 $M=(\mu_r-1)H$、$B=\mu_0\mu_rH$．开气隙后同一磁通近似通过铁芯与气隙，截面积相同意味着 $B$ 近似相同．安培环路给出 $NI=B[(l-g)/\mu_r+g]/\mu_0$，其中
+  $g$ 为气隙宽度．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是求对完整铁环的三个材料或场量，以及含空气隙的安培环路电流．
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 480
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2019 学年第 2 学期期末 A 卷，填空题第 28 题．卷面见《2019电磁学期末试题.pdf》PDF 第 4–5 页．参考答案与解析由本站根据题意独立推导．
+  source: urn:plw:exam-source:sysu-electromagnetism:2019-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:fd09008817a81389190c29325c903b5eb6266b9983453ed1901502c67241ffb9
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:fd09008817a81389190c29325c903b5eb6266b9983453ed1901502c67241ffb9
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:fd09008817a81389190c29325c903b5eb6266b9983453ed1901502c67241ffb9

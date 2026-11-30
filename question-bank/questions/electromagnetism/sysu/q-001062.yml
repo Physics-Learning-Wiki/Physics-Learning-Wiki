@@ -1,0 +1,73 @@
+schema_version: 3
+id: q-001062
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.induction
+concepts:
+- induction.self-inductance
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: '**第 4 题（14 分）**
+
+
+  空气芯长直密绕螺线管，长度为 $l$，横截面积为 $S$，匝数为 $N$．忽略边缘效应，求螺线管的自感．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案、主要推导和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 用管内磁场和总磁链求得自感
+    points: 1
+reference_answer: $L=\mu_0N^2S/l$．
+solution: 管内磁感应强度近似均匀，大小为 $\mu_0 NI/l$．每一匝磁通为 $BS$，全部匝的磁链为 $NBS$．用 $L=NBS/I$ 得结果，两个 $N$ 分别来自场强和磁链求和．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是用管内磁场和总磁链求得自感．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 840
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2018 学年第 2 学期期末 A 卷，第 4 题（14 分）．卷面见《2018级电磁学期末A卷和答案.pdf》PDF 第 2 页．已对照附解并复算．
+  source: urn:plw:exam-source:sysu-electromagnetism:2018-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:bc3ee36182388189d56042773b9e929c5b86500c58e296351ed6d998556d29c3
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:bc3ee36182388189d56042773b9e929c5b86500c58e296351ed6d998556d29c3
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:bc3ee36182388189d56042773b9e929c5b86500c58e296351ed6d998556d29c3

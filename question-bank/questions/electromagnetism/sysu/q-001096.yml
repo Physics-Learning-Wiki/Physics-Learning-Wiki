@@ -1,0 +1,77 @@
+schema_version: 3
+id: q-001096
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.circuits
+concepts:
+- circuits.ohmic-conduction
+related_pages:
+- courses.sysu-electromagnetism-exams
+- electromagnetism.electrostatics.chapter-5.interfaces
+type: free_response
+choice_order: fixed
+stem: '**填空题第 30 题**
+
+
+  从左至右为高电导率导体、两层均匀导电介质和另一高电导率导体．三处分界面依次为 $A,B,C$，法向取向右．两层介质的电导率依次为 $58\,\mathrm{S/m}$ 和 $80\,\mathrm{S/m}$，相对介电常数均为 $1$，层厚分别为
+  $5.1\,\mathrm m$ 和 $8.3\,\mathrm m$，有效截面积为 $5.3\,\mathrm{cm^2}$．在忽略边缘效应与外侧导体压降的一维近似下，稳恒电流向右且 $U_{AC}=V_A-V_C=2.9\,\mathrm
+  V$．依次填出两层电场、$U_{BC}=V_B-V_C$，以及 $A,B$ 面的自由电荷面密度．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 4
+  placeholder: 按题目顺序写下结果，注明单位或方向……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 保持两层电流密度相同，并用电位移跳跃给出两个界面电荷的符号
+    points: 1
+reference_answer: 两层电场均向右，大小依次约为 $0.261\,\mathrm{V/m}$、$0.189\,\mathrm{V/m}$；$U_{BC}\simeq1.57\,\mathrm V$；$\sigma_A\simeq+2.31\times10^{-12}\,\mathrm{C/m^2}$，$\sigma_B\simeq-6.35\times10^{-13}\,\mathrm{C/m^2}$．
+solution: 法向电流密度连续，故 $J=U_{AC}/(d_1/\sigma_1+d_2/\sigma_2)$，此处 $\sigma_i$ 指电导率．两层场为 $J/\sigma_i$，第二层电压为 $E_2d_2$．电荷面密度取向右法向的
+  $D_{\text{右}}-D_{\text{左}}$，且外侧导体内场近似为零，所以 $\sigma_A=\varepsilon_0 E_1$、$\sigma_B=\varepsilon_0(E_2-E_1)$．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是保持两层电流密度相同，并用电位移跳跃给出两个界面电荷的符号．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 240
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2019 学年第 2 学期期末 A 卷，填空题第 30 题．卷面见《2019电磁学期末试题.pdf》PDF 第 5 页．参考答案与解析由本站根据题意独立推导．
+  source: urn:plw:exam-source:sysu-electromagnetism:2019-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:4bea68ab04aef27017d71c2a82c325b7c8eaa9b9f8b4e331726507e8331ca762
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:4bea68ab04aef27017d71c2a82c325b7c8eaa9b9f8b4e331726507e8331ca762
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:4bea68ab04aef27017d71c2a82c325b7c8eaa9b9f8b4e331726507e8331ca762

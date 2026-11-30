@@ -1,0 +1,75 @@
+schema_version: 3
+id: q-001071
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.electric-flux
+- electrostatics.gauss-law
+related_pages:
+- courses.sysu-electromagnetism-exams
+- electromagnetism.electrostatics.chapter-1.gauss-law
+type: free_response
+choice_order: fixed
+stem: '**填空题第 5 题**
+
+
+  将电荷量为 $1.0\,\mathrm C$ 的正点电荷放在边长为 $99\,\mathrm{cm}$ 的立方体中心．以外法向取正，填出一个面的电通量与整个立方体的总电通量．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 4
+  placeholder: 按题目顺序写下结果，注明单位或方向……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 给出总通量，并用六面对称性确定单面通量
+    points: 1
+reference_answer: 单面约为 $1.88\times10^{10}\,\mathrm{N\,m^2/C}$，总通量约为 $1.13\times10^{11}\,\mathrm{N\,m^2/C}$．
+solution: 高斯定律给出总通量 $Q/\varepsilon_0$．电荷位于正中心，立方体的对称操作可互换六个面，各面的通量相同，因此每面为 $Q/(6\varepsilon_0)$．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是给出总通量，并用六面对称性确定单面通量．
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2019 学年第 2 学期期末 A 卷，填空题第 5 题．卷面见《2019电磁学期末试题.pdf》PDF 第 2 页．参考答案与解析由本站根据题意独立推导．
+  source: urn:plw:exam-source:sysu-electromagnetism:2019-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:fd7f2f965f3a4a6849f8a41e8b5c2731019c6757c751eb99ab7419cbd55e954b
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:fd7f2f965f3a4a6849f8a41e8b5c2731019c6757c751eb99ab7419cbd55e954b
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:fd7f2f965f3a4a6849f8a41e8b5c2731019c6757c751eb99ab7419cbd55e954b

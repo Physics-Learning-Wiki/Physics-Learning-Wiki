@@ -14,6 +14,9 @@ electromagnetism:
 electromagnetism.electrostatics:
   title: 静电学
   parent: electromagnetism
+electromagnetism.circuits:
+  title: 电流与电路
+  parent: electromagnetism
 math:
   title: 数学工具与数理方法
 math.complex-analysis:

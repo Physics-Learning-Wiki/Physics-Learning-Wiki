@@ -1,0 +1,77 @@
+schema_version: 3
+id: q-001077
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.field
+- electrostatics.charge
+related_pages:
+- courses.sysu-electromagnetism-exams
+- electromagnetism.electrostatics.chapter-1.charge-coulomb
+type: free_response
+choice_order: fixed
+stem: '**填空题第 11 题**
+
+
+  在经典氢原子模型中，把质子视作固定中心，质子和电子的质量分别为 $1.67\times10^{-27}\,\mathrm{kg}$ 和 $9.11\times10^{-31}\,\mathrm{kg}$，电子轨道半径为 $5.29\times10^{-11}\,\mathrm
+  m$．依次填出两者间万有引力和库仑力的大小、库仑力与万有引力之比、轨道上质子产生的场强大小和电子的圆周运动速率．取 $G\simeq6.67\times10^{-11}\,\mathrm{N\,m^2/kg^2}$．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 4
+  placeholder: 按题目顺序写下结果，注明单位或方向……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 分清两种力、场强和向心力关系，并按顺序填齐五项
+    points: 1
+reference_answer: $3.63\times10^{-47}\,\mathrm N$、$8.25\times10^{-8}\,\mathrm N$、$2.27\times10^{39}$、$5.15\times10^{11}\,\mathrm{V/m}$、$2.19\times10^6\,\mathrm{m/s}$．
+solution: 分别用 $F_g=Gm_pm_e/r^2$ 与 $F_e=e^2/(4\pi\varepsilon_0r^2)$，两力之比中的 $r^2$ 抵消．质子产生的场强大小为 $F_e/e$，径向向外；电子受力向内．引力对向心力的贡献可忽略，故
+  $v\simeq\sqrt{F_er/m_e}$．原卷未列 $G$，录入时补出了计算所用的近似值．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是分清两种力、场强和向心力关系，并按顺序填齐五项．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 240
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2019 学年第 2 学期期末 A 卷，填空题第 11 题．卷面见《2019电磁学期末试题.pdf》PDF 第 2–3 页．参考答案与解析由本站根据题意独立推导．原卷未给 G，题干补出计算所用的近似值．
+  source: urn:plw:exam-source:sysu-electromagnetism:2019-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:f47d8a2a0079962617e3ae863b15d6eb9762f07a686476709a96464877ccc975
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:f47d8a2a0079962617e3ae863b15d6eb9762f07a686476709a96464877ccc975
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:f47d8a2a0079962617e3ae863b15d6eb9762f07a686476709a96464877ccc975

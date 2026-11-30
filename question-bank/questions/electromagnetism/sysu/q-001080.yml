@@ -1,0 +1,74 @@
+schema_version: 3
+id: q-001080
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.magnetic-media
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: '**填空题第 14 题**
+
+
+  空气和线性各向同性软铁的相对磁导率分别为 $1.0$ 和 $4824$．交界面无自由面电流，软铁侧磁感应强度与同一法线的锐角为 $38^\circ$．填出空气侧磁场强度与该法线的夹角．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 4
+  placeholder: 按题目顺序写下结果，注明单位或方向……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 同时采用法向 B 和切向 H 的连续性，得到空气侧的小角度
+    points: 1
+reference_answer: 约为 $0.00928^\circ$．
+solution: 界面上 $B_n$ 连续，且无自由面电流时 $H_t$ 连续．在各自均匀各向同性材料中 $\boldsymbol B$ 与 $\boldsymbol H$ 同向，故 $\tan\theta=\mu H_t/B_n$．于是 $\tan\theta_{\text{空}}=\tan
+  38^\circ/4824$．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是同时采用法向 B 和切向 H 的连续性，得到空气侧的小角度．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 240
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2019 学年第 2 学期期末 A 卷，填空题第 14 题．卷面见《2019电磁学期末试题.pdf》PDF 第 3 页．参考答案与解析由本站根据题意独立推导．
+  source: urn:plw:exam-source:sysu-electromagnetism:2019-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:b07e4f03ee0a6214264966fd3ea40298f8d381b9190dd943303a295ba869adef
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:b07e4f03ee0a6214264966fd3ea40298f8d381b9190dd943303a295ba869adef
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:b07e4f03ee0a6214264966fd3ea40298f8d381b9190dd943303a295ba869adef

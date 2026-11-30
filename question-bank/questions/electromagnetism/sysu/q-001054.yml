@@ -1,0 +1,76 @@
+schema_version: 3
+id: q-001054
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.equipotential
+- electrostatics.charge-conservation
+related_pages:
+- courses.sysu-electromagnetism-exams
+- electromagnetism.electrostatics.chapter-3.equilibrium
+type: free_response
+choice_order: fixed
+stem: '**第 4 题（10 分）**
+
+
+  两金属球的半径为 $R_1,R_2$，间距 $d$ 远大于两球半径．起初球 1 带电 $Q$，球 2 不带电．用一根电容可忽略的细导线相连，求静电平衡后各球所带电荷的近似值．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案、主要推导和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 同时使用等势和电荷守恒，并说明远距近似
+    points: 1
+reference_answer: $Q_1\simeq QR_1/(R_1+R_2)$，$Q_2\simeq QR_2/(R_1+R_2)$．
+solution: 导线使两球处于同一电势．因 $d\gg R_1,R_2$，求各球表面电势时取其自身的单极贡献 $Q_i/(4\pi\varepsilon_0R_i)$ 为领先项，故 $Q_1/R_1\simeq Q_2/R_2$．再用 $Q_1+Q_2\simeq
+  Q$ 求各球带电量．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是同时使用等势和电荷守恒，并说明远距近似．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 600
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2017 学年春季期中，第 4 题（10 分）．卷面见《电磁学2017期中试题.pdf》PDF 第 1 页．已对照同卷附解并复算．
+  source: urn:plw:exam-source:sysu-electromagnetism:2017-spring-midterm
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:a5fd37e55cc5b10b19687053137bd0d6cc575b096b7d4e7021fd01298ddf3db4
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:a5fd37e55cc5b10b19687053137bd0d6cc575b096b7d4e7021fd01298ddf3db4
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:a5fd37e55cc5b10b19687053137bd0d6cc575b096b7d4e7021fd01298ddf3db4

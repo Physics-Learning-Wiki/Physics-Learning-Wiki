@@ -1,0 +1,54 @@
+schema_version: 1
+id: electromagnetism.sysu-2019-term2-final-a
+title: 中山大学电磁学 2019 学年第 2 学期期末 A 卷
+description: 按原卷题序收录 31 道填空题，原卷总分 100 分．整卷提交后按参考答案自评．
+status: published
+tags:
+- 课程真题
+- 中山大学
+- 电磁学
+- 期末考试
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - q-001067
+  - q-001068
+  - q-001069
+  - q-001070
+  - q-001071
+  - q-001072
+  - q-001073
+  - q-001074
+  - q-001075
+  - q-001076
+  - q-001077
+  - q-001078
+  - q-001079
+  - q-001080
+  - q-001081
+  - q-001082
+  - q-001083
+  - q-001084
+  - q-001085
+  - q-001086
+  - q-001087
+  - q-001088
+  - q-001089
+  - q-001090
+  - q-001091
+  - q-001092
+  - q-001093
+  - q-001094
+  - q-001095
+  - q-001096
+  - q-001097
+  order: fixed
+provenance:
+  type: adapted
+  note: 卷面见《2019电磁学期末试题.pdf》．卷号 19W089，开卷，卷面未列逐题分值，所附文件仅有题面．
+  source: urn:plw:exam-source:sysu-electromagnetism:2019-term2-final-a
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

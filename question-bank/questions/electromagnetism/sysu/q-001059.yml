@@ -1,0 +1,74 @@
+schema_version: 3
+id: q-001059
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.circuits
+concepts:
+- circuits.ohmic-conduction
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: '**第 1 题（9 分）**
+
+
+  一圆筒的内、外半径分别为 $R_1,R_2$，长度满足 $l\gg R_2$，电阻率为 $\rho$．内外圆柱面之间的电势差大小为 $U$，内侧电势较高．忽略端部效应，求径向稳恒电流的大小和方向．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案、主要推导和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 求出圆筒径向电阻、电流和由高电势流向低电势的方向
+    points: 1
+reference_answer: $I=2\pi lU/[\rho\ln(R_2/R_1)]$，由内侧流向外侧．
+solution: 电流依次穿过各同轴薄壳，半径 $r$ 处的通流面积为 $2\pi rl$，故 $\mathrm dR=\rho\,\mathrm dr/(2\pi rl)$．对 $R_1$ 到 $R_2$ 积分，再由 $I=U/R$ 得结果．附解第二种方法的末式漏写
+  $U$，保留电压可使量纲为安培．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是求出圆筒径向电阻、电流和由高电势流向低电势的方向．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 540
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2018 学年第 2 学期期末 A 卷，第 1 题（9 分）．卷面见《2018级电磁学期末A卷和答案.pdf》PDF 第 1 页．已对照附解并复算．附解第二种方法末式中的电压因子据独立复算补全．
+  source: urn:plw:exam-source:sysu-electromagnetism:2018-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:6109535341b415f9c8c84a709ce605fef592c400395b760e6b95441f4666a473
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:6109535341b415f9c8c84a709ce605fef592c400395b760e6b95441f4666a473
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:6109535341b415f9c8c84a709ce605fef592c400395b760e6b95441f4666a473

@@ -1,0 +1,76 @@
+schema_version: 3
+id: q-001073
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.equipotential
+- electrostatics.charge-conservation
+related_pages:
+- courses.sysu-electromagnetism-exams
+- electromagnetism.electrostatics.chapter-3.equilibrium
+type: free_response
+choice_order: fixed
+stem: '**填空题第 7 题**
+
+
+  两金属球半径依次为 $5\,\mathrm{cm}$ 和 $9\,\mathrm{cm}$，间距为 $10\,\mathrm m$．起初球 1 带电 $0.9\,\mathrm{\mu C}$，球 2 不带电．用细导线连接，忽略细线所载电荷及两球远距相互作用的修正，填出平衡后两球的电荷量．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 4
+  placeholder: 按题目顺序写下结果，注明单位或方向……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 按半径比处理等势条件，并保持总电荷守恒
+    points: 1
+reference_answer: 球 1 约为 $0.32\,\mathrm{\mu C}$，球 2 约为 $0.58\,\mathrm{\mu C}$．
+solution: 两球等势，而在远距近似中球面电势由各自的 $Q_i/(4\pi\varepsilon_0 R_i)$ 主导．所以 $Q_1:Q_2\simeq R_1:R_2=5:9$，再按此比分配总电荷 $0.9\,\mathrm{\mu
+  C}$．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是按半径比处理等势条件，并保持总电荷守恒．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 240
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2019 学年第 2 学期期末 A 卷，填空题第 7 题．卷面见《2019电磁学期末试题.pdf》PDF 第 2 页．参考答案与解析由本站根据题意独立推导．
+  source: urn:plw:exam-source:sysu-electromagnetism:2019-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:b3bb6648ab3723eaa3034fc1030a86195b55ba1ebc1ad92c35c7f1a01a772cb7
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:b3bb6648ab3723eaa3034fc1030a86195b55ba1ebc1ad92c35c7f1a01a772cb7
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:b3bb6648ab3723eaa3034fc1030a86195b55ba1ebc1ad92c35c7f1a01a772cb7

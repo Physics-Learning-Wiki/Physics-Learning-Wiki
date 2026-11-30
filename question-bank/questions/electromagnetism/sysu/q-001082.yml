@@ -1,0 +1,73 @@
+schema_version: 3
+id: q-001082
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.magnetic-force
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: '**填空题第 16 题**
+
+
+  回旋加速器的 D 形盒半径为 $39\,\mathrm{cm}$．要把静止质子加速到动能 $3\,\mathrm{MeV}$，取质子质量 $1.67\times10^{-27}\,\mathrm{kg}$，并用非相对论圆轨道近似，填出末轨道达到盒边缘时所需的磁感应强度大小．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 4
+  placeholder: 按题目顺序写下结果，注明单位或方向……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 将最大轨道半径和目标动能联系起来，正确换算能量单位
+    points: 1
+reference_answer: $B\simeq0.64\,\mathrm T$．
+solution: 在匀强磁场中，洛伦兹力提供向心力，故动量 $p=eBR$．由 $K=p^2/(2m_p)$ 得 $B=\sqrt{2m_pK}/(eR)$，其中 $3\,\mathrm{MeV}$ 须换算为焦耳．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是将最大轨道半径和目标动能联系起来，正确换算能量单位．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 240
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2019 学年第 2 学期期末 A 卷，填空题第 16 题．卷面见《2019电磁学期末试题.pdf》PDF 第 3 页．参考答案与解析由本站根据题意独立推导．
+  source: urn:plw:exam-source:sysu-electromagnetism:2019-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:648afd385714d37bf672db82bcbe0eb542f3fa8fdf9090bc7e2aa5f89c0c2490
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:648afd385714d37bf672db82bcbe0eb542f3fa8fdf9090bc7e2aa5f89c0c2490
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:648afd385714d37bf672db82bcbe0eb542f3fa8fdf9090bc7e2aa5f89c0c2490

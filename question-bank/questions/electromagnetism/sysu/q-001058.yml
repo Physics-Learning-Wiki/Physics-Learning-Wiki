@@ -1,0 +1,77 @@
+schema_version: 3
+id: q-001058
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.potential-superposition
+- electrostatics.potential-gradient
+related_pages:
+- courses.sysu-electromagnetism-exams
+- electromagnetism.electrostatics.chapter-1.field-integrals
+- electromagnetism.electrostatics.chapter-2.potential-calculation
+type: free_response
+choice_order: fixed
+stem: '**第 8 题（20 分）**
+
+
+  半径 $R$ 的薄圆盘均匀带电，面电荷密度为 $\sigma$．用垂直圆盘且过圆心的有向坐标 $x$ 标记轴线，取无穷远电势为零．求轴线上两侧的电场（10 分）和电势（10 分）．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 写下答案、主要推导和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 求得偶对称电势和正确的双侧电场，并指出盘面的单侧极限
+    points: 1
+reference_answer: $\varphi(x)=\sigma(\sqrt{R^2+x^2}-|x|)/(2\varepsilon_0)$．对于 $x\ne0$，$E_x=\sigma[\operatorname{sgn}(x)-x/\sqrt{R^2+x^2}]/(2\varepsilon_0)$，其余分量为零．
+solution: 圆盘微元取半径 $r$、宽 $\mathrm dr$ 的圆环，它的电荷量为 $2\pi r\sigma\,\mathrm dr$，到轴上场点的距离为 $\sqrt{r^2+x^2}$．对圆环电势积分，下限处有 $\sqrt{x^2}=|x|$．再用
+  $E_x=-\mathrm d\varphi/\mathrm dx$ 求场．电势在 $x=0$ 连续，两侧场的法向跳跃为 $\sigma/\varepsilon_0$．原附解的部分表达式用 $x$ 表示距离，若使用有向坐标须保留绝对值．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是求得偶对称电势和正确的双侧电场，并指出盘面的单侧极限．
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 1200
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2017 学年春季期中，第 8 题（20 分）．卷面见《电磁学2017期中试题.pdf》PDF 第 2 页．已对照同卷附解并复算．有向轴的电势需保留绝对值，见解析．
+  source: urn:plw:exam-source:sysu-electromagnetism:2017-spring-midterm
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:04101d53b27c100688e72159e820f35b55bc1edfc4abe09231b0f04389ef0ff7
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:04101d53b27c100688e72159e820f35b55bc1edfc4abe09231b0f04389ef0ff7
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:04101d53b27c100688e72159e820f35b55bc1edfc4abe09231b0f04389ef0ff7

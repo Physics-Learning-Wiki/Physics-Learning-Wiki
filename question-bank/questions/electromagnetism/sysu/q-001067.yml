@@ -1,0 +1,73 @@
+schema_version: 3
+id: q-001067
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.induction
+concepts:
+- induction.self-inductance
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: '**填空题第 1 题**
+
+
+  自感为 $0.9\,\mathrm{mH}$、电阻为 $8.0\,\Omega$ 的线圈接到电动势为 $4.7\,\mathrm V$ 的理想电源上，初始电流为零．依次填出开关接通至电流达到终值的 $93.0\%$ 所需时间，以及此时线圈储存的磁能．'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 4
+  placeholder: 按题目顺序写下结果，注明单位或方向……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到正确的关键关系或结果
+    points: 0
+  - id: partial
+    label: 部分结果或方法正确，仍有遗漏或错误
+    points: 0.5
+  - id: complete
+    label: 求得达到指定比值的时刻和该时刻的磁能
+    points: 1
+reference_answer: $t\simeq0.30\,\mathrm{ms}$，$W\simeq1.34\times10^{-4}\,\mathrm J$．
+solution: 电流为 $I(t)=(\mathcal E/R)(1-e^{-tR/L})$，故 $t=-(L/R)\ln(0.070)$．将此时的电流 $0.930\,\mathcal E/R$ 代入 $W=LI^2/2$．
+feedback:
+  correct: 核对参考答案的单位、方向及近似条件．
+  incorrect: 对照解析中的方法再做一遍，目标是求得达到指定比值的时刻和该时刻的磁能．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 240
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学 2019 学年第 2 学期期末 A 卷，填空题第 1 题．卷面见《2019电磁学期末试题.pdf》PDF 第 1 页．参考答案与解析由本站根据题意独立推导．
+  source: urn:plw:exam-source:sysu-electromagnetism:2019-term2-final-a
+  permission: 原卷题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:7d4b80c5403e2a0527aa54b156f9877b674919e7ece5481cba06292f38054ac9
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:7d4b80c5403e2a0527aa54b156f9877b674919e7ece5481cba06292f38054ac9
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-11-30'
+    question_version: 1
+    content_fingerprint: sha256:7d4b80c5403e2a0527aa54b156f9877b674919e7ece5481cba06292f38054ac9
