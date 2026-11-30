@@ -323,7 +323,7 @@ def build_tree(report: ValidationReport, *, preview: bool) -> dict[str, bytes]:
         }
         if "self_assessment_timing" in set_data:
             catalog_entry["selfAssessmentTiming"] = set_data["self_assessment_timing"]
-        for field in ("license", "provenance"):
+        for field in ("license", "provenance", "exam"):
             if field in public_set:
                 catalog_entry[field] = public_set[field]
         sets_catalog_data.append(catalog_entry)

@@ -8,6 +8,8 @@ page_id: courses.sysu-mathematical-methods-exams
 
 ## 选卷
 
+[按学年选择中山大学数学物理方法试卷](../quiz/course-exams.md?school=中山大学&course=数学物理方法)．
+
 题库练习保留原卷题型、题序和分值．建议作答后再交卷，逐题核对解析，并按给出的要点自评填空题和计算题．原卷分值见题面，站点自评结果按题汇总．
 
 | 卷面标注 | 题数 |

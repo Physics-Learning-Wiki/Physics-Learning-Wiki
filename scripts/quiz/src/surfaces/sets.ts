@@ -1,6 +1,8 @@
 import { loadManifest, loadSetCatalog, loadTaxonomyCatalog, resolveSiteUrl } from "../data.js";
 import { createAbortScope } from "../abort-scope.js";
-import { escapeHtml, renderLicenseNotice } from "../question-renderer.js";
+import { escapeHtml } from "../question-renderer.js";
+import { renderSetCard } from "./set-card.js";
+import { renderExamDirectory } from "./exam-directory.js";
 import { TopicTree } from "../topics.js";
 import { fillTopicSelect } from "../topic-select.js";
 import type { Manifest, SetCatalogItem, TaxonomyCatalog } from "../types.js";
@@ -40,8 +42,9 @@ export class SetsSurface {
         item =>
           (this.manifest.preview || item.status === "published") && (!requiredTag || item.tags.includes(requiredTag))
       );
-      if (requiredTag && this.catalog.length === 0) {
-        this.root.innerHTML = '<div class="plw-quiz-empty"><p role="status">暂无可作答的课程真题．</p></div>';
+      const kind = this.root.dataset.examKind;
+      if (kind === "course" || kind === "contest") {
+        renderExamDirectory(this.root, this.catalog, kind, this.manifest.preview, this.abort.signal);
         return;
       }
 
@@ -274,52 +277,7 @@ export class SetsSurface {
     }
 
     for (const item of filtered) {
-      const card = document.createElement("div");
-      card.className = "plw-quiz-landing__card";
-
-      const playUrl = `${resolveSiteUrl("quiz/play/")}?set=${encodeURIComponent(item.id)}`;
-      const draftBadge = item.status === "draft" ? `<span class="plw-quiz-badge--warning">草稿</span>` : "";
-      const modeText = item.feedbackMode === "immediate" ? "即时反馈" : "整卷提交";
-
-      const tagsHtml =
-        item.tags.length > 0
-          ? `<div class="plw-quiz-card-tags">${item.tags
-              .map(t => `<span class="plw-quiz-badge">${escapeHtml(t)}</span>`)
-              .join("")}</div>`
-          : "";
-
-      card.innerHTML = `
-        <div>
-          <h3>${escapeHtml(item.title)} ${draftBadge}</h3>
-          ${item.description ? `<p class="plw-quiz-landing__desc">${escapeHtml(item.description)}</p>` : ""}
-          ${item.authors?.length ? `<p>编排：${escapeHtml(item.authors.map(a => a.name).join("、"))}</p>` : ""}
-          <p class="plw-quiz-landing__card-meta">
-            <span>题量：${item.questionCount} 题</span> ·
-            <span>模式：${modeText}</span>
-            ${item.estimatedMinutes ? ` · <span>预计约 ${item.estimatedMinutes} 分钟</span>` : ""}
-          </p>
-          ${tagsHtml}
-        </div>
-        <div class="plw-quiz-landing__links">
-          ${
-            item.runnable
-              ? `<a class="plw-quiz-landing__btn" href="${playUrl}">开始小测</a>`
-              : `<button type="button" class="plw-quiz-landing__btn" disabled>不可用</button>`
-          }
-        </div>
-      `;
-
-      const licenseNotice = renderLicenseNotice(item, "题集编排");
-      if (licenseNotice) card.firstElementChild?.append(licenseNotice);
-
-      if (!item.runnable && this.manifest.preview && item.unavailableReason) {
-        const reason = document.createElement("p");
-        reason.className = "plw-quiz-card-reason";
-        reason.textContent = item.unavailableReason;
-        card.append(reason);
-      }
-
-      grid.append(card);
+      grid.append(renderSetCard(item, this.manifest.preview));
     }
   }
 }

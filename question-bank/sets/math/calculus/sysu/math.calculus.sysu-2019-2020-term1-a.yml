@@ -3,6 +3,13 @@ id: math.calculus.sysu-2019-2020-term1-a
 title: 中山大学高等数学一（I）期末 A 卷（2019–2020 学年第 1 学期）
 description: 中山大学 2019–2020 学年第 1 学期《高等数学一（I）》期末考试 A 卷整卷练习，包含数列与多元极限、旋转体体积、有理与根式积分、空间直线垂线、泰勒展开及多项式零点证明，按原卷顺序作答，交卷后可自评．
 status: published
+exam:
+  kind: course
+  school: 中山大学
+  course: 高等数学
+  year: 2019
+  term: 1
+  paper: 期末 A 卷
 tags:
 - 课程真题
 - 中山大学

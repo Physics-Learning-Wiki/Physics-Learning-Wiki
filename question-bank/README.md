@@ -25,7 +25,8 @@ Physics Learning Wiki 的自测题库基于**资源中心模型**构建，由 **
   - `immediate`：即时自测模式，每答完一题即显示对错判断、单题选项反馈与完整考点解析。
   - `deferred`：整卷测验模式，完成全部题目并交卷后统一展示总评、各题回顾与深度解析。
 - 统一答题运行器：`/quiz/play/?set=<set-id>&seed=<seed>`。
-- 课程考试原卷使用 `课程真题` 标签进入课程真题目录，并添加学校名和课程名标签。学科筛选沿用题库主题，学年、学期和卷型写入题集标题或说明。
+- 专用目录读取题集 YAML 的可选 `exam` 字段。课程卷填写 `kind: course`、`school`、`course`，可补充 `year`（学年起始年份）和 `term`（学期序号）。竞赛卷填写 `kind: contest`、`contest`（赛事全称及简称）和 `edition`（届次）。`paper` 用于标注卷别或场次，补考或补赛另填 `makeup: true`。学年待核时省略 `year`。标签仍用于通用目录和既有筛选链接。
+- 在 `data/exam-guides.yml` 登记学校与课程组合或赛事以及对应文章，选卷指引索引和筛选结果将共用这条记录。
 
 ### 3. Taxonomy（知识体系与分类法）
 - 存储在 `question-bank/taxonomy/`：

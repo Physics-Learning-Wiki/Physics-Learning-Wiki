@@ -3,6 +3,13 @@ id: math.calculus.sysu-2015-2016-term1-a
 title: 中山大学高等数学一（I）期末 A 卷（2015–2016 学年第 1 学期）
 description: 中山大学 2015–2016 学年第 1 学期《高等数学一（I）》期末考试 A 卷整卷练习，涵盖极限、导数应用、积分计算、多元函数微分与微分中值定理，按原卷顺序作答，交卷后可核对参考解析并自评．
 status: published
+exam:
+  kind: course
+  school: 中山大学
+  course: 高等数学
+  year: 2015
+  term: 1
+  paper: 期末 A 卷
 tags:
 - 课程真题
 - 中山大学

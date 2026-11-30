@@ -4,10 +4,12 @@ import html
 import json
 import os
 import re
+import posixpath
 import sys
 from pathlib import Path
 from urllib.parse import urlencode
 
+import yaml
 from mkdocs.exceptions import ConfigurationError
 from mkdocs.utils import get_relative_url
 
@@ -47,7 +49,48 @@ def on_config(config, **kwargs):
     return config
 
 
+def _exam_guide_content(markdown, page, config, files):
+    index_marker = "<!-- exam-guide-index -->"
+    guides_attr = 'data-exam-guides="[]"'
+    if index_marker not in markdown and guides_attr not in markdown:
+        return markdown
+    root = Path(config.config_file_path).resolve().parent
+    guides = yaml.safe_load((root / "data/exam-guides.yml").read_text(encoding="utf-8"))
+    directory_links = []
+    groups = {"course": [], "contest": []}
+    catalog = _context["sets_catalog"].values()
+    for guide in guides:
+        target = files.get_file_from_path(guide["page"])
+        if target is None:
+            raise ConfigurationError(f"Missing exam guide: {guide['page']}")
+        filters = {key: guide[key] for key in ("school", "course", "contest") if key in guide}
+        kind = "contest" if "contest" in filters else "course"
+        title = guide["title"]
+        directory_links.append({**filters, "title": title, "href": get_relative_url(target.url, page.url)})
+        if index_marker not in markdown:
+            continue
+        doc_link = posixpath.relpath(guide["page"], posixpath.dirname(page.file.src_uri))
+        line = f'- [{title}]({doc_link})　{guide["description"]}'
+        available = any(
+            item["runnable"] and item.get("exam", {}).get("kind") == kind
+            and all(item["exam"].get(k) == v for k, v in filters.items())
+            for item in catalog
+        )
+        if available:
+            directory = "contest-sets.md" if kind == "contest" else "course-exams.md"
+            line += f' [浏览试卷]({directory}?{urlencode(filters)})'
+        else:
+            line += " 可读收录说明，当前暂无可作答试卷．"
+        groups[kind].append(line)
+    if index_marker in markdown:
+        sections = ["## 课程真题", *groups["course"], "## 竞赛题集", *groups["contest"]]
+        return markdown.replace(index_marker, "\n\n".join(sections))
+    data = html.escape(json.dumps(directory_links, ensure_ascii=False), quote=True)
+    return markdown.replace(guides_attr, f'data-exam-guides="{data}"')
+
+
 def on_page_markdown(markdown, page, config, files, **kwargs):
+    markdown = _exam_guide_content(markdown, page, config, files)
     assessments = page.meta.get("assessments") if page.meta else None
     if not isinstance(assessments, list) or not assessments:
         return markdown

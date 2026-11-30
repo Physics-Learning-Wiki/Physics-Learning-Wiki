@@ -1,0 +1,19 @@
+- school: 中山大学
+  course: 高等数学
+  page: math/calculus/sysu-exams.md
+  title: 中山大学高等数学选卷与复习指引
+  description: 按学期比较考点，区分校区卷和补考卷．
+- school: 中山大学
+  course: 数学物理方法
+  page: courses/sysu-mathematical-methods-exams.md
+  title: 中山大学数学物理方法期末真题集
+  description: 核对卷面学年和题量，按失分主题回看复分析、定解问题与特殊函数．
+- school: 中山大学
+  course: 电磁学
+  page: courses/sysu-electromagnetism-exams.md
+  title: 中山大学电磁学历年真题集
+  description: 比较期中与期末卷的范围、题型和分值，定位要复习的电磁学主题．
+- contest: 全国大学生数学竞赛（CMC）
+  page: contest/cmc.md
+  title: CMC 非数学类初赛备赛导引
+  description: 了解历届分卷、整卷自评方式及对应的数学工具．

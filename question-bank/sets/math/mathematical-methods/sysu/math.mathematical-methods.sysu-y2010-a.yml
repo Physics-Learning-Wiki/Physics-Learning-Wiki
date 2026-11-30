@@ -3,6 +3,13 @@ id: math.mathematical-methods.sysu-y2010-a
 title: 中山大学数学物理方法期末 2010 学年第 1 学期 A 卷
 description: 依原卷顺序收录 11 题，题面标注原卷分值，交卷后查看解析并自评．
 status: published
+exam:
+  kind: course
+  school: 中山大学
+  course: 数学物理方法
+  year: 2010
+  term: 1
+  paper: 期末 A 卷
 tags:
 - 课程真题
 - 中山大学

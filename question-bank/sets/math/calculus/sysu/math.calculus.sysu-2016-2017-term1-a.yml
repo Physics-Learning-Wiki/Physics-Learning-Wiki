@@ -3,6 +3,13 @@ id: math.calculus.sysu-2016-2017-term1-a
 title: 中山大学高等数学一（I）期末 A 卷（2016–2017 学年第 1 学期）
 description: 中山大学 2016–2017 学年第 1 学期《高等数学一（I）》期末考试 A 卷整卷练习，包含极限、分段函数间断点、隐函数求导、极值与渐近线、定积分与弧长、全微分与微分中值定理证明，按原卷顺序作答，交卷后可自评．
 status: published
+exam:
+  kind: course
+  school: 中山大学
+  course: 高等数学
+  year: 2016
+  term: 1
+  paper: 期末 A 卷
 tags:
 - 课程真题
 - 中山大学

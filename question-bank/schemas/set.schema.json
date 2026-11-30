@@ -41,6 +41,7 @@
         "minLength": 1
       }
     },
+    "exam": {"$ref": "#/$defs/exam"},
     "feedback_mode": {
       "enum": [
         "immediate",
@@ -82,6 +83,75 @@
     }
   },
   "$defs": {
+    "exam": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "school",
+            "course"
+          ],
+          "properties": {
+            "kind": {
+              "const": "course"
+            },
+            "school": {
+              "$ref": "#/$defs/nonEmpty"
+            },
+            "course": {
+              "$ref": "#/$defs/nonEmpty"
+            },
+            "term": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "year": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "paper": {
+              "$ref": "#/$defs/nonEmpty"
+            },
+            "makeup": {
+              "type": "boolean"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "contest",
+            "edition"
+          ],
+          "properties": {
+            "kind": {
+              "const": "contest"
+            },
+            "contest": {
+              "$ref": "#/$defs/nonEmpty"
+            },
+            "edition": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "year": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "paper": {
+              "$ref": "#/$defs/nonEmpty"
+            },
+            "makeup": {
+              "type": "boolean"
+            }
+          }
+        }
+      ]
+    },
     "nonEmpty": {
       "type": "string",
       "minLength": 1,

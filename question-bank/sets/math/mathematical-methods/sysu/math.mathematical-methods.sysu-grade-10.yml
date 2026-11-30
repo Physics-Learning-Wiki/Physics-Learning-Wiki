@@ -3,6 +3,11 @@ id: math.mathematical-methods.sysu-grade-10
 title: 中山大学数学物理方法期末 2010 级资料卷（学年待核）
 description: 依原卷顺序收录 11 题，题面标注原卷分值，交卷后查看解析并自评．
 status: published
+exam:
+  kind: course
+  school: 中山大学
+  course: 数学物理方法
+  paper: 2010 级资料卷（学年待核）
 tags:
 - 课程真题
 - 中山大学

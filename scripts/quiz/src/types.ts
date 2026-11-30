@@ -166,7 +166,17 @@ export interface SetSelectionQuery {
 
 export type SetSelection = SetSelectionFixed | SetSelectionQuery;
 
+export type Exam = {
+  year?: number;
+  paper?: string;
+  makeup?: boolean;
+} & (
+  | { kind: "course"; school: string; course: string; term?: number }
+  | { kind: "contest"; contest: string; edition: number }
+);
+
 export interface QuizSetDef extends QuizRights {
+  exam?: Exam;
   version?: number;
   submission?: Record<string, unknown>;
   schema_version: 1;
@@ -205,6 +215,7 @@ export interface Manifest {
 }
 
 export interface SetCatalogItem extends QuizRights {
+  exam?: Exam;
   version?: number;
   id: string;
   title: string;

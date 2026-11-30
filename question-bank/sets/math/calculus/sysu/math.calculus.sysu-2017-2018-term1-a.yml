@@ -3,6 +3,13 @@ id: math.calculus.sysu-2017-2018-term1-a
 title: 中山大学高等数学一（I）期末 A 卷（2017–2018 学年第 1 学期）
 description: 中山大学 2017–2018 学年第 1 学期《高等数学一（I）》期末考试 A 卷整卷练习，包含数列根式极限、0^0未定式、旋转体侧面积、切线三角形面积极值、拉格朗日条件极值、二元可微性及中值定理证明，按原卷顺序作答，交卷后可自评．
 status: published
+exam:
+  kind: course
+  school: 中山大学
+  course: 高等数学
+  year: 2017
+  term: 1
+  paper: 期末 A 卷
 tags:
 - 课程真题
 - 中山大学

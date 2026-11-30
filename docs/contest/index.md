@@ -30,6 +30,8 @@ status: review
 2.  再结合 [学习资源](./resources.md)、[考试策略](./strategy.md) 和 [常见错误](./common-mistakes.md) 安排训练．
 3.  如果你准备的是 CUPT，还应同时并行阅读 [实验物理](../experiment/index.md) 与 [计算物理与工具](../tools/index.md)．
 
+可在[竞赛题集](../quiz/contest-sets.md)按赛事选择试卷．
+
 ## 对贡献者的建议
 
 竞赛页面不应只堆题单和经验帖．更有价值的内容包括：

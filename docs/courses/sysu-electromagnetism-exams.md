@@ -23,7 +23,7 @@ assessments:
 
 三卷按原题序编排．填写多空时按题目所列次序写出结果，标明单位和方向．整卷提交后可逐题核对答案、推导与自评要点．题面保留原卷分值，站点自评分按题汇总．
 
-题集目前处于草稿阶段．在本地预览时，先在 PowerShell 执行 `$env:PLW_QUIZ_PREVIEW = "1"`，再执行 `uv run mkdocs serve`，打开本页，从页末选择整卷．结束预览后执行 `Remove-Item Env:PLW_QUIZ_PREVIEW`．
+[按学年选择中山大学电磁学试卷](../quiz/course-exams.md?school=中山大学&course=电磁学)．
 
 ## 做完后回学
 

@@ -3,6 +3,13 @@ id: math.calculus.sysu-2020-2021-term1-south
 title: 中山大学 2020 学年第一学期高等数学期末考试（南校数院）
 description: 中山大学 2020 学年第一学期数学学院高等数学期末测试真题，覆盖数列极限、变限积分、高阶导数、反三角不定积分、对称差商展开、微分不等式证明、星形线面积与平行截面体积等经典题型．
 status: published
+exam:
+  kind: course
+  school: 中山大学
+  course: 高等数学
+  year: 2020
+  term: 1
+  paper: 南校数院
 tags:
 - 课程真题
 - 中山大学

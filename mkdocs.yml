@@ -313,6 +313,8 @@ nav:
     - 测试集合:
       - 全部题集: quiz/sets.md
       - 课程真题: quiz/course-exams.md
+      - 竞赛题集: quiz/contest-sets.md
+      - 选卷与复习指引: quiz/exam-guides.md
     - 题库浏览: quiz/questions.md
     - 我的题库: quiz/library.md
     - 贡献题目: quiz/contribute.md
