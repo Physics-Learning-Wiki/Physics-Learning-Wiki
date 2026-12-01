@@ -104,28 +104,20 @@ $$
 
 **推导过程**：
 
-1.  取球内的微小质量元 $\mathrm{d}m$，其体积为 $\mathrm{d}V = 4\pi r^2 \, \mathrm{d}r$，质量为：
+取球心为原点，以转轴为极轴．把球分成半径为 $r$、厚度为 $\mathrm{d}r$ 的薄球壳．同一球壳上，靠近两极的质量离转轴很近，赤道上的质量离转轴最远，因此还要沿纬圈把球壳分成细带．
+
+设 $\theta$ 是从球心指向细带的半径与极轴的夹角，则细带到转轴的距离为 $r\sin\theta$．用纬圈周长 $2\pi r\sin\theta$ 乘以带宽 $r\,\mathrm{d}\theta$ 得到细带的面积．再乘以壳厚 $\mathrm{d}r$ 和球的密度 $\rho=3M/(4\pi R^3)$，即可得到细带的质量
 
 $$
-\mathrm{d}m = \dfrac{M}{\dfrac{4}{3}\pi R^3} \cdot 4\pi r^2 \, \mathrm{d}r = \dfrac{3M}{R^3} r^2 \, \mathrm{d}r
+\mathrm{d}m=\rho\,(2\pi r\sin\theta)(r\,\mathrm{d}\theta)\,\mathrm{d}r.
 $$
 
-2.  到转轴的距离为 $r$，转动惯量为：
+每条细带对转动惯量的贡献为 $(r\sin\theta)^2\,\mathrm{d}m$．沿极角从北极积到南极，再沿半径从球心积到球面，得到
 
 $$
-I = \int_0^R r^2 \mathrm{d}m = \int_0^R r^2 \cdot \dfrac{3M}{R^3} r^2 \, \mathrm{d}r
-$$
-
-3.  计算积分：
-
-$$
-I = \dfrac{3M}{R^3} \int_0^R r^4 \, \mathrm{d}r = \dfrac{3M}{R^3} \cdot \dfrac{1}{5}r^5 \Big|_0^R = \dfrac{2}{5}MR^2
-$$
-
-**结果**：
-
-$$
-I = \dfrac{2}{5}MR^2
+I=2\pi\rho\int_0^R r^4\,\mathrm{d}r\int_0^\pi \sin^3\theta\,\mathrm{d}\theta
+=2\pi\rho\,\dfrac{R^5}{5}\cdot\dfrac{4}{3}
+=\dfrac{2}{5}MR^2.
 $$
 
 ***
@@ -142,7 +134,7 @@ $$
 | 均匀实心球 | 通过直径        | $\frac{2}{5}MR^2$  | ![实心球直径轴](../images/solid_sphere_diameter_axis.png)  |
 | 均匀薄球壳 | 通过直径        | $\frac{2}{3}MR^2$  | ![空心球直径轴](../images/hollow_sphere_diameter_axis.png) |
 | 均匀正方体 | 通过中心垂直于某一面  | $\frac{1}{6}Ma^2$  | ![正方体中心轴](../images/cube_center_axis.png)            |
-| 均匀正方体 | 通过一条边       | $\frac{1}{3}Ma^2$  | ![正方体边轴](../images/cube_edge_axis.png)               |
+| 均匀正方体 | 通过一条边       | $\frac{2}{3}Ma^2$  | ![正方体边轴](../images/cube_edge_axis.png)               |
 
 ***
 
@@ -169,6 +161,8 @@ $$
 $$
 I = I_c + Md^2 = \dfrac{1}{12}ML^2 + M\left(\dfrac{L}{2}\right)^2 = \dfrac{1}{3}ML^2
 $$
+
+再看表中棱长为 $a$ 的均匀正方体．沿棱的方向看，棱轴和平行的质心轴分别投影在正方形的顶点和中心．两轴相距半条面对角线，即 $d=a/\sqrt{2}$，所以绕棱的转动惯量为 $Ma^2/6+M(a/\sqrt{2})^2=2Ma^2/3$．
 
 ***
 
