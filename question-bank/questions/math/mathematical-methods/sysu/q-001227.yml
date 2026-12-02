@@ -1,0 +1,43 @@
+schema_version: 3
+id: q-001227
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**选择8（5分）**
+
+
+  令 $\ell$ 取整数，求 $\lim_{\ell\to\infty}[J_2(\ell)^2+J_3(\ell)^2]/P_{2\ell}(0)^2$。'
+solution: 两个相邻阶贝塞尔函数在大参数下相位差 $\pi/2$，平方和等价于 $2/(\pi\ell)$；$P_{2\ell}(0)=(-1)^\ell\binom{2\ell}{\ell}/4^\ell$，平方等价于 $1/(\pi\ell)$。
+choices:
+- id: A
+  content: '1'
+- id: B
+  content: '2'
+- id: C
+  content: $\pi/2$
+- id: D
+  content: $2/\pi$
+answer:
+  choice: B
+feedback:
+  correct: 两个相邻阶贝塞尔函数在大参数下相位差 $\pi/2$，平方和等价于 $2/(\pi\ell)$；$P_{2\ell}(0)=(-1)^\ell\binom{2\ell}{\ell}/4^\ell$，平方等价于 $1/(\pi\ell)$。
+  incorrect: 核对下方参考解答。
+  choices:
+    A: 此项与解析给出的结果不符。
+    B: 此项与推导一致。
+    C: 此项与解析给出的结果不符。
+    D: 此项与解析给出的结果不符。
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
+  permission: 公开转载授权待核实；提交者选择公开草稿，不等同于权利人授权。
+  ai_assisted: true
+  note: A012；offline_quiz_02.pdf；课堂练习，选择8（5分）。四页排印，标题MMP quiz paradise offline；不据合集名称推定学校年份或正式期末。 原件未附答案；参考答案与解析由 Codex 独立推导，非官方答案。
+authors:
+- name: 课堂练习编写者（未署名）
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending

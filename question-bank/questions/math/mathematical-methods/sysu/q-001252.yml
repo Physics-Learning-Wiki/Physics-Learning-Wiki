@@ -1,0 +1,41 @@
+schema_version: 3
+id: q-001252
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**一、选择题 2（5 分）**
+
+
+  将 $1/(1-z+z^2)$ 以 $z=0$ 为中心展开为 Taylor 级数，其收敛半径 $R$ 满足哪项？'
+solution: 两个极点 $z=(1\pm i\sqrt3)/2$ 到原点距离均为 $1$，且分子无抵消。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/09/2010-2016%E5%AD%A6%E5%B9%B4%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A004，2013 学年第 2 学期期末 A 卷（10-16.pdf 第 4 页）；据原件转排，参考解答独立推导。 一、选择题 2（5 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $R<1$
+- id: B
+  content: $R>1$
+- id: C
+  content: $R=1$
+- id: D
+  content: 难以算出通项，无法确定。
+answer:
+  choice: C
+feedback:
+  correct: 两个极点 $z=(1\pm i\sqrt3)/2$ 到原点距离均为 $1$，且分子无抵消。
+  incorrect: 请对照解析逐一检查选项。
+  choices:
+    A: 与解析所得结论不符。
+    B: 与解析所得结论不符。
+    C: 符合上述推导。
+    D: 与解析所得结论不符。

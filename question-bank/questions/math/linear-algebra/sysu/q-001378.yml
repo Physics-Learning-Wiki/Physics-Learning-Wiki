@@ -1,0 +1,41 @@
+schema_version: 3
+id: q-001378
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**一、选择题 6（3 分）**
+
+
+  $A,B$ 相似，哪项成立？'
+solution: 相似变换保持特征多项式；特征向量通常随基变换。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A021，手抄期末题（线代.zip 内上卷.jpg、下卷.jpg；配套10年线代答案.jpg；卷头写2011，答案落款2010，确切年份未核）；据原件转排，参考解答独立推导。 一、选择题 6（3 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $|A|\ne|B|$
+- id: B
+  content: 有相同特征值
+- id: C
+  content: 有相同特征向量
+- id: D
+  content: 不相似于同一对角阵
+answer:
+  choice: B
+feedback:
+  correct: 相似变换保持特征多项式；特征向量通常随基变换。
+  incorrect: 请对照解析逐一检查选项。
+  choices:
+    A: 与解析所得结论不符。
+    B: 符合上述推导。
+    C: 与解析所得结论不符。
+    D: 与解析所得结论不符。

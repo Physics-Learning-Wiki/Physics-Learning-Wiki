@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001625
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.linear-algebra
+concepts: []
+choice_order: fixed
+stem: |-
+  **二.2（2分）**
+
+  向量组 $\alpha_1,\ldots,\alpha_s$（$s\ge2$）线性无关的充要条件是哪项？
+authors:
+- name: OpenAI Codex（GPT-6，公式转写与独立校核）
+  kind: ai
+license: LicenseRef-Pending
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 卷源为学生分享压缩包，未取得命题者或权利人公开转载授权；未附原件，公开转载许可待核。
+  ai_assisted: true
+  note: A028／A030，《线代.zip》内《模拟试题E.doc》《模拟试题E答案.doc》。与《自测试题二.doc》及同名配套答案除标题外相同。二.2（2分）。参照随卷答案并独立复核，勘误或歧义在解析中明示；非官方答案。
+type: single_choice
+choices:
+- id: A
+  content: 所有向量都非零
+- id: B
+  content: 任意两向量分量不成比例
+- id: C
+  content: 至少一个向量不能由其余向量表示
+- id: D
+  content: 每一个向量均不能由其余向量表示
+answer:
+  choice: D
+solution: 相关等价于存在某一个向量可由其余向量表示，否定这一命题得到“每一个均不可以”。
+feedback:
+  correct: 相关等价于存在某一个向量可由其余向量表示，否定这一命题得到“每一个均不可以”。
+  incorrect: 检查解析给出的判据及其适用条件。
+  choices:
+    A: 此项不满足题中条件。请对照解析核实。
+    B: 此项不满足题中条件。请对照解析核实。
+    C: 此项不满足题中条件。请对照解析核实。
+    D: 相关等价于存在某一个向量可由其余向量表示，否定这一命题得到“每一个均不可以”。

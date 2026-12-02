@@ -1,0 +1,53 @@
+schema_version: 1
+id: math.probability-statistics.sysu-2019-term2-a
+title: 中山大学概率与数理统计 2019 学年期末 A
+description: 卷头确认为中大物理学院、开卷、120分钟。文件名的2020不是卷面学年；附表不是答案。 原件未附答案；参考答案与解析由 Codex 独立推导，非官方答案。
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 概率与数理统计
+  year: 2019
+  paper: 期末 A
+  term: 2
+tags:
+- 中山大学
+- 概率与数理统计
+- 期末 A
+selection:
+  type: fixed
+  order: fixed
+  questions:
+  - q-001193
+  - q-001194
+  - q-001195
+  - q-001196
+  - q-001197
+  - q-001198
+  - q-001199
+  - q-001200
+  - q-001201
+  - q-001202
+  - q-001203
+  - q-001204
+  - q-001205
+  - q-001206
+  - q-001207
+  - q-001208
+  - q-001209
+  - q-001210
+  - q-001211
+feedback_mode: deferred
+self_assessment_timing: after_submit
+authors:
+- name: 中山大学物理学院（卷头）
+  kind: human
+- name: Codex
+  kind: ai
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/09/02/2019%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
+  permission: 公开转载授权待核实；提交者选择公开草稿，不等同于权利人授权。
+  ai_assisted: true
+  note: S004；2020期末考试.pdf；卷头确认为中大物理学院、开卷、120分钟。文件名的2020不是卷面学年；附表不是答案。
+license: LicenseRef-Pending

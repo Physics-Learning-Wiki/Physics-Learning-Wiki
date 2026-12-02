@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001326
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**二、计算题 2（20 分）**
+
+
+  $\zeta(z)=\sum_{n=1}^\infty n^{-z}$ 在 $\mathrm{Re}\,z>1$ 定义，可解析延拓至除 $1$ 外的全平面。求其在 $1$ 的留数。'
+solution: 写 $\zeta(z)-1/(z-1)=\sum_{n\ge1}\int_n^{n+1}(n^{-z}-x^{-z})\,dx$。在 $\mathrm{Re}\,z>0$ 的每个紧子集上，第 $n$ 项由 $C n^{-1-\min\mathrm{Re}\,z}$ 控制（对 $x^{-z}$ 用导数估计），从而右边在 $1$ 邻域解析。
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A009，2024 期中小测题页节选（SYSU数理方法真题集锦.zip，数理期中小测1.jpg、2.jpg；不含无法核准指数的选择7）；据原件转排，参考解答独立推导。 二、计算题 2（20 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: $1$。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

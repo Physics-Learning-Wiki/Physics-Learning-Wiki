@@ -1,0 +1,42 @@
+schema_version: 1
+id: math.linear-algebra.sysu-source-mock-a
+title: 线性代数模拟试题 A（学生资料）
+description: A024；线代.zip 内《模拟试题A.doc》《模拟试题A答案.doc》。无卷面校名、学年或正式考试标识。 共 17 个独立作答项。保留原分值和组题顺序。
+status: draft
+tags:
+- 线性代数
+- 模拟试题
+- 学生整理
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  order: fixed
+  questions:
+  - q-001550
+  - q-001551
+  - q-001552
+  - q-001553
+  - q-001554
+  - q-001555
+  - q-001556
+  - q-001557
+  - q-001558
+  - q-001559
+  - q-001560
+  - q-001561
+  - q-001562
+  - q-001563
+  - q-001564
+  - q-001565
+  - q-001566
+authors:
+- name: OpenAI Codex（GPT-6，公式转写与独立校核）
+  kind: ai
+license: LicenseRef-Pending
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 卷源为学生分享压缩包，未取得命题者或权利人公开转载授权；未附原件，公开转载许可待核。
+  ai_assisted: true
+  note: A024；线代.zip 内《模拟试题A.doc》《模拟试题A答案.doc》。无卷面校名、学年或正式考试标识。

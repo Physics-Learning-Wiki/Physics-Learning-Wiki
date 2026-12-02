@@ -1,0 +1,45 @@
+schema_version: 1
+id: math.linear-algebra.archive-07-linear-finals
+title: 线性代数：“07线数期末试卷”整理稿（学校、年份待核）
+status: draft
+description: 按原题号排列。草稿待人工审核。
+tags:
+- 线性代数
+- 来源待核
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  order: fixed
+  questions:
+  - q-001328
+  - q-001329
+  - q-001330
+  - q-001331
+  - q-001332
+  - q-001333
+  - q-001334
+  - q-001335
+  - q-001336
+  - q-001337
+  - q-001338
+  - q-001339
+  - q-001340
+  - q-001341
+  - q-001342
+  - q-001343
+  - q-001344
+  - q-001345
+  - q-001346
+  - q-001347
+  - q-001348
+authors:
+- name: Codex
+  kind: ai
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A014，“07线数期末试卷”整理稿（线代.zip 内07线数期末试题.pdf；原校名与学年未证实，第一题下标有冲突）；据原件转排，参考解答独立推导。
+license: LicenseRef-Pending

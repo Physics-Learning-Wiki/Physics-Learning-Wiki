@@ -1,0 +1,41 @@
+schema_version: 3
+id: q-001305
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**一、选择题 8（3 分）**
+
+
+  $\int_{-\infty}^\infty\psi(x)\delta(x^2+x-2)\,dx$ 等于哪项？'
+solution: 零点为 $1,-2$，且 $|2x+1|$ 在两点均为3，按复合 delta 函数公式加权。
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A010，2024 学年第 1 学期随堂测验 A 卷（物理与天文学院；SYSU数理方法真题集锦.zip 内数理期中小测3.jpg、4.jpg）；据原件转排，参考解答独立推导。 一、选择题 8（3 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $\psi(1)$
+- id: B
+  content: $\psi(1)+\psi(-2)$
+- id: C
+  content: $\psi(-2)$
+- id: D
+  content: $\psi(1)/3+\psi(-2)/3$
+answer:
+  choice: D
+feedback:
+  correct: 零点为 $1,-2$，且 $|2x+1|$ 在两点均为3，按复合 delta 函数公式加权。
+  incorrect: 请对照解析逐一检查选项。
+  choices:
+    A: 与解析所得结论不符。
+    B: 与解析所得结论不符。
+    C: 与解析所得结论不符。
+    D: 符合上述推导。

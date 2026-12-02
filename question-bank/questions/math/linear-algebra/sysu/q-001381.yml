@@ -1,0 +1,41 @@
+schema_version: 3
+id: q-001381
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**一、选择题 9（3 分）**
+
+
+  三阶矩阵 $A$ 的特征值为 $-1,1,2$。$|A|$ 为？'
+solution: 行列式等于全部特征值之积。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A021，手抄期末题（线代.zip 内上卷.jpg、下卷.jpg；配套10年线代答案.jpg；卷头写2011，答案落款2010，确切年份未核）；据原件转排，参考解答独立推导。 一、选择题 9（3 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $-2$
+- id: B
+  content: $-1$
+- id: C
+  content: $1$
+- id: D
+  content: $2$
+answer:
+  choice: A
+feedback:
+  correct: 行列式等于全部特征值之积。
+  incorrect: 请对照解析逐一检查选项。
+  choices:
+    A: 符合上述推导。
+    B: 与解析所得结论不符。
+    C: 与解析所得结论不符。
+    D: 与解析所得结论不符。

@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001262
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**三、计算题 2（20 分）**
+
+
+  均匀弹性细杆长 $l$，$x=0$ 端固定，$x=l$ 端被压缩至 $x=l-d$（不超过弹性限度）并保持静止。$t=0$ 放开该端。求 $t>0$ 时的纵向位移 $u(x,t)$。'
+solution: 以未受力的杆为参考，均匀静压给出 $u(x,0)=-dx/l$、$u_t(x,0)=0$。释放后 $u_{tt}=c^2u_{xx}$、$u(0,t)=0$、$u_x(l,t)=0$。混合边界本征函数为 $\sin(k_nx)$，范数平方为 $l/2$。初位移的系数 $-(2d/l^2)\int_0^l x\sin(k_nx)\,dx=-2d(-1)^n/(l^2k_n^2)$。零初速度只保留余弦时间因子。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/09/2010-2016%E5%AD%A6%E5%B9%B4%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A004，2013 学年第 2 学期期末 A 卷（10-16.pdf 第 4 页）；据原件转排，参考解答独立推导。 三、计算题 2（20 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: 令波速为 $c$、$k_n=(n+\tfrac12)\pi/l$，则 $u(x,t)=-\frac{2d}{l^2}\sum_{n=0}^\infty (-1)^n\sin(k_nx)\cos(ck_nt)/k_n^2$。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

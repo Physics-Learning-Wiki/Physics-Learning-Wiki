@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001414
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.maxwell-waves
+type: free_response
+choice_order: fixed
+stem: |-
+  **第1题（6小题，每小题5分，共30分）**
+
+  （1）什么是时谐波？写真空中时谐电磁波满足的方程。（2）边长为 $a,b,d$ 的矩形谐振腔有哪些谐振频率？当 $a>b>d$ 时给出基模及频率。（3）说明规范变换与规范不变性，写库仑和洛伦兹规范。（4）写达朗贝尔方程的标势、矢势解，解释推迟势。（5）简述相对论时空观、钟慢和尺缩。（6）简述切连科夫辐射。
+solution: （1）取物理场为复振幅乘 $e^{-i\omega t}$ 的实部，真空无源麦克斯韦方程给 $\nabla\times\mathbf E=i\omega\mathbf B,\ \nabla\times\mathbf B=-i\omega\mathbf E/c^2$ 且两场散度为零，取旋度即得亥姆霍兹方程。（2）金属壁切向电场为零，分离变量得三个波数为 $m\pi/a,n\pi/b,p\pi/d$。至少两方向有驻波变化；最低频取两条最长边各一个半波，电场沿最短边。（3）$\nabla\times\nabla\chi=0$，标势和矢势在电场中的变化相互抵消。（4）令 $s=|\mathbf x-\mathbf x'|$，$t_r=t-s/c$，则 $\varphi(\mathbf x,t)=\int \rho(\mathbf x',t_r)\,d^3x'/(4\pi\varepsilon_0s)$，$\mathbf A(\mathbf x,t)=\mu_0\int\mathbf J(\mathbf x',t_r)\,d^3x'/(4\pi s)$。观测点响应的是较早的源。（5）时空间隔在洛伦兹变换下不变。$\Delta\tau$ 为钟自身两次读数之差；运动尺长要在观测系同时测两端，收缩发生在运动方向。（6）相位匹配给 $\cos\theta=c/[n(\omega)v]$，要求 $v>c/n(\omega)$，不要求超越真空光速。
+provenance:
+  type: adapted
+  source: https://raw.githubusercontent.com/sysuexam/SYSU-Exam/master/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2019%E5%B9%B4-%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
+  note: E06，电动力学，2018学年（文件名2019），第2学期，期末A。依据《2019年-电动力学期末考试.pdf》，第1题（6小题，每小题5分，共30分）。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（卷面开课单位）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: （1）单频复场取 $e^{-i\omega t}$，无源真空场满足 $\nabla^2\mathbf F+(\omega/c)^2\mathbf F=0$，$\mathbf F=\mathbf E,\mathbf B$，并满足横场约束。（2）理想导体真空腔有 $f_{mnp}=(c/2)\sqrt{(m/a)^2+(n/b)^2+(p/d)^2}$，非负整数指标至少两个非零；$a>b>d$ 时基模 $(1,1,0)$，$f_{\min}=(c/2)\sqrt{a^{-2}+b^{-2}}$，沿 $d$ 轴命名为 $\mathrm{TM}_{110}$。（3）$\mathbf A'=\mathbf A+\nabla\chi,\ \varphi'=\varphi-\partial_t\chi$，物理场不变。库仑规范 $\nabla\cdot\mathbf A=0$，洛伦兹规范 $\nabla\cdot\mathbf A+c^{-2}\partial_t\varphi=0$。（4）真空洛伦兹规范、无入射自由场时使用光行时延的源积分。（5）同时性相对，$\Delta t=\gamma\Delta\tau,\ L=L_0/\gamma$。（6）电荷在介质中的速度超过相应频率的相速度时可相干辐射。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 六个概念均说明，区分规范、推迟时间与测量参照系
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

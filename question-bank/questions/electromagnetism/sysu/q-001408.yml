@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001408
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+type: free_response
+choice_order: fixed
+stem: |-
+  **第2题（10分）**
+
+  真空中有静止电荷，在 $r\ne0$ 给出静电势 $\varphi(r)=Ae^{-\lambda r}/r$，其中 $A,\lambda$ 为常数。（1）利用泊松方程求电荷密度。（2）求静电场。
+solution: 球对称下 $\partial_r\varphi=-Ae^{-\lambda r}(1+\lambda r)/r^2$；先乘 $r^2$ 再求导得 $A\lambda^2 r e^{-\lambda r}$，再除以 $r^2$ 即 $\nabla^2\varphi$。由 $\rho=-\varepsilon_0\nabla^2\varphi$、$\mathbf E=-\nabla\varphi$ 得题定区域的结果。附注：半径趋零时通量为 $4\pi A$，说明原点点源不能用普通函数密度表示。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/07/24/2018%E7%BA%A7%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/2020%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
+  note: E04，电动力学，2019学年（考试日2020-06-30），第2学期，期末A。依据《2020电动力学期末考试.pdf》并与《2020电动力学期末考试（发布考题）.docx》互校，第2题（10分）。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（卷面开课单位）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $r>0$ 时 $\rho=-\varepsilon_0A\lambda^2e^{-\lambda r}/r$，$\mathbf E=Ae^{-\lambda r}(1+\lambda r)\hat{\mathbf r}/r^2$。若将同一势按分布意义延拓至全空间，密度还含 $4\pi\varepsilon_0 A\delta^{(3)}(\mathbf r)$。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 区分原点以外的密度与原点分布项
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

@@ -1,0 +1,43 @@
+schema_version: 1
+id: math.mathematical-methods.sysu-2013-term2-a
+title: 中山大学数学物理方法 2013 学年第 2 学期期末 A 卷（10-16.pdf 第 4 页）
+status: draft
+description: 按原题号排列。草稿待人工审核。
+tags:
+- 中山大学
+- 数学物理方法
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  order: fixed
+  questions:
+  - q-001251
+  - q-001252
+  - q-001253
+  - q-001254
+  - q-001255
+  - q-001256
+  - q-001257
+  - q-001258
+  - q-001259
+  - q-001260
+  - q-001261
+  - q-001262
+authors:
+- name: Codex
+  kind: ai
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/09/2010-2016%E5%AD%A6%E5%B9%B4%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A004，2013 学年第 2 学期期末 A 卷（10-16.pdf 第 4 页）；据原件转排，参考解答独立推导。
+license: LicenseRef-Pending
+exam:
+  kind: course
+  school: 中山大学
+  course: 数学物理方法
+  paper: 期末 A 卷
+  year: 2013
+  term: 2

@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001405
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**十二（7 分）**
+
+
+  设 $u=e^{xy}\sin(x^2+y^2)$，求一阶偏导数与全微分。'
+solution: 由乘积法则，$du=e^{xy}\sin(x^2+y^2)(y\,dx+x\,dy)+e^{xy}\cos(x^2+y^2)(2x\,dx+2y\,dy)$。收集 $dx,dy$ 的系数即可。
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Adavanced-Mathematics-I/blob/main/%E9%AB%98%E6%95%B01%E7%9C%9F%E9%A2%98%282%29.zip
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A035，2019–2020 学年第 1 学期期末 A 卷补遗（原第十至十三题；高数1真题(2).zip 内2019级高数期末附答案（优）.pdf 第8–11页）；据原件转排，参考解答独立推导。 十二（7 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: $u_x=e^{xy}[y\sin(x^2+y^2)+2x\cos(x^2+y^2)]$，$u_y=e^{xy}[x\sin(x^2+y^2)+2y\cos(x^2+y^2)]$，$du=u_x\,dx+u_y\,dy$。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

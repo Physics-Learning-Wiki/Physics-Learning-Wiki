@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001399
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**六（12 分）**
+
+
+  矩阵 $A=\begin{pmatrix}2&2&0\\8&2&a\\0&0&6\end{pmatrix}$ 相似于对角矩阵 $\Lambda$。求 $a$ 和可逆阵 $P$ 使 $P^{-1}AP=\Lambda$。'
+solution: 左上块特征值为 $2\pm4$，故重根为6。$A-6I$ 的前两行是 $(-4,2,0),(8,-4,a)$，其秩为1当且仅当 $a=0$，恰保证重根有两个独立特征向量。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A023，2017 学年第 1 学期模拟期末（线代.zip 内线代2017（期末模拟V2).pdf；另有方法提示；卷头称10题，正文1至9共100分）；据原件转排，参考解答独立推导。 六（12 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: $a=0$，可取 $P=\begin{pmatrix}1&1&0\\-2&2&0\\0&0&1\end{pmatrix},\ \Lambda=\mathrm{diag}(-2,6,6)$。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

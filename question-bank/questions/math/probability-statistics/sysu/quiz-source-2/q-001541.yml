@@ -1,0 +1,48 @@
+schema_version: 3
+id: q-001541
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.probability-statistics
+concepts: []
+choice_order: fixed
+stem: '**二.3（5分）**
+
+
+  密度在 $[0,1]$ 上为 $1/3$、在 $[3,6]$ 上为 $2/9$，其余为零。若 $P(X\ge k)=2/3$，求 $k$ 的取值范围。'
+authors:
+- name: OpenAI Codex（GPT-6，转写、复算与校勘）
+  kind: ai
+license: LicenseRef-Pending
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/09/02/2018%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E5%B0%8F%E6%B5%8B/
+  permission: 第三方原文再分发授权未核实，未附原件，公开转载许可待核。
+  ai_assisted: true
+  note: S006；test2.pdf 与配套 answer2.pdf。原卷无学校、学年；2018学年及小测归类来自学生帖而非卷面。 二.3（5分）；解答据随卷参考答案复核，非认证官方答案。
+type: free_response
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 请输入你的求解步骤或证明过程……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未掌握：未得出正确关键步骤或方法错误
+    points: 0
+  - id: partial
+    label: 部分掌握：关键思路正确，但在化简计算或论证中有偏差
+    points: 0.5
+  - id: complete
+    label: 基本掌握：推导严密规范，准确得出正确结论
+    points: 1
+reference_answer: $1\le k\le3$。
+solution: 右侧区间总质量为 $2/3$，两段中间无质量。端点的点质量为零，均可取。
+feedback:
+  correct: 用题设再次核对计算及适用条件。
+  incorrect: 请与参考解答逐步核对。

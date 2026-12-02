@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001423
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.maxwell-waves
+type: free_response
+choice_order: fixed
+stem: |-
+  **填空题：回忆条目1**
+
+  写出真空中的电场波动方程及平面波解。此为学生考后回忆里的填空题，无原卷空格数量及分值。
+solution: 对 $\nabla\times\mathbf E=-\partial_t\mathbf B$ 取旋度，代入 $\nabla\times\mathbf B=c^{-2}\partial_t\mathbf E$ 与 $\nabla\cdot\mathbf E=0$ 得波动方程；代入指数解给色散与横场条件。
+provenance:
+  type: adapted
+  source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Electrodynamics/README.md
+  note: E07，电动力学，2025-06-26，未明示，期末。依据《README.md》的回忆条目（非卷面逐字题文），填空题：回忆条目1。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: HorseRunningWild（考后回忆）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 在无源真空中 $\nabla^2\mathbf E-c^{-2}\partial_t^2\mathbf E=0$。单色平面波可写 $\mathbf E=\Re\{\mathbf E_0e^{i(\mathbf k\cdot\mathbf r-\omega t)}\}$，$\omega^2=c^2k^2$，$\mathbf k\cdot\mathbf E_0=0$。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 写出波动方程、横场和色散条件
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

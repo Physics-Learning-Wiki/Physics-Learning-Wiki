@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001376
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**一、选择题 4（3 分，末选项右缘有截字）**
+
+
+  向量组 $A:\alpha_1,\ldots,\alpha_s$ 秩 $r<s$。手抄选项为 A：任意 $r-1$ 个向量无关；B：$A$ 线性无关；C：任意 $r+1$ 个向量相关；D：任意 $r$ 个向量线性无…（右侧裁切）。保留可见文字，判断有证明依据的选项。'
+solution: 向量组只张成 $r$ 维空间，其中 $r+1$ 个向量必相关。秩为 $r$ 只断言存在 $r$ 个无关向量，不保证任意选取的 $r$ 个均无关。配套答案亦选C。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A021，手抄期末题（线代.zip 内上卷.jpg、下卷.jpg；配套10年线代答案.jpg；卷头写2011，答案落款2010，确切年份未核）；据原件转排，参考解答独立推导。 一、选择题 4（3 分，末选项右缘有截字）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: C。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

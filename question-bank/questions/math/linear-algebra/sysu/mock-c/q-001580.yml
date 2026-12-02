@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001580
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.linear-algebra
+concepts: []
+choice_order: fixed
+stem: '**一.3（4分）**
+
+
+  设 $A,B$ 均为 $n$ 阶可逆矩阵，以下哪项总成立？'
+authors:
+- name: OpenAI Codex（GPT-6，公式转写与独立校核）
+  kind: ai
+license: LicenseRef-Pending
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 卷源为学生分享压缩包，未取得命题者或权利人公开转载授权；未附原件，公开转载许可待核。
+  ai_assisted: true
+  note: A026；线代.zip 内《模拟试题C.doc》《模拟试题C答案.doc》。无卷面校名、学年或正式考试标识。 一.3（4分）；依据配套参考答案复算，题意歧义或附解错误见解析。
+type: single_choice
+choices:
+- id: A
+  content: $AB=BA$。
+- id: B
+  content: 存在可逆矩阵 $P$ 使 $P^{-1}AP=B$。
+- id: C
+  content: 存在可逆矩阵 $P,Q$ 使 $PAQ=B$。
+- id: D
+  content: 存在可逆矩阵 $C$ 使 $C^TAC=B$。
+answer:
+  choice: C
+solution: 取 $P=BA^{-1},Q=I$ 即得。可逆不蕴含可交换、相似或合同，例如实单位阵与负单位阵不可合同。
+feedback:
+  correct: 取 $P=BA^{-1},Q=I$ 即得。可逆不蕴含可交换、相似或合同，例如实单位阵与负单位阵不可合同。
+  incorrect: 对照矩阵条件，检查结论是否必然成立。
+  choices:
+    A: 此项并非题设下的正确选择。核对解答给出的判据。
+    B: 此项并非题设下的正确选择。核对解答给出的判据。
+    C: 正确。取 $P=BA^{-1},Q=I$ 即得。可逆不蕴含可交换、相似或合同，例如实单位阵与负单位阵不可合同。
+    D: 此项并非题设下的正确选择。核对解答给出的判据。

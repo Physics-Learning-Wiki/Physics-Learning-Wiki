@@ -1,0 +1,43 @@
+schema_version: 1
+id: math.calculus.sysu-analysis-2023-term2-a
+title: 中山大学数学分析 II 2023 学年期末 A
+description: 原 PDF 页2是第1–5题，页1是第6–9题；OCR 将课程名 II 误识、多个积分与上下标漏识，图像可辨。卷头标计算机学院。 原件未附答案；参考答案与解析由 Codex 独立推导，非官方答案。
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 数学分析 II
+  year: 2023
+  paper: 期末 A
+  term: 2
+tags:
+- 中山大学
+- 数学分析 II
+- 期末 A
+selection:
+  type: fixed
+  order: fixed
+  questions:
+  - q-001164
+  - q-001165
+  - q-001166
+  - q-001167
+  - q-001168
+  - q-001169
+  - q-001170
+  - q-001171
+  - q-001172
+feedback_mode: deferred
+self_assessment_timing: after_submit
+authors:
+- name: 中山大学计算机学院（卷头）
+  kind: human
+- name: Codex
+  kind: ai
+provenance:
+  type: adapted
+  source: https://github.com/ysyisyourbrother/SYSU_Notebook/blob/76b5ff56ec343674c49668c1a262d4651c1b82fb/%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E4%B8%8B_2024%E6%98%A5/%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/23%E6%95%B0%E5%88%86%E6%9C%9F%E6%9C%AB.pdf
+  permission: 公开转载授权待核实；提交者选择公开草稿，不等同于权利人授权。
+  ai_assisted: true
+  note: S001；23数分期末.pdf；原 PDF 页2是第1–5题，页1是第6–9题；OCR 将课程名 II 误识、多个积分与上下标漏识，图像可辨。卷头标计算机学院。
+license: LicenseRef-Pending

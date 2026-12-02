@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001260
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**二、填空题 2（15 分）**
+
+
+  在球坐标中给出轴对称边界条件下 Laplace 方程的一般解。若球面 $r=a$ 上 $u=u_0(\cos 2\theta-1)$，求球内的 $u(r,\theta)$。'
+solution: 要求对称轴上正则时，角向本征解为 Legendre 多项式；径向幂为 $\ell,-\ell-1$。球心正则排除负幂。$\cos 2\theta-1=2\cos^2\theta-2=\tfrac43(P_2(\cos\theta)-1)$，逐项匹配球面值。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/09/2010-2016%E5%AD%A6%E5%B9%B4%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A004，2013 学年第 2 学期期末 A 卷（10-16.pdf 第 4 页）；据原件转排，参考解答独立推导。 二、填空题 2（15 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: $u=\sum_{\ell\ge0}(A_\ell r^\ell+B_\ell r^{-\ell-1})P_\ell(\cos\theta)$。指定的球内解为 $\frac{4u_0}{3}[(r/a)^2P_2(\cos\theta)-1]$。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

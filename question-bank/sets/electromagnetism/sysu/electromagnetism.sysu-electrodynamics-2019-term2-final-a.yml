@@ -1,0 +1,40 @@
+schema_version: 1
+id: electromagnetism.sysu-electrodynamics-2019-term2-final-a
+title: 中山大学电动力学 2019 学年第 2 学期期末 A 卷
+description: 2020 年 6 月 30 日开卷，150 分钟，原卷 7 道大题、100 分。原第七题常数异常并列解释。
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 电动力学
+  paper: 期末 A 卷
+  year: 2019
+  term: 2
+tags:
+- 课程真题
+- 中山大学
+- 电动力学
+- 期末 A 卷
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - q-001407
+  - q-001408
+  - q-001409
+  - q-001410
+  - q-001411
+  - q-001412
+  - q-001413
+  order: fixed
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/07/24/2018%E7%BA%A7%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/2020%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
+  note: E04，《2020电动力学期末考试.pdf》。2020 年 6 月 30 日开卷，150 分钟，原卷 7 道大题、100 分。原第七题常数异常并列解释。 参考答案为独立解答，不是原卷配套答案。
+  permission: 原试题与整理版的公开转载授权待核实。未附原件；公开草稿待权利人和人工审核。
+  ai_assisted: true
+license: LicenseRef-Pending
+authors:
+- name: OpenAI Codex（转写与本地组卷）
+  kind: ai

@@ -355,6 +355,14 @@ nav:
       - 课程真题: quiz/course-exams.md
       - 竞赛题集: quiz/contest-sets.md
       - 选卷与复习指引: quiz/exam-guides.md
+      - 中山大学课程选卷:
+          - 数学分析: courses/sysu-analysis-exams.md
+          - 线性代数: courses/sysu-linear-algebra-exams.md
+          - 概率与数理统计: courses/sysu-probability-exams.md
+          - 数学物理方法: courses/sysu-mathematical-methods-exams.md
+          - 力学与理论力学: courses/sysu-mechanics-exams.md
+          - 电磁学与电动力学: courses/sysu-electromagnetism-exams.md
+          - 热学与热力学统计物理: courses/sysu-thermodynamics-exams.md
     - 题库浏览: quiz/questions.md
     - 我的题库: quiz/library.md
     - 贡献题目: quiz/contribute.md

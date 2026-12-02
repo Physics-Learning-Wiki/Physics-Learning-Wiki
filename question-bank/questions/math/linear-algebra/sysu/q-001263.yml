@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001263
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**第 1 题（12 分）**
+
+
+  计算两个行列式（每小题 6 分）：（1）$\det \begin{pmatrix}4&1&0&5\\3&1&-1&2\\-2&0&6&-4\\2&5&-3&2\end{pmatrix}$；（2）$\det \begin{pmatrix}\sin\alpha&\cos\alpha&1\\\sin\beta&\cos\beta&1\\\sin\gamma&\cos\gamma&1\end{pmatrix}$。'
+solution: （1）沿第二列展开，三个非零贡献依次为 [8, -30, 240]，和为218。（2）沿第三列展开，将每个二阶行列式用正弦差角公式化简。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A016，2009 学年第 1 学期期末 A 卷（线代.zip 内09级线性代数A卷1.JPG、2.JPG；另附09级线性代数答案AB.docx）；据原件转排，参考解答独立推导。 第 1 题（12 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: （1）$218$；（2）$\sin(\alpha-\beta)+\sin(\beta-\gamma)+\sin(\gamma-\alpha)$。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

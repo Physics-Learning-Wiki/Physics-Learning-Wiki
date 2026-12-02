@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001256
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**一、选择题 6（5 分；保留原选项，自评）**
+
+
+  域 $D$ 内 $\nabla^2u=0$，边界上 $u=\varphi$。设内点为 $\mathbf r_0$。原卷问 Green 函数 $G$ 的域内方程与边界值应分别取何式。以下每项依次列出 $\nabla^2G$ 与 $G|_{\partial D}$，记 $\delta_0=\delta(\mathbf r-\mathbf r_0)$。A：$-\delta_0,-\delta_0$；B：$0,0$；C：$0,-\delta_0$；D：$-\delta_0,0$。请选择并解释。'
+solution: 原卷采用 $-\nabla^2G=\delta_0$ 的号规。Dirichlet Green 函数在边界取零，以便 Green 恒等式仅保留已知的 $u|_{\partial D}$。由于 A 的形式有前述数学等价性，本题沿用原选项但采用自评。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/09/2010-2016%E5%AD%A6%E5%B9%B4%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A004，2013 学年第 2 学期期末 A 卷（10-16.pdf 第 4 页）；据原件转排，参考解答独立推导。 一、选择题 6（5 分；保留原选项，自评）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: D 是标准写法。若说明 $\mathbf r_0$ 严格在域内，$\delta_0$ 支持与边界分离，则 A 的边界限制也为零，该解释不应误判。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

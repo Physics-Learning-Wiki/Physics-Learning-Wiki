@@ -1,0 +1,41 @@
+schema_version: 3
+id: q-001341
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**二、选择题 6（4 分）**
+
+
+  $A,B$ 是 $n$ 阶矩阵，下列何项总成立？'
+solution: 矩阵积的转置交换因子顺序；其余断言分别缺少可交换性、可逆性或阶数奇偶条件。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A014，“07线数期末试卷”整理稿（线代.zip 内07线数期末试题.pdf；原校名与学年未证实，第一题下标有冲突）；据原件转排，参考解答独立推导。 二、选择题 6（4 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $AB=BA$
+- id: B
+  content: 若 $AB=AC$ 则 $B=C$
+- id: C
+  content: $|-A|=-|A|$
+- id: D
+  content: $(AB)^T=B^TA^T$
+answer:
+  choice: D
+feedback:
+  correct: 矩阵积的转置交换因子顺序；其余断言分别缺少可交换性、可逆性或阶数奇偶条件。
+  incorrect: 请对照解析逐一检查选项。
+  choices:
+    A: 与解析所得结论不符。
+    B: 与解析所得结论不符。
+    C: 与解析所得结论不符。
+    D: 符合上述推导。

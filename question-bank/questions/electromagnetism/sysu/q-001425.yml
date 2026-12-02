@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001425
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+type: free_response
+choice_order: fixed
+stem: |-
+  **计算题：回忆条目1**
+
+  根据 $\mathbf B=\nabla\times\mathbf A$ 说明矢势的规范自由度。此处按回忆中“证明 $A$ 的规范性”整理，不补入未记载的规范选择。
+solution: $\nabla\times\mathbf A'=\nabla\times\mathbf A+\nabla\times\nabla\chi=\mathbf B$。反过来，在单连通且场正则的区域，两个给出同一磁场的矢势之差无旋，因而可写成梯度。此附加区域条件不能任意省略。
+provenance:
+  type: adapted
+  source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Electrodynamics/README.md
+  note: E07，电动力学，2025-06-26，未明示，期末。依据《README.md》的回忆条目（非卷面逐字题文），计算题：回忆条目1。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: HorseRunningWild（考后回忆）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 任意足够光滑的标量函数 $\chi$ 都给出同一磁场的矢势 $\mathbf A'=\mathbf A+\nabla\chi$。若要求时变情形的电场也不变，应同时令 $\varphi'=\varphi-\partial_t\chi$。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 说明旋度不变及反向命题的区域条件
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

@@ -1,0 +1,41 @@
+schema_version: 3
+id: q-001257
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**一、选择题 7（5 分）**
+
+
+  圆内一点 $\boldsymbol\rho_0$ 处放二维点电荷 $e_0$。求圆内 Laplace 方程第一边值问题的 Green 函数时，在圆外反演点 $\boldsymbol\rho_0^\prime=(a^2/\rho_0^2)\boldsymbol\rho_0$ 应放多大镜像电荷？$a$ 为半径。'
+solution: 圆周上到两电荷的距离比恒为 $a/\rho_0$。二维点电势为对数，只有取等量反号的电荷，两势之和才化为与边界位置无关的常数；再减此常数即可。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/09/2010-2016%E5%AD%A6%E5%B9%B4%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A004，2013 学年第 2 学期期末 A 卷（10-16.pdf 第 4 页）；据原件转排，参考解答独立推导。 一、选择题 7（5 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $Q=-e_0$
+- id: B
+  content: $Q=e_0$
+- id: C
+  content: $Q=-(a/\rho_0)e_0$
+- id: D
+  content: $Q=-(\rho_0/a)e_0$
+answer:
+  choice: A
+feedback:
+  correct: 圆周上到两电荷的距离比恒为 $a/\rho_0$。二维点电势为对数，只有取等量反号的电荷，两势之和才化为与边界位置无关的常数；再减此常数即可。
+  incorrect: 请对照解析逐一检查选项。
+  choices:
+    A: 符合上述推导。
+    B: 与解析所得结论不符。
+    C: 与解析所得结论不符。
+    D: 与解析所得结论不符。

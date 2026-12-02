@@ -32,3 +32,38 @@
   page: contest/cmc.md
   title: CMC 非数学类初赛备赛导引
   description: 了解历届分卷、整卷自评方式及对应的数学工具．
+- school: 中山大学
+  course: 线性代数
+  page: courses/sysu-linear-algebra-exams.md
+  title: 中山大学线性代数选卷指引
+  description: 按卷别、题量及参考答案辨别中山大学线代试题与模拟材料．
+- school: 中山大学
+  course: 数学分析 I
+  page: courses/sysu-analysis-exams.md
+  title: 中山大学数学分析 I选卷指引
+  description: 区分数分 I 与数分 II、计算机学院原卷和学生回忆版．
+- school: 中山大学
+  course: 数学分析 II
+  page: courses/sysu-analysis-exams.md
+  title: 中山大学数学分析 II选卷指引
+  description: 区分数分 I 与数分 II、计算机学院原卷和学生回忆版．
+- school: 中山大学
+  course: 数学分析
+  page: courses/sysu-analysis-exams.md
+  title: 中山大学数学分析选卷指引
+  description: 区分数分 I 与数分 II、计算机学院原卷和学生回忆版．
+- school: 中山大学
+  course: 概率与数理统计
+  page: courses/sysu-probability-exams.md
+  title: 中山大学概率与数理统计选卷指引
+  description: 识别概率统计期末 A 卷、课程小测及各自答案来源．
+- school: 中山大学
+  course: 电动力学
+  page: courses/sysu-electromagnetism-exams.md
+  title: 中山大学电动力学选卷指引
+  description: 核对卷面学期，区分独立解答、完整试卷和考后回忆．
+- school: 中山大学
+  course: 热力学与统计物理
+  page: courses/sysu-thermodynamics-exams.md
+  title: 中山大学热力学与统计物理选卷指引
+  description: 核对卷面学期，区分独立解答、完整试卷和考后回忆．

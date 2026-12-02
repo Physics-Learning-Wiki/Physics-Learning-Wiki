@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001397
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**四（10 分）**
+
+
+  $a_1,a_2,a_3$ 是 $Ax=0$ 的基础解系。证 $2a_1+a_2,\ a_2+5a_3,\ 3a_1+4a_3$ 也是基础解系。'
+solution: 以原三向量为基，新三列的坐标矩阵为 $\begin{pmatrix}2&0&3\\1&1&0\\0&5&4\end{pmatrix}$，行列式 $8+15=23$。故它们独立且张成同一三维核空间。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A023，2017 学年第 1 学期模拟期末（线代.zip 内线代2017（期末模拟V2).pdf；另有方法提示；卷头称10题，正文1至9共100分）；据原件转排，参考解答独立推导。 四（10 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: 三个新向量都是核空间的向量，且相对原基的系数矩阵可逆。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

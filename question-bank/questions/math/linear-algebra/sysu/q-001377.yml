@@ -1,0 +1,41 @@
+schema_version: 3
+id: q-001377
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**一、选择题 5（3 分）**
+
+
+  三元非齐次组 $Ax=b$ 的两个解为 $\alpha,\beta$ 且 $R(A)=2$。任意常数 $k,k_1,k_2$ 下，哪个表达式给出通解？'
+solution: 核空间为一维；按题意将两个解理解为不同的解，则 $\beta-\alpha$ 是非零核向量。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A021，手抄期末题（线代.zip 内上卷.jpg、下卷.jpg；配套10年线代答案.jpg；卷头写2011，答案落款2010，确切年份未核）；据原件转排，参考解答独立推导。 一、选择题 5（3 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $k_1\alpha+k_2\beta$
+- id: B
+  content: $\alpha+k\beta$
+- id: C
+  content: $\alpha+k(\beta+\alpha)$
+- id: D
+  content: $\alpha+k(\beta-\alpha)$
+answer:
+  choice: D
+feedback:
+  correct: 核空间为一维；按题意将两个解理解为不同的解，则 $\beta-\alpha$ 是非零核向量。
+  incorrect: 请对照解析逐一检查选项。
+  choices:
+    A: 与解析所得结论不符。
+    B: 与解析所得结论不符。
+    C: 与解析所得结论不符。
+    D: 符合上述推导。

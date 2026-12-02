@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001273
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**第 1 题（12 分）**
+
+
+  计算行列式（每小题 6 分）：（1）$\det \begin{pmatrix}a&b&c\\a&a+b&a+b+c\\a&2a+b&3a+2b+c\end{pmatrix}$；（2）$\det \begin{pmatrix}a&1&0&0\\-1&b&1&0\\0&-1&c&1\\0&0&-1&d\end{pmatrix}$。'
+solution: （1）由下往上依次作邻行相减，再将第三行减去变换后的第二行，得上三角矩阵，其对角均等于 $a$。（2）顺序主子式满足 $D_j=d_jD_{j-1}+D_{j-2}$，其中 $d_j=a,b,c,d$，$D_0=1,D_1=a$。逐次代入即得。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A017，2009 学年第 1 学期期末 B 卷（线代.zip 内09年线性代数考试题（B）.pdf 及09级线性代数答案AB.docx）；据原件转排，参考解答独立推导。 第 1 题（12 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: $a^3$；$abcd+ab+ad+cd+1$。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001366
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**二、计算 1**
+
+
+  将列向量按原顺序排成矩阵 $\begin{pmatrix}1&3&5&-1\\2&1&5&8\\-3&-2&-3&-1\\5&4&7&3\end{pmatrix}$。求向量组的秩和一个极大无关组，并用它表示其余向量。'
+solution: 按行化简得到 $\left(\begin{matrix}1 & 0 & 0 & 1\\0 & 1 & 0 & -4\\0 & 0 & 1 & 2\\0 & 0 & 0 & 0\end{matrix}\right)$。主元列的原向量构成极大无关组，其余向量的系数由对应的非主元列读取。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A020，文件署“2014”的线代手抄题（线代.zip，【14期末】线性代数.pdf（含手抄答案）；非认证原卷）；据原件转排，参考解答独立推导。 二、计算 1
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: 秩为 3，选取第 1、2、3 列。第4列在所选组中的系数列为 $\left(\begin{matrix}1\\-4\\2\end{matrix}\right)$。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

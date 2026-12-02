@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001411
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.maxwell-waves
+type: free_response
+choice_order: fixed
+stem: |-
+  **第5题（15分）**
+
+  矢势为 $\mathbf A(z,t)=\hat{\mathbf x}\sum_k[a_k(t)e^{ikz}+a_k^*(t)e^{-ikz}]$。（1）真空中取标势为常数，证明洛伦兹规范成立。（2）利用矢势波动方程求 $a_k(t)$；初值为 $a_k(0)=a_0\delta_{k,k_0}$、$\dot a_k(0)=-icka_0\delta_{k,k_0}$，$a_0$ 为实数。（3）求 $\mathbf B,\mathbf E$ 与周期平均能量密度、能流密度。
+solution: $\nabla\cdot\mathbf A=\partial_x A_x=0$，且 $\partial_t\varphi=0$。独立傅里叶模的方程为 $\ddot a_k+c^2k^2a_k=0$；初始导数选出负时间指数支。与共轭项相加得到 $A_x=2a_0\cos\psi$。用 $E_x=-\partial_t A_x$、$B_y=\partial_z A_x$ 得场。两场等能，故 $u=\varepsilon_0 E_x^2$，$S_z=E_xB_y/\mu_0=cu$；$\langle\sin^2\psi\rangle=1/2$ 给出所求。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/07/24/2018%E7%BA%A7%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/2020%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
+  note: E04，电动力学，2019学年（考试日2020-06-30），第2学期，期末A。依据《2020电动力学期末考试.pdf》并与《2020电动力学期末考试（发布考题）.docx》互校，第5题（15分）。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（卷面开课单位）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $a_k=a_0\delta_{k,k_0}e^{-ick_0t}$。令 $\psi=k_0(z-ct)$，则 $\mathbf E=-2a_0ck_0\sin\psi\,\hat{\mathbf x}$，$\mathbf B=-2a_0k_0\sin\psi\,\hat{\mathbf y}$。$\langle u\rangle=2\varepsilon_0 a_0^2c^2k_0^2$，$\langle\mathbf S\rangle=c\langle u\rangle\hat{\mathbf z}$。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 由模初值求出实场并得到平均能量和能流
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

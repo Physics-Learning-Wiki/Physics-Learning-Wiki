@@ -1,0 +1,46 @@
+schema_version: 3
+id: q-001197
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.probability-statistics
+type: single_choice
+choice_order: fixed
+stem: '**一、5（3分）**
+
+
+  从正态总体 $N(\mu,\sigma^2)$ 取样本量 $n$。记 $S_1^2=\sum(X_i-\bar X)^2/(n-1)$，$S_2^2=\sum(X_i-\bar X)^2/n$，$S_3^2=\sum(X_i-\mu)^2/(n-1)$，$S_4^2=\sum(X_i-\mu)^2/n$。下列哪个统计量服从
+  $t(n-1)$？'
+solution: 标准的 t 统计量分母是 $S_1/\sqrt n=S_2/\sqrt{n-1}$。
+choices:
+- id: A
+  content: $(\bar X-\mu)/(S_1/\sqrt{n-1})$
+- id: B
+  content: $(\bar X-\mu)/(S_2/\sqrt{n-1})$
+- id: C
+  content: $(\bar X-\mu)/(S_3/\sqrt n)$
+- id: D
+  content: $(\bar X-\mu)/(S_4/\sqrt n)$
+answer:
+  choice: B
+feedback:
+  correct: 标准的 t 统计量分母是 $S_1/\sqrt n=S_2/\sqrt{n-1}$。
+  incorrect: 核对下方参考解答。
+  choices:
+    A: 此项与解析给出的结果不符。
+    B: 此项与推导一致。
+    C: 此项与解析给出的结果不符。
+    D: 此项与解析给出的结果不符。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/09/02/2019%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
+  permission: 公开转载授权待核实；提交者选择公开草稿，不等同于权利人授权。
+  ai_assisted: true
+  note: S004；2020期末考试.pdf；2019，期末 A，一、5（3分）。卷头确认为中大物理学院、开卷、120分钟。文件名的2020不是卷面学年；附表不是答案。 原件未附答案；参考答案与解析由 Codex 独立推导，非官方答案。
+authors:
+- name: 中山大学物理学院（卷头）
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending

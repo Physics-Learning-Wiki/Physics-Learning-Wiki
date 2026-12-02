@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001550
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.linear-algebra
+concepts: []
+choice_order: fixed
+stem: '**一.1（3分）**
+
+
+  $A,B$ 均为 $n$ 阶方阵，选择普遍成立的结论。'
+authors:
+- name: OpenAI Codex（GPT-6，公式转写与独立校核）
+  kind: ai
+license: LicenseRef-Pending
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 卷源为学生分享压缩包，未取得命题者或权利人公开转载授权；未附原件，公开转载许可待核。
+  ai_assisted: true
+  note: A024；线代.zip 内《模拟试题A.doc》《模拟试题A答案.doc》。无卷面校名、学年或正式考试标识。 一.1（3分）；依据配套参考答案复算，题意歧义或附解错误见解析。
+type: single_choice
+choices:
+- id: A
+  content: 若 $\det(AB)=0$，则 $A=0$ 或 $B=0$。
+- id: B
+  content: 若 $\det(AB)=0$，则 $\det A=0$ 或 $\det B=0$。
+- id: C
+  content: 若 $AB=0$，则 $A=0$ 或 $B=0$。
+- id: D
+  content: 若 $AB\ne0$，则 $\det A\ne0$ 或 $\det B\ne0$。
+answer:
+  choice: B
+solution: 行列式乘法给出 $\det(AB)=\det A\det B$。奇异非零矩阵的乘积既可能为零也可能非零，不能推出其余各项。
+feedback:
+  correct: 行列式乘法给出 $\det(AB)=\det A\det B$。奇异非零矩阵的乘积既可能为零也可能非零，不能推出其余各项。
+  incorrect: 对照矩阵条件，检查结论是否必然成立。
+  choices:
+    A: 此项并非题设下的正确选择。核对解答给出的判据。
+    B: 正确。行列式乘法给出 $\det(AB)=\det A\det B$。奇异非零矩阵的乘积既可能为零也可能非零，不能推出其余各项。
+    C: 此项并非题设下的正确选择。核对解答给出的判据。
+    D: 此项并非题设下的正确选择。核对解答给出的判据。

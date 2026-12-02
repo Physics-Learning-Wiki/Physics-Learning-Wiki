@@ -1,0 +1,41 @@
+schema_version: 3
+id: q-001323
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**一、选择题 6（5 分）**
+
+
+  $\Gamma(z)$ 在 $z=-2$ 的留数为？'
+solution: $\Gamma(z)=\Gamma(z+3)/[z(z+1)(z+2)]$，去掉极因子在 $-2$ 代值即为 $1/2$。
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A009，2024 期中小测题页节选（SYSU数理方法真题集锦.zip，数理期中小测1.jpg、2.jpg；不含无法核准指数的选择7）；据原件转排，参考解答独立推导。 一、选择题 6（5 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $1/2$
+- id: B
+  content: $-1/2$
+- id: C
+  content: $1$
+- id: D
+  content: $-1$
+answer:
+  choice: A
+feedback:
+  correct: $\Gamma(z)=\Gamma(z+3)/[z(z+1)(z+2)]$，去掉极因子在 $-2$ 代值即为 $1/2$。
+  incorrect: 请对照解析逐一检查选项。
+  choices:
+    A: 符合上述推导。
+    B: 与解析所得结论不符。
+    C: 与解析所得结论不符。
+    D: 与解析所得结论不符。

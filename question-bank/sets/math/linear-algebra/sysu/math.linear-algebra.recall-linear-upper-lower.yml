@@ -1,0 +1,45 @@
+schema_version: 1
+id: math.linear-algebra.recall-linear-upper-lower
+title: 线性代数手抄期末题与参考解答（年份冲突）
+status: draft
+description: 按原题号排列。草稿待人工审核。
+tags:
+- 中山大学
+- 线性代数
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  order: fixed
+  questions:
+  - q-001373
+  - q-001374
+  - q-001375
+  - q-001376
+  - q-001377
+  - q-001378
+  - q-001379
+  - q-001380
+  - q-001381
+  - q-001382
+  - q-001383
+  - q-001384
+  - q-001385
+  - q-001386
+  - q-001387
+  - q-001388
+  - q-001389
+  - q-001390
+  - q-001391
+  - q-001392
+  - q-001393
+authors:
+- name: Codex
+  kind: ai
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A021，手抄期末题（线代.zip 内上卷.jpg、下卷.jpg；配套10年线代答案.jpg；卷头写2011，答案落款2010，确切年份未核）；据原件转排，参考解答独立推导。
+license: LicenseRef-Pending

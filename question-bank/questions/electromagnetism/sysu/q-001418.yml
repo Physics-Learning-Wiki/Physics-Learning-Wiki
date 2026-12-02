@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001418
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.maxwell-waves
+type: free_response
+choice_order: fixed
+stem: |-
+  **第5题（15分）**
+
+  （a）从麦克斯韦方程导出无源介质中磁感应强度的波动方程。（b）验证平面波解并求频率与波矢关系。（c）写平面波瞬时能量密度、能流密度及其时间平均。原题提示 $\nabla\times(\nabla\times\mathbf A)=\nabla(\nabla\cdot\mathbf A)-\nabla^2\mathbf A$。
+solution: 用 $\nabla\times\mathbf B=\mu\varepsilon\partial_t\mathbf E$ 取旋度，并代入 $\nabla\times\mathbf E=-\partial_t\mathbf B$ 与 $\nabla\cdot\mathbf B=0$，得 $-\nabla^2\mathbf B=-\mu\varepsilon\partial_t^2\mathbf B$。代 $\mathbf B_0e^{i(\mathbf k\cdot\mathbf x-\omega t)}$ 得色散关系，且 $\mathbf k\cdot\mathbf B_0=0$、$\mathbf B_0=\mathbf k\times\mathbf E_0/\omega$。能量及能流来自坡印廷定理；取实场再用 $\langle\Re(ae^{-i\omega t})\Re(be^{-i\omega t})\rangle=\Re(ab^*)/2$ 即得平均。若允许耗散或色散，题面未给足本构信息，不能沿用本能量公式。
+provenance:
+  type: adapted
+  source: https://raw.githubusercontent.com/sysuexam/SYSU-Exam/master/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2019%E5%B9%B4-%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
+  note: E06，电动力学，2018学年（文件名2019），第2学期，期末A。依据《2019年-电动力学期末考试.pdf》，第5题（15分）。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（卷面开课单位）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 在均匀、各向同性、线性、无损耗且不色散，$\varepsilon,\mu$ 为正常数的介质中，$\nabla^2\mathbf B-\mu\varepsilon\partial_t^2\mathbf B=0$，$k^2=\mu\varepsilon\omega^2$。瞬时 $u=(\varepsilon E^2+B^2/\mu)/2$、$\mathbf S=\mathbf E\times\mathbf B/\mu$；峰值复振幅约定下 $\langle u\rangle=(\varepsilon|\mathbf E_0|^2+|\mathbf B_0|^2/\mu)/4$，$\langle\mathbf S\rangle=\Re(\mathbf E_0\times\mathbf B_0^*)/(2\mu)$。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 从电磁方程导出波动方程，并区分瞬时与平均值
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

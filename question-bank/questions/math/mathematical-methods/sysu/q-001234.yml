@@ -1,0 +1,43 @@
+schema_version: 3
+id: q-001234
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**选择5（5分）**
+
+
+  求 $\int_{-\infty}^{\infty}\delta(1/\Gamma(x))dx$。'
+solution: $1/\Gamma(x)$ 在 $x=-n$（$n=0,1,\ldots$）的导数为 $(-1)^nn!$。按简单零点展开 δ 后得到 $\sum_{n\ge0}1/n!=e$。
+choices:
+- id: A
+  content: '0'
+- id: B
+  content: '1'
+- id: C
+  content: $e$
+- id: D
+  content: $\pi$
+answer:
+  choice: C
+feedback:
+  correct: $1/\Gamma(x)$ 在 $x=-n$（$n=0,1,\ldots$）的导数为 $(-1)^nn!$。按简单零点展开 δ 后得到 $\sum_{n\ge0}1/n!=e$。
+  incorrect: 核对下方参考解答。
+  choices:
+    A: 此项与解析给出的结果不符。
+    B: 此项与解析给出的结果不符。
+    C: 此项与推导一致。
+    D: 此项与解析给出的结果不符。
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
+  permission: 公开转载授权待核实；提交者选择公开草稿，不等同于权利人授权。
+  ai_assisted: true
+  note: A013；offline_quiz_03.pdf；课堂练习，选择5（5分）。四页排印，标题MMP quiz paradise offline；不据合集名称推定学校年份或正式期末。 原件未附答案；参考答案与解析由 Codex 独立推导，非官方答案。
+authors:
+- name: 课堂练习编写者（未署名）
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending

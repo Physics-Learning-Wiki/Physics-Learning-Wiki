@@ -1,0 +1,36 @@
+schema_version: 1
+id: electromagnetism.sysu-em-2017-term2-final-a-extract
+title: 中山大学电磁学 2017–2018 学年第 2 学期期末 A 卷（残卷节选）
+description: 据第三方重排，仅可恢复第 1–3 题。第 4 题缺电路图，第 5–8 题缺失。不是完整试卷。
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 电磁学
+  paper: 期末 A 卷（残卷节选）
+  year: 2017
+  term: 2
+tags:
+- 课程真题
+- 中山大学
+- 电磁学
+- 期末 A 卷（残卷节选）
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - q-001420
+  - q-001421
+  - q-001422
+  order: fixed
+provenance:
+  type: adapted
+  source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Electronmagnetism/%E7%94%B5%E7%A3%81%E5%AD%A6%E6%9C%9F%E6%9C%AB.zip
+  note: E10，《2017电磁学期末考试_all_pages.pdf》。据第三方重排，仅可恢复第 1–3 题。第 4 题缺电路图，第 5–8 题缺失。不是完整试卷。 参考答案为独立解答，不是原卷配套答案。
+  permission: 原试题与整理版的公开转载授权待核实。未附原件；公开草稿待权利人和人工审核。
+  ai_assisted: true
+license: LicenseRef-Pending
+authors:
+- name: OpenAI Codex（转写与本地组卷）
+  kind: ai

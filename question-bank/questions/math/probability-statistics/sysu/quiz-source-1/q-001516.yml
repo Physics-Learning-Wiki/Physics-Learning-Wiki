@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001516
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.probability-statistics
+concepts: []
+choice_order: fixed
+stem: '**一.6（3分）**
+
+
+  10个电子管的寿命 $X_i$ 相互独立、同分布，$D(X_i)=A$。平均寿命 $Y$ 的方差为多少？'
+authors:
+- name: OpenAI Codex（GPT-6，转写、复算与校勘）
+  kind: ai
+license: LicenseRef-Pending
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/09/02/2018%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E5%B0%8F%E6%B5%8B/
+  permission: 第三方原文再分发授权未核实，未附原件，公开转载许可待核。
+  ai_assisted: true
+  note: S005；test1.pdf 与配套 answer1.pdf。原卷无学校、学年；2018学年及小测归类来自学生帖而非卷面。 一.6（3分）；解答据随卷参考答案复核，非认证官方答案。
+type: single_choice
+choices:
+- id: A
+  content: $A$
+- id: B
+  content: $0.1A$
+- id: C
+  content: $0.2A$
+- id: D
+  content: $10A$
+answer:
+  choice: B
+solution: 独立性使协方差为零，平均值的方差是 $10A/10^2$。
+feedback:
+  correct: 独立性使协方差为零，平均值的方差是 $10A/10^2$。
+  incorrect: 请区分题设所保证的性质与特殊情况下才能成立的结论。
+  choices:
+    A: 不符合本题全部条件。核对解答中的计算或判据。
+    B: 成立。独立性使协方差为零，平均值的方差是 $10A/10^2$。
+    C: 不符合本题全部条件。核对解答中的计算或判据。
+    D: 不符合本题全部条件。核对解答中的计算或判据。

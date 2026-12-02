@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001533
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.probability-statistics
+concepts: []
+choice_order: fixed
+stem: '**一.3（3分）**
+
+
+  每次试验成功概率为 $0.75$，试至首次成功为止，次数为3的概率为何？（原题情境为射击中靶，按配套答案使用独立重复试验模型。）'
+authors:
+- name: OpenAI Codex（GPT-6，转写、复算与校勘）
+  kind: ai
+license: LicenseRef-Pending
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/09/02/2018%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E5%B0%8F%E6%B5%8B/
+  permission: 第三方原文再分发授权未核实，未附原件，公开转载许可待核。
+  ai_assisted: true
+  note: S006；test2.pdf 与配套 answer2.pdf。原卷无学校、学年；2018学年及小测归类来自学生帖而非卷面。 一.3（3分）；解答据随卷参考答案复核，非认证官方答案。
+type: single_choice
+choices:
+- id: A
+  content: $(0.75)^3$
+- id: B
+  content: $0.75(0.25)^2$
+- id: C
+  content: $0.25(0.75)^2$
+- id: D
+  content: $(0.25)^3$
+answer:
+  choice: B
+solution: 前两次失败，第三次成功。独立性给出三项概率乘积 $(0.25)^2(0.75)$。
+feedback:
+  correct: 前两次失败，第三次成功。独立性给出三项概率乘积 $(0.25)^2(0.75)$。
+  incorrect: 请区分题设所保证的性质与特殊情况下才能成立的结论。
+  choices:
+    A: 不符合本题全部条件。核对解答中的计算或判据。
+    B: 成立。前两次失败，第三次成功。独立性给出三项概率乘积 $(0.25)^2(0.75)$。
+    C: 不符合本题全部条件。核对解答中的计算或判据。
+    D: 不符合本题全部条件。核对解答中的计算或判据。

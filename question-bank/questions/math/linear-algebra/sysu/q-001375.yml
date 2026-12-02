@@ -1,0 +1,41 @@
+schema_version: 3
+id: q-001375
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**一、选择题 3（3 分）**
+
+
+  对 $m\times n$ 矩阵 $A$，$Ax=0$ 有非零解的充要条件是什么？'
+solution: 非零解给出列向量的一个非平凡零组合，反之亦然。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A021，手抄期末题（线代.zip 内上卷.jpg、下卷.jpg；配套10年线代答案.jpg；卷头写2011，答案落款2010，确切年份未核）；据原件转排，参考解答独立推导。 一、选择题 3（3 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: 列向量线性相关
+- id: B
+  content: 行向量线性相关
+- id: C
+  content: 列向量线性无关
+- id: D
+  content: 行向量线性无关
+answer:
+  choice: A
+feedback:
+  correct: 非零解给出列向量的一个非平凡零组合，反之亦然。
+  incorrect: 请对照解析逐一检查选项。
+  choices:
+    A: 符合上述推导。
+    B: 与解析所得结论不符。
+    C: 与解析所得结论不符。
+    D: 与解析所得结论不符。

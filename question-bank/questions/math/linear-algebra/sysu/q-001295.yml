@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001295
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**九（6 分）**
+
+
+  求 $A=\begin{pmatrix}0&0&1\\x&1&y\\1&0&0\end{pmatrix}$ 的特征值，讨论 $A$ 可对角化时 $x,y$ 应满足的条件。'
+solution: 沿特征行列式中间一列展开得 $(t-1)^2(t+1)$。对 $Av=v$，有 $v_1=v_3$ 和 $(x+y)v_1=0$。若 $x+y=0$，特征空间二维；否则仅一维。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A015，珠海校区 2008 学年度第 1 学期期末（线代.zip：08线代期末试题.pdf，与另一份07线数期末试题.pdf同卷）；据原件转排，参考解答独立推导。 九（6 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: $\lambda=1$（二重）与 $-1$。可对角化当且仅当 $x+y=0$。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

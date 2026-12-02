@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001355
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**二、计算 2**
+
+
+  已知向量组的列矩阵 $U=\begin{pmatrix}1&2&s\\1&1&2\\2&3&6\\4&5&10\end{pmatrix}$，以及 $b=(0,t,1,3)^T$。讨论变量在何值时 $b$ 不能被该向量组表示、唯一表示或有不唯一的表示。'
+solution: 矩阵的第4行等于第2行的2倍加第3行，故右端必须满足同一关系。前三行的系数行列式为 $s - 4$。在参数等于4时第三列为第二列的2倍，前两列独立；代入符合条件的右端，前两列可表出它。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A019，文件署“2015”的线代手抄题（线代.zip，15年线代期末.jpg；非认证原卷）；据原件转排，参考解答独立推导。 二、计算 2
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: $t\ne 1$ 时不能表示；$t=1,s\ne4$ 时唯一表示；$t=1,s=4$ 时有无穷多组表示。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

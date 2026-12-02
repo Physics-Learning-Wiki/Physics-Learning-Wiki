@@ -1,0 +1,47 @@
+schema_version: 1
+id: math.linear-algebra.sysu-2008-term1-zhuhai
+title: 中山大学线性代数 珠海校区 2008 学年度第 1 学期期末（线代.zip：08线代期末试题.pdf，与另一份07线数期末试题.pdf同卷）
+status: draft
+description: 按原题号排列。草稿待人工审核。
+tags:
+- 中山大学
+- 线性代数
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  order: fixed
+  questions:
+  - q-001282
+  - q-001283
+  - q-001284
+  - q-001285
+  - q-001286
+  - q-001287
+  - q-001288
+  - q-001289
+  - q-001290
+  - q-001291
+  - q-001292
+  - q-001293
+  - q-001294
+  - q-001295
+  - q-001296
+  - q-001297
+authors:
+- name: Codex
+  kind: ai
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A015，珠海校区 2008 学年度第 1 学期期末（线代.zip：08线代期末试题.pdf，与另一份07线数期末试题.pdf同卷）；据原件转排，参考解答独立推导。
+license: LicenseRef-Pending
+exam:
+  kind: course
+  school: 中山大学
+  course: 线性代数
+  paper: 期末（珠海校区）
+  year: 2008
+  term: 1

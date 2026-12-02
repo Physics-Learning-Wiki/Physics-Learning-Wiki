@@ -1,0 +1,35 @@
+schema_version: 1
+id: math.mathematical-methods.sysu-practice-a011
+title: 数学物理方法课堂练习 A011
+description: 四页排印，标题MMP quiz paradise offline；不据合集名称推定学校年份或正式期末。 原件未附答案；参考答案与解析由 Codex 独立推导，非官方答案。
+status: draft
+tags:
+- 数学物理方法
+- 课堂练习
+selection:
+  type: fixed
+  order: fixed
+  questions:
+  - q-001212
+  - q-001213
+  - q-001214
+  - q-001215
+  - q-001216
+  - q-001217
+  - q-001218
+  - q-001219
+  - q-001220
+feedback_mode: deferred
+self_assessment_timing: after_submit
+authors:
+- name: 课堂练习编写者（未署名）
+  kind: human
+- name: Codex
+  kind: ai
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
+  permission: 公开转载授权待核实；提交者选择公开草稿，不等同于权利人授权。
+  ai_assisted: true
+  note: A011；offline_quiz_01.pdf；四页排印，标题MMP quiz paradise offline；不据合集名称推定学校年份或正式期末。
+license: LicenseRef-Pending

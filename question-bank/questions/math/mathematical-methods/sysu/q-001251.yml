@@ -1,0 +1,41 @@
+schema_version: 3
+id: q-001251
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**一、选择题 1（5 分）**
+
+
+  解析函数的实部为 $u(x,y)=e^y\cos x$，下列哪一项可能是它的虚部？'
+solution: $e^{-iz}=e^y(\cos x-i\sin x)$，加上纯虚常数 $i$ 不改变实部。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/09/2010-2016%E5%AD%A6%E5%B9%B4%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A004，2013 学年第 2 学期期末 A 卷（10-16.pdf 第 4 页）；据原件转排，参考解答独立推导。 一、选择题 1（5 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $e^y\sin x$
+- id: B
+  content: $-e^y\sin x+1$
+- id: C
+  content: $e^{-y}\cos x$
+- id: D
+  content: $e^{-y}\sin x$
+answer:
+  choice: B
+feedback:
+  correct: $e^{-iz}=e^y(\cos x-i\sin x)$，加上纯虚常数 $i$ 不改变实部。
+  incorrect: 请对照解析逐一检查选项。
+  choices:
+    A: 与解析所得结论不符。
+    B: 符合上述推导。
+    C: 与解析所得结论不符。
+    D: 与解析所得结论不符。

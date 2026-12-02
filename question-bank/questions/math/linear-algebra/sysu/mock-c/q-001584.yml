@@ -1,0 +1,48 @@
+schema_version: 3
+id: q-001584
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.linear-algebra
+concepts: []
+choice_order: fixed
+stem: '**三（10分）**
+
+
+  已知$A=[\begin{matrix}1 & 0 & 1 \\ 0 & 2 & 0 \\ 3 & 0 & 1\end{matrix}]$满足$BA-2E=B-2A^{2}$,求矩阵$B$'
+authors:
+- name: OpenAI Codex（GPT-6，公式转写与独立校核）
+  kind: ai
+license: LicenseRef-Pending
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 卷源为学生分享压缩包，未取得命题者或权利人公开转载授权；未附原件，公开转载许可待核。
+  ai_assisted: true
+  note: A026；线代.zip 内《模拟试题C.doc》《模拟试题C答案.doc》。无卷面校名、学年或正式考试标识。 三（10分）；依据配套参考答案复算，题意歧义或附解错误见解析。
+type: free_response
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 请输入你的求解步骤或证明过程……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未掌握：未得出正确关键步骤或方法错误
+    points: 0
+  - id: partial
+    label: 部分掌握：关键思路正确，但在化简计算或论证中有偏差
+    points: 0.5
+  - id: complete
+    label: 基本掌握：推导严密规范，准确得出正确结论
+    points: 1
+reference_answer: $B=-2(I+A)=\begin{pmatrix}-4&0&-2\\0&-6&0\\-6&0&-4\end{pmatrix}$。
+solution: 移项得 $B(A-I)=2(I-A^2)=-2(I+A)(A-I)$。$\det(A-I)=-3$，可右消去。附解中间对角元写为 $-4$，不满足第二行方程。
+feedback:
+  correct: 可将结果代回原方程或相应定义。
+  incorrect: 请核对题干与解答中的关键条件。

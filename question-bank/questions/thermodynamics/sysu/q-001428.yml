@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001428
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.first-law
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题：回忆条目2**
+
+  焦耳–汤姆孙系数有什么含义？写出它的定义式。
+solution: 绝热稳流节流且忽略宏观动能、势能变化时，两端比焓相等。沿等焓线 $dT=\mu_{\rm JT}\,dp$；此系数不同于等温压缩系数。理想气体焓仅依赖温度，因而该系数为零。
+provenance:
+  type: adapted
+  source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Thermodynamics/README.md
+  note: T01，热力学与统计物理，2025-06-25，未明示，期末。依据《README.md》的回忆条目（非卷面逐字题文），简答题：回忆条目2。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: HorseRunningWild（考后回忆）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $\mu_{\rm JT}=(\partial T/\partial p)_H$（组分固定）。它表示等焓节流时温度随压强的局部变化率。压降 $dp<0$ 时，$\mu_{\rm JT}>0$ 表示降温，$\mu_{\rm JT}<0$ 表示升温。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 明确等焓导数及压降时的温度变化符号
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

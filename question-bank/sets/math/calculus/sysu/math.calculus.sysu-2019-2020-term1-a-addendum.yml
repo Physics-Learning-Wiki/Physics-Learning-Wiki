@@ -1,0 +1,35 @@
+schema_version: 1
+id: math.calculus.sysu-2019-2020-term1-a-addendum
+title: 中山大学高等数学一 2019–2020 学年第 1 学期期末 A 卷补遗（第十至十三题）
+status: draft
+description: math.calculus.sysu-2019-2020-term1-a 已整理原题一至九，共12条独立问题。本补遗续录同卷后四题，不重复前九题，也不是独立整卷。原十三题所求变量与附解不一致，题内分别说明两种读法。
+tags:
+- 中山大学
+- 高等数学
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  order: fixed
+  questions:
+  - q-001403
+  - q-001404
+  - q-001405
+  - q-001406
+authors:
+- name: Codex
+  kind: ai
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Adavanced-Mathematics-I/blob/main/%E9%AB%98%E6%95%B01%E7%9C%9F%E9%A2%98%282%29.zip
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A035，2019–2020 学年第 1 学期期末 A 卷补遗（原第十至十三题；高数1真题(2).zip 内2019级高数期末附答案（优）.pdf 第8–11页）；据原件转排，参考解答独立推导。
+license: LicenseRef-Pending
+exam:
+  kind: course
+  school: 中山大学
+  course: 高等数学
+  paper: 期末 A 卷补遗（原第十至十三题）
+  year: 2019
+  term: 1
