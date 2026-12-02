@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001412
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.maxwell-waves
+type: free_response
+choice_order: fixed
+stem: |-
+  **第6题（20分）**
+
+  系 $\Sigma$ 中一角频率为 $\omega$ 的平面电磁波沿 $+Y$ 方向传播。（1）按原卷 $\mu=1,2,3,4$ 的顺序写四维波矢及其分量关系。（2）$\Sigma'$ 以 $v$ 沿 $+X$ 方向相对 $\Sigma$ 运动。原卷变换矩阵非零元为 $a_{11}=a_{44}=\gamma,\ a_{22}=a_{33}=1,\ a_{14}=i\beta\gamma,\ a_{41}=-i\beta\gamma$，求新波矢。（3）其空间部分在哪一平面、哪一象限？（4）自行定义角度，给出新传播方向的关系式。
+solution: 令 $\beta=v/c,\gamma=(1-\beta^2)^{-1/2}$。逐行矩阵乘法给 $k'_1=\gamma k_1+i\beta\gamma k_4=-\gamma\beta\omega/c$，$k'_2=\omega/c$，$k'_3=0$，$k'_4=-i\beta\gamma k_1+\gamma k_4=i\gamma\omega/c$。于是 $\omega'=\gamma\omega$，$|\mathbf k'|=\gamma\omega/c$；将空间分量除以该模长即得方向余弦。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/07/24/2018%E7%BA%A7%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/2020%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
+  note: E04，电动力学，2019学年（考试日2020-06-30），第2学期，期末A。依据《2020电动力学期末考试.pdf》并与《2020电动力学期末考试（发布考题）.docx》互校，第6题（20分）。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（卷面开课单位）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 用虚时间约定 $k_4=i\omega/c$，$k_\mu=(0,\omega/c,0,i\omega/c)$，$\sum_{\mu=1}^4 k_\mu^2=0$。变换后为 $(-\gamma\beta\omega/c,\omega/c,0,i\gamma\omega/c)$。若 $0<v<c$，空间部分在 $xy$ 平面第二象限。从 $+x'$ 朝 $+y'$ 量角 $\theta'$，有 $\cos\theta'=-\beta,\ \sin\theta'=1/\gamma$。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 按虚时间约定求分量及有向角
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

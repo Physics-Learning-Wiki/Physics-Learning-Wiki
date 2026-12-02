@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001420
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.circuits
+type: free_response
+choice_order: fixed
+stem: |-
+  **第1题（12分，残卷）**
+
+  按现存重排页的数据，铜每立方米有 $8.5\times10^{29}$ 个原子，每个原子提供一个自由电子。铜导线横截面上的电流密度为 $10\,\mathrm{A/mm^2}$，求自由电子平均漂移速度。
+solution: $\mathbf j=n(-e)\mathbf v_d$，故 $\mathbf v_d=-\mathbf j/(ne)$。把 $10\,\mathrm{A/mm^2}$ 换为 $10^7\,\mathrm{A/m^2}$，用 $e\simeq1.60\times10^{-19}\,\mathrm C$ 得上述结果。数密度指数已核对重排页，但尚无原卷可验证转录者的数据。
+provenance:
+  type: adapted
+  source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Electronmagnetism/%E7%94%B5%E7%A3%81%E5%AD%A6%E6%9C%9F%E6%9C%AB.zip
+  note: E10，电磁学，2017–2018学年，第2学期，期末A（据重排）。依据《2017电磁学期末考试_all_pages.pdf》（电磁学期末.zip 内），第1题（12分，残卷）。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: 考试整理者（第三方重排，原卷未获独立核验）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 按卷面数密度计算，速率约为 $7.3\times10^{-5}\,\mathrm{m/s}$，电子漂移方向与电流密度相反。未把卷面所给数密度换成铜的常用表值。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 换算电流密度单位并给出漂移方向
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

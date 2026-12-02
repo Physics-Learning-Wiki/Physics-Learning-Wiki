@@ -1,0 +1,43 @@
+schema_version: 1
+id: math.calculus.sysu-analysis-2025-term2-recall
+title: 中山大学数学分析 2025 学年期末回忆版
+description: 卷内与网页登记的2025春相冲突；来源栏和授权栏是占位文字。不可据此认定具体考试日期。 原件未附答案；参考答案与解析由 Codex 独立推导，非官方答案。
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 数学分析
+  year: 2025
+  paper: 期末回忆版
+  term: 2
+tags:
+- 中山大学
+- 数学分析
+- 期末回忆版
+selection:
+  type: fixed
+  order: fixed
+  questions:
+  - q-001184
+  - q-001185
+  - q-001186
+  - q-001187
+  - q-001188
+  - q-001189
+  - q-001190
+  - q-001191
+  - q-001192
+feedback_mode: deferred
+self_assessment_timing: after_submit
+authors:
+- name: Wanderer0、承尘、哈士奇不会敲代码、Yulok、25号底片、落霜、Azen_（回忆整理）
+  kind: human
+- name: Codex
+  kind: ai
+provenance:
+  type: adapted
+  source: https://azenann.github.io/sysuclass/courses/math-analysis/resources/
+  permission: 公开转载授权待核实；提交者选择公开草稿，不等同于权利人授权。
+  ai_assisted: true
+  note: S003；25学年计院数分下期末.pdf；卷内与网页登记的2025春相冲突；来源栏和授权栏是占位文字。不可据此认定具体考试日期。
+license: LicenseRef-Pending

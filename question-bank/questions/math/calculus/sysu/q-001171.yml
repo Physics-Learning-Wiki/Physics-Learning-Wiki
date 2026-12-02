@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001171
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.calculus
+type: free_response
+choice_order: fixed
+stem: '**八（10分）**
+
+
+  求抛物面 $z=6-x^2-y^2$ 与锥面 $z=\sqrt{x^2+y^2}$ 所围立体的体积。'
+solution: 两面交线半径由 $6-r^2=r$ 得 $r=2$。体积为 $2\pi\int_0^2(6-r^2-r)r\,dr=2\pi(12-4-8/3)$。
+response:
+  format: plain_text
+  required: true
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得到正确的主要步骤
+    points: 0
+  - id: partial
+    label: 思路正确但有遗漏或计算错误
+    points: 0.5
+  - id: complete
+    label: 推理及结论完整正确
+    points: 1
+reference_answer: $32\pi/3$。
+provenance:
+  type: adapted
+  source: https://github.com/ysyisyourbrother/SYSU_Notebook/blob/76b5ff56ec343674c49668c1a262d4651c1b82fb/%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E4%B8%8B_2024%E6%98%A5/%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/23%E6%95%B0%E5%88%86%E6%9C%9F%E6%9C%AB.pdf
+  permission: 公开转载授权待核实；提交者选择公开草稿，不等同于权利人授权。
+  ai_assisted: true
+  note: S001；23数分期末.pdf；2023，期末 A，八（10分）。原 PDF 页2是第1–5题，页1是第6–9题；OCR 将课程名 II 误识、多个积分与上下标漏识，图像可辨。卷头标计算机学院。 原件未附答案；参考答案与解析由
+    Codex 独立推导，非官方答案。
+authors:
+- name: 中山大学计算机学院（卷头）
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending

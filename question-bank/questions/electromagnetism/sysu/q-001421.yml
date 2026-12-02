@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001421
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+type: free_response
+choice_order: fixed
+stem: |-
+  **第2题（12分，残卷）**
+
+  现存第三方重排页写作电子自旋磁矩 $\mu=9\times10^{24}\,\mathrm{A\,m^2}$（指数为正，疑有排印错误，未擅改）。假设自旋磁矩来自电子自转，把电子视为半径 $R=10^{-15}\,\mathrm m$、电荷均匀分布在表面的球，求赤道处的线速度。
+solution: 极角 $\theta$ 的窄带电荷大小 $dq=(e/2)\sin\theta\,d\theta$，旋转形成电流 $dI=\omega\,dq/(2\pi)$，环面积为 $\pi R^2\sin^2\theta$。积分得 $|\mu|=(e\omega R^2/4)\int_0^\pi\sin^3\theta\,d\theta=e\omega R^2/3$。电子带负电，磁矩与角速度反向；此题求线速度大小。经典带电物体自转不能解释电子自旋。
+provenance:
+  type: adapted
+  source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Electronmagnetism/%E7%94%B5%E7%A3%81%E5%AD%A6%E6%9C%9F%E6%9C%AB.zip
+  note: E10，电磁学，2017–2018学年，第2学期，期末A（据重排）。依据《2017电磁学期末考试_all_pages.pdf》（电磁学期末.zip 内），第2题（12分，残卷）。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: 考试整理者（第三方重排，原卷未获独立核验）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 经典均匀带电球壳模型给出 $v_{\rm eq}=3|\mu|/(eR)$。照所见正指数约为 $1.7\times10^{59}\,\mathrm{m/s}$，不可能是实际速度。若原意为 $9\times10^{-24}\,\mathrm{A\,m^2}$，则约为 $1.7\times10^{11}\,\mathrm{m/s}$，仍超过 $c$；该负指数只是假设性勘误。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 推导球壳磁矩，区分卷面指数和假设性勘误
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

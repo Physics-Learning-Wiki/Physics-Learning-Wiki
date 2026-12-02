@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001415
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.maxwell-waves
+type: free_response
+choice_order: fixed
+stem: |-
+  **第2题（10分）**
+
+  将左旋圆偏光和右旋圆偏光各写成两个线偏光的组合。
+solution: 令 $\psi=kz-\omega t$。左旋的归一化组合取实部得到 $(\hat{\mathbf x}\cos\psi-\hat{\mathbf y}\sin\psi)/\sqrt2$，右旋为 $(\hat{\mathbf x}\cos\psi+\hat{\mathbf y}\sin\psi)/\sqrt2$。两直线偏振振幅相同、相位差分别为正或负四分之一周期，电场端点轨迹因而是圆。
+provenance:
+  type: adapted
+  source: https://raw.githubusercontent.com/sysuexam/SYSU-Exam/master/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2019%E5%B9%B4-%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
+  note: E06，电动力学，2018学年（文件名2019），第2学期，期末A。依据《2019年-电动力学期末考试.pdf》，第2题（10分）。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（卷面开课单位）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 取光沿 $+z$ 传播，复表示采用 $e^{i(kz-\omega t)}$。若约定在固定点随时间从 $+\hat{\mathbf x}$ 转向 $+\hat{\mathbf y}$ 的为左旋，则 $\hat{\mathbf e}_L=(\hat{\mathbf x}+i\hat{\mathbf y})/\sqrt2$，$\hat{\mathbf e}_R=(\hat{\mathbf x}-i\hat{\mathbf y})/\sqrt2$。交换手性命名约定会交换这两个标签，不会改变物理场。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 用相差四分之一周期的正交振幅并说明手性约定
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

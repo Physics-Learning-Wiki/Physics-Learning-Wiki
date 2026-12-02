@@ -1,0 +1,41 @@
+schema_version: 3
+id: q-001258
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**一、选择题 8（5 分）**
+
+
+  $x=1$ 是方程 $(1-x^2)y^{\prime\prime}-2xy^\prime+\lambda y=0$ 的哪类点？其中 $\lambda$ 为常数。'
+solution: 归一化系数 $P=-2x/(1-x^2)$、$Q=\lambda/(1-x^2)$。$P$ 在 $1$ 奇异，但 $(x-1)P$ 和 $(x-1)^2Q$ 都可在 $1$ 解析延拓。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/09/2010-2016%E5%AD%A6%E5%B9%B4%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A004，2013 学年第 2 学期期末 A 卷（10-16.pdf 第 4 页）；据原件转排，参考解答独立推导。 一、选择题 8（5 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: 极点
+- id: B
+  content: 本性奇点
+- id: C
+  content: 常点
+- id: D
+  content: 正则奇点
+answer:
+  choice: D
+feedback:
+  correct: 归一化系数 $P=-2x/(1-x^2)$、$Q=\lambda/(1-x^2)$。$P$ 在 $1$ 奇异，但 $(x-1)P$ 和 $(x-1)^2Q$ 都可在 $1$ 解析延拓。
+  incorrect: 请对照解析逐一检查选项。
+  choices:
+    A: 与解析所得结论不符。
+    B: 与解析所得结论不符。
+    C: 与解析所得结论不符。
+    D: 符合上述推导。

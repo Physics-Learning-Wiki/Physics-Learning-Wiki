@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001407
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+type: free_response
+choice_order: fixed
+stem: |-
+  **第1题（10分）**
+
+  两无限大理想导体平板之间叠放两层介质，从上板沿法线到下板依次为 $(\varepsilon_1,h_1)$、$(\varepsilon_2,h_2)$，括号内为电容率与厚度。两板电势差为 $V$，面自由电荷密度等大反号，介质交界面无自由电荷。（1）求极板自由电荷面密度以及板间各层的电场与电位移。（2）求各层电场能量密度及介质各表面的束缚电荷面密度。
+solution: 由平移对称性场沿法线。内部无自由面电荷给出 $D_{1n}=D_{2n}=D$，而 $V=E_1h_1+E_2h_2=D(h_1/\varepsilon_1+h_2/\varepsilon_2)$。导体面对介质一侧的高斯小柱给出自由电荷，静电能取 $\mathbf E\cdot\mathbf D/2$。由 $\mathbf P_i=\mathbf D_i-\varepsilon_0\mathbf E_i$，各界面分别采用各层向外法线，第一层上、下表面为 $-P_1,+P_1$，第二层为 $-P_2,+P_2$。两层总束缚电荷为零。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/07/24/2018%E7%BA%A7%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/2020%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
+  note: E04，电动力学，2019学年（考试日2020-06-30），第2学期，期末A。依据《2020电动力学期末考试.pdf》并与《2020电动力学期末考试（发布考题）.docx》互校，第1题（10分）。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（卷面开课单位）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 取 $V=\phi_{\rm 上}-\phi_{\rm 下}$，单位矢量 $\hat{\mathbf n}$ 从上板指向下板，令 $D=V/(h_1/\varepsilon_1+h_2/\varepsilon_2)$。上、下板分别带 $+D,-D$；层 $i$ 中 $\mathbf D_i=D\hat{\mathbf n}$，$\mathbf E_i=D\hat{\mathbf n}/\varepsilon_i$，$u_i=D^2/(2\varepsilon_i)$。令 $P_i=(1-\varepsilon_0/\varepsilon_i)D$，上外表面、公共界面（合计）、下外表面分别为 $-P_1,P_1-P_2,+P_2$。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 分别核对双层的场、能量和三个界面的极化电荷
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

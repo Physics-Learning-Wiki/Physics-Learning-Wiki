@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001581
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.linear-algebra
+concepts: []
+choice_order: fixed
+stem: '**一.4（4分）**
+
+
+  设 $\alpha_1,\alpha_2,\alpha_3$ 线性无关，以下哪组向量线性无关？'
+authors:
+- name: OpenAI Codex（GPT-6，公式转写与独立校核）
+  kind: ai
+license: LicenseRef-Pending
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 卷源为学生分享压缩包，未取得命题者或权利人公开转载授权；未附原件，公开转载许可待核。
+  ai_assisted: true
+  note: A026；线代.zip 内《模拟试题C.doc》《模拟试题C答案.doc》。无卷面校名、学年或正式考试标识。 一.4（4分）；依据配套参考答案复算，题意歧义或附解错误见解析。
+type: single_choice
+choices:
+- id: A
+  content: $\alpha_1+\alpha_2,\alpha_2+\alpha_3,\alpha_3-\alpha_1$
+- id: B
+  content: $\alpha_1+\alpha_2,\alpha_2+\alpha_3,\alpha_1+\alpha_2+\alpha_3$
+- id: C
+  content: $\alpha_1+\alpha_2,\alpha_2+\alpha_3,\alpha_1+2\alpha_2+\alpha_3$
+- id: D
+  content: $\alpha_1-\alpha_2,\alpha_2-\alpha_3,\alpha_3-\alpha_1$
+answer:
+  choice: B
+solution: 将三列写成原独立向量组的坐标。B 的系数矩阵行列式为一，其余选项第三列分别为前两列之差、和或负和。
+feedback:
+  correct: 将三列写成原独立向量组的坐标。B 的系数矩阵行列式为一，其余选项第三列分别为前两列之差、和或负和。
+  incorrect: 对照矩阵条件，检查结论是否必然成立。
+  choices:
+    A: 此项并非题设下的正确选择。核对解答给出的判据。
+    B: 正确。将三列写成原独立向量组的坐标。B 的系数矩阵行列式为一，其余选项第三列分别为前两列之差、和或负和。
+    C: 此项并非题设下的正确选择。核对解答给出的判据。
+    D: 此项并非题设下的正确选择。核对解答给出的判据。

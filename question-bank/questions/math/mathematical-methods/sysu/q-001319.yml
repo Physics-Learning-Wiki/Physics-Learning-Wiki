@@ -1,0 +1,41 @@
+schema_version: 3
+id: q-001319
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**一、选择题 2（5 分）**
+
+
+  下列哪个关于 $z$ 的复函数在复平面上处处不可导？'
+solution: 实值径向函数在 $r>0$ 只有径向导数为零才可能复可导。B 的径向导数 $3r^2-2r+1>0$，且在零点首项为 $|z|$，差商依方向而异。A、C 径向导数都有正根；D 在零点导数为零。
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A009，2024 期中小测题页节选（SYSU数理方法真题集锦.zip，数理期中小测1.jpg、2.jpg；不含无法核准指数的选择7）；据原件转排，参考解答独立推导。 一、选择题 2（5 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $|z|^3+|z|^2-|z|$
+- id: B
+  content: $|z|^3-|z|^2+|z|$
+- id: C
+  content: $\sin|z|$
+- id: D
+  content: $1/(|z|^2+1)$
+answer:
+  choice: B
+feedback:
+  correct: 实值径向函数在 $r>0$ 只有径向导数为零才可能复可导。B 的径向导数 $3r^2-2r+1>0$，且在零点首项为 $|z|$，差商依方向而异。A、C 径向导数都有正根；D 在零点导数为零。
+  incorrect: 请对照解析逐一检查选项。
+  choices:
+    A: 与解析所得结论不符。
+    B: 符合上述推导。
+    C: 与解析所得结论不符。
+    D: 与解析所得结论不符。

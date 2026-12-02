@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001546
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.probability-statistics
+concepts: []
+choice_order: fixed
+stem: '**三.2（10分）**
+
+
+  $(X,Y)$ 的联合密度在 $0\le y\le x\le1$ 上为 $3x$，其余为零。求两边缘密度，判断是否独立并说明理由，求 $P(X+Y>1)$。'
+authors:
+- name: OpenAI Codex（GPT-6，转写、复算与校勘）
+  kind: ai
+license: LicenseRef-Pending
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/09/02/2018%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E5%B0%8F%E6%B5%8B/
+  permission: 第三方原文再分发授权未核实，未附原件，公开转载许可待核。
+  ai_assisted: true
+  note: S006；test2.pdf 与配套 answer2.pdf。原卷无学校、学年；2018学年及小测归类来自学生帖而非卷面。 三.2（10分）；解答据随卷参考答案复核，非认证官方答案。
+type: free_response
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 请输入你的求解步骤或证明过程……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未掌握：未得出正确关键步骤或方法错误
+    points: 0
+  - id: partial
+    label: 部分掌握：关键思路正确，但在化简计算或论证中有偏差
+    points: 0.5
+  - id: complete
+    label: 基本掌握：推导严密规范，准确得出正确结论
+    points: 1
+reference_answer: $f_X(x)=3x^2,\ f_Y(y)=3(1-y^2)/2$ 各在 $[0,1]$ 上成立，其余为零；不独立；概率 $5/8$。
+solution: 分别令 $y$ 从零至 $x$、$x$ 从 $y$ 至一积分得到边缘。$y>x$ 的单位正方形内部联合密度为零而边缘乘积严格为正，故不独立。所求区域为 $1/2<x<1,\ 1-x<y<x$，积分
+  $\int_{1/2}^1 3x(2x-1)dx=5/8$。
+feedback:
+  correct: 用题设再次核对计算及适用条件。
+  incorrect: 请与参考解答逐步核对。

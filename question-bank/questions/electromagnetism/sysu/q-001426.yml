@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001426
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+type: free_response
+choice_order: fixed
+stem: |-
+  **计算题：回忆条目2**
+
+  在无电荷的二维矩形区域求拉普拉斯方程的解。按回忆给出的边界，用 $0<x<a,\ 0<y<b$ 作坐标约定，$\varphi(x,0)=\varphi(x,b)=0$，左边 $\partial_n\varphi=0$，右边 $\varphi(a,y)=U_0$。角点不另指定值。
+solution: 上下接地要求 $Y_n=\sin(n\pi y/b)$，相应 $X_n''=(n\pi/b)^2X_n$。左边沿外法线的导数为 $-\partial_x\varphi$，故只留 $\cosh(n\pi x/b)$。右边把常数 $U_0$ 作正弦展开，系数为 $(2/b)\int_0^b U_0\sin(n\pi y/b)\,dy=2U_0[1-(-1)^n]/(n\pi)$。将每项归一到 $x=a$ 得式；不在右侧两个不连续的角点要求同时满足两种电势。
+provenance:
+  type: adapted
+  source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Electrodynamics/README.md
+  note: E07，电动力学，2025-06-26，未明示，期末。依据《README.md》的回忆条目（非卷面逐字题文），计算题：回忆条目2。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: HorseRunningWild（考后回忆）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 在矩形内部，$\varphi(x,y)=\frac{4U_0}{\pi}\sum_{m=0}^{\infty}\frac{\cosh[(2m+1)\pi x/b]}{(2m+1)\cosh[(2m+1)\pi a/b]}\sin[(2m+1)\pi y/b]$。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 满足四边条件，正确给出奇次谐波系数
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001427
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.states
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题：回忆条目1**
+
+  热力学与统计物理的研究对象是什么？
+solution: 例如，热力学用温度、体积、压强和熵描述平衡态，用第一、第二定律约束能量转换；统计物理在给定宏观约束下为微观态赋予概率，再通过平均求内能、压强等量。二者是对同类系统的不同描述，不是两套互不相关的研究对象。
+provenance:
+  type: adapted
+  source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Thermodynamics/README.md
+  note: T01，热力学与统计物理，2025-06-25，未明示，期末。依据《README.md》的回忆条目（非卷面逐字题文），简答题：回忆条目1。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: HorseRunningWild（考后回忆）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 二者都研究由大量微观自由度构成的宏观系统及其热现象。热力学直接研究宏观量和过程的普遍约束；统计物理从微观状态的统计分布解释宏观规律和涨落。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 区分宏观规律与微观概率的研究层次
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

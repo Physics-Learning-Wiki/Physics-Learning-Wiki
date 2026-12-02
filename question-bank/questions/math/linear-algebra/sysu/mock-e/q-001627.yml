@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001627
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.linear-algebra
+concepts: []
+choice_order: fixed
+stem: |-
+  **二.4（2分）**
+
+  设 $n$ 阶矩阵 $A$ 的秩是 $r<n$。关于其 $n$ 个行向量，下列哪项一定正确？
+authors:
+- name: OpenAI Codex（GPT-6，公式转写与独立校核）
+  kind: ai
+license: LicenseRef-Pending
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 卷源为学生分享压缩包，未取得命题者或权利人公开转载授权；未附原件，公开转载许可待核。
+  ai_assisted: true
+  note: A028／A030，《线代.zip》内《模拟试题E.doc》《模拟试题E答案.doc》。与《自测试题二.doc》及同名配套答案除标题外相同。二.4（2分）。参照随卷答案并独立复核，勘误或歧义在解析中明示；非官方答案。
+type: single_choice
+choices:
+- id: A
+  content: 必有 $r$ 个行向量线性无关
+- id: B
+  content: 任意 $r$ 个行向量均可构成极大无关组
+- id: C
+  content: 任意 $r$ 个行向量都线性无关
+- id: D
+  content: 每个行向量都可由其余 $r$ 个行向量线性表示
+answer:
+  choice: A
+solution: 行空间的维数为 $r$，可从原行中选出一个有 $r$ 个元素的基，并不保证任意选 $r$ 个都能成基，或所有向量均可被其余向量表示。
+feedback:
+  correct: 行空间的维数为 $r$，可从原行中选出一个有 $r$ 个元素的基，并不保证任意选 $r$ 个都能成基，或所有向量均可被其余向量表示。
+  incorrect: 检查解析给出的判据及其适用条件。
+  choices:
+    A: 行空间的维数为 $r$，可从原行中选出一个有 $r$ 个元素的基，并不保证任意选 $r$ 个都能成基，或所有向量均可被其余向量表示。
+    B: 此项不满足题中条件。请对照解析核实。
+    C: 此项不满足题中条件。请对照解析核实。
+    D: 此项不满足题中条件。请对照解析核实。

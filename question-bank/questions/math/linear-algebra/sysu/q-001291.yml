@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001291
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**五（8 分）**
+
+
+  若 $a_1,\ldots,a_m$ 线性无关，令 $b_1=a_1+a_2,\ldots,b_{m-1}=a_{m-1}+a_m,\ b_m=a_m+a_1$。讨论 $b_1,\ldots,b_m$ 的线性相关性。'
+solution: 由 $\sum_j c_j b_j=0$ 比较每个 $a_j$ 的系数得 $c_{j-1}+c_j=0$（循环下标）。故系数交替取正负且 $c_1=(-1)^m c_1$。奇数只容许零解；偶数取 $c_1=1$ 即得非平凡关系。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A015，珠海校区 2008 学年度第 1 学期期末（线代.zip：08线代期末试题.pdf，与另一份07线数期末试题.pdf同卷）；据原件转排，参考解答独立推导。 五（8 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: 在实数域，$m$ 偶数时相关，奇数时无关。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

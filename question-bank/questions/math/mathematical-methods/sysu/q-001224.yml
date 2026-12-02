@@ -1,0 +1,43 @@
+schema_version: 3
+id: q-001224
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**选择4（5分）**
+
+
+  $\int_{-\infty}^\infty \delta(4x^2-1)\Gamma(x)dx$ 为何？'
+solution: 两根 $\pm1/2$ 的权重均为 $1/4$；$\Gamma(1/2)=\sqrt\pi,\Gamma(-1/2)=-2\sqrt\pi$。
+choices:
+- id: A
+  content: $-\sqrt\pi/4$
+- id: B
+  content: '0'
+- id: C
+  content: $\sqrt\pi/2$
+- id: D
+  content: $3\sqrt\pi/4$
+answer:
+  choice: A
+feedback:
+  correct: 两根 $\pm1/2$ 的权重均为 $1/4$；$\Gamma(1/2)=\sqrt\pi,\Gamma(-1/2)=-2\sqrt\pi$。
+  incorrect: 核对下方参考解答。
+  choices:
+    A: 此项与推导一致。
+    B: 此项与解析给出的结果不符。
+    C: 此项与解析给出的结果不符。
+    D: 此项与解析给出的结果不符。
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
+  permission: 公开转载授权待核实；提交者选择公开草稿，不等同于权利人授权。
+  ai_assisted: true
+  note: A012；offline_quiz_02.pdf；课堂练习，选择4（5分）。四页排印，标题MMP quiz paradise offline；不据合集名称推定学校年份或正式期末。 原件未附答案；参考答案与解析由 Codex 独立推导，非官方答案。
+authors:
+- name: 课堂练习编写者（未署名）
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending

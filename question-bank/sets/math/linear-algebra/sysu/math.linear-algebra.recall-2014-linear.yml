@@ -1,0 +1,36 @@
+schema_version: 1
+id: math.linear-algebra.recall-2014-linear
+title: 线性代数手抄题（2014 年文件标记，非认证原卷）
+status: draft
+description: 按原题号排列。草稿待人工审核。
+tags:
+- 中山大学
+- 线性代数
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  order: fixed
+  questions:
+  - q-001361
+  - q-001362
+  - q-001363
+  - q-001364
+  - q-001365
+  - q-001366
+  - q-001367
+  - q-001368
+  - q-001369
+  - q-001370
+  - q-001371
+  - q-001372
+authors:
+- name: Codex
+  kind: ai
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A020，文件署“2014”的线代手抄题（线代.zip，【14期末】线性代数.pdf（含手抄答案）；非认证原卷）；据原件转排，参考解答独立推导。
+license: LicenseRef-Pending

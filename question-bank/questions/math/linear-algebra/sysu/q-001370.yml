@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001370
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**二、计算 5**
+
+
+  判断矩阵 $A=\begin{pmatrix}-1&1&0\\-4&3&0\\2&0&3\end{pmatrix}$ 能否相似对角化，说明原因。'
+solution: 特征多项式为 $\left(t - 3\right) \left(t - 1\right)^{2}$。特征值 $1$ 的代数重数为 2，而 $\dim\ker(A-1I)=1$。特征值 $3$ 的代数重数为 1，而 $\dim\ker(A-3I)=1$。所有特征空间的维数之和小于3。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A020，文件署“2014”的线代手抄题（线代.zip，【14期末】线性代数.pdf（含手抄答案）；非认证原卷）；据原件转排，参考解答独立推导。 二、计算 5
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: 不能。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

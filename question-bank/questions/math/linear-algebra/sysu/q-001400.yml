@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001400
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**七（15 分）**
+
+
+  $f=ax_1^2+ax_2^2+(a-1)x_3^2+2x_1x_3-2x_2x_3$。若规范型为 $y_1^2+y_2^2$，求 $a$，并求一个正交变换化该二次型为标准形。'
+solution: 矩阵为 $aI+\begin{pmatrix}0&0&1\\0&0&-1\\1&-1&-1\end{pmatrix}$，常数块特征值为 $0,1,-2$。规范型要求恰有两个正特征值和一个零特征值，故 $a=2$。上述三列分别为特征值 $2,3,0$ 的标准正交特征向量。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A023，2017 学年第 1 学期模拟期末（线代.zip 内线代2017（期末模拟V2).pdf；另有方法提示；卷头称10题，正文1至9共100分）；据原件转排，参考解答独立推导。 七（15 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: $a=2$。正交变换的列向量可取 $(1,1,0)^T/\sqrt2,(1,-1,1)^T/\sqrt3,(-1,1,2)^T/\sqrt6$，对应标准形 $2y_1^2+3y_2^2$。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

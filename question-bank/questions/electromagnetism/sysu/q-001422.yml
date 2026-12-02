@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001422
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.induction
+type: free_response
+choice_order: fixed
+stem: |-
+  **第3题（16分，残卷）**
+
+  两根同轴、长直、密绕螺线管长度均为 $l$，半径分别为 $r_1,r_2$ 且 $r_1<r_2$，各有 $N_1,N_2$ 匝。求互感。
+solution: 令外线圈流过 $I_2$，其内部 $B_2=\mu_0N_2I_2/l$。内线圈每匝截取面积为 $\pi r_1^2$，故其磁链为 $\Psi_1=N_1B_2\pi r_1^2$，用 $M=|\Psi_1/I_2|$ 即得。交换激励线圈不会改变互感大小。该题模型与2021学年B卷第4题相同，但此处保留2017重排页的题号、分值和半径编号。
+provenance:
+  type: adapted
+  source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Electronmagnetism/%E7%94%B5%E7%A3%81%E5%AD%A6%E6%9C%9F%E6%9C%AB.zip
+  note: E10，电磁学，2017–2018学年，第2学期，期末A（据重排）。依据《2017电磁学期末考试_all_pages.pdf》（电磁学期末.zip 内），第3题（16分，残卷）。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: 考试整理者（第三方重排，原卷未获独立核验）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 忽略边缘场、取真空时，互感大小为 $M=\mu_0N_1N_2\pi r_1^2/l$。符号取决于两个绕组的正向约定。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 用内线圈面积计算磁链与互感
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

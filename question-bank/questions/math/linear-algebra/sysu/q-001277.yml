@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001277
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**第 5 题（10 分）**
+
+
+  求方程组 $\begin{pmatrix}1&1&1&1&1\\2&1&3&3&4\\3&4&1&-3&2\\1&-1&4&8&1\end{pmatrix}x=\left[\begin{matrix}3\\14\\-11\\31\end{matrix}\right]$ 的通解，用向量形式表示。'
+solution: 增广矩阵的最简行阶梯形是 $\left(\begin{matrix}1 & 0 & 0 & -8 & 0 & -13\\0 & 1 & 0 & 4 & 0 & 4\\0 & 0 & 1 & 5 & 0 & 12\\0 & 0 & 0 & 0 & 1 & 0\end{matrix}\right)$。保留非主元变量作为自由参数，将主元变量移项求出后按参数分组。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A017，2009 学年第 1 学期期末 B 卷（线代.zip 内09年线性代数考试题（B）.pdf 及09级线性代数答案AB.docx）；据原件转排，参考解答独立推导。 第 5 题（10 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: $x=$ $\left(\begin{matrix}-13\\4\\12\\0\\0\end{matrix}\right)$ $+s$ $\left(\begin{matrix}8\\-4\\-5\\1\\0\end{matrix}\right)$，自由参数遍历实数。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

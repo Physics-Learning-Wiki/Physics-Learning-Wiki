@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001327
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**二、计算题 3（20 分）**
+
+
+  $F(k)=\int_{-\infty}^\infty\cos[k(x^2-1)]/(1+x^4)\,dx$。求 $\int_{-\infty}^\infty F(k)\,dk$。'
+solution: 令 $u=x^2-1$ 并合并正负半轴，则 $F(k)=\int_{-1}^\infty h(u)\cos(ku)du$，$h(u)=1/[\sqrt{1+u}(1+(1+u)^2)]$。将 $h$ 在 $u<-1$ 延零，它可积且在零邻域光滑。Fourier 反演（Dirichlet 积分）给出对称积分 $2\pi h(0)=\pi$。其余处的可积端点奇性不破坏零点的局部反演。
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A009，2024 期中小测题页节选（SYSU数理方法真题集锦.zip，数理期中小测1.jpg、2.jpg；不含无法核准指数的选择7）；据原件转排，参考解答独立推导。 二、计算题 3（20 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: $\pi$（按通常对称截断的反演极限）。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

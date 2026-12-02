@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001317
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**三、计算题 4（13 分）**
+
+
+  三维 Yukawa 势 $V(r)=e^{-mr}/(4\pi r)$ 的傅立叶变换为何？'
+solution: 以 $\mathbf k$ 为极轴，角积分为 $4\pi\sin(kr)/(kr)$。径向积分化为 $k^{-1}\int_0^\infty e^{-mr}\sin(kr)\,dr=1/(m^2+k^2)$。在 $k=0$ 取连续极限；如以对称归一化定义变换则再乘 $(2\pi)^{-3/2}$。
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A010，2024 学年第 1 学期随堂测验 A 卷（物理与天文学院；SYSU数理方法真题集锦.zip 内数理期中小测3.jpg、4.jpg）；据原件转排，参考解答独立推导。 三、计算题 4（13 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: 取 $\widetilde V(\mathbf k)=\int e^{-i\mathbf k\cdot\mathbf r}V(r)d^3r$，$m>0$ 时结果为 $1/(k^2+m^2)$。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

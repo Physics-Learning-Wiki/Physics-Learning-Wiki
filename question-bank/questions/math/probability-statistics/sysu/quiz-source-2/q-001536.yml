@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001536
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.probability-statistics
+concepts: []
+choice_order: fixed
+stem: '**一.6（3分）**
+
+
+  $X$ 的两点分布为 $P(X=a)=0.6,P(X=b)=p$，$a<b$，且 $E(X)=1.4,D(X)=0.24$，求 $a,b$。'
+authors:
+- name: OpenAI Codex（GPT-6，转写、复算与校勘）
+  kind: ai
+license: LicenseRef-Pending
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/09/02/2018%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E5%B0%8F%E6%B5%8B/
+  permission: 第三方原文再分发授权未核实，未附原件，公开转载许可待核。
+  ai_assisted: true
+  note: S006；test2.pdf 与配套 answer2.pdf。原卷无学校、学年；2018学年及小测归类来自学生帖而非卷面。 一.6（3分）；解答据随卷参考答案复核，非认证官方答案。
+type: single_choice
+choices:
+- id: A
+  content: $a=1,b=2$
+- id: B
+  content: $a=-1,b=2$
+- id: C
+  content: $a=1,b=-2$
+- id: D
+  content: $a=0,b=1$
+answer:
+  choice: A
+solution: $p=0.4$，方差为 $0.6\cdot0.4(b-a)^2=0.24$，故 $b-a=1$。再代入均值得 $a=1$。
+feedback:
+  correct: $p=0.4$，方差为 $0.6\cdot0.4(b-a)^2=0.24$，故 $b-a=1$。再代入均值得 $a=1$。
+  incorrect: 请区分题设所保证的性质与特殊情况下才能成立的结论。
+  choices:
+    A: 成立。$p=0.4$，方差为 $0.6\cdot0.4(b-a)^2=0.24$，故 $b-a=1$。再代入均值得 $a=1$。
+    B: 不符合本题全部条件。核对解答中的计算或判据。
+    C: 不符合本题全部条件。核对解答中的计算或判据。
+    D: 不符合本题全部条件。核对解答中的计算或判据。

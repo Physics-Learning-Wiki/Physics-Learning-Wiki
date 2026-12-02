@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001410
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+type: free_response
+choice_order: fixed
+stem: |-
+  **第4题（15分）**
+
+  （1）磁偶极子 $\mathbf m$ 与外磁场 $\mathbf B(\mathbf x)$ 无关，求相互作用能，导出力和力矩。（2）交变外场的复表示为 $\mathbf B_0(\mathbf x)e^{-i\omega t}$，小球的感应磁矩为 $\mathbf m(\mathbf x,t)=\beta\mathbf B_0(\mathbf x)e^{-i\omega t}/(\omega_0^2-\omega^2)$，$\beta,\omega_0$ 为实常数。求小球因磁化而获得的能量及周期平均。（3）求平均力，在小失谐 $\delta=\omega-\omega_0$ 时仅留主项。请说明能量所采用的物理定义。
+solution: 固定磁矩平移的力分量是 $F_i=\sum_jm_j\partial_i B_j$；转动 $\delta\mathbf m=\delta\boldsymbol\theta\times\mathbf m$ 给出 $\delta U=-\delta\boldsymbol\theta\cdot(\mathbf m\times\mathbf B)$。对同相无耗散的线性响应，先在力公式中代入 $\mathbf m_{\rm r}=\alpha\mathbf B_{\rm r}$，得到 $\mathbf F=(\alpha/2)\nabla|\mathbf B_{\rm r}|^2$，积分得到有效势，不能先代入固定偶极能再对感应矩求导。周期平均用 $\langle|\mathbf B_{\rm r}|^2\rangle=|\mathbf B_0|^2/2$。若（2）的“能量”仅指给定瞬时磁矩的耦合项，则该项本身为 $-\alpha|\mathbf B_{\rm r}|^2$，平均值为 $-\alpha|\mathbf B_0|^2/2$，不是机械总有效势。内部振子储能不能仅由这句话断定。近共振用 $\omega_0^2-\omega^2=-2\omega_0\delta-\delta^2$，须 $0<|\delta|\ll\omega_0$，不在无阻尼模型共振极点取值。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/07/24/2018%E7%BA%A7%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/2020%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
+  note: E04，电动力学，2019学年（考试日2020-06-30），第2学期，期末A。依据《2020电动力学期末考试.pdf》并与《2020电动力学期末考试（发布考题）.docx》互校，第4题（15分）。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（卷面开课单位）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 固定偶极有 $U=-\mathbf m\cdot\mathbf B$、$\mathbf F=\nabla_{\mathbf x}(\mathbf m\cdot\mathbf B)|_{\mathbf m}$、$\boldsymbol\tau=\mathbf m\times\mathbf B$。令 $\alpha=\beta/(\omega_0^2-\omega^2)$，物理场 $\mathbf B_{\rm r}=\Re(\mathbf B_0e^{-i\omega t})$。诱导偶极的机械有效势为 $-\alpha|\mathbf B_{\rm r}|^2/2$，周期平均 $-\alpha|\mathbf B_0|^2/4$。$\langle\mathbf F\rangle=\alpha\nabla|\mathbf B_0|^2/4\simeq-\beta\nabla|\mathbf B_0|^2/(8\omega_0\delta)$。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 区分固定和诱导磁矩，算对时间平均和失谐近似
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

@@ -1,0 +1,48 @@
+schema_version: 3
+id: q-001442
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.calculus
+concepts: []
+type: free_response
+choice_order: fixed
+stem: '**2.6（第2题共20分）**
+
+
+  求 $\int dx/(4+3\tan x)$。'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 请输入你的求解步骤或证明过程……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未掌握：未得出正确关键步骤或方法错误
+    points: 0
+  - id: partial
+    label: 部分掌握：关键思路正确，但在化简计算或论证中有偏差
+    points: 0.5
+  - id: complete
+    label: 基本掌握：推导严密规范，准确得出正确结论
+    points: 1
+reference_answer: $4x/25+(3/25)\ln|4\cos x+3\sin x|+C$。
+solution: 写成 $\cos x/(4\cos x+3\sin x)$。令 $D=4\cos x+3\sin x$，则 $4D+3D'=25\cos x$，在原式有定义的每个连通区间上积分。
+feedback:
+  correct: 可对照参考解答，核对关键等式与适用条件。
+  incorrect: 请重读题设，对照解答查找第一个不成立的步骤。
+provenance:
+  type: adapted
+  source: https://github.com/ConstHall/SYSU_SDCS_Final_Exams/blob/ad4589398c8e2c55b7e0185cdcbda47867f2e8b4/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90I%20%E6%9C%9F%E6%9C%AB%E8%AF%95%E5%8D%B7/2011%E5%B9%B4%E5%8D%B7/2011%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
+  note: A041，《2011期末考试.pdf》，2011年秋季，2.6（第2题共20分）。保留原条件、题型与顺序，调整数学排版。未附原答案，参考答案为独立推导。
+  permission: 未见逐卷公开转载授权，本次不上传原件。
+  ai_assisted: true
+authors:
+- name: OpenAI Codex（GPT-6，转写与解答整理）
+  kind: ai
+license: LicenseRef-Pending

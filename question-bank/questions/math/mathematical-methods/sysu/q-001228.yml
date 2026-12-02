@@ -1,0 +1,41 @@
+schema_version: 3
+id: q-001228
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**计算1（30分）**
+
+
+  真空半球区域，球面电势为 $V_0$，底面电势为零。求内部静电势。'
+solution: 跨底面作奇延拓，整球面上的边值为 $V_0\operatorname{sgn}(\cos\theta)$。展开球内正则调和函数，利用勒让德正交性得到系数。赤道边界跳跃不影响内部解。
+response:
+  format: plain_text
+  required: true
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得到正确的主要步骤
+    points: 0
+  - id: partial
+    label: 思路正确但有遗漏或计算错误
+    points: 0.5
+  - id: complete
+    label: 推理及结论完整正确
+    points: 1
+reference_answer: 令 $R$ 为半径并取极轴垂直底面，$V=V_0\sum_{\ell\text{ 奇}}(2\ell+1)(r/R)^\ell P_\ell(\cos\theta)\int_0^1P_\ell(u)du$。
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
+  permission: 公开转载授权待核实；提交者选择公开草稿，不等同于权利人授权。
+  ai_assisted: true
+  note: A012；offline_quiz_02.pdf；课堂练习，计算1（30分）。四页排印，标题MMP quiz paradise offline；不据合集名称推定学校年份或正式期末。 原件未附答案；参考答案与解析由 Codex 独立推导，非官方答案。
+authors:
+- name: 课堂练习编写者（未署名）
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending

@@ -1,0 +1,34 @@
+schema_version: 1
+id: math.mathematical-methods.sysu-2024-midterm-extract
+title: 中山大学数学物理方法 2024 期中小测题页节选（SYSU数理方法真题集锦.zip，数理期中小测1.jpg、2.jpg；不含无法核准指数的选择7）
+status: draft
+description: 按原题号排列。草稿待人工审核。
+tags:
+- 中山大学
+- 数学物理方法
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  order: fixed
+  questions:
+  - q-001318
+  - q-001319
+  - q-001320
+  - q-001321
+  - q-001322
+  - q-001323
+  - q-001324
+  - q-001325
+  - q-001326
+  - q-001327
+authors:
+- name: Codex
+  kind: ai
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A009，2024 期中小测题页节选（SYSU数理方法真题集锦.zip，数理期中小测1.jpg、2.jpg；不含无法核准指数的选择7）；据原件转排，参考解答独立推导。
+license: LicenseRef-Pending

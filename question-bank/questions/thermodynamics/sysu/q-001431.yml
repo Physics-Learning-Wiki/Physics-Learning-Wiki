@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001431
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.statistics
+type: free_response
+choice_order: fixed
+stem: |-
+  **计算题：回忆条目4（仅保留明确的两问）**
+
+  用正则系综求单原子气体的物态方程和内能。回忆只明确这两项，未保留原题其余问法；以下按经典、非相对论、无相互作用的单原子理想气体作答。
+solution: 取 $\beta=1/(k_{\rm B}T)$ 与热波长 $\lambda_T=h/\sqrt{2\pi m k_{\rm B}T}$。对 $N$ 个全同经典粒子，动量高斯积分与位置体积因子给正则配分函数 $Z_N=(V/\lambda_T^3)^N/N!$。由 $P=k_{\rm B}T(\partial_V\ln Z_N)_{T,N}$ 与 $U=-\partial_\beta\ln Z_N|_{V,N}$，加上 $\lambda_T\propto\sqrt\beta$ 得上述两式。若气体非理想或发生量子简并，回忆没有给出相应本构信息，不能直接沿用此结果。
+provenance:
+  type: adapted
+  source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Thermodynamics/README.md
+  note: T01，热力学与统计物理，2025-06-25，未明示，期末。依据《README.md》的回忆条目（非卷面逐字题文），计算题：回忆条目4（仅保留明确的两问）。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: HorseRunningWild（考后回忆）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $PV=Nk_{\rm B}T,\ U=\tfrac32 Nk_{\rm B}T$，能量零点取单粒子静止且不含静质量时的平动能为零。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 从配分函数分别导出压强和内能
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

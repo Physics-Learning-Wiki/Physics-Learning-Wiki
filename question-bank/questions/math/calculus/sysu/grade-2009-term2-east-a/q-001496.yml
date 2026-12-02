@@ -1,0 +1,48 @@
+schema_version: 3
+id: q-001496
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.calculus
+concepts: []
+type: free_response
+choice_order: fixed
+stem: '**二.3（6分）**
+
+
+  判别 $\sum_{n=1}^\infty x/(n^4+n^2x^2)$ 在 $\mathbb R$ 上的一致收敛性。'
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 请输入你的求解步骤或证明过程……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未掌握：未得出正确关键步骤或方法错误
+    points: 0
+  - id: partial
+    label: 部分掌握：关键思路正确，但在化简计算或论证中有偏差
+    points: 0.5
+  - id: complete
+    label: 基本掌握：推导严密规范，准确得出正确结论
+    points: 1
+reference_answer: 绝对且一致收敛。
+solution: 由 $n^2+x^2\ge2n|x|$，每项的绝对值不超过 $1/(2n^3)$，后者可求和。
+feedback:
+  correct: 可对照参考解答，核对关键等式与适用条件。
+  incorrect: 请重读题设，对照解答查找第一个不成立的步骤。
+provenance:
+  type: adapted
+  source: https://github.com/gear0803/SEITNoteBook/blob/40603ac4ca82aaca8695293bf2f2a7151ba92449/%E5%8C%97%E5%A4%A7%E7%89%88%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6/%E8%AF%95%E5%8D%B7/%E4%B8%8B%E5%86%8C/%E9%AB%98%E6%95%B0%E4%B8%8B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95/%E4%B8%9C%E6%A0%A1%E5%8C%BA09%E7%BA%A7%E9%AB%98%E6%95%B0%E4%B8%8B%E6%9C%9F%E6%9C%ABA%E5%8D%B7%281%29.pdf
+  note: X002，《东校区09级高数下期末A卷(1).pdf》，东校区09级第2学期（学年待核），二.3（6分）。保留原条件、题型与顺序，调整数学排版。按随卷附解核对并重新整理；未将其认定为校方标准答案。
+  permission: 来源 README 限同学私下学习，禁止二次上传或将仓库链接发表于公众平台；未获得权利人公开转载授权。
+  ai_assisted: true
+authors:
+- name: OpenAI Codex（GPT-6，转写与解答整理）
+  kind: ai
+license: LicenseRef-Pending

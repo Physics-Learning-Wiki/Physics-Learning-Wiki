@@ -1,0 +1,51 @@
+schema_version: 1
+id: math.mathematical-methods.sysu-2024-term1-inclass-a
+title: 中山大学数学物理方法 2024 学年第 1 学期随堂测验 A 卷（物理与天文学院；SYSU数理方法真题集锦.zip 内数理期中小测3.jpg、4.jpg）
+status: draft
+description: 按原题号排列。草稿待人工审核。
+tags:
+- 中山大学
+- 数学物理方法
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  order: fixed
+  questions:
+  - q-001298
+  - q-001299
+  - q-001300
+  - q-001301
+  - q-001302
+  - q-001303
+  - q-001304
+  - q-001305
+  - q-001306
+  - q-001307
+  - q-001308
+  - q-001309
+  - q-001310
+  - q-001311
+  - q-001312
+  - q-001313
+  - q-001314
+  - q-001315
+  - q-001316
+  - q-001317
+authors:
+- name: Codex
+  kind: ai
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A010，2024 学年第 1 学期随堂测验 A 卷（物理与天文学院；SYSU数理方法真题集锦.zip 内数理期中小测3.jpg、4.jpg）；据原件转排，参考解答独立推导。
+license: LicenseRef-Pending
+exam:
+  kind: course
+  school: 中山大学
+  course: 数学物理方法
+  paper: 随堂测验 A 卷
+  year: 2024
+  term: 1

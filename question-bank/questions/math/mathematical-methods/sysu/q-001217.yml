@@ -1,0 +1,43 @@
+schema_version: 3
+id: q-001217
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**选择6（5分）**
+
+
+  有多少个正实数 $\mu$ 同时满足 $J_0(\mu)=0$ 与 $J_3(\mu)/J_1(\mu)>0$？'
+solution: 在 $J_0$ 的零点，递推式给 $J_2=2J_1/\mu$、$J_3/J_1=8/\mu^2-1$。只须数 $\sqrt8$ 以下的正零点。前两个分别约2.4048、5.5201，故恰有一个。
+choices:
+- id: A
+  content: 0个
+- id: B
+  content: 1个
+- id: C
+  content: 2个
+- id: D
+  content: 无穷多个
+answer:
+  choice: B
+feedback:
+  correct: 在 $J_0$ 的零点，递推式给 $J_2=2J_1/\mu$、$J_3/J_1=8/\mu^2-1$。只须数 $\sqrt8$ 以下的正零点。前两个分别约2.4048、5.5201，故恰有一个。
+  incorrect: 核对下方参考解答。
+  choices:
+    A: 此项与解析给出的结果不符。
+    B: 此项与推导一致。
+    C: 此项与解析给出的结果不符。
+    D: 此项与解析给出的结果不符。
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
+  permission: 公开转载授权待核实；提交者选择公开草稿，不等同于权利人授权。
+  ai_assisted: true
+  note: A011；offline_quiz_01.pdf；课堂练习，选择6（5分）。四页排印，标题MMP quiz paradise offline；不据合集名称推定学校年份或正式期末。 原件未附答案；参考答案与解析由 Codex 独立推导，非官方答案。
+authors:
+- name: 课堂练习编写者（未署名）
+  kind: human
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending

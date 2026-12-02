@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001347
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**三、解答题 2（4 分）**
+
+
+  求向量 $(1,2,2,0),(2,4,4,0),(1,0,3,1),(0,4,-2,-2)$ 的秩与一个极大线性无关组。'
+solution: 第二向量是第一向量的2倍，第四向量是第一向量的2倍减第三向量的2倍，而第一、三向量不成比例。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A014，“07线数期末试卷”整理稿（线代.zip 内07线数期末试题.pdf；原校名与学年未证实，第一题下标有冲突）；据原件转排，参考解答独立推导。 三、解答题 2（4 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: 秩2，可取原组第1、3个向量。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

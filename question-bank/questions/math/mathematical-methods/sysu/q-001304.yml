@@ -1,0 +1,41 @@
+schema_version: 3
+id: q-001304
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**一、选择题 7（3 分）**
+
+
+  $\Gamma(7/2)$ 的值为？'
+solution: 三次递推给出 $(5/2)(3/2)(1/2)\Gamma(1/2)=15\sqrt\pi/8$。
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A010，2024 学年第 1 学期随堂测验 A 卷（物理与天文学院；SYSU数理方法真题集锦.zip 内数理期中小测3.jpg、4.jpg）；据原件转排，参考解答独立推导。 一、选择题 7（3 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $15\sqrt\pi/8$
+- id: B
+  content: $105\sqrt\pi/16$
+- id: C
+  content: $3\sqrt\pi/4$
+- id: D
+  content: $\sqrt\pi/2$
+answer:
+  choice: A
+feedback:
+  correct: 三次递推给出 $(5/2)(3/2)(1/2)\Gamma(1/2)=15\sqrt\pi/8$。
+  incorrect: 请对照解析逐一检查选项。
+  choices:
+    A: 符合上述推导。
+    B: 与解析所得结论不符。
+    C: 与解析所得结论不符。
+    D: 与解析所得结论不符。

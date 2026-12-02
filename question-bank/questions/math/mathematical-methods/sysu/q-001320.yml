@@ -1,0 +1,41 @@
+schema_version: 3
+id: q-001320
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**一、选择题 3（5 分）**
+
+
+  下列哪个多值函数在 $1<|z|<2$ 内不存在单值解析分支？'
+solution: 核心环路上 $z^2-1$ 和 $z^2+1$ 的绕数均为2，可取平方根分支，但前者的对数绕行增加 $4\pi i$。比值的零点、极点各一个，总绕数零。
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A009，2024 期中小测题页节选（SYSU数理方法真题集锦.zip，数理期中小测1.jpg、2.jpg；不含无法核准指数的选择7）；据原件转排，参考解答独立推导。 一、选择题 3（5 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $\sqrt{z^2-1}$
+- id: B
+  content: $\sqrt{z^2+1}$
+- id: C
+  content: $\ln(z^2-1)$
+- id: D
+  content: $\ln[(z-1)/(z+1)]$
+answer:
+  choice: C
+feedback:
+  correct: 核心环路上 $z^2-1$ 和 $z^2+1$ 的绕数均为2，可取平方根分支，但前者的对数绕行增加 $4\pi i$。比值的零点、极点各一个，总绕数零。
+  incorrect: 请对照解析逐一检查选项。
+  choices:
+    A: 与解析所得结论不符。
+    B: 与解析所得结论不符。
+    C: 符合上述推导。
+    D: 与解析所得结论不符。

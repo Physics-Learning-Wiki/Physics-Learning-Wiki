@@ -1,0 +1,49 @@
+schema_version: 1
+id: math.linear-algebra.sysu-source-mock-e
+title: 线性代数模拟试题 E（同资料包自测试题二）
+description: A028／A030，《线代.zip》内《模拟试题E.doc》《模拟试题E答案.doc》与《自测试题二.doc》《自测试题二答案.doc》。题目和答案仅标题不同，不是两套不同试卷，未见实际考试学年和学校卷头。 保留全部 24 个原作答项；原题文字与配套解答不相符之处随题说明。
+status: draft
+tags:
+- 线性代数
+- 模拟试题
+- 学生整理
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  order: fixed
+  questions:
+  - q-001614
+  - q-001615
+  - q-001616
+  - q-001617
+  - q-001618
+  - q-001619
+  - q-001620
+  - q-001621
+  - q-001622
+  - q-001623
+  - q-001624
+  - q-001625
+  - q-001626
+  - q-001627
+  - q-001628
+  - q-001629
+  - q-001630
+  - q-001631
+  - q-001632
+  - q-001633
+  - q-001634
+  - q-001635
+  - q-001636
+  - q-001637
+authors:
+- name: OpenAI Codex（GPT-6，公式转写与独立校核）
+  kind: ai
+license: LicenseRef-Pending
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 卷源为学生分享压缩包，未取得命题者或权利人公开转载授权；未附原件，公开转载许可待核。
+  ai_assisted: true
+  note: A028／A030，《线代.zip》内《模拟试题E.doc》《模拟试题E答案.doc》与《自测试题二.doc》《自测试题二答案.doc》。题目和答案仅标题不同，不是两套不同试卷，未见实际考试学年和学校卷头。

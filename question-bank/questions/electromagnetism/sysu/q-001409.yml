@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001409
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+type: free_response
+choice_order: fixed
+stem: |-
+  **第3题（10分）**
+
+  半径 $R$ 的球面电势已知为 $\varphi(\theta)=A\sin^2(\theta/2)$，$A$ 为常数，$\theta$ 为矢径与 $Z$ 轴夹角。球外真空且无电荷。用分离变量法求球外电势；卷面未指定无穷远边界。
+solution: 外域满足拉普拉斯方程，轴对称且在无穷远为零时，分离解为 $\sum_{\ell\ge0}b_\ell r^{-\ell-1}P_\ell(\cos\theta)$。在 $r=R$ 处用 $\sin^2(\theta/2)=(1-\cos\theta)/2$ 展开，匹配得 $b_0=AR/2$、$b_1=-AR^2/2$，其余为零。若仅要求无穷远有界，仍可任意加 $C(1-R/r)$，它在球面为零。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/07/24/2018%E7%BA%A7%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/2020%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
+  note: E04，电动力学，2019学年（考试日2020-06-30），第2学期，期末A。依据《2020电动力学期末考试.pdf》并与《2020电动力学期末考试（发布考题）.docx》互校，第3题（10分）。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（卷面开课单位）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 在孤立体系的条件 $\varphi(\infty)=0$ 下，$\varphi(r,\theta)=\frac A2\bigl(R/r-R^2\cos\theta/r^2\bigr)$。不限制远处场或电势，并不能由球面条件唯一确定外解。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 正确匹配零阶及一阶项，说明无穷远条件
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

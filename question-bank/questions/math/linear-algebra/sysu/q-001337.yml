@@ -1,0 +1,41 @@
+schema_version: 3
+id: q-001337
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**二、选择题 2（4 分）**
+
+
+  $\lambda x-y=a,\ -x+\lambda y=b$ 有唯一解时，$\lambda$ 满足什么条件？'
+solution: 系数行列式为 $\lambda^2-1$，非零即唯一可解。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A014，“07线数期末试卷”整理稿（线代.zip 内07线数期末试题.pdf；原校名与学年未证实，第一题下标有冲突）；据原件转排，参考解答独立推导。 二、选择题 2（4 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $1$
+- id: B
+  content: $-1$
+- id: C
+  content: 1或-1
+- id: D
+  content: 既非1也非-1
+answer:
+  choice: D
+feedback:
+  correct: 系数行列式为 $\lambda^2-1$，非零即唯一可解。
+  incorrect: 请对照解析逐一检查选项。
+  choices:
+    A: 与解析所得结论不符。
+    B: 与解析所得结论不符。
+    C: 与解析所得结论不符。
+    D: 符合上述推导。

@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001429
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.statistics
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题：回忆条目4**
+
+  什么是系综平均？分别列出微正则、正则、巨正则系综中固定的参量。
+solution: 微正则系综的可及微观态位于指定能壳内；正则系综中系统可和热库交换能量但不交换粒子；巨正则系综可同时交换能量和粒子。宏观固定参量没有要求每个微观态的能量和粒子数在三个系综中都一样。
+provenance:
+  type: adapted
+  source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Thermodynamics/README.md
+  note: T01，热力学与统计物理，2025-06-25，未明示，期末。依据《README.md》的回忆条目（非卷面逐字题文），简答题：回忆条目4。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: HorseRunningWild（考后回忆）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 系综平均为 $\langle A\rangle=\sum_s p_s A_s$，连续时按归一化概率密度作积分。常见的单组分系统分别固定 $(E,V,N)$、$(T,V,N)$、$(T,V,\mu)$。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 正确给出平均的权重及三类系综的约束
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

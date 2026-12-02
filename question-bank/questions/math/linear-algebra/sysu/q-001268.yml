@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001268
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**第 6 题（12 分）**
+
+
+  令 $E=[\varepsilon_1,\dots,\varepsilon_n]$ 和 $H=[\eta_1,\dots,\eta_n]$ 是 $V$ 的两个基底，$H=EM$。向量 $\alpha$ 在这两基底下的坐标分别为 $X,Y$，证明 $X=MY$。'
+solution: 将第二组基向量按第一组展开得到过渡矩阵的各列。代入坐标表达，$E(X-MY)=0$，因 $E$ 各列线性无关，括号内所有系数皆为零。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A016，2009 学年第 1 学期期末 A 卷（线代.zip 内09级线性代数A卷1.JPG、2.JPG；另附09级线性代数答案AB.docx）；据原件转排，参考解答独立推导。 第 6 题（12 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: $EX=\alpha=HY=EMY$，由基底坐标的唯一性可知 $X=MY$。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

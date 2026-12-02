@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001430
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.second-law
+type: free_response
+choice_order: fixed
+stem: |-
+  **计算题：回忆条目1**
+
+  一大块冰为 $0\,^\circ\mathrm C$，铁球质量为 $10\,\mathrm{kg}$、初温 $1000\,^\circ\mathrm C$。用卡诺定理求铁球降温至可达最低温度时能对外给出的最大功。回忆称卷面给了铁球热容，但没有保留其具体数值；请保留热容参数作答。
+solution: 在微元降温中，把铁球放出的热量 $-C(T)dT$ 送入可逆机，最大微元功为 $-(1-T_c/T)C(T)dT$。随温度降到 $T_c$，温差和可输出的功率趋零；再降温需要另行输入功或提供更冷热库。积分即得结果；不可把初温下的卡诺效率用于全部显热。
+provenance:
+  type: adapted
+  source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Thermodynamics/README.md
+  note: T01，热力学与统计物理，2025-06-25，未明示，期末。依据《README.md》的回忆条目（非卷面逐字题文），计算题：回忆条目1。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: HorseRunningWild（考后回忆）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 取冰作为恒温冷源，$T_c=273.15\,\mathrm K,\ T_i=1273.15\,\mathrm K$。最大输出功为 $W_{\max}=\int_{T_c}^{T_i}C(T)(1-T_c/T)\,dT$。若整球热容是常量 $C$，则 $W_{\max}=C[T_i-T_c-T_c\ln(T_i/T_c)]$；若给的是比热，则 $C=(10\,\mathrm{kg})c_{\rm Fe}$。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 以绝对温度积分可逆微元功，不猜热容值
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

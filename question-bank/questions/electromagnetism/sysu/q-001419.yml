@@ -1,0 +1,49 @@
+schema_version: 3
+id: q-001419
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.maxwell-waves
+type: free_response
+choice_order: fixed
+stem: |-
+  **第6题（20分）**
+
+  对大小为 $l$ 的局域单频电偶极源，已知偶极近似下的矢势 $\mathbf A_0=\mu_0\int_V\mathbf j(\mathbf r',t-r/c)\,dV'/(4\pi r)$。证明矢势可以用推迟的偶极矩 $[\mathbf p]=\mathbf p_0e^{-i\omega t}e^{i\omega r/c}$ 表示；求 $l\ll r\ll\lambda$ 近区的 $\mathbf B,\mathbf E$ 并简述能流。原卷附旋度叉积恒等式提示。
+solution: 电荷连续性与局域边界给 $\dot p_i=-\int x_i\partial_j j_j\,dV=\int j_i\,dV$，所以原积分为 $\mu_0[\dot{\mathbf p}]/(4\pi r)$。由洛伦兹规范或偶极推迟标势得 $\varphi=\{\mathbf n\cdot[\mathbf p]/r^2+\mathbf n\cdot[\dot{\mathbf p}]/(cr)\}/(4\pi\varepsilon_0)$。取 $\mathbf B=\nabla\times\mathbf A$ 得 $\mu_0([\dot{\mathbf p}]\times\mathbf n/r^2+[\ddot{\mathbf p}]\times\mathbf n/(cr))/(4\pi)$；取 $\mathbf E=-\nabla\varphi-\partial_t\mathbf A$，最高逆幂来自标势的 $r^{-2}$ 项，得到上述准静电场。其他电场项相对量级为 $kr$ 或 $(kr)^2$，磁场辐射项相对量级为 $kr$。因 $kr\ll1$，不能将远区横波关系 $E=cB$ 施于主近场；完整场的辐射项仍可输送非零周期平均净功率。
+provenance:
+  type: adapted
+  source: https://raw.githubusercontent.com/sysuexam/SYSU-Exam/master/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2019%E5%B9%B4-%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
+  note: E06，电动力学，2018学年（文件名2019），第2学期，期末A。依据《2019年-电动力学期末考试.pdf》，第6题（20分）。参考答案与解析为独立推导或说明，非考试提供的答案。
+  permission: 原题、整理稿和编排的公开转载许可待权利人核实。未附原件，转载许可待核。
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（卷面开课单位）
+  kind: human
+- name: OpenAI Codex（本地转写、独立参考解答）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $\mathbf A=\mu_0[\dot{\mathbf p}]/(4\pi r)$。记 $\mathbf n=\mathbf r/r$、$k=\omega/c$，近区电场首项为 $\{3\mathbf n(\mathbf n\cdot[\mathbf p])-[\mathbf p]\}/(4\pi\varepsilon_0r^3)$，磁场首项为 $\mu_0[\dot{\mathbf p}]\times\mathbf n/(4\pi r^2)$。对固定轴线振荡的偶极，首项电、磁场相差四分之一周期，主要能流往复；这不是宣称有限半径球面上严格没有平均辐射功率。
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 8000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 从局域电流推出势，给出近区阶次与能流意义
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

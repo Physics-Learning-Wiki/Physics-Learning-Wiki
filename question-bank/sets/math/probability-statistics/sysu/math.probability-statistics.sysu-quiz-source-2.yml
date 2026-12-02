@@ -1,0 +1,45 @@
+schema_version: 1
+id: math.probability-statistics.sysu-quiz-source-2
+title: 概率统计试卷（二）· 学生分享小测
+description: S006；test2.pdf 与配套 answer2.pdf。原卷无学校、学年；2018学年及小测归类来自学生帖而非卷面。 90分钟；共 19 个独立作答项。保留原题序、选项与卷面分值。
+status: draft
+tags:
+- 概率与数理统计
+- 学生整理
+- 中山大学资料线索
+- 小测
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  order: fixed
+  questions:
+  - q-001531
+  - q-001532
+  - q-001533
+  - q-001534
+  - q-001535
+  - q-001536
+  - q-001537
+  - q-001538
+  - q-001539
+  - q-001540
+  - q-001541
+  - q-001542
+  - q-001543
+  - q-001544
+  - q-001545
+  - q-001546
+  - q-001547
+  - q-001548
+  - q-001549
+authors:
+- name: OpenAI Codex（GPT-6，转写、复算与校勘）
+  kind: ai
+license: LicenseRef-Pending
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/09/02/2018%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E5%B0%8F%E6%B5%8B/
+  permission: 第三方原文再分发授权未核实，未附原件，公开转载许可待核。
+  ai_assisted: true
+  note: S006；test2.pdf 与配套 answer2.pdf。原卷无学校、学年；2018学年及小测归类来自学生帖而非卷面。

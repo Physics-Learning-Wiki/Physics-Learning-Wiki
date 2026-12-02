@@ -1,0 +1,41 @@
+schema_version: 3
+id: q-001301
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**一、选择题 4（3 分）**
+
+
+  哪一个函数在整个复平面上解析？（$z=x+iy$，$z^*$ 为复共轭。）'
+solution: C 等于 $iz^2$，是整函数。其余各式对 $\bar z$ 有非平凡依赖，在开集上不满足柯西–黎曼条件。
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A010，2024 学年第 1 学期随堂测验 A 卷（物理与天文学院；SYSU数理方法真题集锦.zip 内数理期中小测3.jpg、4.jpg）；据原件转排，参考解答独立推导。 一、选择题 4（3 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $|z|^2$
+- id: B
+  content: $z\operatorname{Im}z$
+- id: C
+  content: $-2xy+i(x^2-y^2)$
+- id: D
+  content: $iz^*$
+answer:
+  choice: C
+feedback:
+  correct: C 等于 $iz^2$，是整函数。其余各式对 $\bar z$ 有非平凡依赖，在开集上不满足柯西–黎曼条件。
+  incorrect: 请对照解析逐一检查选项。
+  choices:
+    A: 与解析所得结论不符。
+    B: 与解析所得结论不符。
+    C: 符合上述推导。
+    D: 与解析所得结论不符。

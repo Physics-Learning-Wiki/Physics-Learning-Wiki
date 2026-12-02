@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001603
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.linear-algebra
+concepts: []
+choice_order: fixed
+stem: |-
+  **二.3（2分）**
+
+  $\alpha_1,\ldots,\alpha_s$ 线性相关的充要条件是哪项？
+authors:
+- name: OpenAI Codex（GPT-6，公式转写与独立校核）
+  kind: ai
+license: LicenseRef-Pending
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 卷源为学生分享压缩包，未取得命题者或权利人公开转载授权；未附原件，公开转载许可待核。
+  ai_assisted: true
+  note: A027／A029，《线代.zip》内《模拟试题D.doc》《模拟试题D答案.doc》。与《自测试题一.doc》及同名配套答案除标题外相同。二.3（2分）。参照随卷答案并独立复核，勘误或歧义在解析中明示；非官方答案。
+type: single_choice
+choices:
+- id: A
+  content: 向量组中含零向量
+- id: B
+  content: 有两个向量对应分量成比例
+- id: C
+  content: 每个向量都可以由其余向量表示
+- id: D
+  content: 至少一个向量可以由其余向量线性表示
+answer:
+  choice: D
+solution: 非平凡零组合中至少有一个系数非零，将对应向量移到等式一侧即可。反向把表示式移项即得非平凡零组合。
+feedback:
+  correct: 非平凡零组合中至少有一个系数非零，将对应向量移到等式一侧即可。反向把表示式移项即得非平凡零组合。
+  incorrect: 检查解析给出的判据及其适用条件。
+  choices:
+    A: 此项不满足题中条件。请对照解析核实。
+    B: 此项不满足题中条件。请对照解析核实。
+    C: 此项不满足题中条件。请对照解析核实。
+    D: 非平凡零组合中至少有一个系数非零，将对应向量移到等式一侧即可。反向把表示式移项即得非平凡零组合。

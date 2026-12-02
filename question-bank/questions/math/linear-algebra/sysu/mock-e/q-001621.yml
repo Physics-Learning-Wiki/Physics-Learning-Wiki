@@ -1,0 +1,48 @@
+schema_version: 3
+id: q-001621
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.linear-algebra
+concepts: []
+choice_order: fixed
+stem: |-
+  **一.8（2分）**
+
+  三阶矩阵的三个特征值为 $-1,-1,8$，求其行列式。
+authors:
+- name: OpenAI Codex（GPT-6，公式转写与独立校核）
+  kind: ai
+license: LicenseRef-Pending
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 卷源为学生分享压缩包，未取得命题者或权利人公开转载授权；未附原件，公开转载许可待核。
+  ai_assisted: true
+  note: A028／A030，《线代.zip》内《模拟试题E.doc》《模拟试题E答案.doc》。与《自测试题二.doc》及同名配套答案除标题外相同。一.8（2分）。参照随卷答案并独立复核，勘误或歧义在解析中明示；非官方答案。
+type: free_response
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 请输入你的求解步骤或证明过程……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未掌握：未得出正确关键步骤或方法错误
+    points: 0
+  - id: partial
+    label: 部分掌握：关键思路正确，但在化简计算或论证中有偏差
+    points: 0.5
+  - id: complete
+    label: 结论及推导与核对说明相符；若原卷有歧义，能区分两种读法。
+    points: 1
+reference_answer: $8$。
+solution: 行列式是全部特征值按代数重数计的乘积，$(-1)^2\cdot8=8$。
+feedback:
+  correct: 核对结论及解题步骤。
+  incorrect: 对照解析检查运算及论证。

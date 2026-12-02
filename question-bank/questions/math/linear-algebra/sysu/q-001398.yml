@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001398
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**五（15 分）**
+
+
+  讨论 $\lambda$ 取何值时，$\begin{pmatrix}2&\lambda&-1\\\lambda&-1&1\\4&5&-5\end{pmatrix}x=(1,2,-1)^T$ 无解、有唯一解或无穷多解；无穷多解时求通解。'
+solution: 系数行列式为 $(\lambda-1)(5\lambda+4)$。代 $1$ 后行化简给出 $x_1=1,x_2-x_3=-1$；代 $-4/5$ 后增广列出现主元，即出现矛盾行。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A023，2017 学年第 1 学期模拟期末（线代.zip 内线代2017（期末模拟V2).pdf；另有方法提示；卷头称10题，正文1至9共100分）；据原件转排，参考解答独立推导。 五（15 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: $\lambda=-4/5$ 无解；$\lambda=1$ 时 $x=(1,s-1,s)^T$；其他值唯一解。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

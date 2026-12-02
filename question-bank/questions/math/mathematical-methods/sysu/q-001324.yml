@@ -1,0 +1,41 @@
+schema_version: 3
+id: q-001324
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**一、选择题 8（5 分）**
+
+
+  $\sqrt{2\pi}\,\delta(x^2-1)$ 的傅里叶变换是哪项？'
+solution: 按与选项匹配的对称归一化，$\delta(x^2-1)=[\delta(x-1)+\delta(x+1)]/2$，其两指数贡献平均为 $\cos k$。
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A009，2024 期中小测题页节选（SYSU数理方法真题集锦.zip，数理期中小测1.jpg、2.jpg；不含无法核准指数的选择7）；据原件转排，参考解答独立推导。 一、选择题 8（5 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $1$
+- id: B
+  content: $\cos k$
+- id: C
+  content: $\sin k$
+- id: D
+  content: $\sin k/k$
+answer:
+  choice: B
+feedback:
+  correct: 按与选项匹配的对称归一化，$\delta(x^2-1)=[\delta(x-1)+\delta(x+1)]/2$，其两指数贡献平均为 $\cos k$。
+  incorrect: 请对照解析逐一检查选项。
+  choices:
+    A: 与解析所得结论不符。
+    B: 符合上述推导。
+    C: 与解析所得结论不符。
+    D: 与解析所得结论不符。

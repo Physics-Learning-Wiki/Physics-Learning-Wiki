@@ -1,0 +1,41 @@
+schema_version: 1
+id: math.linear-algebra.sysu-2009-term1-b
+title: 中山大学线性代数 2009 学年第 1 学期期末 B 卷（线代.zip 内09年线性代数考试题（B）.pdf 及09级线性代数答案AB.docx）
+status: draft
+description: 按原题号排列。草稿待人工审核。
+tags:
+- 中山大学
+- 线性代数
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  order: fixed
+  questions:
+  - q-001273
+  - q-001274
+  - q-001275
+  - q-001276
+  - q-001277
+  - q-001278
+  - q-001279
+  - q-001270
+  - q-001280
+  - q-001281
+authors:
+- name: Codex
+  kind: ai
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A017，2009 学年第 1 学期期末 B 卷（线代.zip 内09年线性代数考试题（B）.pdf 及09级线性代数答案AB.docx）；据原件转排，参考解答独立推导。
+license: LicenseRef-Pending
+exam:
+  kind: course
+  school: 中山大学
+  course: 线性代数
+  paper: 期末 B 卷
+  year: 2009
+  term: 1

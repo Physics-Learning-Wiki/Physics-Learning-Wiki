@@ -1,0 +1,53 @@
+schema_version: 3
+id: q-001585
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.linear-algebra
+concepts: []
+choice_order: fixed
+stem: '**四（10分）**
+
+
+  设四维向量空间$V$的两个基（Ⅰ）：$\alpha _{1},\alpha _{2},\alpha _{3},\alpha _{4}$和（Ⅱ）：$\beta _{1},\beta _{2},\beta _{3},\beta
+  _{4}$满足 $\left\{\begin{matrix}\alpha _{1}+2\alpha _{2}=\beta _{3} \\ \alpha _{2}+2\alpha _{3}=\beta _{4}\end{matrix}\right.$
+  $\left\{\begin{matrix}\beta _{1}+2\beta _{2}=\alpha _{3} \\ \beta _{2}+2\beta _{3}=\alpha _{4}\end{matrix}\right.$
+  求由基（Ⅰ）到基（Ⅱ）的过渡矩阵C： 求向量$\alpha =\alpha _{1}+2\alpha _{2}+3\alpha _{3}+4\alpha _{4}$在基（Ⅱ）下的坐标。'
+authors:
+- name: OpenAI Codex（GPT-6，公式转写与独立校核）
+  kind: ai
+license: LicenseRef-Pending
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 卷源为学生分享压缩包，未取得命题者或权利人公开转载授权；未附原件，公开转载许可待核。
+  ai_assisted: true
+  note: A026；线代.zip 内《模拟试题C.doc》《模拟试题C答案.doc》。无卷面校名、学年或正式考试标识。 四（10分）；依据配套参考答案复算，题意歧义或附解错误见解析。
+type: free_response
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 8
+  placeholder: 请输入你的求解步骤或证明过程……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未掌握：未得出正确关键步骤或方法错误
+    points: 0
+  - id: partial
+    label: 部分掌握：关键思路正确，但在化简计算或论证中有偏差
+    points: 0.5
+  - id: complete
+    label: 基本掌握：推导严密规范，准确得出正确结论
+    points: 1
+reference_answer: 按 $(\beta_i)=(\alpha_i)C$ 的列基约定，$C=\begin{pmatrix}4&-2&1&0\\8&-4&2&1\\1&0&0&2\\-2&1&0&0\end{pmatrix}$；所求坐标为
+  $(3,10,9,0)^T$。
+solution: 先由前两关系得 $\beta_3=\alpha_1+2\alpha_2,\beta_4=\alpha_2+2\alpha_3$，再依次解 $\beta_2=\alpha_4-2\beta_3,\beta_1=\alpha_3-2\beta_2$。排列四列即得
+  $C$；解 $Cv=(1,2,3,4)^T$。
+feedback:
+  correct: 可将结果代回原方程或相应定义。
+  incorrect: 请核对题干与解答中的关键条件。

@@ -1,0 +1,41 @@
+schema_version: 3
+id: q-001321
+version: 1
+status: draft
+locale: zh-CN
+type: single_choice
+choice_order: fixed
+stem: '**一、选择题 4（5 分）**
+
+
+  复平面原点是下列哪个函数的孤立奇点？'
+solution: C 化为 $e^{-1/z}$，在穿孔邻域解析且在零点有本性奇点。其余分母均有趋于零的零点序列，故零点不是孤立奇点。
+provenance:
+  type: adapted
+  source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A009，2024 期中小测题页节选（SYSU数理方法真题集锦.zip，数理期中小测1.jpg、2.jpg；不含无法核准指数的选择7）；据原件转排，参考解答独立推导。 一、选择题 4（5 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $1/\sin(1/z)$
+- id: B
+  content: $1/\cosh(1/z)$
+- id: C
+  content: $1/[\cosh(1/z)+\sinh(1/z)]$
+- id: D
+  content: $1/[\cos(1/z)+\sin(1/z)]$
+answer:
+  choice: C
+feedback:
+  correct: C 化为 $e^{-1/z}$，在穿孔邻域解析且在零点有本性奇点。其余分母均有趋于零的零点序列，故零点不是孤立奇点。
+  incorrect: 请对照解析逐一检查选项。
+  choices:
+    A: 与解析所得结论不符。
+    B: 与解析所得结论不符。
+    C: 符合上述推导。
+    D: 与解析所得结论不符。

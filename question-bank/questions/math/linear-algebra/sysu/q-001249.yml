@@ -1,0 +1,44 @@
+schema_version: 3
+id: q-001249
+version: 1
+status: draft
+locale: zh-CN
+type: free_response
+choice_order: fixed
+stem: '**二、计算题 7（13 分）**
+
+
+  设 $A=\begin{pmatrix}3&-4\\1&-2\end{pmatrix}$。求可逆矩阵 $P$ 使 $P^{-1}AP$ 为对角阵（8 分），计算 $A^{2018}$（5 分）。'
+solution: 特征多项式是 $(t-2)(t+1)$，对应特征向量 $(4,1)^T,(1,1)^T$。于是 $A^{2018}=P\,\mathrm{diag}(2^{2018},1)P^{-1}$，其中 $P^{-1}=\frac13\begin{pmatrix}1&-1\\-1&4\end{pmatrix}$。
+provenance:
+  type: adapted
+  source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
+  permission: 第三方题面、参考答案及整卷编排均无已确认的公开转载许可。未附原件。
+  ai_assisted: true
+  note: A022，2017 学年第 1 学期期末 A 卷（线代.zip 内线代2017期末考试卷.pdf；配套参考答案.pdf另存，有手写批注）；据原件转排，参考解答独立推导。 二、计算题 7（13 分）
+authors:
+- name: Codex
+  kind: ai
+license: LicenseRef-Pending
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 6000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未得出所求结果
+    points: 0
+  - id: partial
+    label: 方法正确但计算或子问有遗漏
+    points: 0.5
+  - id: complete
+    label: 所求结果及必要理由正确
+    points: 1
+reference_answer: 可取 $P=\begin{pmatrix}4&1\\1&1\end{pmatrix}$，对角元为 $2,-1$。令 $N=2^{2018}$，则 $A^{2018}=\frac13\begin{pmatrix}4N-1&4-4N\\N-1&4-N\end{pmatrix}$。
+feedback:
+  correct: 核对参考解答；等价的表达也可。
+  incorrect: 检查条件、计算步骤及最终形式。

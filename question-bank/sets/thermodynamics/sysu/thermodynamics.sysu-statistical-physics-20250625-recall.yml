@@ -1,0 +1,36 @@
+schema_version: 1
+id: thermodynamics.sysu-statistical-physics-20250625-recall
+title: 中山大学热力学与统计物理 2025 年 6 月 25 日期末回忆节选
+description: 保留三条简答、两条计算，以回忆条目定位；未明确的数值、条件和原卷题号不补写。
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 热力学与统计物理
+  paper: 期末回忆节选
+tags:
+- 考试回忆
+- 中山大学
+- 热力学与统计物理
+- 期末回忆节选
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - q-001427
+  - q-001428
+  - q-001429
+  - q-001430
+  - q-001431
+  order: fixed
+provenance:
+  type: adapted
+  source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Thermodynamics/README.md
+  note: T01，《README.md》。保留三条简答、两条计算，以回忆条目定位；未明确的数值、条件和原卷题号不补写。 参考答案为独立解答，不是原卷配套答案。
+  permission: 原试题与整理版的公开转载授权待核实。未附原件；公开草稿待权利人和人工审核。
+  ai_assisted: true
+license: LicenseRef-Pending
+authors:
+- name: OpenAI Codex（转写与本地组卷）
+  kind: ai
