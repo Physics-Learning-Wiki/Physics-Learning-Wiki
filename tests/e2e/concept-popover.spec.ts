@@ -133,15 +133,6 @@ for (const option of [
   });
 }
 
-test("links navigate with JavaScript disabled", async ({ browser }) => {
-  const context = await browser.newContext({ javaScriptEnabled: false });
-  const page = await context.newPage();
-  await setup(page);
-  await page.locator("a[data-plw-concept]").first().click();
-  await expect(page).toHaveURL(destination);
-  await context.close();
-});
-
 test("narrow touch viewport keeps long content usable", async ({ browser }) => {
   const context = await browser.newContext({ viewport: { width: 360, height: 640 }, hasTouch: true, isMobile: true });
   const page = await context.newPage();

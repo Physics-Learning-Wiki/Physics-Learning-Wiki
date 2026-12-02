@@ -49,8 +49,7 @@ jobs:
           PLW_QUIZ_PREVIEW: ''
         run: |
           test -z "$PLW_QUIZ_PREVIEW"
-          uv run python -m scripts.question_bank validate --include-drafts
-          uv run python -m scripts.question_bank coverage
+          uv run python -m scripts.question_bank validate --include-drafts --coverage
       - name: Run test matrix
         run: |
           uv run pytest tests/question_bank tests/integration tests/seo
@@ -107,7 +106,25 @@ jobs:
         run: corepack yarn playwright install --with-deps chromium
       - name: Run browser behavior gate
         id: browser-gate
-        run: corepack yarn e2e
+        env:
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          suite=e2e
+          # Compare the tested merge tree to its PR base. Missing or unfamiliar
+          # changes, including additions, deletions and renames, use the full suite.
+          if [[ "$GITHUB_EVENT_NAME" == pull_request && -n "$PR_BASE_SHA" ]] &&
+             changes=$(git diff --no-renames --name-status "$PR_BASE_SHA" HEAD --) &&
+             [[ -n "$changes" ]]; then
+            suite=e2e:smoke
+            while IFS= read -r change; do
+              case "$change" in
+                $'M\tdata/contributors-generated.json'|$'M\tdocs/intro/contributors.md') ;;
+                *) suite=e2e; break ;;
+              esac
+            done <<< "$changes"
+          fi
+          echo "Running browser suite: $suite"
+          corepack yarn "$suite"
       - name: Upload browser failure diagnostics
         if: ${{ failure() && steps.browser-gate.outcome == 'failure' }}
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

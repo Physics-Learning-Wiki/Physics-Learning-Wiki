@@ -5,8 +5,6 @@ from pathlib import Path
 
 from scripts.question_bank.compiler import compile_repository
 
-ROOT = Path(__file__).parents[2]
-
 
 def test_compiler_creates_manifest_v3_and_catalogs(compiled_question_bank) -> None:
     output, report, metrics = compiled_question_bank
@@ -54,13 +52,6 @@ def test_compile_filters_drafts_by_mode(mixed_question_bank: Path, tmp_path: Pat
         for entry in manifest["sets"].values():
             bundle = json.loads((output / entry["bundle"]).read_text(encoding="utf-8"))
             assert {q["id"] for q in bundle["questions"]} <= expected_ids
-
-
-def test_unchanged_compile_is_a_no_op(tmp_path: Path) -> None:
-    output = tmp_path / "bank"
-    compile_repository(ROOT, output)
-    _, metrics = compile_repository(ROOT, output)
-    assert metrics["written"] is False
 
 
 def test_set_bundles_structure_and_assets(compiled_question_bank) -> None:

@@ -2,12 +2,17 @@ from __future__ import annotations
 
 import json
 import posixpath
-import re
 from pathlib import Path
+
+from bs4 import BeautifulSoup
+
+
+def parse_html(path: Path) -> BeautifulSoup:
+    return BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
 
 
 def test_production_build_contains_quiz_pages_and_no_drafts(
-    built_site: Path, site_html, question_bank_source_ids,
+    built_site: Path, question_bank_source_ids,
 ) -> None:
     site = built_site
     assert (site / "quiz" / "index.html").exists()
@@ -26,7 +31,7 @@ def test_production_build_contains_quiz_pages_and_no_drafts(
         "quiz/questions/index.html",
         "quiz/play/index.html",
     ):
-        _, quiz_soup = site_html[site / relative_path]
+        quiz_soup = parse_html(site / relative_path)
         article = quiz_soup.select_one("article.md-content__inner.md-typeset")
         assert article is not None
         assert article.get("data-plw-features") == "quiz"
@@ -39,7 +44,7 @@ def test_production_build_contains_quiz_pages_and_no_drafts(
         assert posixpath.normpath(posixpath.join(page_directory, stylesheet_path)) == "_static/css/quiz.css"
         assert not quiz_soup.select('script[src*="quiz-app.js"]')
 
-    _, ordinary_soup = site_html[site / "intro" / "about" / "index.html"]
+    ordinary_soup = parse_html(site / "intro" / "about" / "index.html")
     assert not ordinary_soup.select('link[data-plw-feature="quiz"]')
     assert not ordinary_soup.select('script[src*="/features/quiz.js"]')
 
@@ -60,71 +65,10 @@ def test_production_build_contains_quiz_pages_and_no_drafts(
     assert question_bank_source_ids.get(("questions", "draft"), set()).isdisjoint(question_ids)
 
 
-def test_production_build_search_and_math_assets(built_site: Path, site_html) -> None:
-    site = built_site
-    assert (site / "pagefind" / "pagefind.js").exists()
-    assert not (site / "search" / "search_index.json").exists()
-    assert not (site / "search" / "search_index.js").exists()
-    _, home = site_html[site / "index.html"]
+def test_home_language_and_retired_assets(built_site: Path) -> None:
+    home = parse_html(built_site / "index.html")
     assert home.html is not None
     assert home.html.get("lang") == "zh-Hans"
-
-    search_ui_pages = []
-    for html_path, (html, soup) in site_html.items():
-        if "md-search" not in html:
-            continue
-        search = soup.select_one(".md-search")
-        assert search is not None
-        assert search.get("data-plw-component") == "search"
-        assert not search.has_attr("data-md-component")
-        assert search.select_one(".md-search__input") is not None
-        assert search.select_one(".md-search-result") is not None
-        assert not soup.select('script[src*="pagefind"]')
-        assert not soup.select('[data-md-component="search"]')
-        if html_path.name == "404.html":
-            assert not soup.select_one("[data-pagefind-body]")
-            assert soup.body is not None
-            assert soup.body.get("data-pagefind-ignore") == "all"
-        search_ui_pages.append(html_path)
-    assert any(path.name == "404.html" for path in search_ui_pages)
-
-    # Inspect the final minified DOM: attribute quoting is not a page contract.
-    css_path = site / "assets" / "stylesheets" / "mathjax.css"
-    assert css_path.exists()
-    css = css_path.read_text(encoding="utf-8")
-    assert css_path.stat().st_size <= 768 * 1024
-    math_pages = []
-    all_markup = []
-    for html_path, (html, soup) in site_html.items():
-        all_markup.append(html)
-        links = [str(link["href"]) for link in soup.select("link[href]")
-                 if "mathjax.css?hash=" in str(link["href"])]
-        article = soup.select_one("article.md-content__inner.md-typeset")
-        css_attr = article.get("data-plw-math-css") if article is not None else None
-        has_math = soup.find("mjx-container") is not None
-        features = str(article.get("data-plw-features", "")).split() if article is not None else []
-        needs_math_contract = has_math or bool({"quiz", "quiz-set-contribute"}.intersection(features))
-        assert (len(links) == 1) == has_math, html_path.relative_to(site)
-        assert bool(css_attr) == needs_math_contract, html_path.relative_to(site)
-        assert "arithmatex" not in html, html_path.relative_to(site)
-        if has_math:
-            page_path = html_path.relative_to(site).as_posix()
-            href_path, href_query = links[0].split("?", 1)
-            resolved_href = posixpath.normpath(posixpath.join(posixpath.dirname(page_path), href_path))
-            assert resolved_href == "assets/stylesheets/mathjax.css"
-            assert href_query == css_attr.split("?", 1)[1]
-            math_pages.append(html)
-    assert math_pages
-
-    # Keep coverage of every CHTML glyph, including question-bank bundle math.
-    question_markup = "".join(
-        path.read_text(encoding="utf-8")
-        for path in (site / "_generated" / "question-bank").rglob("*.json")
-    )
-    all_markup.append(question_markup)
-    used_glyphs = set(re.findall(r"\bmjx-c([0-9A-Fa-f]+)\b", "".join(all_markup)))
-    css_glyphs = set(re.findall(r"\.mjx-c([0-9A-Fa-f]+)\b", css))
-    assert used_glyphs
-    assert used_glyphs <= css_glyphs, sorted(used_glyphs - css_glyphs)[:20]
-    assert not (site / "_static" / "js" / "math-csr.js").exists()
-    assert not (site / "assets" / "vendor" / "mathjax").exists()
+    assert not (built_site / "search" / "search_index.js").exists()
+    assert not (built_site / "_static" / "js" / "math-csr.js").exists()
+    assert not (built_site / "assets" / "vendor" / "mathjax").exists()

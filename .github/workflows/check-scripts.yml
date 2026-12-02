@@ -31,12 +31,5 @@ jobs:
 
       - name: Check Prettier Format
         run: corepack yarn scripts:format:check
-      - name: Check TypeScript Compile
-        # Node build tools use the root config; browser modules own stricter
-        # configs (including their tests). Do not mix in theme or E2E projects.
-        run: |
-          corepack yarn tsc
-          corepack yarn quiz:typecheck
-          corepack yarn runtime:typecheck
-          corepack yarn forms:typecheck
-          corepack yarn features:typecheck
+      - name: Typecheck Node build tools
+        run: corepack yarn tsc

@@ -34,8 +34,9 @@ def test_coverage_data_structure(mixed_question_bank: Path) -> None:
 
 def test_cli_validate_and_coverage_commands(mixed_question_bank: Path, monkeypatch, capsys) -> None:
     monkeypatch.chdir(mixed_question_bank)
-    code_val = main(["validate"])
+    code_val = main(["validate", "--include-drafts", "--coverage"])
     assert code_val == 0
+    assert "题库资源概况" in capsys.readouterr().out
 
     code_cov = main(["coverage", "--format", "json"])
     assert code_cov == 0

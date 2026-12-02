@@ -107,14 +107,16 @@ def test_build_and_release_workflow_contracts():
     assert build["concurrency"]["cancel-in-progress"] == "true"
     assert "github.event.pull_request.number || github.ref" in build["concurrency"]["group"]
     source_commands = "\n".join(step.get("run", "") for step in jobs["tests"]["steps"])
-    assert "validate --include-drafts" in source_commands
+    assert "validate --include-drafts --coverage" in source_commands
     assert "corepack yarn quiz:format:check" in source_commands
     assert "playwright install" not in source_commands
     assert not (workflows / "check-question-bank.yml").exists()
     site_commands = "\n".join(step.get("run", "") for step in jobs["site"]["steps"])
     assert site_commands.count("./scripts/build/build-site.sh") == 1
     assert "uv run pytest tests/site --built-site-dir=site" in site_commands
-    assert "corepack yarn e2e" in site_commands
+    browser_gate = next(step for step in jobs["site"]["steps"] if step.get("id") == "browser-gate")
+    assert "if" not in browser_gate
+    assert 'corepack yarn "$suite"' in browser_gate["run"]
     assert "perf:audit" not in site_commands
     uploaded = {
         step["with"]["name"]

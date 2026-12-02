@@ -1,6 +1,5 @@
 from pathlib import Path
 
-from bs4 import BeautifulSoup
 import pytest
 
 from scripts.question_bank.loader import load_tree
@@ -28,15 +27,6 @@ def built_site(pytestconfig: pytest.Config) -> Path:
     if missing:
         raise pytest.UsageError(f"Incomplete production site at {site}: missing {', '.join(missing)}")
     return site
-
-
-@pytest.fixture(scope="session")
-def site_html(built_site: Path) -> dict[Path, tuple[str, BeautifulSoup]]:
-    pages = {}
-    for path in sorted(built_site.rglob("*.html")):
-        html = path.read_text(encoding="utf-8")
-        pages[path] = html, BeautifulSoup(html, "html.parser")
-    return pages
 
 
 @pytest.fixture(scope="session")

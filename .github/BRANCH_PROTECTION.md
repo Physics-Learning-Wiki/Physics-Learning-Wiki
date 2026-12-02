@@ -21,7 +21,9 @@
 | 检查项名称 (Context) | 来源工作流 | 职责与保护内容 |
 | :--- | :--- | :--- |
 | `Check Characters` | `.github/workflows/check-characters.yml` | 校验 Markdown 标点符号规范、全角句号、防止混排字符 |
-| `Physics-Learning-Wiki Page Build` | `.github/workflows/build.yml` | 全量题库校验、全量测试矩阵（pytest、typecheck、Playwright）、MkDocs 全站构建与页面审计 |
+| `Physics-Learning-Wiki Page Build` | `.github/workflows/build.yml` | 全量题库校验、源码测试与类型检查、MkDocs 全站构建、页面审计和浏览器检查 |
+
+仅修改 `docs/intro/contributors.md`、`data/contributors-generated.json` 中一个或两个现有文件的 PR，运行普通页面导航和贡献者墙两项浏览器检查．其余 PR、主分支推送和手动构建运行全套 Playwright．
 
 > `Physics-Learning-Wiki Page Build` 是 Build 工作流的汇总 Job，每个 PR 都会执行．源码检查与生产构建分别在 `tests`、`site` 中并行运行，汇总 Job 通过 `always()` 检查两者，只有全部成功才通过；失败、取消或跳过均不能满足门禁．原 `Check Question Bank` 的草稿校验与 quiz 格式检查已合并到 Build，不再保留重复工作流．必需检查名称及分支保护配置保持不变．
 

@@ -126,6 +126,37 @@ function parsePage(html) {
   return parse(html, { comment: false });
 }
 
+function collectMathGlyphs(markup, usedGlyphs) {
+  for (const match of markup.matchAll(/\bmjx-c([0-9A-Fa-f]+)\b/g)) usedGlyphs.add(match[1]);
+}
+
+function checkPageMath(page, failures) {
+  const article = page.root.querySelector("article.md-content__inner.md-typeset");
+  const features = (article?.getAttribute("data-plw-features") ?? "").split(/\s+/);
+  const declaredCss = article?.getAttribute("data-plw-math-css");
+  const hasMath = page.html.includes("mjx-container") && Boolean(page.root.querySelector("mjx-container"));
+  const needsCss = hasMath || features.includes("quiz") || features.includes("quiz-set-contribute");
+  const links = page.references.links.filter(link => /mathjax\.css(?:\?|$)/i.test(link.href));
+  const expectedLinks = hasMath ? 1 : 0;
+  if (page.html.includes("arithmatex")) failures.push(`${page.path}: unrendered arithmatex markup`);
+  if (Boolean(declaredCss) !== needsCss) failures.push(`${page.path}: unexpected or missing data-plw-math-css`);
+  if (links.length !== expectedLinks) failures.push(`${page.path}: expected ${expectedLinks} build-time Math CSS links, found ${links.length}`);
+  if (hasMath && declaredCss && links.length === 1) {
+    const { pageUrl, siteBase } = pageUrls(page);
+    try {
+      const linked = new URL(links[0].href, pageUrl);
+      const declared = new URL(declaredCss, siteBase);
+      const cssFile = path.posix.join(path.posix.dirname(page.path), links[0].href.split("?")[0]);
+      if (!linked.search.startsWith("?hash=") || linked.href !== declared.href || cssFile !== "assets/stylesheets/mathjax.css") {
+        failures.push(`${page.path}: Math CSS link and article must reference the same versioned shared stylesheet`);
+      }
+    } catch {
+      failures.push(`${page.path}: invalid Math CSS URL`);
+    }
+  }
+  return hasMath;
+}
+
 function countFeatures(pageDocuments) {
   const counts = {};
   let pagesWithAttribute = 0;
@@ -362,8 +393,10 @@ async function buildReport(siteDir) {
   const missingResponsiveWebpFiles = new Set();
   const largeImagesWithoutResponsiveSource = [];
   const searchComponentResidues = [];
+  const searchUiFailures = [];
   const pagefindStaticPreloads = [];
-  const mathPages = [];
+  let mathPageCount = 0;
+  const usedGlyphs = new Set();
   const mathFailures = [];
   let dataLatexPages = 0;
   let fallbackGifPages = 0;
@@ -390,9 +423,18 @@ async function buildReport(siteDir) {
       );
       if (!hasWebpSource) largeImagesWithoutResponsiveSource.push({ page: page.path, image: relative, bytes: file.bytes });
     }
-    for (const residue of page.root.querySelectorAll('.md-search[data-md-component="search"]')) {
+    if (page.root.querySelector('[data-md-component="search"]')) {
       searchComponentResidues.push(page.path);
-      break;
+    }
+    if (page.html.includes("md-search") || page.path === "404.html") {
+      const search = page.root.querySelector(".md-search");
+      if (!search || search.getAttribute("data-plw-component") !== "search" || search.hasAttribute("data-md-component") ||
+          !search.querySelector(".md-search__input") || !search.querySelector(".md-search-result")) {
+        searchUiFailures.push(`${page.path}: incomplete search component`);
+      }
+      if (page.references.scripts.some(src => src.includes("pagefind"))) {
+        searchUiFailures.push(`${page.path}: search loads Pagefind statically`);
+      }
     }
     for (const link of page.references.links) {
       if (link.href && /pagefind/i.test(link.href) && (link.rel.includes("preload") || link.rel.includes("modulepreload"))) {
@@ -400,33 +442,23 @@ async function buildReport(siteDir) {
       }
     }
 
-    const article = page.root.querySelector("article.md-content__inner.md-typeset");
-    if (article?.querySelector(FEATURE_SELECTORS.math)) {
-      mathPages.push(page);
-      const mathLinks = page.root.querySelectorAll("link[href]").filter(link => /mathjax\.css(?:\?|$)/i.test(link.getAttribute("href") ?? ""));
-      const declaredMathCss = article.getAttribute("data-plw-math-css");
-      const { pageUrl, siteBase } = pageUrls(page);
-      if (mathLinks.length !== 1) {
-        mathFailures.push(`${page.path}: expected one build-time Math CSS link, found ${mathLinks.length}`);
-      }
-      if (!declaredMathCss) {
-        mathFailures.push(`${page.path}: math article is missing data-plw-math-css`);
-      } else {
-        try {
-          const declaredUrl = new URL(declaredMathCss, siteBase);
-          if (!declaredUrl.searchParams.has("hash")) mathFailures.push(`${page.path}: data-plw-math-css is not versioned with hash=`);
-          if (mathLinks.length === 1) {
-            const linkedUrl = new URL(mathLinks[0].getAttribute("href"), pageUrl);
-            if (linkedUrl.href !== declaredUrl.href) mathFailures.push(`${page.path}: build-time Math CSS link and data-plw-math-css URLs differ`);
-          }
-        } catch {
-          mathFailures.push(`${page.path}: invalid Math CSS URL`);
-        }
-      }
-    }
+    if (checkPageMath(page, mathFailures)) mathPageCount += 1;
+    collectMathGlyphs(page.html, usedGlyphs);
     if (/\bdata-latex(?:-item)?\s*=/i.test(page.html) || page.root.querySelector("[data-latex], [data-latex-item]")) dataLatexPages += 1;
     if (page.html.includes(OLD_MATHJAX_FALLBACK_GIF)) fallbackGifPages += 1;
   }
+
+  for (const file of fileStats) {
+    if (file.path.startsWith("_generated/question-bank/") && file.path.endsWith(".json")) {
+      collectMathGlyphs(await fs.readFile(file.absolutePath, "utf8"), usedGlyphs);
+    }
+  }
+  const sharedCss = lookup.get("assets/stylesheets/mathjax.css");
+  const css = sharedCss ? await fs.readFile(sharedCss.absolutePath, "utf8") : "";
+  const cssGlyphs = new Set(Array.from(css.matchAll(/\.mjx-c([0-9A-Fa-f]+)\b/g), match => match[1]));
+  const missingGlyphs = [...usedGlyphs].filter(glyph => !cssGlyphs.has(glyph));
+  if (!usedGlyphs.size) mathFailures.push("No MathJax glyphs found in production HTML or question bundles");
+  if (missingGlyphs.length) mathFailures.push(`Math CSS lacks glyphs: ${missingGlyphs.slice(0, 20).join(", ")}`);
 
   const largeImages = sortedByBytes(rasterFiles.filter(file => file.bytes > largeImageLimit));
   const unallowlistedLargeImages = largeImages.filter(file => !generatedResponsiveWebpPaths.has(file.path) && !allowlist.includes(file.path));
@@ -461,7 +493,7 @@ async function buildReport(siteDir) {
   const largeImageAllowlistPass = unallowlistedLargeImages.length === 0;
   const responsiveImagesPass = largeImagesWithoutResponsiveSource.length === 0 && missingResponsiveWebpFiles.size === 0;
   const featureIntegrityPass = featureDistribution.failures.length === 0;
-  const mathPass = mathCss.length > 0 && mathCssHasSingleSharedFile && mathCssBytes <= budgets.blocking.mathjaxCssMaxBytes && mathPages.length > 0 && mathFailures.length === 0 && dataLatexPages === 0 && fallbackGifPages === 0;
+  const mathPass = mathCssHasSingleSharedFile && mathCssBytes <= budgets.blocking.mathjaxCssMaxBytes && mathPageCount > 0 && mathFailures.length === 0 && dataLatexPages === 0 && fallbackGifPages === 0;
   const blockingChecks = {
     siteExists: true,
     duplicateGeneratedPaths: pathCollisions.length === 0,
@@ -472,6 +504,7 @@ async function buildReport(siteDir) {
     pagefindBundlePresent: Boolean(pagefindJs),
     pagefindNotStaticallyPreloaded: pagefindStaticPreloads.length === 0,
     materialSearchRootClean: searchComponentResidues.length === 0,
+    searchUiIntact: searchUiFailures.length === 0,
     pagefindExcludes404,
     mathArchitectureAndSize: mathPass,
     representativePagesPresent: missingRepresentativePages.length === 0,
@@ -488,12 +521,13 @@ async function buildReport(siteDir) {
     ...(legacySearchIndex ? ["Legacy search/search_index.json must not be present"] : []),
     ...(!pagefindJs ? ["Pagefind bundle is missing: pagefind/pagefind.js"] : []),
     ...pagefindStaticPreloads.map(item => `Pagefind must not be statically preloaded: ${item}`),
-    ...searchComponentResidues.map(pagePath => `${pagePath}: .md-search retains data-md-component=search`),
+    ...searchComponentResidues.map(pagePath => `${pagePath}: retains data-md-component=search`),
+    ...searchUiFailures,
     ...(searchIndexResidue ? [searchIndexResidue] : []),
     ...(mathCss.length === 0 ? ["Math CSS file is missing"] : []),
     ...(!mathCssHasSingleSharedFile ? [`Expected exactly one shared mathjax.css file; found ${mathCss.length}`] : []),
     ...(mathCssBytes > budgets.blocking.mathjaxCssMaxBytes ? [`mathjax.css exceeds ${formatBytes(budgets.blocking.mathjaxCssMaxBytes)}: ${formatBytes(mathCssBytes)}`] : []),
-    ...(mathPages.length === 0 ? ["No math pages were found for Math CSS validation"] : []),
+    ...(mathPageCount === 0 ? ["No math pages were found for Math CSS validation"] : []),
     ...mathFailures,
     ...(dataLatexPages ? [`Production HTML contains data-latex attributes on ${dataLatexPages} pages`] : []),
     ...(fallbackGifPages ? [`Production HTML contains the legacy 1x1 MathJax fallback GIF on ${fallbackGifPages} pages`] : []),
@@ -515,7 +549,7 @@ async function buildReport(siteDir) {
       exists: mathCss.length > 0,
       files: mathCss.map(({ path: filePath, bytes }) => ({ path: filePath, bytes })),
       bytes: mathCssBytes,
-      pageCount: mathPages.length,
+      pageCount: mathPageCount,
       failures: mathFailures
     },
     legacySearchIndex: { exists: Boolean(legacySearchIndex), bytes: legacySearchIndex?.bytes ?? 0 },
