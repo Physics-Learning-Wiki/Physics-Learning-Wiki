@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-m-mechanics-2023-final-short5
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.oscillations
+concepts:
+- newton.elevator
+- analytical.small-oscillation
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 5 题**
+
+  比较电梯向上加速、匀速上升和减速上升时内部小角度单摆的周期，设电梯加速度在观测期间恒定且等效重力方向向下．
+solution: 电梯系中惯性力为 $-m\boldsymbol a$，故摆相对电梯的等效重力加速度大小为 $g+a$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2023 年期末（回忆版），简答题第 5 题．转写依据为《2023-力学-期末.docx》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2023-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 取向上的有符号加速度 $a$，$T=2\pi\sqrt{l/(g+a)}$．三个周期分别短于、等于、长于静止时的周期．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 用有符号加速度判断三种等效重力
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

@@ -1,0 +1,42 @@
+schema_version: 1
+id: mechanics.sysu-mechanics-2023-final
+title: 中山大学力学 2023 年期末（回忆版）
+description: 来源未列学期、分值和部分计算条件，按可确认图文转写，补设条件在各题中说明．共收录 13 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 力学
+  paper: 期末回忆版
+  year: 2023
+tags:
+- 课程真题
+- 中山大学
+- 力学
+- 期末回忆版
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-m-mechanics-2023-final-short1
+  - sysu-m-mechanics-2023-final-short2
+  - sysu-m-mechanics-2023-final-short3
+  - sysu-m-mechanics-2023-final-short4
+  - sysu-m-mechanics-2023-final-short5
+  - sysu-m-mechanics-2023-final-short6
+  - sysu-m-mechanics-2023-final-short7
+  - sysu-m-mechanics-2023-final-short8
+  - sysu-m-mechanics-2023-final-short9
+  - sysu-m-mechanics-2023-final-short10
+  - sysu-m-mechanics-2023-final-calc1
+  - sysu-m-mechanics-2023-final-calc2
+  - sysu-m-mechanics-2023-final-calc3
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2023-final
+  note: 资料为《2023-力学-期末.docx》．来源未列学期、分值和部分计算条件，按可确认图文转写，补设条件在各题中说明．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-m-mechanics-2022-term1-final-a-calc10
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.dynamics
+concepts:
+- dynamics.rotational-motion
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **计算题第 10 题（20 分）**
+
+  质量 $m$、长度 $l$ 的均质杆水平伸出光滑桌边，$B$ 端在桌面上，外端 $A$ 原由手托住．突然撤掉 $A$ 端支撑，求刚释放时杆质心加速度和桌面对 $B$ 的支持力．
+solution: 初始角速度为零．取向上为正，有 $ma_C=N-mg$．支持力对质心的力矩大小为 $Nl/2$，$I_C=ml^2/12$，故 $B$ 端相对质心向上的加速度为 $3N/m$．刚释放时 $a_{B,y}=0$，联立解得 $N>0$，证实接触仍在．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 360
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2022 学年第 1 学期期末 A 卷，计算题第 10 题（20 分）．转写依据为《22力学不带解析.pdf》、《22力学.pdf》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2022-term1-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 质心加速度为 $3g/4$ 向下，支持力为 $mg/4$ 向上．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 用平动、绕质心转动和瞬时接触约束联立求解
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

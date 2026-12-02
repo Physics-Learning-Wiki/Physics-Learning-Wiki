@@ -13,6 +13,16 @@
   page: courses/sysu-electromagnetism-exams.md
   title: 中山大学电磁学历年真题集
   description: 比较期中与期末卷的范围、题型和分值，定位要复习的电磁学主题．
+- school: 中山大学
+  course: 力学
+  page: courses/sysu-mechanics-exams.md
+  title: 中山大学力学期末真题
+  description: 查看普通物理力学期末卷及相应的考点回学指引．
+- school: 中山大学
+  course: 理论力学
+  page: courses/sysu-mechanics-exams.md
+  title: 中山大学理论力学期末真题
+  description: 练习约束建模、小振动、正则方程和作用量变分．
 - contest: 全国大学生数学竞赛（CMC）
   page: contest/cmc.md
   title: CMC 非数学类初赛备赛导引

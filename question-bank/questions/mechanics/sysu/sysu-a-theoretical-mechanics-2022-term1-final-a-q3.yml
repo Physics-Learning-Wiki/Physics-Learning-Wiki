@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-a-theoretical-mechanics-2022-term1-final-a-q3
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.analytical
+concepts:
+- analytical.lagrangian
+- analytical.energy-integral
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 3 题（25 分）**
+
+  竖直旋转轴为 $z$ 轴，无摩擦抛物线轨道 $z=kx^2$ 以角速度 $\Omega$ 旋转，其中 $x$ 是随轨道转动平面内的有符号水平坐标，$k>0$．小环质量为 $m$．以 $x$ 为广义坐标求惯性系拉格朗日量、共轭动量、哈密顿量和正则方程，比较哈密顿量和机械能的守恒性．
+solution: 速度平方来自径向、竖直及随轨道的切向速度，分别为 $\dot x^2$、$4k^2x^2\dot x^2$、$\Omega^2 x^2$．约化后的拉格朗日量无显含时间．约束由外部驱动维持角速度，可做功；故约化哈密顿量无需等于惯性系机械能．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院理论力学，2022 学年第 1 学期期末 A 卷，第 3 题（25 分）．转写依据为《2022-理论力学-期末.pdf》．
+  source: urn:plw:exam-source:sysu-mechanics:theoretical-mechanics-2022-term1-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 记 $A=1+4k^2x^2$、$B=gk-\Omega^2/2$．$L=mA\dot x^2/2-mBx^2$，$p=mA\dot x$，$H=p^2/(2mA)+mBx^2$．$\dot x=p/(mA)$，$\dot p=p^2A'/(2mA^2)-2mBx$．$H$ 守恒，机械能 $E=H+m\Omega^2x^2$ 一般改变．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 求对两个动力学函数并解释其守恒性差异
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

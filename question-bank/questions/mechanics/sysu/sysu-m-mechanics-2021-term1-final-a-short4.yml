@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-m-mechanics-2021-term1-final-a-short4
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.oscillations
+concepts:
+- oscillations.damping
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 4 题**
+
+  比较线性阻尼振子的欠阻尼、临界阻尼和过阻尼响应．
+solution: 特征根为 $-\gamma\pm\sqrt{\gamma^2-\omega_0^2}$．共轭根有振荡并带指数包络；重根的解含 $(A+Bt)e^{-\gamma t}$；不同实根时是两项衰减指数．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2021 学年第 1 学期期末 A 卷，简答题第 4 题．转写依据为《21力学（不带解析）.pdf》、《21力学（带解析）(1).pdf》、《2025-力学-期末-答案.pdf》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2021-term1-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 对 $\ddot x+2\gamma\dot x+\omega_0^2x=0$，三种情形分别为 $\gamma<\omega_0$、等于和大于．欠阻尼发生衰减振荡，后两者无周期振荡．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 按根的类型说明三种时间响应
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

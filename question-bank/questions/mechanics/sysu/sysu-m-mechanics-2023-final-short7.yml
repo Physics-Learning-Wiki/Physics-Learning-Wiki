@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-m-mechanics-2023-final-short7
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.dynamics
+concepts:
+- dynamics.center-of-mass
+- dynamics.angular-momentum
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 7 题**
+
+  分别写出质点系的动量定理、角动量定理和对应的守恒条件．
+solution: 将内力和内力矩在通常满足成对中心力的模型中消去．单一方向合外力或轴向外力矩为零，也足以保证相应分量守恒．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2023 年期末（回忆版），简答题第 7 题．转写依据为《2023-力学-期末.docx》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2023-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 在惯性系中 $\dot{\boldsymbol P}=\boldsymbol F_{\rm ext}$，相对于固定惯性原点 $\dot{\boldsymbol L}=\boldsymbol\tau_{\rm ext}$．相应外力或外力矩为零时对应量守恒．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 分别说明合外力与合外力矩的作用并明确矩心
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

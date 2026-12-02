@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-m-mechanics-2023-final-short6
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.dynamics
+concepts:
+- dynamics.rotational-motion
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 6 题**
+
+  同样质量、半径的均匀实心球、薄壁空心球、均匀实心圆柱从同一斜面相同高度由静止纯滚动，按到达底端的时间排序．
+solution: 纯滚动加速度为 $g\sin\theta/(1+I/(mR^2))$．三者的惯量比例分别为 $2/5,1/2,2/3$，比例越小，平动加速度越大．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2023 年期末（回忆版），简答题第 6 题．转写依据为《2023-力学-期末.docx》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2023-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 实心球最快，圆柱其次，薄壁空心球最慢．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 按转动惯量与平动加速度的反向关系排序
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

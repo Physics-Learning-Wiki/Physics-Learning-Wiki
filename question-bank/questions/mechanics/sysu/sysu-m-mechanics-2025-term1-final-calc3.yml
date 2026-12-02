@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-m-mechanics-2025-term1-final-calc3
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.dynamics
+concepts:
+- dynamics.rotational-motion
+- analytical.energy-integral
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **计算题第 3 题**
+
+  半径 $R$、自身质量可忽略的刚性圆盘，在距中心 $R/2$ 处固连一个质量 $m$ 的物块．物块初在最低点，圆盘获得向右中心速度 $v_0$ 并开始纯滚动．取顺时针转角 $\theta$ 为正．求块的速度分量和 $\dot\theta(\theta)$，并讨论保持接触时的越顶能量门槛．
+solution: 盘心坐标为 $(R\theta,R)$，块相对盘心为 $(-R\sin\theta/2,-R\cos\theta/2)$．初始块速为 $v_0/2$，上升至最高点需增加势能 $mgR$．使用机械能守恒前提是静摩擦不滑且支持力非负，仅凭能量门槛不能保证全程接触．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 360
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2025 年第 1 学期期末，计算题第 3 题．转写依据为《2025-力学-期末.pdf》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2025-term1-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $v_x=R(1-\tfrac12\cos\theta)\dot\theta$，$v_y=(R/2)\sin\theta\,\dot\theta$；$\dot\theta^2=[v_0^2/4-gR(1-\cos\theta)]/[R^2(5/4-\cos\theta)]$．保持纯滚动的模型中，越顶的能量条件是 $v_0^2>8gR$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 正确叠加平动与转动速度，使用块的初速并区分能量条件与接触条件
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

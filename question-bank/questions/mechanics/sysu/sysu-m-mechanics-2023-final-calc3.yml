@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-m-mechanics-2023-final-calc3
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.dynamics
+concepts:
+- dynamics.orbit
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **计算题第 3 题（按记录的散射模型改编）**
+
+  质量 $m$ 的彗星相对质量 $M$ 的恒星，从无穷远沿 $+x$ 入射，初速 $v_0>0$，入射直线在原点上方，冲量参数 $b>0$．仅考虑牛顿引力．能否用 $b$ 的阈值判断引力捕获？以相对位置的通常极角 $\theta$ 从 $+x$ 逆时针计，求相对速度的 $y$ 分量及最终散射偏角．
+solution: 比角动量为 $h_z=-bv_0$，偏心率矢量是 $\boldsymbol v\times(h_z\hat{\boldsymbol z})/\mu-\hat{\boldsymbol r}$．在入射无穷远其 $x$ 分量为 1，由守恒得到 $v_y(\theta)$．偏心率 $e=\sqrt{1+b^2v_0^4/\mu^2}$，双曲线给出 $\sin(\delta/2)=1/e$．若恒星有尺寸，确定碰撞的 $b$ 阈值还须给出半径．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 360
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2023 年期末（回忆版），计算题第 3 题（按记录的散射模型改编）．转写依据为《2023-力学-期末.docx》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2023-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 单靠保守引力且正初能时，非碰撞轨道不会被捕获．令 $\mu=G(M+m)$，有 $v_y=-\mu(1+\cos\theta)/(bv_0)$，偏角大小 $\delta=2\arctan[\mu/(bv_0^2)]$，朝恒星一侧．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 区分捕获、碰撞和散射，用比角动量与偏心率求两个运动量
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

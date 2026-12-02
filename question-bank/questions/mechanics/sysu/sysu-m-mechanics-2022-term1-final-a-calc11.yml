@@ -1,0 +1,62 @@
+schema_version: 3
+id: sysu-m-mechanics-2022-term1-final-a-calc11
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.dynamics
+concepts:
+- dynamics.orbit
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **计算题第 11 题（20 分）**
+
+  质量 $m$ 的飞船在半径 $r_0=R+h$ 的月球圆轨道上，月面重力加速度为 $g$．求初速．然后分别考虑瞬时沿速度方向向前、沿径向向外喷气，使新轨道的近月点恰为 $R$．设喷出质量 $m_f$ 的气体在喷前飞船瞬时参考系中速度大小为 $u$，求两种方式所需的 $m_f$．
+
+  ![A 位于初始圆轨道的右端．切向向前的喷气方向朝上，径向向外的喷气方向朝右．两个近月点 B 和 C 分别位于月面左端和顶端．](asset:lunar-transfer)
+solution: 切向改变后喷气点是椭圆远月点，半长轴为 $(r_0+R)/2$，用能量求该点速度．径向改变不改比角动量 $r_0v_0$，近月点切向速率为 $r_0v_0/R$，能量等式给出径向冲量所需速度．最后用喷前瞬时系动量守恒 $(m-m_f)\Delta v=m_fu$；小喷气量时两模型都给 $m_f\simeq m\Delta v/u$．
+difficulty: 2
+cognitive_level: apply
+style: graphical
+estimated_seconds: 360
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2022 学年第 1 学期期末 A 卷，计算题第 11 题（20 分）．转写依据为《22力学不带解析.pdf》、《22力学.pdf》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2022-term1-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 记 $\mu=gR^2$，$v_0=\sqrt{\mu/r_0}$．向前喷气需减速 $\Delta v_1=v_0[1-\sqrt{2R/(r_0+R)}]$；径向向外喷气需获得向内速度 $\Delta v_2=v_0(r_0/R-1)$．两种情况分别代入 $m_f=m\Delta v/(u+\Delta v)$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 分别建立圆轨道、两种转移轨道与瞬时喷气的守恒方程
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．
+assets:
+- id: lunar-transfer
+  path: mechanics/sysu/lunar-transfer.svg

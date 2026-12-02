@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-m-mechanics-2022-term1-final-a-short3
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.dynamics
+concepts:
+- dynamics.conservative-force
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 3 题（5 分）**
+
+  定义保守力，说明它与非保守力的区别及与势能的关系．
+solution: 用参考点和路径无关的功定义势能差，$\Delta U=-\int\boldsymbol F\cdot\mathrm d\boldsymbol r$．势能可加任意常数．非保守力的功常依赖路径或速度．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2022 学年第 1 学期期末 A 卷，简答题第 3 题（5 分）．转写依据为《22力学不带解析.pdf》、《22力学.pdf》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2022-term1-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 保守力在任意两点间做功只取决于端点，沿闭合路径的功为零且可写为 $\boldsymbol F=-\nabla U$．非保守力一般不满足该性质．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 给出路径无关、闭路零功及势能三个等价表述
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

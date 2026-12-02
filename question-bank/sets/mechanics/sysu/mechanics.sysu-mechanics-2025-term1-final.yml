@@ -1,0 +1,44 @@
+schema_version: 1
+id: mechanics.sysu-mechanics-2025-term1-final
+title: 中山大学力学 2025 年第 1 学期期末
+description: 收录 10 道简答和 4 道计算，补明相位、接触、冲量等条件．共收录 14 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 力学
+  paper: 期末
+  year: 2025
+  term: 1
+tags:
+- 课程真题
+- 中山大学
+- 力学
+- 期末
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-m-mechanics-2025-term1-final-short1
+  - sysu-m-mechanics-2025-term1-final-short2
+  - sysu-m-mechanics-2025-term1-final-short3
+  - sysu-m-mechanics-2025-term1-final-short4
+  - sysu-m-mechanics-2025-term1-final-short5
+  - sysu-m-mechanics-2025-term1-final-short6
+  - sysu-m-mechanics-2025-term1-final-short7
+  - sysu-m-mechanics-2025-term1-final-short8
+  - sysu-m-mechanics-2025-term1-final-short9
+  - sysu-m-mechanics-2025-term1-final-short10
+  - sysu-m-mechanics-2025-term1-final-calc1
+  - sysu-m-mechanics-2025-term1-final-calc2
+  - sysu-m-mechanics-2025-term1-final-calc3
+  - sysu-m-mechanics-2025-term1-final-calc4
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2025-term1-final
+  note: 资料为《2025-力学-期末.pdf》．收录 10 道简答和 4 道计算，补明相位、接触、冲量等条件．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

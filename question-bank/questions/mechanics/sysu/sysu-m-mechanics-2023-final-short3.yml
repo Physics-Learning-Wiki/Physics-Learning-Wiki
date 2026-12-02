@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-m-mechanics-2023-final-short3
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.dynamics
+concepts:
+- dynamics.collision
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 3 题**
+
+  小物块在光滑水平面上沿直线撞向静止泥团．比较穿过后分离与留在泥团中的情形，哪种末态使损失的平动动能最大？设最终可作为两个质量不变的物体描述．
+solution: 总动能可写成质心平动能与相对运动能之和．水平动量守恒使质心速度固定，而相对运动能为 $\mu v_{\rm rel}^2/2$，在两者同速时为零．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2023 年期末（回忆版），简答题第 3 题．转写依据为《2023-力学-期末.docx》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2023-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 两者相对速度为零时，末态平动动能最小，损失最大；黏在一起就是这种情形．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 按质心与相对运动分解判断最大动能损失
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-a-theoretical-mechanics-2022-term1-final-a-q1
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.analytical
+concepts:
+- analytical.euler-lagrange-equation
+- analytical.ideal-constraint
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 1 题（25 分）**
+
+  质量 $m_2$、半径 $r$ 的均质圆柱位于倾角 $\theta$ 的光滑斜面，轻绳从圆柱靠坡面的一侧沿坡向上引出，经固定轻滑轮悬挂质量 $m_1$．绳与圆柱不打滑，圆柱与斜面可滑动．取悬物下降量 $y$ 和使绕绳接触点沿坡向上运动的圆柱转角 $\varphi$，求动能、势能、拉格朗日量、运动方程与两加速度．
+solution: 绳在圆柱切点的沿坡速度是 $\dot s+r\dot\varphi$，等于 $\dot y$．代入 $I=m_2r^2/2$，得到 $(m_1+m_2)\ddot y-m_2r\ddot\varphi=m_1g-m_2g\sin\theta$ 和 $-m_2r\ddot y+(3m_2r^2/2)\ddot\varphi=m_2gr\sin\theta$．联立即得．只对绳与圆柱施加无滑约束．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院理论力学，2022 学年第 1 学期期末 A 卷，第 1 题（25 分）．转写依据为《2022-理论力学-期末.pdf》．
+  source: urn:plw:exam-source:sysu-mechanics:theoretical-mechanics-2022-term1-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 圆柱中心沿坡上移量 $s=y-r\varphi$．$T=m_1\dot y^2/2+m_2(\dot y-r\dot\varphi)^2/2+m_2r^2\dot\varphi^2/4$，$V=m_2g(y-r\varphi)\sin\theta-m_1gy$，$L=T-V$．令 $D=m_2+3m_1$，则 $\ddot y=g(3m_1-m_2\sin\theta)/D$，$\ddot\varphi=2m_1g(1+\sin\theta)/(rD)$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 正确区分绳速和圆柱质心速度，并列出两条独立广义方程
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

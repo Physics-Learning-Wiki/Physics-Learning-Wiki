@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-m-mechanics-2023-final-calc2
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.oscillations
+concepts:
+- dynamics.collision
+- analytical.small-oscillation
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **计算题第 2 题（补充碰撞条件）**
+
+  均质杆长 $l$、质量 $m$，绕顶端转轴在竖直面内作小角摆动．经过最低点时杆下端有向右的速度 $v$；质量同为 $m$ 的小球也在此处与杆下端正碰，球的碰前有符号速度为 $u$，恢复系数为 $e$，取向右为正．求杆的小角振动方程、碰后振动轨迹和球的碰后速度．
+solution: 转动时重力矩线性化为 $-mgl\theta/2$，转轴惯量 $ml^2/3$．碰撞瞬时绕轴角动量等价于 $(m/3)v+mu=(m/3)v'+mu'$．再用 $v'-u'=e(u-v)$，并用 $\theta(0)=0$ 和 $\dot\theta(0)=v'/l$．回忆版未指定相对速度和碰撞类型，以符号保留这些自由条件．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 360
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2023 年期末（回忆版），计算题第 2 题（补充碰撞条件）．转写依据为《2023-力学-期末.docx》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2023-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $\omega_0=\sqrt{3g/(2l)}$．碰后杆端速度 $v'=[(1-3e)v+3(1+e)u]/4$，球速 $u'=[(1+e)v+(3-e)u]/4$；碰撞时刻为零时 $\theta(t)=v'\sin(\omega_0 t)/(l\omega_0)$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 分开小角振动与角冲量，正确建立恢复系数方程和初值
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

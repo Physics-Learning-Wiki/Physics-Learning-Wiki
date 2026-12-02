@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-m-mechanics-2023-final-short8
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.oscillations
+concepts:
+- waves.phase-propagation
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 8 题**
+
+  $A$ 在 $B$ 的左侧．以 $\omega t+\phi(x)$ 表示正时间方向相位，再比较展开相位，若 $A$ 超前于 $B$，波向哪边传播？若 $B$ 超前呢？
+solution: 向右行波的相位为 $\omega t-kx+\phi_0$，向左波为 $\omega t+kx+\phi_0$．前提是相位差没有因整周折返而失去符号信息．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2023 年期末（回忆版），简答题第 8 题．转写依据为《2023-力学-期末.docx》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2023-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 前者向右，后者向左．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 正确联系相位梯度和传播方向
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

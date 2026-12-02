@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-a-theoretical-mechanics-2022-term1-final-a-q4
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.analytical
+concepts:
+- analytical.euler-lagrange-equation
+- analytical.cyclic-coordinate
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 4 题（25 分）**
+
+  长 $l$ 的轻绳穿过光滑水平面上的小孔，一端系桌上小球，另一端系只竖直运动的悬球，两球质量均为 $m$．桌上球用极坐标 $r,\theta$．求拉格朗日量与运动方程，证明绕竖轴角动量守恒，写出径向速率与 $r$ 的关系，再直接用作用量驻值推得同一运动方程．
+solution: 绳长约束令悬球的速率为 $|\dot r|$，向下长度为 $l-r$．$\theta$ 循环，故其共轭动量 $J$ 守恒；能量积分给出径向速率，$\dot r$ 的符号取决于运动阶段．直接变分时对 $2m\dot r\,\delta\dot r$ 与 $mr^2\dot\theta\,\delta\dot\theta$ 分部积分，端点变分为零；$\delta r,\delta\theta$ 的系数分别为 $mr\dot\theta^2-mg-2m\ddot r$ 和 $-\mathrm d(mr^2\dot\theta)/\mathrm dt$，两项各为零．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院理论力学，2022 学年第 1 学期期末 A 卷，第 4 题（25 分）．转写依据为《2022-理论力学-期末.pdf》．
+  source: urn:plw:exam-source:sysu-mechanics:theoretical-mechanics-2022-term1-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 舍常量后 $L=m\dot r^2+mr^2\dot\theta^2/2-mgr$．$2\ddot r=r\dot\theta^2-g$，$(r^2\dot\theta)^{\cdot}=0$．若 $J=mr^2\dot\theta$，则 $\dot r^2=E/m-gr-J^2/(2m^2r^2)$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 正确处理绳长约束、两个守恒量和固定端点变分
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

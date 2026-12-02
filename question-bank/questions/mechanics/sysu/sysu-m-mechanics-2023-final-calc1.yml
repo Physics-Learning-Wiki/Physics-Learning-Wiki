@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-m-mechanics-2023-final-calc1
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.dynamics
+concepts:
+- dynamics.rotational-motion
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **计算题第 1 题**
+
+  按资料示意，将匀质实心球 $M_1,R_1$ 和实心圆柱滑轮 $M_2,R_2$ 都视为固定中心、无摩擦转轴．轻绳以半径 $R_1$ 从球上放出，再绕过滑轮，末端悬挂质量 $m$，两处都不打滑．由静止释放，求下降 $h$ 后重物的速度、加速度，及球角速度与滑轮动能．
+solution: 约束给出 $v=R_1\omega_1=R_2\omega_2$．两转子的动能以绳速写作 $I_iv^2/(2R_i^2)$，因此 $mgh=Dv^2/2$．常量 $D$ 给出恒定加速度．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 360
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2023 年期末（回忆版），计算题第 1 题．转写依据为《2023-力学-期末.docx》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2023-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 令 $D=m+2M_1/5+M_2/2$．$a=mg/D$，$v=\sqrt{2ah}$，$\omega_1=v/R_1$，$K_2=M_2v^2/4$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 用两处无滑约束和相应惯量求四个量
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

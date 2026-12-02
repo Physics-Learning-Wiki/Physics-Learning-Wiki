@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-m-mechanics-2021-term1-final-a-calc9
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.analytical
+concepts:
+- dynamics.angular-momentum
+- analytical.energy-integral
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **计算题第 9 题**
+
+  一半径为 $R$ 的竖直圆环可无摩擦绕固定的竖直直径旋转，对轴转动惯量为 $I$．质量 $m$ 的套环从最高点 $A$ 受微扰下滑，初始绕轴角速度为 $\omega_0$，初始滑动速率可忽略．$B$ 为侧面中高点，$C$ 为最低点．求小环通过 $B,C$ 时转轴角速度及惯性系速率，并判断系统水平动量是否守恒．
+solution: 小环距轴为 $s$ 时，轴向角动量是 $(I+ms^2)\omega$；固定轴承和重力均无轴向力矩．小环与圆环总机械能守恒，初末分别写成小环惯性系动能、圆环转动动能和重力势能之和．轴承可给水平外力．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 360
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2021 学年第 1 学期期末 A 卷，计算题第 9 题．转写依据为《21力学（不带解析）.pdf》、《21力学（带解析）(1).pdf》、《2025-力学-期末-答案.pdf》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2021-term1-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $\omega_B=I\omega_0/(I+mR^2)$，$\omega_C=\omega_0$；$v_B^2=2gR+(I/m)(\omega_0^2-\omega_B^2)$，$v_C=\sqrt{4gR}$．水平动量一般不守恒．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 正确使用轴向角动量和系统机械能，区分角动量与水平线动量
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

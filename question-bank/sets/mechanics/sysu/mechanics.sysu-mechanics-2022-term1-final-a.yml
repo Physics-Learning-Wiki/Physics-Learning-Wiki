@@ -1,0 +1,41 @@
+schema_version: 1
+id: mechanics.sysu-mechanics-2022-term1-final-a
+title: 中山大学力学 2022 学年第 1 学期期末 A 卷
+description: 收录 8 道简答、3 道计算；第一道计算题采用图注和题序的第 9 题编号．共收录 11 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 力学
+  paper: 期末 A 卷
+  year: 2022
+  term: 1
+tags:
+- 课程真题
+- 中山大学
+- 力学
+- 期末 A 卷
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-m-mechanics-2022-term1-final-a-short1
+  - sysu-m-mechanics-2022-term1-final-a-short2
+  - sysu-m-mechanics-2022-term1-final-a-short3
+  - sysu-m-mechanics-2022-term1-final-a-short4
+  - sysu-m-mechanics-2022-term1-final-a-short5
+  - sysu-m-mechanics-2022-term1-final-a-short6
+  - sysu-m-mechanics-2022-term1-final-a-short7
+  - sysu-m-mechanics-2022-term1-final-a-short8
+  - sysu-m-mechanics-2022-term1-final-a-calc9
+  - sysu-m-mechanics-2022-term1-final-a-calc10
+  - sysu-m-mechanics-2022-term1-final-a-calc11
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2022-term1-final-a
+  note: 资料为《22力学不带解析.pdf》、《22力学.pdf》．收录 8 道简答、3 道计算；第一道计算题采用图注和题序的第 9 题编号．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

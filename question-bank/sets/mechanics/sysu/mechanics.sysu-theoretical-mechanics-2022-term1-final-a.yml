@@ -1,0 +1,34 @@
+schema_version: 1
+id: mechanics.sysu-theoretical-mechanics-2022-term1-final-a
+title: 中山大学理论力学 2022 学年第 1 学期期末 A 卷
+description: 卷面为 4 道大题各 25 分；学年按卷头，考试日为次年 1 月 2 日．共收录 4 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 理论力学
+  paper: 期末 A 卷
+  year: 2022
+  term: 1
+tags:
+- 课程真题
+- 中山大学
+- 理论力学
+- 期末 A 卷
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-a-theoretical-mechanics-2022-term1-final-a-q1
+  - sysu-a-theoretical-mechanics-2022-term1-final-a-q2
+  - sysu-a-theoretical-mechanics-2022-term1-final-a-q3
+  - sysu-a-theoretical-mechanics-2022-term1-final-a-q4
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-mechanics:theoretical-mechanics-2022-term1-final-a
+  note: 资料为《2022-理论力学-期末.pdf》．卷面为 4 道大题各 25 分；学年按卷头，考试日为次年 1 月 2 日．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

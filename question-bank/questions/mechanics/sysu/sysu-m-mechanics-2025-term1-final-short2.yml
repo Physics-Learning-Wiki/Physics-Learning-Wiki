@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-m-mechanics-2025-term1-final-short2
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.dynamics
+concepts:
+- dynamics.angular-momentum
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 2 题（5 分）**
+
+  卢瑟福散射中把金核近似固定，以它为原点观察 $\alpha$ 粒子．其角动量和动量分别是否守恒？
+solution: 库仑力沿核与粒子的连线，对核的力矩为零，但这个外力会改变粒子动量．若金核可自由反冲，孤立的两体系统总动量才守恒．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2025 年第 1 学期期末，简答题第 2 题（5 分）．转写依据为《2025-力学-期末.pdf》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2025-term1-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 绕金核的角动量守恒，粒子的线动量一般不守恒．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 分别检查粒子所受合力与对金核的合力矩
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

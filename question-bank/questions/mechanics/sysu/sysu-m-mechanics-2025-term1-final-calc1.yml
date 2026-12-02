@@ -1,0 +1,59 @@
+schema_version: 3
+id: sysu-m-mechanics-2025-term1-final-calc1
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.dynamics
+concepts:
+- dynamics.center-of-mass
+- dynamics.angular-momentum
+- dynamics.collision
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **计算题第 1 题**
+
+  长度 $a$ 的轻杆两端各有质量 $m$，在光滑水平面绕几何中点以角速度 $\omega$ 转动．静止的第三个质量 $m$ 在杆的一端轨道上并于碰撞后与该端粘合．求碰撞时三球质心及速度、碰撞前后对该质心的角动量、碰后角速度．
+solution: 两个原端点的相反动量相消，第三球静止，故整体质心静止．碰后质量 $2m$ 和 $m$ 距质心分别为 $a/3$、$2a/3$，所以 $I_f=2ma^2/3$．无外部竖直力矩时守恒角动量；黏合不守恒动能．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 360
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2025 年第 1 学期期末，计算题第 1 题．转写依据为《2025-力学-期末.pdf》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2025-term1-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 质心位于从杆中点朝相撞端 $a/6$，速度为零．前后绕质心的角动量均为 $ma^2\omega/2$；碰后角速度为 $3\omega/4$，与原方向相同．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 正确用三球质心和新惯量求碰后角速度
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

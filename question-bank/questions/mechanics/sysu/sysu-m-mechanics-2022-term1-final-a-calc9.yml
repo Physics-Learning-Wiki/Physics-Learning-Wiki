@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-m-mechanics-2022-term1-final-a-calc9
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.oscillations
+concepts:
+- dynamics.collision
+- analytical.small-oscillation
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **计算题第 9 题（20 分）**
+
+  质量 $m_0$ 的物块悬挂于劲度系数 $k$ 的竖直轻弹簧上，静止在旧平衡点．质量 $m$ 的小物块以速度 $v_0$ 向上撞入并粘住．碰撞极短，求合体振动周期和最大速率．
+solution: 碰撞阶段先用动量守恒确定初速度 $mv_0/M$．之后以新平衡点为零位，碰撞末态在它上方 $mg/k$．振子有 $\omega^2=k/M$，最大速率满足 $v_{\max}^2=v_{\rm ini}^2+\omega^2x_{\rm ini}^2$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 360
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2022 学年第 1 学期期末 A 卷，计算题第 9 题（20 分）．转写依据为《22力学不带解析.pdf》、《22力学.pdf》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2022-term1-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 令 $M=m_0+m$，$T=2\pi\sqrt{M/k}$，$v_{\max}=\sqrt{(mv_0/M)^2+(mg/k)^2 k/M}$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 分开碰撞与振动，并计入新旧平衡位置之差
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

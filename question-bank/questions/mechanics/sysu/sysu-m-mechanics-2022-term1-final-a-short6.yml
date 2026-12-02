@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-m-mechanics-2022-term1-final-a-short6
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.oscillations
+concepts:
+- oscillations.damping
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 6 题（5 分）**
+
+  比较无阻尼、欠阻尼、临界阻尼、过阻尼的位移随时间曲线，画图或以通解说明．
+solution: 解特征方程 $s^2+2\gamma s+\omega_0^2=0$，按 $\gamma=0$、$0<\gamma<\omega_0$、$\gamma=\omega_0$ 和 $\gamma>\omega_0$ 分类．衰减的非振荡曲线形态还由初始位移和速度决定．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2022 学年第 1 学期期末 A 卷，简答题第 6 题（5 分）．转写依据为《22力学不带解析.pdf》、《22力学.pdf》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2022-term1-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 无阻尼等幅振荡，欠阻尼在指数包络下振荡，临界阻尼出现指数乘一次多项式，过阻尼由两个不同衰减指数叠加．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 给出四种根和响应形态
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

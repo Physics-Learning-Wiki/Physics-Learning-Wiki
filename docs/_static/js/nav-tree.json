@@ -52,6 +52,9 @@ const NAV_TREE = [
         "label": "中山大学数学物理方法期末真题集"
       },
       {
+        "label": "中山大学力学与理论力学历年真题集"
+      },
+      {
         "label": "theoretical-mechanics"
       }
     ]

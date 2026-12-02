@@ -1,0 +1,40 @@
+schema_version: 1
+id: mechanics.sysu-mechanics-2021-term1-final-a
+title: 中山大学力学 2021 学年第 1 学期期末 A 卷
+description: 按无解析版题序收录全部 10 题，对照带解析版，重新核算运动模型．共收录 10 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 力学
+  paper: 期末 A 卷
+  year: 2021
+  term: 1
+tags:
+- 课程真题
+- 中山大学
+- 力学
+- 期末 A 卷
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-m-mechanics-2021-term1-final-a-short1
+  - sysu-m-mechanics-2021-term1-final-a-short2
+  - sysu-m-mechanics-2021-term1-final-a-short3
+  - sysu-m-mechanics-2021-term1-final-a-short4
+  - sysu-m-mechanics-2021-term1-final-a-short5
+  - sysu-m-mechanics-2021-term1-final-a-short6
+  - sysu-m-mechanics-2021-term1-final-a-short7
+  - sysu-m-mechanics-2021-term1-final-a-calc8
+  - sysu-m-mechanics-2021-term1-final-a-calc9
+  - sysu-m-mechanics-2021-term1-final-a-calc10
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2021-term1-final-a
+  note: 资料为《21力学（不带解析）.pdf》、《21力学（带解析）(1).pdf》、《2025-力学-期末-答案.pdf》．按无解析版题序收录全部 10 题，对照带解析版，重新核算运动模型．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

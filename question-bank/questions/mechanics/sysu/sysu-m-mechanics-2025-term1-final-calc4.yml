@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-m-mechanics-2025-term1-final-calc4
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.oscillations
+concepts:
+- waves.phase-propagation
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **计算题第 4 题**
+
+  一列振幅 $0.1\,\mathrm m$、波长 $0.8\,\mathrm m$、周期 $2\,\mathrm s$ 的简谐波向 $+x$ 传播．$t=1/3\,\mathrm s$ 时原点质元过零向上．求原点振动、行波函数、在 $x=0.1\,\mathrm m$ 设固定反射面后左侧的稳态驻波，以及未反射时原点从 $t=1/3\,\mathrm s$ 到 $2\,\mathrm s$ 的路程．
+solution: 初相由过零向上确定．固定端处反射波要与入射波抵消，叠加后边界为波节．计算路程时原点先由零到 $+A$，再到 $-A$，最后回升至 $-\sqrt3 A/2$，总长 $(4-\sqrt3/2)A$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 360
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2025 年第 1 学期期末，计算题第 4 题．转写依据为《2025-力学-期末.pdf》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2025-term1-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $\omega=\pi\,\mathrm{s^{-1}}$，$k=2.5\pi\,\mathrm{m^{-1}}$，$x_b=0.1\,\mathrm m$．$y_{\mathrm i}=A\sin[\omega(t-1/3\,\mathrm s)-kx]$，原点取 $x=0$．驻波为 $2A\sin[k(x_b-x)]\cos[\omega(t-1/3\,\mathrm s)-kx_b]$．路程约 $0.313\,\mathrm m$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 同时满足传播方向、初相和固定反射边界，并按反向点分段计算路程
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-m-mechanics-2021-term1-final-a-short6
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.oscillations
+concepts:
+- waves.phase-propagation
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 6 题**
+
+  一列一维简谐波在 $x$ 轴上，$A$ 在 $B$ 左侧．若不按 $2\pi$ 折返计相位，$A$ 比 $B$ 超前或滞后时分别向哪边传播？用统一的 $\omega t+\phi(x)$ 记号．
+solution: 对向右的行波 $\phi(x)=-kx+\phi_0$，上游的 $A$ 具有较大相位；向左时 $\phi(x)=kx+\phi_0$．若只知道模 $2\pi$ 的相位而不知点间距离与整周数，排序可能有歧义．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2021 学年第 1 学期期末 A 卷，简答题第 6 题．转写依据为《21力学（不带解析）.pdf》、《21力学（带解析）(1).pdf》、《2025-力学-期末-答案.pdf》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2021-term1-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $A$ 超前时向右传播，滞后时向左传播．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 用相同相位随时间移动推断两个方向
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

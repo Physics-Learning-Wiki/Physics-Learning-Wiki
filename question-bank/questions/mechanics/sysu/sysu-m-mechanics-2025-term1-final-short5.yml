@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-m-mechanics-2025-term1-final-short5
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- mechanics.dynamics
+concepts:
+- dynamics.orbit
+- dynamics.fluid-flow
+related_pages:
+- courses.sysu-mechanics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 5 题（5 分）**
+
+  球对称地球的半径略缩小而总质量不变．比较始终在地球外且未受冲量的卫星与浸在海水中的潜艇．哪些结论可直接推出，哪些还需要条件？
+solution: 球对称质量分布的外部场只取决于总质量．潜艇的浮力受当地重力、排水量和海水密度影响．若仍在均匀海水中且原来中性浮力，重力和浮力都按当地 $g$ 同比变化，单改 $g$ 不破坏中性条件．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院力学，2025 年第 1 学期期末，简答题第 5 题（5 分）．转写依据为《2025-力学-期末.pdf》．
+  source: urn:plw:exam-source:sysu-mechanics:mechanics-2025-term1-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 外部卫星的轨道在理想模型中不变．潜艇处的局部重力和水环境可能改变，单凭地球半径与总质量不能判断潜艇运动．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 说明卫星的外部场性质和潜艇所需的流体模型条件
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．
