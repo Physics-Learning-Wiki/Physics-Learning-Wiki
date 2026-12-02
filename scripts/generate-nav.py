@@ -2,7 +2,7 @@
 """从 docs/ 目录结构自动生成 MkDocs nav 配置，并产出前端章节下拉 JSON。
 
 规则：
-1. 每个目录下的 index.md 作为章节首页，其一号标题作为章节名
+1. 每个目录下的 index.md 作为章节首页，用页面标题作为章节名
 2. 其他 .md 文件按文件名排序
 3. _ 开头的目录、MkDocs 排除的内部目录和特殊文件自动排除
 4. 手动排序：各目录中放置 _order.txt（一行一个文件名），指定顺序
@@ -13,6 +13,8 @@ import json
 import re
 import sys
 from pathlib import Path
+
+import frontmatter
 
 
 EXCLUDE_DIR_PREFIXES = ("_", ".", "community")
@@ -26,12 +28,16 @@ EXCLUDE_FILES = {
 
 
 def extract_title(md_path: Path) -> str:
-    """从 Markdown 文件中提取一级标题。"""
+    """沿用旧页的一级标题，使用元数据提供模板生成的页面标题。"""
     try:
         text = md_path.read_text(encoding="utf-8")
-        match = re.search(r"^#\s+(.+)$", text, re.MULTILINE)
+        page = frontmatter.loads(text)
+        match = re.search(r"^#\s+(.+)$", page.content, re.MULTILINE)
         if match:
             return match.group(1).strip()
+        title = page.get("title")
+        if isinstance(title, str) and title.strip():
+            return title.strip()
     except Exception:
         pass
     return md_path.stem

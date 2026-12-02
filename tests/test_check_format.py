@@ -42,3 +42,11 @@ def test_escaped_dollar_delimiters_are_ignored(tmp_path: Path) -> None:
     )
 
     assert not any("$$ 不配对" in issue for issue in issues)
+
+
+def test_spacing_preserves_anchor_ids_and_reports_visible_text(tmp_path: Path) -> None:
+    anchor = '<a id="函数Bessel"></a><span id="Fourier变换"></span>'
+    issues = _check_text(tmp_path, anchor + "缺A空格\n")
+    assert len(issues) == 2
+    assert any(f":1:{len(anchor)}:" in issue for issue in issues)
+    assert any(f":1:{len(anchor) + 1}:" in issue for issue in issues)

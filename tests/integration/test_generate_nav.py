@@ -7,6 +7,12 @@ REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
 GENERATE_NAV = runpy.run_path(REPOSITORY_ROOT / "scripts" / "generate-nav.py")
 
 
+def test_nav_uses_metadata_title_for_lessons_without_a_body_h1(tmp_path: Path) -> None:
+    lesson = tmp_path / "branches.md"
+    lesson.write_text("---\ntitle: 解析延拓与分支\n---\n\n## 复对数\n", encoding="utf-8")
+    assert GENERATE_NAV["extract_title"](lesson) == "解析延拓与分支"
+
+
 def test_generated_navigation_omits_mkdocs_excluded_internal_directories(tmp_path: Path) -> None:
     docs = tmp_path / "docs"
     (docs / "public").mkdir(parents=True)

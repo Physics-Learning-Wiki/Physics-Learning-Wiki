@@ -157,23 +157,20 @@ def check_file(filepath: Path) -> list[str]:
         if has_undisplayed_frac:
             issues.append(f"{filepath}:{lineno}: 行间公式中建议用 \\dfrac 替代 \\frac")
 
-    # 检查中英文混排空格（跳过代码块）
-    # 中文后接英文/数字
+    # 空锚点保存旧链接的片段 ID，不是读者看到的文字。保留原列号以定位正文。
+    empty_anchor = re.compile(r"""<(a|span)\s+id\s*=\s*(?:"[^"]*"|'[^']*')\s*>\s*</\1>""", re.I)
     zh_followed_by_en = re.compile(r"[一-鿿]([A-Za-z0-9])")
-    for lineno, line in enumerate(lines, start=1):
-        if in_code_block[lineno - 1]:
-            continue
-        for match in zh_followed_by_en.finditer(line):
-            issues.append(
-                f"{filepath}:{lineno}:{match.start()}: 中文与英文/数字之间建议加空格"
-            )
-
-    # 英文/数字后接中文
     en_followed_by_zh = re.compile(r"([A-Za-z0-9])[一-鿿]")
     for lineno, line in enumerate(lines, start=1):
         if in_code_block[lineno - 1]:
             continue
-        for match in en_followed_by_zh.finditer(line):
+        prose = empty_anchor.sub(lambda match: " " * len(match.group()), line)
+        for match in zh_followed_by_en.finditer(prose):
+            issues.append(
+                f"{filepath}:{lineno}:{match.start()}: 中文与英文/数字之间建议加空格"
+            )
+
+        for match in en_followed_by_zh.finditer(prose):
             issues.append(
                 f"{filepath}:{lineno}:{match.start()}: 英文/数字与中文之间建议加空格"
             )

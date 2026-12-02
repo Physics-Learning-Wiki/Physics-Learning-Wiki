@@ -11,6 +11,9 @@ const NAV_TREE = [
         "label": "apho"
       },
       {
+        "label": "CMC (全国大学生数学竞赛)"
+      },
+      {
         "label": "common-mistakes"
       },
       {
@@ -34,13 +37,19 @@ const NAV_TREE = [
     ]
   },
   {
-    "label": "index",
+    "label": "课程路线总览",
     "children": [
       {
-        "label": "electromagnetism"
+        "label": "电磁学课程路线"
       },
       {
         "label": "数学物理方法课程路线"
+      },
+      {
+        "label": "中山大学电磁学历年真题集"
+      },
+      {
+        "label": "中山大学数学物理方法期末真题集"
       },
       {
         "label": "theoretical-mechanics"
@@ -48,7 +57,7 @@ const NAV_TREE = [
     ]
   },
   {
-    "label": "index",
+    "label": "电磁学导读",
     "children": [
       {
         "label": "ac-circuit"
@@ -57,10 +66,10 @@ const NAV_TREE = [
         "label": "dc-circuit"
       },
       {
-        "label": "electromagnetism-writing"
+        "label": "电磁学章节编写说明"
       },
       {
-        "label": "electrostatics"
+        "label": "静电学专题导读"
       },
       {
         "label": "induction"
@@ -69,147 +78,147 @@ const NAV_TREE = [
         "label": "magnetostatics"
       },
       {
-        "label": "matter"
+        "label": "物质中的电磁场导读"
       },
       {
         "label": "maxwell"
       },
       {
-        "label": "index",
+        "label": "第 1 章 电荷与静电场",
         "children": [
           {
-            "label": "charge-coulomb"
+            "label": "电荷与库仑定律"
           },
           {
-            "label": "continuous-charge"
+            "label": "连续电荷分布与积分建模"
           },
           {
-            "label": "electric-field"
+            "label": "电场、叠加与电场线"
           },
           {
-            "label": "exercises"
+            "label": "第 1 章综合练习与自测"
           },
           {
-            "label": "field-integrals"
+            "label": "直线、圆环与圆盘的电场"
           },
           {
-            "label": "gauss-law"
+            "label": "电通量与高斯定理"
           },
           {
-            "label": "superposition"
+            "label": "叠加、割补与分段电荷模型"
           },
           {
-            "label": "symmetry"
+            "label": "高斯定理与三类对称性"
           }
         ]
       },
       {
-        "label": "index",
+        "label": "第 2 章 电势与静电场方程",
         "children": [
           {
-            "label": "dipole"
+            "label": "电偶极子的完整远场"
           },
           {
-            "label": "exercises"
+            "label": "第 2 章综合练习与自测"
           },
           {
-            "label": "field-equations"
+            "label": "静电场的局域方程"
           },
           {
-            "label": "harmonic-stability"
+            "label": "调和电势与静电平衡稳定性"
           },
           {
-            "label": "multipoles"
+            "label": "电四极子与多极展开"
           },
           {
-            "label": "potential-calculation"
+            "label": "电势的计算"
           },
           {
-            "label": "potential-gradient"
+            "label": "等势面与电势梯度"
           },
           {
-            "label": "potential-reference"
+            "label": "电势、电势差与参考零点"
           },
           {
-            "label": "work-circulation"
+            "label": "静电场的功与环路定理"
           }
         ]
       },
       {
-        "label": "index",
+        "label": "第 3 章 静电场中的导体与边值问题",
         "children": [
           {
-            "label": "equilibrium"
+            "label": "导体静电平衡与表面边界条件"
           },
           {
-            "label": "exercises"
+            "label": "第 3 章综合练习与自测"
           },
           {
-            "label": "image-plane"
+            "label": "接地平面的镜像法"
           },
           {
-            "label": "image-sphere"
+            "label": "导体球的镜像法"
           },
           {
-            "label": "induction"
+            "label": "静电感应与多导体系统"
           },
           {
-            "label": "shielding"
+            "label": "空腔导体与静电屏蔽"
           },
           {
-            "label": "uniqueness"
+            "label": "边值问题与唯一性定理"
           }
         ]
       },
       {
-        "label": "index",
+        "label": "第 4 章 电容与静电能",
         "children": [
           {
-            "label": "assembly-energy"
+            "label": "组装功与电荷系相互作用能"
           },
           {
-            "label": "capacitance"
+            "label": "电容的定义与几何计算"
           },
           {
-            "label": "capacitor-networks"
+            "label": "组合电容与插入金属板"
           },
           {
-            "label": "dipole-energy"
+            "label": "电偶极子的能量、力矩与相互作用"
           },
           {
-            "label": "energy-force"
+            "label": "能量法与电容器受力"
           },
           {
-            "label": "exercises"
+            "label": "第 4 章综合练习与自测"
           },
           {
-            "label": "field-energy"
+            "label": "连续分布的自能与场能"
           }
         ]
       },
       {
-        "label": "index",
+        "label": "第 5 章 电介质",
         "children": [
           {
-            "label": "bound-charge"
+            "label": "束缚面电荷与体电荷"
           },
           {
-            "label": "dielectric-energy"
+            "label": "介质中的储能与受力"
           },
           {
-            "label": "displacement"
+            "label": "电位移与本构关系"
           },
           {
-            "label": "exercises"
+            "label": "第 5 章综合练习与自测"
           },
           {
-            "label": "interfaces"
+            "label": "介质界面与静电场求解"
           },
           {
-            "label": "polarization-field"
+            "label": "极化电荷产生的附加场"
           },
           {
-            "label": "polarization"
+            "label": "极化机制与极化强度"
           }
         ]
       }
@@ -222,7 +231,7 @@ const NAV_TREE = [
         "label": "basic-experiments"
       },
       {
-        "label": "error-analysis"
+        "label": "误差分析与数据处理"
       },
       {
         "label": "instruments"
@@ -231,55 +240,55 @@ const NAV_TREE = [
         "label": "error-analysis",
         "children": [
           {
-            "label": "measurement-basics"
+            "label": "测量、误差与不确定度"
           },
           {
-            "label": "metrology"
+            "label": "测量仪器与计量溯源"
           },
           {
-            "label": "data-recording"
+            "label": "数据记录与有效数字"
           },
           {
-            "label": "repeated-measurements"
+            "label": "重复测量与统计描述"
           },
           {
-            "label": "weighted-measurements"
+            "label": "不等精度测量与结果合并"
           },
           {
-            "label": "systematic-errors-outliers"
+            "label": "系统效应与异常数据"
           },
           {
-            "label": "outlier-tests"
+            "label": "异常值检验与处理"
           },
           {
-            "label": "uncertainty-evaluation"
+            "label": "标准不确定度的评定"
           },
           {
-            "label": "uncertainty-propagation"
+            "label": "不确定度传播与合成"
           },
           {
-            "label": "error-allocation"
+            "label": "误差分配与测量方案优化"
           },
           {
-            "label": "least-squares"
+            "label": "直线拟合与结果检验"
           },
           {
-            "label": "linear-parameters"
+            "label": "一般线性参数估计"
           },
           {
-            "label": "nonlinear-fitting"
+            "label": "非线性拟合与线性化"
           },
           {
-            "label": "combined-measurements"
+            "label": "组合测量的数据处理"
           },
           {
-            "label": "case-studies"
+            "label": "综合数据处理与实验报告"
           },
           {
             "label": "examples",
             "children": [
               {
-                "label": "readme"
+                "label": "误差分析 Python 示例说明"
               }
             ]
           }
@@ -305,16 +314,19 @@ const NAV_TREE = [
         "label": "admonitions"
       },
       {
-        "label": "contributors"
+        "label": "贡献者墙"
       },
       {
-        "label": "editorial-review"
+        "label": "编辑审校与 AI 辅助"
       },
       {
         "label": "faq"
       },
       {
         "label": "format"
+      },
+      {
+        "label": "友情链接"
       },
       {
         "label": "htc"
@@ -329,7 +341,7 @@ const NAV_TREE = [
         "label": "symbol"
       },
       {
-        "label": "teaching-examples"
+        "label": "教学编辑示例"
       },
       {
         "label": "thanks"
@@ -347,6 +359,9 @@ const NAV_TREE = [
     "children": [
       {
         "label": "复数与复变函数"
+      },
+      {
+        "label": "differential-geometry"
       },
       {
         "label": "probability"
@@ -368,6 +383,9 @@ const NAV_TREE = [
           },
           {
             "label": "ode"
+          },
+          {
+            "label": "中山大学高等数学期末真题练习"
           },
           {
             "label": "variational"
@@ -484,7 +502,7 @@ const NAV_TREE = [
             "label": "analysis-of-variance-and-regression-analysis"
           },
           {
-            "label": "appendix-tables"
+            "label": "统计分位数与复算附表"
           },
           {
             "label": "basic-concepts"
@@ -493,10 +511,10 @@ const NAV_TREE = [
             "label": "characteristic-values-of-random-variables"
           },
           {
-            "label": "hypothesis-testing"
+            "label": "假设检验"
           },
           {
-            "label": "law-of-large-numbers-and-central-limit-theorem"
+            "label": "大数定律及中心极限定理"
           },
           {
             "label": "multivariate-random-variables-and-distributions"
@@ -505,10 +523,10 @@ const NAV_TREE = [
             "label": "one-dimensional-random-variables-and-distributions"
           },
           {
-            "label": "parameter-estimation"
+            "label": "参数估计"
           },
           {
-            "label": "sample-and-sampling-distribution"
+            "label": "样本及抽样分布"
           }
         ]
       },
@@ -598,7 +616,7 @@ const NAV_TREE = [
             "label": "dalembert-principle"
           },
           {
-            "label": "double-pendulum-modes"
+            "label": "双摆的小振动与模态"
           },
           {
             "label": "hamiltonian"
@@ -613,10 +631,10 @@ const NAV_TREE = [
             "label": "nonconservative-forces"
           },
           {
-            "label": "normal-modes"
+            "label": "简正模与简正坐标"
           },
           {
-            "label": "small-oscillations"
+            "label": "平衡附近的小振动"
           },
           {
             "label": "virtual-work"
@@ -679,7 +697,7 @@ const NAV_TREE = [
             "label": "nonlinear"
           },
           {
-            "label": "oscillation-wave"
+            "label": "振动与波导读"
           },
           {
             "label": "superposition"
@@ -772,25 +790,34 @@ const NAV_TREE = [
     ]
   },
   {
-    "label": "index",
+    "label": "知识小测",
     "children": [
       {
-        "label": "contribute-set"
+        "label": "竞赛题集"
       },
       {
-        "label": "contribute"
+        "label": "贡献题集"
+      },
+      {
+        "label": "贡献题目"
+      },
+      {
+        "label": "课程真题"
+      },
+      {
+        "label": "选卷与复习指引"
       },
       {
         "label": "我的题库"
       },
       {
-        "label": "play"
+        "label": "知识小测"
       },
       {
-        "label": "questions"
+        "label": "题库浏览"
       },
       {
-        "label": "sets"
+        "label": "测试集合目录"
       }
     ]
   },
@@ -798,7 +825,7 @@ const NAV_TREE = [
     "label": "submission",
     "children": [
       {
-        "label": "status"
+        "label": "投稿进度与稿件管理"
       }
     ]
   },
