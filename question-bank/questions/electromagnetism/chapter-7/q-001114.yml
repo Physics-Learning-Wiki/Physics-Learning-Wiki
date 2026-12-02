@@ -1,0 +1,47 @@
+schema_version: 3
+id: q-001114
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.ampere-law
+type: single_choice
+choice_order: shuffle
+stem: 半径为 $a$ 的无限长圆柱导线内均匀流过稳恒电流．在距轴 $a/2$ 处，磁场大小与导线表面磁场大小之比是多少？
+solution: 半径减半后，所包电流为四分之一，环路长度为二分之一，所以磁场大小为表面的一半．
+difficulty: 2
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 80
+provenance:
+  type: original
+  note: 按第 7 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+related_pages:
+- electromagnetism.magnetostatics.chapter-7.exercises
+- electromagnetism.magnetostatics.chapter-7.flux-and-ampere-law
+choices:
+- id: A
+  content: $1/2$
+- id: B
+  content: $1/4$
+- id: C
+  content: $1$
+- id: D
+  content: $2$
+answer:
+  choice: A
+feedback:
+  correct: 半径减半后，所包电流为四分之一，环路长度为二分之一，所以磁场大小为表面的一半．
+  incorrect: 半径减半后，所包电流为四分之一，环路长度为二分之一，所以磁场大小为表面的一半．
+  choices:
+    A: 环路半径减半后，周长变为一半，包围的电流变为四分之一，因此场强比为 $(1/4)/(1/2)=1/2$．
+    B: 四分之一是环路包围电流的比例．用安培环路定理求场强时，还要除以相应的周长．
+    C: 电流均匀分布在截面上，包围的电流与半径的平方成正比，除以周长后得到磁场大小与半径成正比．
+    D: $1/\rho$ 的关系适用于包围总电流的外部环路．导线内部的环路越小，包围的电流也越少，场强随半径减小而减小．

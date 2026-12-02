@@ -1,0 +1,58 @@
+schema_version: 3
+id: q-001143
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.ac-power
+type: single_choice
+choice_order: shuffle
+stem: |-
+  某元件组合的端电压峰值为 $10\,\mathrm{V}$，电流峰值为 $2.0\,\mathrm{A}$．两者均为同频正弦量，电压超前电流 $60^\circ$，电流的参考方向进入电压正端．这组元件吸收的平均功率为多少？
+solution: |-
+  两个峰值各除以 $\sqrt{2}$ 后，相乘得到 $10\,\mathrm{V\,A}$．再乘功率因数 $\cos 60^\circ=1/2$，得到 $5.0\,\mathrm{W}$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 105
+provenance:
+  type: original
+  note: 为 PLW 电磁学第 9 章独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: |-
+      $5.0\,\mathrm{W}$
+  - id: B
+    content: |-
+      $10\,\mathrm{W}$
+  - id: C
+    content: |-
+      $20\,\mathrm{W}$
+  - id: D
+    content: |-
+      $0\,\mathrm{W}$
+answer:
+  choice: A
+feedback:
+  correct: |-
+    两个峰值各除以 $\sqrt{2}$ 后，相乘得到 $10\,\mathrm{V\,A}$．再乘功率因数 $\cos 60^\circ=1/2$，得到 $5.0\,\mathrm{W}$．
+  incorrect: "可以从「有效值与平均功率」里的元件方程或判断条件开始重算．"
+  choices:
+    A: |-
+      有效值乘积和功率因数都已计入．
+    B: |-
+      重算时同时计入峰值到有效值的换算及相位差．
+    C: |-
+      这是两个峰值的乘积，尚未计算周期平均．
+    D: |-
+      整周期的电压和电流各自平均为零，但平均功率来自瞬时乘积．
+related_pages:
+  - electromagnetism.chapter-9.resonance-and-power
+  - electromagnetism.chapter-9.exercises

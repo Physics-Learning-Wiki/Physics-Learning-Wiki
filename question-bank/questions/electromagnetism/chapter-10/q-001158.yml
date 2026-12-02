@@ -1,0 +1,65 @@
+schema_version: 3
+id: q-001158
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.maxwell-waves
+concepts:
+  - waves.displacement-current
+  - waves.maxwell-equations
+objectives:
+  - electromagnetism.chapter-10.displacement-flux
+  - electromagnetism.chapter-10.maxwell-forms
+related_pages:
+  - electromagnetism.chapter-10.displacement-current
+  - electromagnetism.chapter-10.maxwell-equations
+type: free_response
+choice_order: fixed
+stem: |-
+  **充电电容器的环量与板内磁场**
+
+  真空平行板电容器有半径为 $a$ 的圆形极板，板距远小于 $a$，导线沿共同轴线从中心接入．取 $+z$ 从正极板指向负极板，正极板正以 $I>0$ 的速率积累电荷．缓慢充电且忽略边缘场．对于同一条环绕进线的闭合曲线，比较切过导线及绕过正极板、截住整个板隙的两张有向跨面．先用闭合面的通量说明结果为何与跨面选择无关，再求板隙中 $r=a/3$ 处的磁场大小和方向．
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 8000
+  rows: 10
+  placeholder: 请写出所用模型、带方向的关键方程和结果核对．
+grading:
+  mode: self_assessed
+  rubric:
+    - id: incomplete
+      label: 尚未写出与题目条件相符的方程
+      points: 0
+    - id: partial
+      label: 能说明跨面独立性或求得板隙磁场，部分条件、符号或推导欠缺
+      points: 0.5
+    - id: complete
+      label: 通量抵消、位移电流面积比例、磁场大小与绕行方向均正确
+      points: 1
+solution: &walkthrough |-
+  1. 令这两张固定曲面为 $S_1,S_2$，按轴向法向 $+z$ 确定同一条正向边界．将 $S_1$ 翻转后与 $S_2$ 拼合，得到闭合面 $\Sigma$．穿过 $\Sigma$ 的传导电流净通量为 $-\mathrm dQ_{\rm enc}/\mathrm dt$，穿出它的位移电流净通量由高斯定律给出 $+\mathrm dQ_{\rm enc}/\mathrm dt$．相加为零，所以按原朝向分开两张跨面时，总通量相等．
+
+  2. 忽略边缘场时，通过导线跨面的贡献约为 $I$．板隙中的 $E_z\simeq Q/(\varepsilon_0\pi a^2)$，所以绕进板隙的整张曲面有 $\varepsilon_0\,\mathrm d(E_z\pi a^2)/\mathrm dt\simeq I$．
+
+  3. 板隙内另取半径 $a/3$ 的同心圆盘，截住的位移电流只有 $I/9$．从 $+z$ 一侧看，边界正向为逆时针，由 $2\pi(a/3) B_\phi\simeq\mu_0 I/9$ 得 $B_\phi\simeq\mu_0 I/(6\pi a)$，方向沿该正向．
+reference_answer: *walkthrough
+feedback:
+  correct: |-
+    通量抵消、位移电流面积比例、磁场大小与绕行方向均正确．
+  incorrect: |-
+    先核对充电电容器的环量与板内磁场所用的条件与基本方程，再依次核对推导中的方向和结果．
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 720
+provenance:
+  type: original
+  note: 根据第 10 章的学习目标原创，题面情境和参数为本题独立设定．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0

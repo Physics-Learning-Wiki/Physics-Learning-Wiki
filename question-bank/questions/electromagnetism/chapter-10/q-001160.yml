@@ -1,0 +1,65 @@
+schema_version: 3
+id: q-001160
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.maxwell-waves
+concepts:
+  - waves.propagating-modes
+  - waves.impedance-matching
+objectives:
+  - electromagnetism.chapter-10.source-free-wave-equation
+  - electromagnetism.chapter-10.plane-wave-fields
+related_pages:
+  - electromagnetism.chapter-10.wave-equation
+  - electromagnetism.chapter-10.plane-waves
+type: free_response
+choice_order: fixed
+stem: |-
+  **从场方程到介质中的行波**
+
+  无源的均匀、线性、各向同性、无耗且无色散介质满足 $\varepsilon=4\varepsilon_0$、$\mu=\mu_0$．先由麦克斯韦方程导出电场的波动方程．已知该区域中的电场是频率为 $100\,\mathrm{MHz}$ 的平面波 $\boldsymbol E=(18\,\mathrm{V/m})\cos(kx+\omega t)\boldsymbol e_z$，其中 $k,\omega>0$．求传播方向、波长、波阻抗和完整的磁感应强度 $\boldsymbol B(x,t)$，用叉积核对方向．
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 8000
+  rows: 10
+  placeholder: 请写出所用模型、带方向的关键方程和结果核对．
+grading:
+  mode: self_assessed
+  rubric:
+    - id: incomplete
+      label: 尚未写出与题目条件相符的方程
+      points: 0
+    - id: partial
+      label: 波动方程或行波计算正确，另有推导条件、数值或叉积方向欠缺
+      points: 0.5
+    - id: complete
+      label: 交代零散度的条件并正确求出全部波量，且用相位与叉积交叉检验
+      points: 1
+solution: &walkthrough |-
+  1. 在给定介质中两条旋度方程为 $\nabla\times\boldsymbol E=-\partial_t\boldsymbol B$ 与 $\nabla\times\boldsymbol B=\mu\varepsilon\partial_t\boldsymbol E$．对法拉第方程再取旋度，并交换空间与时间偏导，得到 $\nabla\times(\nabla\times\boldsymbol E)=-\mu\varepsilon\partial_t^2\boldsymbol E$．由于 $\nabla\cdot\boldsymbol E=0$，左边等于 $-\nabla^2\boldsymbol E$，所以 $\nabla^2\boldsymbol E=\mu\varepsilon\partial_t^2\boldsymbol E$．
+
+  2. 波速为 $v=1/\sqrt{\mu\varepsilon}=c/2$．固定相位要求 $x$ 随 $t$ 减小，所以传播沿 $-x$．波长 $\lambda=v/f=1.50\,\mathrm m$，故 $k=2\pi/\lambda\simeq4.19\,\mathrm{m^{-1}}$．波阻抗 $\eta=\sqrt{\mu/\varepsilon}=\eta_0/2\simeq188.5\,\Omega$．
+
+  3. 用 $\boldsymbol B=(-\boldsymbol e_x)\times\boldsymbol E/v$ 得 $\boldsymbol B\simeq(1.2\times10^{-7}\,\mathrm T)\cos(kx+\omega t)\boldsymbol e_y$，其中 $\omega=2\pi\times10^8\,\mathrm{s^{-1}}$．非零场处 $\boldsymbol e_z\times\boldsymbol e_y=-\boldsymbol e_x$，与相位给出的方向相同．
+reference_answer: *walkthrough
+feedback:
+  correct: |-
+    交代零散度的条件并正确求出全部波量，且用相位与叉积交叉检验．
+  incorrect: |-
+    先核对从场方程到介质中的行波所用的条件与基本方程，再依次核对推导中的方向和结果．
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 900
+provenance:
+  type: original
+  note: 根据第 10 章的学习目标原创，题面情境和参数为本题独立设定．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0

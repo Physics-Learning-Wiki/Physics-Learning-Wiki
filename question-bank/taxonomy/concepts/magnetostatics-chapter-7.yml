@@ -1,0 +1,16 @@
+magnetostatics.magnetic-flux:
+  title: 磁通和磁通连续性
+  topics:
+  - electromagnetism.magnetostatics
+magnetostatics.magnetic-potentials:
+  title: 磁矢势与磁标势的适用条件
+  topics:
+  - electromagnetism.magnetostatics
+magnetostatics.charged-particle-motion:
+  title: 带电粒子的回旋与交叉场漂移
+  topics:
+  - electromagnetism.magnetostatics
+magnetostatics.magnetic-circuits:
+  title: 磁通、磁阻与有气隙磁路
+  topics:
+  - electromagnetism.magnetostatics

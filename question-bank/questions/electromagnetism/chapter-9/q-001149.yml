@@ -1,0 +1,61 @@
+schema_version: 3
+id: q-001149
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.series-resonance
+  - circuits.rlc-transient
+type: free_response
+choice_order: fixed
+stem: |-
+  串联 RLC 回路的总串联电阻为 $20.0\,\Omega$，电感和电容未知．保持源电压有效值不变做稳态扫频，得到电阻的两个半功率点 $905\,\mathrm{rad\,s^{-1}}$ 和 $1105\,\mathrm{rad\,s^{-1}}$．另一次试验接通直流电源，电容电压在终值上方的相邻两个峰相隔约 $6.31\,\mathrm{ms}$，后一个峰值超出终值的量是前一个的约 $0.532$ 倍．采用理想集总元件模型，根据扫频反算 $L$、$C$，核对两组数据能否由同一回路产生，并预测把总串联电阻改为 $40.0\,\Omega$ 后的带宽．
+solution: |-
+  1. 两半功率点相差 $200\,\mathrm{rad\,s^{-1}}$．由 $\Delta\omega=R/L$ 得到 $L=0.100\,\mathrm{H}$．两点的几何平均 $\sqrt{\omega_-\omega_+}$ 给出 $\omega_0\approx1000\,\mathrm{rad\,s^{-1}}$，所以 $C=1/(L\omega_0^2)\approx10.0\,\mu\mathrm{F}$．
+  2. 由同一组元件值得到 $\alpha=R/(2L)=100\,\mathrm{s^{-1}}$ 和 $\omega_d=\sqrt{\omega_0^2-\alpha^2}\approx995\,\mathrm{rad\,s^{-1}}$．相邻同向峰相隔 $T_d=2\pi/\omega_d\approx6.31\,\mathrm{ms}$．
+  3. 两个同向峰处，振荡因子的相位相同，偏差的比只剩下包络因子 $\mathrm{e}^{-\alpha T_d}\approx0.532$．周期和峰值比都与观测相符．
+  4. 把总电阻增至 $40.0\,\Omega$ 后，因为电感保持不变，$\Delta\omega$ 增至 $400\,\mathrm{rad\,s^{-1}}$．谐振角频率 $\omega_0$ 只含 $L$ 和 $C$，所以电流峰仍在同一频率．在同样的电源电压下，电阻加倍使电流峰值减半．
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 600
+provenance:
+  type: original
+  note: 为 PLW 电磁学第 9 章独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 6000
+  rows: 9
+  placeholder: 请写出模型条件、主要方程、结果与检查过程．
+reference_answer: |-
+  1. 两半功率点相差 $200\,\mathrm{rad\,s^{-1}}$．由 $\Delta\omega=R/L$ 得到 $L=0.100\,\mathrm{H}$．两点的几何平均 $\sqrt{\omega_-\omega_+}$ 给出 $\omega_0\approx1000\,\mathrm{rad\,s^{-1}}$，所以 $C=1/(L\omega_0^2)\approx10.0\,\mu\mathrm{F}$．
+  2. 由同一组元件值得到 $\alpha=R/(2L)=100\,\mathrm{s^{-1}}$ 和 $\omega_d=\sqrt{\omega_0^2-\alpha^2}\approx995\,\mathrm{rad\,s^{-1}}$．相邻同向峰相隔 $T_d=2\pi/\omega_d\approx6.31\,\mathrm{ms}$．
+  3. 两个同向峰处，振荡因子的相位相同，偏差的比只剩下包络因子 $\mathrm{e}^{-\alpha T_d}\approx0.532$．周期和峰值比都与观测相符．
+  4. 把总电阻增至 $40.0\,\Omega$ 后，因为电感保持不变，$\Delta\omega$ 增至 $400\,\mathrm{rad\,s^{-1}}$．谐振角频率 $\omega_0$ 只含 $L$ 和 $C$，所以电流峰仍在同一频率．在同样的电源电压下，电阻加倍使电流峰值减半．
+grading:
+  mode: self_assessed
+  rubric:
+    - id: incomplete
+      label: 初值、回路方程或相量关系有误
+      points: 0
+    - id: partial
+      label: 主方程正确，后续计算或结果核对不完整
+      points: 0.5
+    - id: complete
+      label: 主方程、各问结果与物理核对均完整
+      points: 1
+feedback:
+  correct: 将每个步骤与参考解答中的结果核对．
+  incorrect: 找出第一处不一致的方程，再用该方程重算后续结果．
+related_pages:
+  - electromagnetism.chapter-9.resonance-and-power
+  - electromagnetism.chapter-9.exercises

@@ -1,0 +1,48 @@
+schema_version: 3
+id: q-001118
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.ampere-law
+- magnetostatics.magnetic-potentials
+type: single_choice
+choice_order: shuffle
+stem: 在带有稳恒电流的无限长直导线外部，能否在整个外部区域用单值磁标势表示 $\boldsymbol H$？
+solution: 局部无旋允许定义局部标势．绕导线一周的环路虽在外部，却能张出一张穿过电流的圆盘，故积分不为零．
+difficulty: 2
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 80
+provenance:
+  type: original
+  note: 按第 7 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+related_pages:
+- electromagnetism.magnetostatics.chapter-7.exercises
+- electromagnetism.magnetostatics.chapter-7.potentials
+choices:
+- id: A
+  content: 不能，因为绕导线一周的 $\boldsymbol H$ 环流等于非零电流
+- id: B
+  content: 能，因为外部每一点的电流密度为零
+- id: C
+  content: 能，因为绕行时可以把任意一点取作势的零点
+- id: D
+  content: 不能，因为非零磁场在任何区域都无法用磁标势表示
+answer:
+  choice: A
+feedback:
+  correct: 局部无旋允许定义局部标势．绕导线一周的环路虽在外部，却能张出一张穿过电流的圆盘，故积分不为零．
+  incorrect: 局部无旋允许定义局部标势．绕导线一周的环路虽在外部，却能张出一张穿过电流的圆盘，故积分不为零．
+  choices:
+    A: 取与电流方向相容的绕行方向，$\boldsymbol H$ 的环流等于电流 $I$．单值标势的梯度沿闭路的积分应为零．
+    B: 外部的自由电流密度为零，给出局部无旋．绕线环路所跨的圆盘仍穿过导线，闭路积分非零．
+    C: 改变势的零点相当于加一个常数，梯度和绕导线一周的环流都不变．
+    D: 在导线外一个单连通的小区域内，$\boldsymbol H$ 的旋度为零，即使场非零也能定义单值磁标势．要在整个外部区域定义单值磁标势，还要求每条闭路上的环流为零．

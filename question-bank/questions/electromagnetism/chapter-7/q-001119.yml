@@ -1,0 +1,47 @@
+schema_version: 3
+id: q-001119
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.dipole-field
+type: single_choice
+choice_order: shuffle
+stem: 一个小电流环的磁矩沿 $+z$．在适用磁偶极近似的同一距离上，比较正 $z$ 轴上的点与正 $x$ 轴上的点，哪项正确？
+solution: 在正 $z$ 轴上，偶极式方括号给 $2\boldsymbol m$．在正 $x$ 轴上，径向点积为零，方括号给 $-\boldsymbol m$．
+difficulty: 2
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 80
+provenance:
+  type: original
+  note: 按第 7 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+related_pages:
+- electromagnetism.magnetostatics.chapter-7.exercises
+- electromagnetism.magnetostatics.chapter-7.potentials
+choices:
+- id: A
+  content: 两处场均沿 $+z$，大小相同
+- id: B
+  content: 正 $x$ 轴上的场沿 $-z$，大小是正 $z$ 轴上场的一半
+- id: C
+  content: 正 $x$ 轴上的场沿 $+x$，大小是正 $z$ 轴上场的两倍
+- id: D
+  content: 正 $x$ 轴与磁矩垂直，所以磁场为零
+answer:
+  choice: B
+feedback:
+  correct: 在正 $z$ 轴上，偶极式方括号给 $2\boldsymbol m$．在正 $x$ 轴上，径向点积为零，方括号给 $-\boldsymbol m$．
+  incorrect: 在正 $z$ 轴上，偶极式方括号给 $2\boldsymbol m$．在正 $x$ 轴上，径向点积为零，方括号给 $-\boldsymbol m$．
+  choices:
+    A: 两处离圆心的距离相同，距离因子相同．偶极场公式中的角向因子在轴线上给出 $2\boldsymbol m$，在赤道平面上给出 $-\boldsymbol m$．
+    B: 偶极场公式在正 $z$ 轴与正 $x$ 轴上分别给出与 $2\boldsymbol m$ 和 $-\boldsymbol m$ 成正比的场，故两处场反向且后者大小为前者的一半．
+    C: 正 $x$ 轴上磁矩与径向垂直，偶极场中含径向投影的项为零，剩下的一项沿 $-z$．
+    D: 垂直只使含径向点积的项消失，偶极场仍保留与 $-\boldsymbol m$ 成正比的一项．

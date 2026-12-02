@@ -1,0 +1,60 @@
+schema_version: 3
+id: q-001146
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.rc-transient
+type: free_response
+choice_order: fixed
+stem: |-
+  一只 $5.00\,\mu\mathrm{F}$ 的电容起先带有 $4.00\,\mathrm{V}$ 的电压．在 $t=0$ 时，把它通过 $2.00\,\mathrm{k}\Omega$ 的电阻接入 $10.0\,\mathrm{V}$ 的直流电源，电源电压与初始电容电压取同一极性．在 $t_1=10.0\,\mathrm{ms}$ 时，用理想导线替换电源，使同一电阻继续与电容构成闭合回路．电流始终参考流入电容正端的方向．求第一次切换后的起始电流、第二次切换前后的电容电压和电流，再求第二次切换后电阻释放的总热量．
+solution: |-
+  1. 电容电压连续，所以第一次切换后 $u_C(0^+)=4.00\,\mathrm{V}$．电阻压降为 $10.0\,\mathrm{V}-4.00\,\mathrm{V}=6.00\,\mathrm{V}$，故 $i(0^+)=3.00\,\mathrm{mA}$．
+  2. 时间常数为 $\tau=RC=10.0\,\mathrm{ms}$．第一次切换后电容电压为 $10.0\,\mathrm{V}-(6.00\,\mathrm{V})\mathrm{e}^{-t/\tau}$．在 $t_1^-$，电容电压约为 $7.79\,\mathrm{V}$，电流为 $3.00\,\mathrm{mA}/\mathrm{e}\approx1.10\,\mathrm{mA}$．
+  3. 第二次切换后电容电压仍为 $7.79\,\mathrm{V}$．此时回路方程为 $Ri+u_C=0$，所以 $i(t_1^+)\approx-3.90\,\mathrm{mA}$．电流反向后，$u_C(t)=u_C(t_1)\mathrm{e}^{-(t-t_1)/\tau}$，趋于零．
+  4. 第二次切换后回路无源，电容的初始储能全部转化为电阻热量．用未取整的 $u_C(t_1)$ 计算，热量为 $Cu_C^2(t_1)/2\approx152\,\mu\mathrm{J}$．电流在第二次切换处变号，符合随后电容放电的方向．
+difficulty: 2
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 420
+provenance:
+  type: original
+  note: 为 PLW 电磁学第 9 章独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 6000
+  rows: 9
+  placeholder: 请写出模型条件、主要方程、结果与检查过程．
+reference_answer: |-
+  1. 电容电压连续，所以第一次切换后 $u_C(0^+)=4.00\,\mathrm{V}$．电阻压降为 $10.0\,\mathrm{V}-4.00\,\mathrm{V}=6.00\,\mathrm{V}$，故 $i(0^+)=3.00\,\mathrm{mA}$．
+  2. 时间常数为 $\tau=RC=10.0\,\mathrm{ms}$．第一次切换后电容电压为 $10.0\,\mathrm{V}-(6.00\,\mathrm{V})\mathrm{e}^{-t/\tau}$．在 $t_1^-$，电容电压约为 $7.79\,\mathrm{V}$，电流为 $3.00\,\mathrm{mA}/\mathrm{e}\approx1.10\,\mathrm{mA}$．
+  3. 第二次切换后电容电压仍为 $7.79\,\mathrm{V}$．此时回路方程为 $Ri+u_C=0$，所以 $i(t_1^+)\approx-3.90\,\mathrm{mA}$．电流反向后，$u_C(t)=u_C(t_1)\mathrm{e}^{-(t-t_1)/\tau}$，趋于零．
+  4. 第二次切换后回路无源，电容的初始储能全部转化为电阻热量．用未取整的 $u_C(t_1)$ 计算，热量为 $Cu_C^2(t_1)/2\approx152\,\mu\mathrm{J}$．电流在第二次切换处变号，符合随后电容放电的方向．
+grading:
+  mode: self_assessed
+  rubric:
+    - id: incomplete
+      label: 初值、回路方程或相量关系有误
+      points: 0
+    - id: partial
+      label: 主方程正确，后续计算或结果核对不完整
+      points: 0.5
+    - id: complete
+      label: 主方程、各问结果与物理核对均完整
+      points: 1
+feedback:
+  correct: 将每个步骤与参考解答中的结果核对．
+  incorrect: 找出第一处不一致的方程，再用该方程重算后续结果．
+related_pages:
+  - electromagnetism.chapter-9.rc-rl-transients
+  - electromagnetism.chapter-9.exercises

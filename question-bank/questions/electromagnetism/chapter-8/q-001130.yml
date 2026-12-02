@@ -1,0 +1,62 @@
+schema_version: 3
+id: q-001130
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.induction
+concepts:
+  - induction.faraday-law
+objectives:
+  - electromagnetism.induction.faraday-and-lenz
+related_pages:
+  - electromagnetism.induction.chapter-8.faraday-law
+type: single_choice
+choice_order: shuffle
+stem: |-
+  一只固定线圈只有两匝，两匝沿线圈正向串联．按各匝的正向确定面积法向后，测得两匝的磁通量变化率分别为 $+0.25\,\mathrm{Wb/s}$ 与 $-0.10\,\mathrm{Wb/s}$．求沿整个线圈正向的感应电动势．
+solution: |-
+  1. 先沿绕组正向合计两匝的有向磁通量变化率，$\mathrm d\lambda/\mathrm dt=+0.25-0.10=+0.15\,\mathrm{Wb/s}$．
+
+  2. 代入 $\mathcal E=-\mathrm d\lambda/\mathrm dt$，得到 $-0.15\,\mathrm V$．
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 80
+provenance:
+  type: original
+  note: 根据第 8 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: |-
+      $+0.15\,\mathrm V$
+  - id: B
+    content: |-
+      $-0.35\,\mathrm V$
+  - id: C
+    content: |-
+      $-0.15\,\mathrm V$
+  - id: D
+    content: |-
+      $-0.50\,\mathrm V$
+answer:
+  choice: C
+feedback:
+  correct: |-
+    两匝的磁通量变化率带符号相加，再乘法拉第定律的负号．
+  incorrect: |-
+    先沿绕组正向合计两匝的有向磁通量变化率，$\mathrm d\lambda/\mathrm dt=+0.25-0.10=+0.15\,\mathrm{Wb/s}$．
+  choices:
+    A: |-
+      磁链变化率是 $+0.15\,\mathrm{Wb/s}$，感应电动势应再反号．
+    B: |-
+      先取绝对值会抹去方向，无法计算两匝的净贡献．
+    C: |-
+      两匝的磁通量变化率带符号相加，再乘法拉第定律的负号．
+    D: |-
+      每匝的磁通量变化率都相同时，才能将其中一匝的值乘以匝数．

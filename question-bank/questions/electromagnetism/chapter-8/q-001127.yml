@@ -1,0 +1,63 @@
+schema_version: 3
+id: q-001127
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.induction
+concepts:
+  - induction.faraday-law
+  - induction.lenz-law
+objectives:
+  - electromagnetism.induction.lenz-direction
+related_pages:
+  - electromagnetism.induction.chapter-8.faraday-law
+type: single_choice
+choice_order: shuffle
+stem: |-
+  一个固定的单匝电阻回路没有电源，自感可忽略．面对正法向看，逆时针为正向．回路内的外磁通量为 $\Phi_B(t)=\alpha t-\beta t^2$，其中 $\alpha=6\,\mathrm{mWb/s}$，$\beta=2\,\mathrm{mWb/s^2}$．在 $t=2\,\mathrm s$ 时，电动势和电流方向分别是什么？
+solution: |-
+  1. 求导后得到 $\mathrm d\Phi_B/\mathrm dt=\alpha-2\beta t=-2\,\mathrm{mWb/s}$．所以在这一时刻，正磁通量正在减小．
+
+  2. 法拉第定律给出 $\mathcal E=+2\,\mathrm{mV}$．因为回路只需计入电阻，电流沿正向，即逆时针．
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 95
+provenance:
+  type: original
+  note: 根据第 8 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: |-
+      $-2\,\mathrm{mV}$，顺时针
+  - id: B
+    content: |-
+      $+4\,\mathrm{mV}$，逆时针
+  - id: C
+    content: |-
+      $0$，无电流
+  - id: D
+    content: |-
+      $+2\,\mathrm{mV}$，逆时针
+answer:
+  choice: D
+feedback:
+  correct: |-
+    正向磁通量正在减小，电动势为正，电流沿回路正向．
+  incorrect: |-
+    求导后得到 $\mathrm d\Phi_B/\mathrm dt=\alpha-2\beta t=-2\,\mathrm{mWb/s}$．所以在这一时刻，正磁通量正在减小．
+  choices:
+    A: |-
+      磁通量的变化率为 $-2\,\mathrm{mWb/s}$，代入法拉第定律时须乘负号．
+    B: |-
+      判定大小需要求磁通量的导数，$4\,\mathrm{mWb}$ 是该时刻的磁通量．
+    C: |-
+      磁通量在 $t=\alpha/(2\beta)=1.5\,\mathrm{s}$ 时才出现极值．
+    D: |-
+      正向磁通量正在减小，电动势为正，电流沿回路正向．

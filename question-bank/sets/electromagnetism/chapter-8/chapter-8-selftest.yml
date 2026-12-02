@@ -1,0 +1,36 @@
+schema_version: 1
+id: electromagnetism.induction.chapter-8.selftest
+version: 1
+title: 电磁学第 8 章练习与自测
+description: 用八道选择题和四道综合题核对磁通量、感应电动势、电感及能量收支．
+status: draft
+tags:
+  - 电磁学
+  - 第 8 章
+  - 电磁感应
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+    - q-001126
+    - q-001127
+    - q-001128
+    - q-001129
+    - q-001130
+    - q-001131
+    - q-001132
+    - q-001133
+    - q-001134
+    - q-001135
+    - q-001136
+    - q-001137
+  order: fixed
+provenance:
+  type: original
+  note: 与电磁感应与电感的章末练习配套．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0

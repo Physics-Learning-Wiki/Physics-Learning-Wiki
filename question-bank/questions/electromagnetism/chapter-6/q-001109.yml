@@ -1,0 +1,76 @@
+schema_version: 3
+id: q-001109
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.kirchhoff-rules
+  - circuits.emf-terminal-voltage
+  - circuits.joule-heating
+objectives:
+  - electromagnetism.circuits.chapter-6.kirchhoff-rules.branch-currents
+  - electromagnetism.circuits.chapter-6.emf-terminal-voltage.source-model
+related_pages:
+  - electromagnetism.circuits.chapter-6.kirchhoff-rules
+  - electromagnetism.circuits.chapter-6.emf-terminal-voltage
+  - electromagnetism.circuits.chapter-6.exercises
+type: free_response
+choice_order: fixed
+stem: |-
+  以节点 $O$ 为零电势，一个理想电源连接 $O$ 与 $A$ 并保持 $\varphi_A=9\,\mathrm V$，另一个理想电源连接 $O$ 与 $B$ 并保持 $\varphi_B=3\,\mathrm V$．节点 $C$ 分别通过 $3\,\mathrm\Omega$、$6\,\mathrm\Omega$、$6\,\mathrm\Omega$ 的电阻接到 $A$、$B$、$O$．以由 $C$ 流向相邻节点为电阻支路电流的正向，求 $\varphi_C$ 和三条支路的电流．判断每个电源输出还是吸收功率，再用电阻的总发热核对．
+solution: |-
+  **节点方程．** 用各电阻两端的电势差写出三个从 $C$ 流出的带符号电流．设 $V$ 为节点 $C$ 电势的伏特数，各项按安培计，则有
+  
+  $$
+  \dfrac{V-9}{3}+\dfrac{V-3}{6}+\dfrac{V}{6}=0
+  $$
+  
+  **支路电流．** 由节点方程得到 $\varphi_C=5.25\,\mathrm V$．依次代入可得 $I_{CA}=-1.25\,\mathrm A$、$I_{CB}=0.375\,\mathrm A$、$I_{CO}=0.875\,\mathrm A$．负号表示电流由 $A$ 流向 $C$．
+  
+  **电源和电阻的功率．** 两电源净送出 $9\times1.25-3\times0.375=10.125\,\mathrm W$．算式减去的 $1.125\,\mathrm W$ 是 $B$ 端电源吸收的功率，因为 $0.375\,\mathrm A$ 的电流从它的正端流入．三条支路的 $I^2R$ 分别为 $4.6875\,\mathrm W$、$0.84375\,\mathrm W$ 和 $4.59375\,\mathrm W$，相加也得到 $10.125\,\mathrm W$．
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 780
+provenance:
+  type: original
+  note: 根据 PLW 第 6 章的学习目标独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 8000
+  rows: 10
+  placeholder: 写出条件、关键方程、计算和结果检验．
+reference_answer: |-
+  **节点方程．** 用各电阻两端的电势差写出三个从 $C$ 流出的带符号电流．设 $V$ 为节点 $C$ 电势的伏特数，各项按安培计，则有
+  
+  $$
+  \dfrac{V-9}{3}+\dfrac{V-3}{6}+\dfrac{V}{6}=0
+  $$
+  
+  **支路电流．** 由节点方程得到 $\varphi_C=5.25\,\mathrm V$．依次代入可得 $I_{CA}=-1.25\,\mathrm A$、$I_{CB}=0.375\,\mathrm A$、$I_{CO}=0.875\,\mathrm A$．负号表示电流由 $A$ 流向 $C$．
+  
+  **电源和电阻的功率．** 两电源净送出 $9\times1.25-3\times0.375=10.125\,\mathrm W$．算式减去的 $1.125\,\mathrm W$ 是 $B$ 端电源吸收的功率，因为 $0.375\,\mathrm A$ 的电流从它的正端流入．三条支路的 $I^2R$ 分别为 $4.6875\,\mathrm W$、$0.84375\,\mathrm W$ 和 $4.59375\,\mathrm W$，相加也得到 $10.125\,\mathrm W$．
+grading:
+  mode: self_assessed
+  rubric:
+    - id: incomplete
+      label: 节点电流的正方向或电阻两端的电势差写错．
+      points: 0
+    - id: partial
+      label: 电势与支路电流正确，电源功率方向或功率核对不完整．
+      points: 0.5
+    - id: complete
+      label: 节点电势、电流方向、电源功率和电阻发热核对均正确．
+      points: 1
+feedback:
+  correct: 用参考解答核对每一步和结果检验．
+  incorrect: 根据参考解答找到出错的一步，再回到相关正文推导．

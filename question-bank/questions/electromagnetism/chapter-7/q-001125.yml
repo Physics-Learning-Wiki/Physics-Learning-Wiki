@@ -1,0 +1,68 @@
+schema_version: 3
+id: q-001125
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.ampere-law
+- magnetostatics.magnetic-media
+- magnetostatics.magnetic-circuits
+type: free_response
+choice_order: fixed
+stem: 绕组有 $400$ 匝，每匝通 $0.50\,\mathrm A$．磁芯平均长度为 $0.30\,\mathrm m$，相对磁导率为 $1500$．磁芯和气隙的截面积均取 $2.5\,\mathrm{cm^2}$，气隙起初为 $0.80\,\mathrm{mm}$．保持磁芯与电流参数不变，将气隙加宽至
+  $1.80\,\mathrm{mm}$．在忽略漏磁和边缘扩展的线性磁路近似下，求原气隙的场与磁通，比较加宽后的磁通，并估算原气隙区承担多少安匝数．
+solution: |-
+  1. 同一磁通穿过等截面两段，所以 $B_c=B_g=B$．沿平均磁路有 $NI=B\ell_c/(\mu_0\mu_r)+Bg/\mu_0$．
+
+  2. 等效的磁芯长度项为 $\ell_c/\mu_r=0.20\,\mathrm{mm}$．初始分母为 $1.00\,\mathrm{mm}$，故 $B\simeq0.25\,\mathrm T$，$\Phi_B\simeq6.3\times10^{-5}\,\mathrm{Wb}$．
+
+  3. 加宽后分母为 $2.00\,\mathrm{mm}$，在相同安匝数下，场和磁通都减半．因为分母包含磁芯长度项，磁通比应取两个总长度之比．
+
+  4. 原气隙占分母的 $0.80/1.00=80\%$，故 $H_g g\simeq160\,\mathrm A$，剩余约 $40\,\mathrm A$ 来自磁芯，合计为 $200\,\mathrm A$，与绕组的安匝数一致．
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 720
+provenance:
+  type: original
+  note: 按第 7 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+related_pages:
+- electromagnetism.magnetostatics.chapter-7.exercises
+- electromagnetism.magnetostatics.chapter-7.media
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 8000
+  rows: 10
+  placeholder: 请写出模型、关键方程、推导与检验．
+reference_answer: |-
+  1. 同一磁通穿过等截面两段，所以 $B_c=B_g=B$．沿平均磁路有 $NI=B\ell_c/(\mu_0\mu_r)+Bg/\mu_0$．
+
+  2. 等效的磁芯长度项为 $\ell_c/\mu_r=0.20\,\mathrm{mm}$．初始分母为 $1.00\,\mathrm{mm}$，故 $B\simeq0.25\,\mathrm T$，$\Phi_B\simeq6.3\times10^{-5}\,\mathrm{Wb}$．
+
+  3. 加宽后分母为 $2.00\,\mathrm{mm}$，在相同安匝数下，场和磁通都减半．因为分母包含磁芯长度项，磁通比应取两个总长度之比．
+
+  4. 原气隙占分母的 $0.80/1.00=80\%$，故 $H_g g\simeq160\,\mathrm A$，剩余约 $40\,\mathrm A$ 来自磁芯，合计为 $200\,\mathrm A$，与绕组的安匝数一致．
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 模型条件或主方程错误
+    points: 0
+  - id: partial
+    label: 列出磁通关系与安培环路，但磁通比或安匝数核验不完整
+    points: 0.5
+  - id: complete
+    label: 交代两段模型、初始数值、加宽后的磁通及安匝数核验
+    points: 1
+feedback:
+  correct: 原气隙中 $B\simeq0.25\,\mathrm T$，磁通约为 $6.3\times10^{-5}\,\mathrm{Wb}$．气隙加宽后等效长度加倍，磁通减半．原气隙的 $H_g g$ 约为 $160\,\mathrm A$．
+  incorrect: 由等截面且忽略漏磁得出两段的磁感应强度大小相等，再用 $H_c\ell_c+H_g g=NI$ 求场．比较磁通时要计入磁芯的等效长度 $\ell_c/\mu_r$，原气隙的安匝数由 $H_g g$ 给出．

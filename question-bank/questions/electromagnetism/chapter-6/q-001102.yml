@@ -1,0 +1,56 @@
+schema_version: 3
+id: q-001102
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.joule-heating
+  - circuits.ohmic-conduction
+objectives:
+  - electromagnetism.circuits.chapter-6.joule-heating.local-power
+  - electromagnetism.circuits.chapter-6.ohmic-conduction.resistance
+related_pages:
+  - electromagnetism.circuits.chapter-6.joule-heating
+  - electromagnetism.circuits.chapter-6.ohmic-conduction
+  - electromagnetism.circuits.chapter-6.exercises
+type: single_choice
+choice_order: shuffle
+stem: |-
+  两段截面积相同的欧姆导体沿轴串接，接触良好，侧壁绝缘．稳恒时电流沿轴均匀穿过各横截面．第 2 段的电导率为第 1 段的四倍．两段的焦耳热功率密度之比 $p_2/p_1$ 是多少？
+solution: |-
+  两段的截面积和电流相同，所以 $J=I/S$ 相同．代入 $p=J^2/\sigma$ 得到 $p_2/p_1=\sigma_1/\sigma_2=1/4$．
+difficulty: 2
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 120
+provenance:
+  type: original
+  note: 根据 PLW 第 6 章的学习目标独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: "$\\dfrac{1}{16}$"
+  - id: B
+    content: "$\\dfrac{1}{4}$"
+  - id: C
+    content: "$1$"
+  - id: D
+    content: "$4$"
+answer:
+  choice: B
+feedback:
+  correct: |-
+    同样的电流密度下，电导率越大，维持电流所需的电场就越小．
+  incorrect: |-
+    两段的截面积和电流相同，所以 $J=I/S$ 相同．代入 $p=J^2/\sigma$ 得到 $p_2/p_1=\sigma_1/\sigma_2=1/4$．
+  choices:
+    A: "若用 $p=\\sigma E^2$，平方带来的十六分之一要乘上电导率的四倍．"
+    B: "同样的电流密度下，电导率越大，维持电流所需的电场就越小．"
+    C: "截面积和电流相同只固定了 $J$，串联材料的电场可以不同．"
+    D: "固定电场时，功率密度会随电导率同比增加．题中共用的是电流密度．"

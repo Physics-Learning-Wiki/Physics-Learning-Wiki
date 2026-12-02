@@ -1,0 +1,65 @@
+schema_version: 3
+id: q-001136
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.induction
+concepts:
+  - induction.lenz-law
+  - induction.motional-emf
+  - induction.mechanical-energy-transfer
+objectives:
+  - electromagnetism.induction.sliding-rod-energy
+related_pages:
+  - electromagnetism.induction.chapter-8.magnetic-energy
+type: free_response
+choice_order: fixed
+stem: |-
+  质量为 $0.12\,\mathrm{kg}$ 的滑动杆跨在两根水平无摩擦导轨上，导轨间距为 $0.40\,\mathrm m$．回路在杆左侧通过 $0.60\,\Omega$ 的电阻闭合，磁场一直为 $0.75\,\mathrm T$，垂直纸面向外．忽略回路自感及其他电阻．在 $t=0$ 时撤去拉力，此时杆向右的速度是 $3.0\,\mathrm{m/s}$．导轨足够长．按向外法向与逆时针正向，求 $v(t)$ 和带符号的电流 $I(t)$，再用焦耳热积分核对初始动能的去向．
+solution: |-
+  1. 杆在回路右侧，沿杆的正向向上．因此 $I=-B\ell v/R$，磁力沿 $x$ 方向的分量为 $I\ell B$．代入牛顿第二定律得到 $m\,\mathrm dv/\mathrm dt=-(B^2\ell^2/R)v$．
+
+  2. 衰减时间为 $\tau=mR/(B^2\ell^2)=0.80\,\mathrm s$．所以 $v(t)=(3.0\,\mathrm{m/s})\exp(-t/\tau)$，$I(t)=-(1.5\,\mathrm A)\exp(-t/\tau)$．
+
+  3. 焦耳热为 $\int_0^\infty I^2(t)R\,\mathrm dt=I(0)^2R\tau/2=0.54\,\mathrm J$．杆的初始动能为 $\tfrac12 mv(0)^2=0.54\,\mathrm J$，末速度趋于零．
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 900
+provenance:
+  type: original
+  note: 根据第 8 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 6000
+  rows: 8
+  placeholder: 请写出方向约定、方程和检验步骤．
+reference_answer: |-
+  1. 杆在回路右侧，沿杆的正向向上．因此 $I=-B\ell v/R$，磁力沿 $x$ 方向的分量为 $I\ell B$．代入牛顿第二定律得到 $m\,\mathrm dv/\mathrm dt=-(B^2\ell^2/R)v$．
+
+  2. 衰减时间为 $\tau=mR/(B^2\ell^2)=0.80\,\mathrm s$．所以 $v(t)=(3.0\,\mathrm{m/s})\exp(-t/\tau)$，$I(t)=-(1.5\,\mathrm A)\exp(-t/\tau)$．
+
+  3. 焦耳热为 $\int_0^\infty I^2(t)R\,\mathrm dt=I(0)^2R\tau/2=0.54\,\mathrm J$．杆的初始动能为 $\tfrac12 mv(0)^2=0.54\,\mathrm J$，末速度趋于零．
+grading:
+  mode: self_assessed
+  rubric:
+    - id: incomplete
+      label: 主方程或关键方向错误，尚未得到可用的推导．
+      points: 0
+    - id: partial
+      label: 主方程正确，计算或检验有遗漏．
+      points: 0.5
+    - id: complete
+      label: 由回路方向得到电流和磁力，自行解出衰减规律，用焦耳热积分核对初始动能．
+      points: 1
+feedback:
+  correct: 对照分步解答核对方程、符号和单位．
+  incorrect: 根据分步解答定位推导中最早出现的错误．

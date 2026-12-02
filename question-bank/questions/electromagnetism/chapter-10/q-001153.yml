@@ -1,0 +1,64 @@
+schema_version: 3
+id: q-001153
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.maxwell-waves
+concepts:
+  - waves.propagating-modes
+  - waves.transverse-polarization
+objectives:
+  - electromagnetism.chapter-10.source-free-wave-equation
+related_pages:
+  - electromagnetism.chapter-10.wave-equation
+  - electromagnetism.chapter-10.maxwell-equations
+type: single_choice
+choice_order: shuffle
+stem: |-
+  **对波动方程解的检验**
+
+  无源真空中，有人提出 $\boldsymbol E=E_0\cos(kz-\omega t)\boldsymbol e_z$、$\boldsymbol B=0$，其中 $E_0,k>0$ 且 $\omega=ck$．两个场都能满足各自的波动方程．检查原来的麦克斯韦方程后，应怎样判断这组场？
+choices:
+  - id: A
+    content: |-
+      是一组合法的真空场，因为两个场都满足波动方程．
+  - id: B
+    content: |-
+      电场的高斯方程与安培–麦克斯韦方程都不满足．
+  - id: C
+    content: |-
+      只违反磁场的高斯方程．
+  - id: D
+    content: |-
+      只违反法拉第方程．
+answer:
+  choice: B
+solution: |-
+  这里 $\nabla\cdot\boldsymbol E=-kE_0\sin(kz-\omega t)$，一般非零，违反无源高斯方程．此外 $\boldsymbol B=0$ 使 $\nabla\times\boldsymbol B=0$，但 $\partial_t\boldsymbol E$ 一般非零，所以安培–麦克斯韦方程也不成立．
+feedback:
+  correct: |-
+    非零电场散度和变化的电场分别违反了这两条方程．
+  incorrect: |-
+    请先按题面给出的条件写出对应方程，再核对每项中的量或方向．
+  choices:
+    A: |-
+      波动方程来自消元，配对时必须检查原来的散度和旋度方程．
+    B: |-
+      非零电场散度和变化的电场分别违反了这两条方程．
+    C: |-
+      零磁场的散度为零．可以先检查 $E_z$ 沿传播方向的导数．
+    D: |-
+      这个纵向电场的旋度为零，恰好满足磁场为零时的法拉第方程．
+difficulty: 2
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 150
+provenance:
+  type: original
+  note: 根据第 10 章的学习目标原创，题面情境和参数为本题独立设定．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0

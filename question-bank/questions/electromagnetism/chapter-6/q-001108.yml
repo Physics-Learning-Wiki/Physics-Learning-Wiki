@@ -1,0 +1,85 @@
+schema_version: 3
+id: q-001108
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.steady-conduction-boundaries
+  - circuits.ohmic-conduction
+  - circuits.joule-heating
+objectives:
+  - electromagnetism.circuits.chapter-6.steady-conduction.boundary-equation
+  - electromagnetism.circuits.chapter-6.steady-conduction.interface-matching
+  - electromagnetism.circuits.chapter-6.joule-heating.local-power
+related_pages:
+  - electromagnetism.circuits.chapter-6.steady-conduction
+  - electromagnetism.circuits.chapter-6.joule-heating
+  - electromagnetism.circuits.chapter-6.exercises
+type: free_response
+choice_order: fixed
+stem: |-
+  两块长方体导电材料沿 $x$ 方向等长，长度为 $L$，垂直于 $x$ 的截面积分别为 $S_1$ 和 $S_2$．两块材料横向贴合，界面平行于 $x$，电导率分别为 $\sigma_1$ 和 $\sigma_2$．整块材料的左右端面由等势电极保持在 $U>0$ 和零，两电极之外的外壁绝缘．在理想接触和稳恒欧姆模型下，给出电势和各区的电流密度，核查传导方程和界面条件，再求等效电阻和发热总功率之比 $P_2/P_1$．
+solution: |-
+  **电极和外边界．** 取 $\varphi=U(1-x/L)$，两端电势分别为 $U$ 和零，在每块均匀材料内都满足 $\nabla\cdot(\sigma_i\nabla\varphi)=0$．电场为 $(U/L)\boldsymbol e_x$，电流密度为 $\boldsymbol J_i=(\sigma_iU/L)\boldsymbol e_x$，所以绝缘外壁上的法向电流为零．
+  
+  **贴合界面．** 电势和沿界面方向的电场相同．两侧的电流都与界面平行，所以法向电流都为零．这就满足了普通接触面的条件．
+  
+  **电阻与功率．** 各块的截面电流为 $I_i=\sigma_iS_iU/L$，从电极流入的电流是二者之和．因此
+  
+  $$
+  R=\dfrac{L}{\sigma_1S_1+\sigma_2S_2},
+  \qquad
+  \dfrac{P_2}{P_1}=\dfrac{\sigma_2S_2}{\sigma_1S_1}
+  $$
+  
+  功率比也可以从 $p_i=\sigma_i(U/L)^2$ 乘各自体积 $S_iL$ 得到，两块材料的总发热功率为 $U(I_1+I_2)$．
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 780
+provenance:
+  type: original
+  note: 根据 PLW 第 6 章的学习目标独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 8000
+  rows: 10
+  placeholder: 写出条件、关键方程、计算和结果检验．
+reference_answer: |-
+  **电极和外边界．** 取 $\varphi=U(1-x/L)$，两端电势分别为 $U$ 和零，在每块均匀材料内都满足 $\nabla\cdot(\sigma_i\nabla\varphi)=0$．电场为 $(U/L)\boldsymbol e_x$，电流密度为 $\boldsymbol J_i=(\sigma_iU/L)\boldsymbol e_x$，所以绝缘外壁上的法向电流为零．
+  
+  **贴合界面．** 电势和沿界面方向的电场相同．两侧的电流都与界面平行，所以法向电流都为零．这就满足了普通接触面的条件．
+  
+  **电阻与功率．** 各块的截面电流为 $I_i=\sigma_iS_iU/L$，从电极流入的电流是二者之和．因此
+  
+  $$
+  R=\dfrac{L}{\sigma_1S_1+\sigma_2S_2},
+  \qquad
+  \dfrac{P_2}{P_1}=\dfrac{\sigma_2S_2}{\sigma_1S_1}
+  $$
+  
+  功率比也可以从 $p_i=\sigma_i(U/L)^2$ 乘各自体积 $S_iL$ 得到，两块材料的总发热功率为 $U(I_1+I_2)$．
+grading:
+  mode: self_assessed
+  rubric:
+    - id: incomplete
+      label: 电势解与电极或外壁条件不相容，或电流路径判断错误．
+      points: 0
+    - id: partial
+      label: 场和电阻正确，缺少界面核查或功率计算．
+      points: 0.5
+    - id: complete
+      label: 给出并核查分区解，且等效电阻和两区发热功率正确．
+      points: 1
+feedback:
+  correct: 用参考解答核对每一步和结果检验．
+  incorrect: 根据参考解答找到出错的一步，再回到相关正文推导．

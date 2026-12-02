@@ -1,0 +1,61 @@
+schema_version: 3
+id: q-001145
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.series-resonance
+  - circuits.ac-power
+type: multiple_choice
+choice_order: shuffle
+stem: |-
+  理想串联 RLC 回路的电阻为正，正弦电源有效值固定，已进入电流谐振的稳态．下面哪些说法正确？
+solution: |-
+  谐振时 $\omega_0L=1/(\omega_0C)$，两项复阻抗为相反的纯虚数，总阻抗为 $R$．每个储能元件的电压有效值由各自的阻抗模乘以电流有效值得出，所以两端都有电压．一周期后两个元件的储能复原，电源送入的净能量由电阻耗散．
+difficulty: 2
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 120
+provenance:
+  type: original
+  note: 为 PLW 电磁学第 9 章独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: |-
+      电感和电容的复阻抗相加为零
+  - id: B
+    content: |-
+      电感和电容的电压有效值必为零
+  - id: C
+    content: |-
+      整个周期内，电源送入的净能量等于电阻耗散的能量
+  - id: D
+    content: |-
+      串联总阻抗的模为零
+answer:
+  choices:
+    - A
+    - C
+feedback:
+  correct: |-
+    谐振时 $\omega_0L=1/(\omega_0C)$，两项复阻抗为相反的纯虚数，总阻抗为 $R$．每个储能元件的电压有效值由各自的阻抗模乘以电流有效值得出，所以两端都有电压．一周期后两个元件的储能复原，电源送入的净能量由电阻耗散．
+  incorrect: "可以从「串联回路的电流谐振」里的元件方程或判断条件开始重算．"
+  choices:
+    A: |-
+      两个电抗贡献大小相等、符号相反．
+    B: |-
+      相消的是两个相量之和，各相量可以分别很大．
+    C: |-
+      一个周期过后，两个理想储能元件的总储能回到原值．
+    D: |-
+      电抗相消后仍有正的电阻．
+related_pages:
+  - electromagnetism.chapter-9.resonance-and-power
+  - electromagnetism.chapter-9.exercises

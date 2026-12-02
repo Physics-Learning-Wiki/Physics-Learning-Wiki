@@ -1,0 +1,53 @@
+schema_version: 3
+id: q-001104
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.emf-terminal-voltage
+objectives:
+  - electromagnetism.circuits.chapter-6.emf-terminal-voltage.source-model
+related_pages:
+  - electromagnetism.circuits.chapter-6.emf-terminal-voltage
+  - electromagnetism.circuits.chapter-6.exercises
+type: single_choice
+choice_order: shuffle
+stem: |-
+  用理想电动势 $\mathcal E=6.00\,\mathrm V$ 和串联内阻 $r=0.500\,\mathrm\Omega$ 表示一节可充电电池．充电时有 $0.400\,\mathrm A$ 的电流流入正端．忽略其他损耗，求此时的端电压和电池从端口吸收的功率．
+solution: |-
+  取电源内部由负端到正端为正方向，则 $I=-0.400\,\mathrm A$．所以 $U=\mathcal E-Ir=6.20\,\mathrm V$，吸收功率为 $-UI=2.48\,\mathrm W$．这一功率包含 $0.0800\,\mathrm W$ 的内阻发热．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 140
+provenance:
+  type: original
+  note: 根据 PLW 第 6 章的学习目标独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: "$5.80\\,\\mathrm V$，$2.32\\,\\mathrm W$"
+  - id: B
+    content: "$6.00\\,\\mathrm V$，$2.40\\,\\mathrm W$"
+  - id: C
+    content: "$6.20\\,\\mathrm V$，$2.40\\,\\mathrm W$"
+  - id: D
+    content: "$6.20\\,\\mathrm V$，$2.48\\,\\mathrm W$"
+answer:
+  choice: D
+feedback:
+  correct: |-
+    带符号的电流代入端电压公式后，吸收功率由实际端电压乘充电电流大小给出．
+  incorrect: |-
+    取电源内部由负端到正端为正方向，则 $I=-0.400\,\mathrm A$．所以 $U=\mathcal E-Ir=6.20\,\mathrm V$，吸收功率为 $-UI=2.48\,\mathrm W$．这一功率包含 $0.0800\,\mathrm W$ 的内阻发热．
+  choices:
+    A: "从正端流入相当于参考电流为负，内阻使端电压高于电动势．"
+    B: "非零的充电电流在内阻上产生电势降，端电压比开路值高．"
+    C: "这个功率对应理想电动势吸收的部分，外部也要提供内阻发热的功率．"
+    D: "带符号的电流代入端电压公式后，吸收功率由实际端电压乘充电电流大小给出．"

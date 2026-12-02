@@ -1,0 +1,62 @@
+schema_version: 3
+id: q-001132
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.induction
+concepts:
+  - induction.mutual-inductance
+objectives:
+  - electromagnetism.induction.mutual-voltage
+related_pages:
+  - electromagnetism.induction.chapter-8.inductance
+type: single_choice
+choice_order: shuffle
+stem: |-
+  在给定的回路正向下，两个固定线圈的互感系数是 $M_{21}=-12\,\mathrm{mH}$．线圈 1 中的电流变化率为 $+5.0\,\mathrm{A/s}$．现在只反转线圈 2 的参考正向及法向，线圈 1 不作改动．在新参考方向下，$M_{21}$ 与线圈 1 在线圈 2 中产生的电动势各是多少？
+solution: |-
+  1. 源电流及它产生的磁场没有变化．接收线圈的法向反转，使 $\lambda_{2\leftarrow1}$ 变号，所以 $M_{21}$ 成为 $+12\,\mathrm{mH}$．
+
+  2. 应用 $\mathcal E_{2\leftarrow1}=-M_{21}\,\mathrm dI_1/\mathrm dt$，得到 $-60\,\mathrm{mV}$．
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 105
+provenance:
+  type: original
+  note: 根据第 8 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: |-
+      $-12\,\mathrm{mH}$，$-60\,\mathrm{mV}$
+  - id: B
+    content: |-
+      $+12\,\mathrm{mH}$，$-60\,\mathrm{mV}$
+  - id: C
+    content: |-
+      $+12\,\mathrm{mH}$，$+60\,\mathrm{mV}$
+  - id: D
+    content: |-
+      $-12\,\mathrm{mH}$，$+60\,\mathrm{mV}$
+answer:
+  choice: B
+feedback:
+  correct: |-
+    接收线圈的法向反转使磁链反号，新的电动势为 $-(+12\,\mathrm{mH})(+5.0\,\mathrm{A/s})$．
+  incorrect: |-
+    源电流及它产生的磁场没有变化．接收线圈的法向反转，使 $\lambda_{2\leftarrow1}$ 变号，所以 $M_{21}$ 成为 $+12\,\mathrm{mH}$．
+  choices:
+    A: |-
+      线圈 2 的法向反转会让同一源电流产生的磁链变号，所以互感系数须变号．
+    B: |-
+      接收线圈的法向反转使磁链反号，新的电动势为 $-(+12\,\mathrm{mH})(+5.0\,\mathrm{A/s})$．
+    C: |-
+      新参考方向下的磁链正向增加，法拉第定律给出的电动势沿新参考负向．
+    D: |-
+      这两个值沿用了原来的参考方向．

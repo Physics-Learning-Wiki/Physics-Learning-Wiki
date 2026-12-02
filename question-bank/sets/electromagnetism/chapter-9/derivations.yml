@@ -1,0 +1,18 @@
+schema_version: 1
+id: electromagnetism.chapter-9.derivations
+title: 电磁学第 9 章综合推导自评
+description: 练习分段建立回路方程，并用能量或稳态数据核对计算．
+status: draft
+tags:
+  - 电磁学
+  - 第 9 章
+  - 暂态与交流电路
+feedback_mode: immediate
+selection:
+  type: fixed
+  questions:
+    - q-001146
+    - q-001147
+    - q-001148
+    - q-001149
+  order: fixed

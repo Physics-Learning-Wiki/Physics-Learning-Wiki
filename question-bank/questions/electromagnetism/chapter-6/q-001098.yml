@@ -1,0 +1,53 @@
+schema_version: 3
+id: q-001098
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.ohmic-conduction
+objectives:
+  - electromagnetism.circuits.chapter-6.current-continuity.signed-flux
+related_pages:
+  - electromagnetism.circuits.chapter-6.current-continuity
+  - electromagnetism.circuits.chapter-6.exercises
+type: single_choice
+choice_order: shuffle
+stem: |-
+  溶液中两类离子的数密度都为 $n$．电荷为 $+e$ 的离子以速度 $2v\boldsymbol e_x$ 漂移，电荷为 $-e$ 的离子以速度 $-v\boldsymbol e_x$ 漂移．取一块面积为 $S$ 的平面，其正法向与 $\boldsymbol e_x$ 成 $120^\circ$．穿过此面的带符号电流是多少？
+solution: |-
+  负离子的电荷与速度的 $x$ 分量同为负，因此其电流密度也沿 $+\boldsymbol e_x$．相加得 $J_x=3nev$，再乘 $S\cos120^\circ=-S/2$，得到 $I_S=-3nevS/2$．
+difficulty: 2
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 120
+provenance:
+  type: original
+  note: 根据 PLW 第 6 章的学习目标独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: "$-\\dfrac{1}{2}nevS$"
+  - id: B
+    content: "$-\\dfrac{3}{2}nevS$"
+  - id: C
+    content: "$+\\dfrac{3}{2}nevS$"
+  - id: D
+    content: "$-3nevS$"
+answer:
+  choice: B
+feedback:
+  correct: |-
+    两种离子产生的电流密度都沿正轴，取定法向后通量为负．
+  incorrect: |-
+    负离子的电荷与速度的 $x$ 分量同为负，因此其电流密度也沿 $+\boldsymbol e_x$．相加得 $J_x=3nev$，再乘 $S\cos120^\circ=-S/2$，得到 $I_S=-3nevS/2$．
+  choices:
+    A: "负离子的电荷和沿轴速度分量都为负，计算电流密度时两项相乘会得到正贡献．"
+    B: "两种离子产生的电流密度都沿正轴，取定法向后通量为负．"
+    C: "正法向与总电流密度成钝角，点积为负．"
+    D: "截面斜向放置，通量要乘以法向和电流密度夹角的余弦．"

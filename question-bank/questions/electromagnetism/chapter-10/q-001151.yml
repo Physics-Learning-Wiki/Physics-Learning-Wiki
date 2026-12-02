@@ -1,0 +1,62 @@
+schema_version: 3
+id: q-001151
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.maxwell-waves
+concepts:
+  - waves.displacement-current
+objectives:
+  - electromagnetism.chapter-10.displacement-flux
+related_pages:
+  - electromagnetism.chapter-10.displacement-current
+type: single_choice
+choice_order: shuffle
+stem: |-
+  **位移电流的符号与单位**
+
+  取固定平面圆盘，面积为 $1.0\times10^{-2}\,\mathrm{m^2}$，法向取 $+\boldsymbol e_z$．穿过盘面的真空电场均匀且沿 $+z$，其分量满足 $\partial_t E_z=-2.0\times10^{11}\,\mathrm{V/(m\,s)}$．以给定法向为正，盘面的位移电流约为多少？取 $\varepsilon_0=8.85\times10^{-12}\,\mathrm{F/m}$．
+choices:
+  - id: A
+    content: |-
+      $-1.8\times10^{-2}\,\mathrm A$．
+  - id: B
+    content: |-
+      $+1.8\times10^{-2}\,\mathrm A$．
+  - id: C
+    content: |-
+      $-1.8\,\mathrm A$．
+  - id: D
+    content: |-
+      $0$．
+answer:
+  choice: A
+solution: |-
+  圆盘固定，电场均匀且沿盘面法向，所以 $I_{\rm d}=\varepsilon_0 A\,\partial_t E_z$．代入面积和电场的变化率，得 $-1.77\times10^{-2}\,\mathrm A$．虽然 $\boldsymbol E$ 仍指向 $+z$，沿正法向的电通量正在减少．
+feedback:
+  correct: |-
+    电通量正在减少，按给定法向得到负的位移电流．
+  incorrect: |-
+    请先按题面给出的条件写出对应方程，再核对每项中的量或方向．
+  choices:
+    A: |-
+      电通量正在减少，按给定法向得到负的位移电流．
+    B: |-
+      符号来自电通量的变化率．正的电场分量正在减小．
+    C: |-
+      这个数值对应电流密度，乘以面积后才得到电流．
+    D: |-
+      固定曲面中的场正在变化，所以通过它的位移电流非零．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
+provenance:
+  type: original
+  note: 根据第 10 章的学习目标原创，题面情境和参数为本题独立设定．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0

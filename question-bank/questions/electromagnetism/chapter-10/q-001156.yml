@@ -1,0 +1,63 @@
+schema_version: 3
+id: q-001156
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.maxwell-waves
+concepts:
+  - waves.poynting-vector
+  - waves.energy-conservation
+objectives:
+  - electromagnetism.chapter-10.plane-wave-intensity
+related_pages:
+  - electromagnetism.chapter-10.electromagnetic-energy
+type: single_choice
+choice_order: shuffle
+stem: |-
+  **平面波的时间平均强度**
+
+  真空中有线偏振简谐行波，其电场峰值为 $37.7\,\mathrm{V/m}$．用真空波阻抗 $\eta_0=377\,\Omega$，求通过垂直于传播方向的单位面积的周期平均功率．
+choices:
+  - id: A
+    content: |-
+      $3.77\,\mathrm{W/m^2}$．
+  - id: B
+    content: |-
+      $18.9\,\mathrm{W/m^2}$．
+  - id: C
+    content: |-
+      $1.89\,\mathrm{W/m^2}$．
+  - id: D
+    content: |-
+      $0$．
+answer:
+  choice: C
+solution: |-
+  瞬时能流大小为 $E^2/\eta_0$．将 $E=E_0\cos\theta$ 代入，一个周期内余弦平方的平均值为 $1/2$，于是 $\mathcal I=E_0^2/(2\eta_0)\simeq1.89\,\mathrm{W/m^2}$．
+feedback:
+  correct: |-
+    应先计算两场乘积，再对余弦平方取平均．
+  incorrect: |-
+    请先按题面给出的条件写出对应方程，再核对每项中的量或方向．
+  choices:
+    A: |-
+      这个数值对应瞬时能流的峰值．
+    B: |-
+      可以先用 $H_0=E_0/\eta_0$，然后取 $E_0H_0/2$．
+    C: |-
+      应先计算两场乘积，再对余弦平方取平均．
+    D: |-
+      电场均值虽然为零，能流含场的平方，周期均值为正．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
+provenance:
+  type: original
+  note: 根据第 10 章的学习目标原创，题面情境和参数为本题独立设定．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0

@@ -1,0 +1,63 @@
+schema_version: 3
+id: q-001159
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.maxwell-waves
+concepts:
+  - waves.maxwell-equations
+  - waves.displacement-current
+objectives:
+  - electromagnetism.chapter-10.maxwell-forms
+related_pages:
+  - electromagnetism.chapter-10.maxwell-equations
+type: free_response
+choice_order: fixed
+stem: |-
+  **自由电荷连续性与电位移通量**
+
+  在一个固定区域内，给出 $\boldsymbol D=\alpha tx\,\boldsymbol e_x$ 和 $\boldsymbol J_{\rm f}=(J_*-\alpha x)\boldsymbol e_x$，其中 $\alpha>0$ 与 $J_*>0$ 为常量．由麦克斯韦微分方程推导自由电荷连续性方程，并核对给定场是否满足它．再计算固定平面 $x=x_0$ 上一块面积 $A$ 的矩形边界所围的 $\boldsymbol H$ 环量，矩形法向取 $+\boldsymbol e_x$，边界正向按右手定则确定．
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 8000
+  rows: 10
+  placeholder: 请写出所用模型、带方向的关键方程和结果核对．
+grading:
+  mode: self_assessed
+  rubric:
+    - id: incomplete
+      label: 尚未写出与题目条件相符的方程
+      points: 0
+    - id: partial
+      label: 能用正确的方程解释电荷积累或环量，但未同时验证两部分
+      points: 0.5
+    - id: complete
+      label: 导出连续性方程并正确核对给定场，使用定向斯托克斯定理求环量
+      points: 1
+solution: &walkthrough |-
+  1. 对 $\nabla\times\boldsymbol H=\boldsymbol J_{\rm f}+\partial_t\boldsymbol D$ 取散度．旋度的散度为零，并且 $\nabla\cdot\boldsymbol D=\rho_{\rm f}$，因此 $\nabla\cdot\boldsymbol J_{\rm f}+\partial_t\rho_{\rm f}=0$．
+
+  2. 由给定 $\boldsymbol D$ 得 $\rho_{\rm f}=\alpha t$，因而 $\partial_t\rho_{\rm f}=\alpha$．自由电流散度为 $-\alpha$，与电荷积累率相抵，符合连续性方程．
+
+  3. 斯托克斯定理把环量转成 $\boldsymbol J_{\rm f}+\partial_t\boldsymbol D=J_*\boldsymbol e_x$ 的通量，所以 $\oint\boldsymbol H\cdot\mathrm d\boldsymbol l=J_*A$．正号来自 $+\boldsymbol e_x$ 法向，结果不随 $x_0$ 改变，因为两个含 $x_0$ 的通量项相消．
+reference_answer: *walkthrough
+feedback:
+  correct: |-
+    导出连续性方程并正确核对给定场，使用定向斯托克斯定理求环量．
+  incorrect: |-
+    先核对自由电荷连续性与电位移通量所用的条件与基本方程，再依次核对推导中的方向和结果．
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 720
+provenance:
+  type: original
+  note: 根据第 10 章的学习目标原创，题面情境和参数为本题独立设定．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0

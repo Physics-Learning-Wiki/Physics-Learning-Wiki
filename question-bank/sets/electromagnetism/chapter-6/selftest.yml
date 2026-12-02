@@ -1,0 +1,27 @@
+schema_version: 1
+id: electromagnetism.circuits.chapter-6.selftest
+title: 第 6 章稳恒电流与直流电路自测
+description: 从电荷通量、电阻及发热到电源和支路电流，包含八道选择题与四道综合自评题．
+status: draft
+tags:
+  - 电磁学
+  - 稳恒电流
+  - 直流电路
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+    - q-001098
+    - q-001099
+    - q-001100
+    - q-001101
+    - q-001102
+    - q-001103
+    - q-001104
+    - q-001105
+    - q-001106
+    - q-001107
+    - q-001108
+    - q-001109
+  order: fixed

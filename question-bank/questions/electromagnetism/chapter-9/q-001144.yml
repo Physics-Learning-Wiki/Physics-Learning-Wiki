@@ -1,0 +1,54 @@
+schema_version: 3
+id: q-001144
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.series-resonance
+  - circuits.ac-power
+type: single_choice
+choice_order: shuffle
+stem: |-
+  给串联 RLC 回路施加有效值固定的正弦电压并扫频．在两个半功率点，电流有效值各是谐振时的多少倍？
+solution: |-
+  电阻的平均功率为 $RI_{\mathrm{rms}}^2$．由于 $R$ 固定，功率比等于电流有效值之比的平方，所以电流有效值的比为 $1/\sqrt{2}$．
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
+provenance:
+  type: original
+  note: 为 PLW 电磁学第 9 章独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: |-
+      $1/2$
+  - id: B
+    content: |-
+      $1/\sqrt{2}$
+  - id: C
+    content: |-
+      $1/4$
+answer:
+  choice: B
+feedback:
+  correct: |-
+    电阻的平均功率为 $RI_{\mathrm{rms}}^2$．由于 $R$ 固定，功率比等于电流有效值之比的平方，所以电流有效值的比为 $1/\sqrt{2}$．
+  incorrect: "可以从「半功率点与带宽」里的元件方程或判断条件开始重算．"
+  choices:
+    A: |-
+      电流减半会让发热功率降为峰值的四分之一．
+    B: |-
+      把功率比开平方就得到电流有效值之比．
+    C: |-
+      四分之一是电流减半时的功率比，题目给的是功率减半．
+related_pages:
+  - electromagnetism.chapter-9.resonance-and-power
+  - electromagnetism.chapter-9.exercises

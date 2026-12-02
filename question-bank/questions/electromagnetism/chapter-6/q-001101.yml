@@ -1,0 +1,53 @@
+schema_version: 3
+id: q-001101
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.steady-conduction-boundaries
+objectives:
+  - electromagnetism.circuits.chapter-6.steady-conduction.interface-matching
+related_pages:
+  - electromagnetism.circuits.chapter-6.steady-conduction
+  - electromagnetism.circuits.chapter-6.exercises
+type: single_choice
+choice_order: shuffle
+stem: |-
+  两种线性、各向同性的导电材料直接接触，界面没有独立传导的薄层，系统已稳恒．电导率满足 $\sigma_2=3\sigma_1$．同一法向从材料 1 指向材料 2，材料 1 的总电场与该法向夹角为 $45^\circ$．材料 2 的电场与法向的夹角 $\theta_2$ 满足什么关系？
+solution: |-
+  两侧共有同一切向电场和同一法向电流密度．因此 $E_{2n}=E_{1n}/3$，切向电场大小不变，$\tan\theta_2=3\tan45^\circ=3$．
+difficulty: 2
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 130
+provenance:
+  type: original
+  note: 根据 PLW 第 6 章的学习目标独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: "$\\tan\\theta_2=\\dfrac{1}{3}$"
+  - id: B
+    content: "$\\tan\\theta_2=1$"
+  - id: C
+    content: "$\\tan\\theta_2=\\sqrt{3}$"
+  - id: D
+    content: "$\\tan\\theta_2=3$"
+answer:
+  choice: D
+feedback:
+  correct: |-
+    法向电场变为三分之一，电场与法向的夹角随之增大．
+  incorrect: |-
+    两侧共有同一切向电场和同一法向电流密度．因此 $E_{2n}=E_{1n}/3$，切向电场大小不变，$\tan\theta_2=3\tan45^\circ=3$．
+  choices:
+    A: "电导率较高时，维持同一法向电流需要的法向电场较小．正切的分母变小．"
+    B: "法向电流密度相同，电导率的变化会使法向电场重新分配．"
+    C: "法向电场与电导率的关系是一次的反比，正切直接乘以 3．"
+    D: "法向电场变为三分之一，电场与法向的夹角随之增大．"

@@ -1,0 +1,26 @@
+schema_version: 1
+id: electromagnetism.magnetostatics.chapter-7.selftest
+title: 第 7 章恒定磁场概念与方法自测
+description: 与第 7 章正文和章末练习配套．
+status: draft
+tags:
+- 电磁学
+- 第 7 章
+- 恒定磁场
+feedback_mode: immediate
+selection:
+  type: fixed
+  questions:
+  - q-001110
+  - q-001111
+  - q-001112
+  - q-001113
+  - q-001114
+  - q-001115
+  - q-001116
+  - q-001117
+  - q-001118
+  - q-001119
+  - q-001120
+  - q-001121
+  order: fixed

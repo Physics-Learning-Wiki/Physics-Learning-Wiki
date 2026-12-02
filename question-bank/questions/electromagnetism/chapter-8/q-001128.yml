@@ -1,0 +1,63 @@
+schema_version: 3
+id: q-001128
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.induction
+concepts:
+  - induction.faraday-law
+  - induction.induced-electric-field
+objectives:
+  - electromagnetism.induction.cylindrical-induced-field
+related_pages:
+  - electromagnetism.induction.chapter-8.induced-electric-field
+type: single_choice
+choice_order: shuffle
+stem: |-
+  时变均匀磁场局限在半径为 $a$ 的长圆柱内，磁场沿 $+\hat{\boldsymbol z}$ 且正在增强．取两个与圆柱同轴的固定圆，半径分别为 $a$ 和 $3a$，都从 $+z$ 一侧观察．哪项描述符合感生电场？
+solution: |-
+  1. 两条路径包含同一个有场截面，磁通量变化率都是 $\pi a^2\,\mathrm dB/\mathrm dt$．所以在逆时针正向下，两个环流相等且都为负．
+
+  2. 由 $\oint\boldsymbol E\cdot\mathrm d\boldsymbol\ell=2\pi rE_\phi$，半径增至三倍时，切向电场大小降为原来的三分之一．
+difficulty: 1
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 95
+provenance:
+  type: original
+  note: 根据第 8 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: |-
+      半径 $3a$ 处的切向电场大小是 $a$ 处的三分之一，两条路径的电场环流相等
+  - id: B
+    content: |-
+      半径 $3a$ 处的感生电场为零
+  - id: C
+    content: |-
+      两处的切向电场大小相等，且都沿顺时针
+  - id: D
+    content: |-
+      两条路径的电场环流之比为 $1:9$
+answer:
+  choice: A
+feedback:
+  correct: |-
+    两个圆围住的时变磁通量相同，环流均为顺时针，较大的圆周把同一环流分布在三倍长度上．
+  incorrect: |-
+    两条路径包含同一个有场截面，磁通量变化率都是 $\pi a^2\,\mathrm dB/\mathrm dt$．所以在逆时针正向下，两个环流相等且都为负．
+  choices:
+    A: |-
+      两个圆围住的时变磁通量相同，环流均为顺时针，较大的圆周把同一环流分布在三倍长度上．
+    B: |-
+      半径较大的路径也包围了整片时变磁场，因此环流非零．
+    C: |-
+      两条路径的环流相等，因此切向电场大小随半径增大而减小．
+    D: |-
+      较大的圆盘只有半径 $a$ 的区域内有磁场，计算磁通量时不能使用整个圆盘的面积．

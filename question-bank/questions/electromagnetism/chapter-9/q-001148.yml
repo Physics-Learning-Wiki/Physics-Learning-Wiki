@@ -1,0 +1,61 @@
+schema_version: 3
+id: q-001148
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.phasor-impedance
+  - circuits.ac-power
+type: free_response
+choice_order: fixed
+stem: |-
+  在串联回路中取 $R=30.0\,\Omega$、$L=60.0\,\mathrm{mH}$、$C=50.0\,\mu\mathrm{F}$．电源电压的有效值为 $10.0\,\mathrm{V}$，角频率为 $1000\,\mathrm{rad\,s^{-1}}$．用电源电压作相位参考，求电流的有效值和相位、整个回路吸收的平均功率，再用三个元件的电压相量之和核对电源电压的有效值．
+solution: |-
+  1. 电感和电容对电抗的贡献分别为 $+60.0\,\Omega$ 与 $-20.0\,\Omega$，故 $Z=(30.0+\mathrm{j}40.0)\,\Omega$，其模为 $50.0\,\Omega$、辐角约为 $53.1^\circ$．
+  2. 电流有效值为 $10.0\,\mathrm{V}/(50.0\,\Omega)=0.200\,\mathrm{A}$，相对于电源电压的相位为 $-53.1^\circ$，所以电流滞后．
+  3. 平均功率可由 $I_{\mathrm{rms}}^2 R=1.20\,\mathrm{W}$ 求得．也可用 $U_{\mathrm{rms}}I_{\mathrm{rms}}\cos\phi$ 核对，其中 $\cos\phi=30.0/50.0=0.600$．
+  4. 把相位参考转到电流方向，三个电压相量分别为 $6.00\,\mathrm{V}$、$\mathrm{j}12.0\,\mathrm{V}$ 和 $-\mathrm{j}4.00\,\mathrm{V}$．相量和为 $(6.00+\mathrm{j}8.00)\,\mathrm{V}$，模为 $10.0\,\mathrm{V}$．
+difficulty: 2
+cognitive_level: analyze
+style: computational
+estimated_seconds: 480
+provenance:
+  type: original
+  note: 为 PLW 电磁学第 9 章独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 6000
+  rows: 9
+  placeholder: 请写出模型条件、主要方程、结果与检查过程．
+reference_answer: |-
+  1. 电感和电容对电抗的贡献分别为 $+60.0\,\Omega$ 与 $-20.0\,\Omega$，故 $Z=(30.0+\mathrm{j}40.0)\,\Omega$，其模为 $50.0\,\Omega$、辐角约为 $53.1^\circ$．
+  2. 电流有效值为 $10.0\,\mathrm{V}/(50.0\,\Omega)=0.200\,\mathrm{A}$，相对于电源电压的相位为 $-53.1^\circ$，所以电流滞后．
+  3. 平均功率可由 $I_{\mathrm{rms}}^2 R=1.20\,\mathrm{W}$ 求得．也可用 $U_{\mathrm{rms}}I_{\mathrm{rms}}\cos\phi$ 核对，其中 $\cos\phi=30.0/50.0=0.600$．
+  4. 把相位参考转到电流方向，三个电压相量分别为 $6.00\,\mathrm{V}$、$\mathrm{j}12.0\,\mathrm{V}$ 和 $-\mathrm{j}4.00\,\mathrm{V}$．相量和为 $(6.00+\mathrm{j}8.00)\,\mathrm{V}$，模为 $10.0\,\mathrm{V}$．
+grading:
+  mode: self_assessed
+  rubric:
+    - id: incomplete
+      label: 初值、回路方程或相量关系有误
+      points: 0
+    - id: partial
+      label: 主方程正确，后续计算或结果核对不完整
+      points: 0.5
+    - id: complete
+      label: 主方程、各问结果与物理核对均完整
+      points: 1
+feedback:
+  correct: 将每个步骤与参考解答中的结果核对．
+  incorrect: 找出第一处不一致的方程，再用该方程重算后续结果．
+related_pages:
+  - electromagnetism.chapter-9.phasors-and-impedance
+  - electromagnetism.chapter-9.exercises

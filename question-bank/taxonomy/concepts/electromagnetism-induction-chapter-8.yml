@@ -1,0 +1,12 @@
+induction.induced-electric-field:
+  title: 感生电场与固定回路环流
+  topics:
+  - electromagnetism.induction
+induction.motional-emf:
+  title: 动生电动势与运动回路
+  topics:
+  - electromagnetism.induction
+induction.mechanical-energy-transfer:
+  title: 电磁感应中的机械功与焦耳热
+  topics:
+  - electromagnetism.induction

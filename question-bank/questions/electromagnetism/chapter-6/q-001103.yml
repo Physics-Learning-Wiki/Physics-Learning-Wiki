@@ -1,0 +1,56 @@
+schema_version: 3
+id: q-001103
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.radial-leakage
+  - circuits.joule-heating
+objectives:
+  - electromagnetism.circuits.chapter-6.coaxial-leakage.power-check
+  - electromagnetism.circuits.chapter-6.joule-heating.local-power
+related_pages:
+  - electromagnetism.circuits.chapter-6.coaxial-leakage
+  - electromagnetism.circuits.chapter-6.joule-heating
+  - electromagnetism.circuits.chapter-6.exercises
+type: single_choice
+choice_order: shuffle
+stem: |-
+  长同轴电缆的夹层均匀，内外半径为 $a$ 和 $9a$．在固定电压下，忽略端部效应，间隙中存在径向的稳恒漏电流．以半径 $3a$ 为界，把夹层分成内外两层．两层的发热总功率如何比较？
+solution: |-
+  半径 $r$ 处的功率密度正比于 $r^{-2}$．薄壳的体积正比于 $r\,\mathrm dr$，所以薄壳功率正比于 $\mathrm dr/r$．两段积分都得到 $\ln3$，因而总功率相等．
+difficulty: 2
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 150
+provenance:
+  type: original
+  note: 根据 PLW 第 6 章的学习目标独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: "相等．"
+  - id: B
+    content: "内层为外层的三倍．"
+  - id: C
+    content: "外层为内层的三倍．"
+  - id: D
+    content: "外层为内层的九倍．"
+answer:
+  choice: A
+feedback:
+  correct: |-
+    两层都有相同的外半径与内半径之比，积分后的对数因子相同．
+  incorrect: |-
+    半径 $r$ 处的功率密度正比于 $r^{-2}$．薄壳的体积正比于 $r\,\mathrm dr$，所以薄壳功率正比于 $\mathrm dr/r$．两段积分都得到 $\ln3$，因而总功率相等．
+  choices:
+    A: "两层都有相同的外半径与内半径之比，积分后的对数因子相同．"
+    B: "靠近内电极时局部发热强，比较整层发热时需要把各处的功率密度按体积积分．"
+    C: "外层包含更多材料，功率密度却较低．整个薄壳的发热功率正比于 $\\mathrm dr/r$．"
+    D: "两层的径向范围不同，各处发热功率密度随半径增大而减小，比较时要按体积积分．"

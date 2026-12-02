@@ -253,3 +253,108 @@ concepts:
     english: Gradient
     summary: 标量场的局部最大增长方向及相应方向变化率构成的矢量，电场是静电势的负梯度．
     target: electromagnetism/chapter-2/potential-gradient.md
+  current-density:
+    name: 电流密度
+    english: Current density
+    summary: 单位面积上电流的局部分布，由它在有向面上的法向通量计算穿过该面的电流．
+    target: electromagnetism/chapter-6/current-continuity.md#current-density
+  charge-continuity:
+    name: 电荷连续性方程
+    english: Charge continuity equation
+    summary: 把体积内电荷的减少率与流出边界的净电流联系起来的局域守恒定律．
+    target: electromagnetism/chapter-6/current-continuity.md#charge-continuity
+  local-ohm-law:
+    name: 局域欧姆定律
+    english: Local Ohm law
+    summary: 在各向同性线性欧姆介质中，传导电流密度等于电导率乘以局域电场．
+    target: electromagnetism/chapter-6/ohmic-conduction.md#local-ohm-law
+  electromotive-force:
+    name: 电动势
+    english: Electromotive force
+    summary: 沿指定路径使单位正电荷运动的驱动力所做的功，必须说明源和路径的正向．
+    target: electromagnetism/chapter-6/emf-terminal-voltage.md#electromotive-force
+  joule-heating:
+    name: 焦耳热
+    english: Joule heating
+    summary: 在欧姆导体中，电场对传导电流做功而产生的热，局域功率密度为电流密度与电场的点积．
+    target: electromagnetism/chapter-6/joule-heating.md#joule-heating
+  magnetic-flux:
+    name: 磁通量
+    english: Magnetic flux
+    summary: 磁感应强度通过有向曲面的通量，反转法向会改变磁通量的符号．
+    target: electromagnetism/chapter-7/magnetic-flux-and-ampere-law.md#磁通量
+  biot-savart-law:
+    name: 毕奥–萨伐尔定律
+    english: Biot–Savart law
+    summary: 在真空中，对稳恒电流各微元的磁场贡献作矢量积分，可求给定电流分布的磁场．
+    target: electromagnetism/chapter-7/magnetic-field-from-currents.md#毕奥萨伐尔定律
+  ampere-circuital-law:
+    name: 安培环路定理
+    english: Ampère circuital law
+    summary: 在真空稳恒条件下，磁感应强度沿闭合回路的环流等于真空磁导率乘以穿链电流．
+    target: electromagnetism/chapter-7/magnetic-flux-and-ampere-law.md#安培环路定理
+  lorentz-force:
+    name: 洛伦兹力
+    english: Lorentz force
+    summary: 电荷在电场和磁场中的受力，磁力项等于电荷量乘以速度与磁感应强度的叉积．
+    target: electromagnetism/chapter-7/magnetic-forces-and-particle-motion.md#洛伦兹力
+  magnetic-vector-potential:
+    name: 磁矢势
+    english: Magnetic vector potential
+    summary: 旋度给出磁感应强度的矢量势，给势加上光滑标量的梯度不会改变磁场．
+    target: electromagnetism/chapter-7/magnetic-potentials.md#磁矢势
+  magnetization:
+    name: 磁化强度
+    english: Magnetization
+    summary: 宏观平均后单位体积的磁偶极矩矢量和，其空间变化和表面取向可产生等效束缚电流．
+    target: electromagnetism/chapter-7/magnetic-media.md#磁化强度
+  faraday-induction:
+    name: 法拉第电磁感应定律
+    english: Faraday law of induction
+    summary: 对适用磁通规则的定向闭合导线，感应电动势等于通过回路的磁通量对时间变化率的负值．
+    target: electromagnetism/chapter-8/faraday-law.md#法拉第电磁感应定律
+  self-inductance:
+    name: 自感
+    english: Self-inductance
+    summary: 在线性且几何固定的回路中，自身电流产生的磁链与该电流之比．
+    target: electromagnetism/chapter-8/inductance.md#自感与自感电动势
+  mutual-inductance:
+    name: 互感
+    english: Mutual inductance
+    summary: 在线性固定几何条件下，一个线圈的电流在另一个线圈产生的磁链与该电流之比，符号取决于取向约定．
+    target: electromagnetism/chapter-8/inductance.md#互感与方向
+  phasor:
+    name: 相量
+    english: Phasor
+    summary: 用一个复数表示给定频率正弦量的振幅与相位，使用前须统一时间因子和幅值约定．
+    target: electromagnetism/chapter-9/phasors-and-impedance.md#复指数与相位参考
+  impedance:
+    name: 复阻抗
+    english: Impedance
+    summary: 线性元件或网络在正弦稳态下端电压相量与端电流相量之比．
+    target: electromagnetism/chapter-9/phasors-and-impedance.md#从元件方程求复阻抗
+  ac-resonance:
+    name: 串联谐振
+    english: Series resonance
+    summary: 在串联 RLC 电路中，感抗与容抗相互抵消，固定幅值电压驱动下电流幅值达到最大．
+    target: electromagnetism/chapter-9/resonance-and-power.md#串联回路的电流谐振
+  displacement-current:
+    name: 位移电流
+    english: Displacement current
+    summary: 电位移通过定向固定曲面的通量对时间的变化率，在安培–麦克斯韦定律中与自由电流共同决定磁场环流．
+    target: electromagnetism/chapter-10/displacement-current.md#displacement-current
+  wave-impedance:
+    name: 波阻抗
+    english: Wave impedance
+    summary: 对均匀各向同性无耗介质中的单向平面波，电场与磁场强度的幅值之比．
+    target: electromagnetism/chapter-10/plane-waves.md#wave-impedance
+  poynting-vector:
+    name: 坡印廷矢量
+    english: Poynting vector
+    summary: 电场与磁场强度的叉积，沿有向面的法向分量表示穿过该面的电磁能流密度．
+    target: electromagnetism/chapter-10/electromagnetic-energy.md#poynting-vector
+  radiation-pressure:
+    name: 辐射压
+    english: Radiation pressure
+    summary: 电磁辐射向表面传递法向动量所产生的压强，取决于入射方向以及吸收和反射情况．
+    target: electromagnetism/chapter-10/radiation-pressure.md#radiation-pressure

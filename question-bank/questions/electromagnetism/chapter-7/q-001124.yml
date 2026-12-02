@@ -1,0 +1,67 @@
+schema_version: 3
+id: q-001124
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.charged-particle-motion
+- magnetostatics.magnetic-force
+type: free_response
+choice_order: fixed
+stem: 粒子束沿 $+x$ 进入速度选择区，那里有沿 $+y$ 的电场 $E=3.0\times10^3\,\mathrm{V/m}$ 和沿 $+z$ 的磁场 $B_s=0.15\,\mathrm T$．沿直线通过的粒子再进入仅有沿 $+z$ 的匀强磁场 $B_a=0.25\,\mathrm
+  T$ 的分析区，初次偏向 $-y$，轨道半径为 $4.0\,\mathrm{cm}$．在非相对论近似下，求入射速度、粒子电荷的符号与 $m/|q|$．判断同号粒子若以稍大的速度射入选择区，将先向哪边偏转．
+solution: |-
+  1. 沿 $+x$ 运动时，$\boldsymbol v\times\boldsymbol B_s$ 沿 $-y$，所以电磁两项抵消需要 $v=E/B_s=2.0\times10^4\,\mathrm{m/s}$．
+
+  2. 分析区的速度初始仍沿 $+x$，其叉积沿 $-y$，因而观察到的初次偏转对应正电荷．磁力不做功，分析区内速率保持不变．
+
+  3. 向心条件给 $m/|q|=B_a r/v=5.0\times10^{-7}\,\mathrm{kg/C}$．代回得到原来的 $4.0\,\mathrm{cm}$，且 $B_a r/v$ 的单位为 $\mathrm{kg/C}$．
+
+  4. 同号粒子的速度超过选择值时，沿 $-y$ 的磁力超过电场力，所以粒子进入选择区就会先向 $-y$ 偏转．
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 720
+provenance:
+  type: original
+  note: 按第 7 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+related_pages:
+- electromagnetism.magnetostatics.chapter-7.exercises
+- electromagnetism.magnetostatics.chapter-7.forces-and-particle-motion
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 8000
+  rows: 10
+  placeholder: 请写出模型、关键方程、推导与检验．
+reference_answer: |-
+  1. 沿 $+x$ 运动时，$\boldsymbol v\times\boldsymbol B_s$ 沿 $-y$，所以电磁两项抵消需要 $v=E/B_s=2.0\times10^4\,\mathrm{m/s}$．
+
+  2. 分析区的速度初始仍沿 $+x$，其叉积沿 $-y$，因而观察到的初次偏转对应正电荷．磁力不做功，分析区内速率保持不变．
+
+  3. 向心条件给 $m/|q|=B_a r/v=5.0\times10^{-7}\,\mathrm{kg/C}$．代回得到原来的 $4.0\,\mathrm{cm}$，且 $B_a r/v$ 的单位为 $\mathrm{kg/C}$．
+
+  4. 同号粒子的速度超过选择值时，沿 $-y$ 的磁力超过电场力，所以粒子进入选择区就会先向 $-y$ 偏转．
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 模型条件或主方程错误
+    points: 0
+  - id: partial
+    label: 求出选择速度，但判断电荷符号、计算质荷比或转移到新入射条件时有遗漏
+    points: 0.5
+  - id: complete
+    label: 两区的场量、力方向、速度和质荷比都正确，并说明较快粒子如何偏转
+    points: 1
+feedback:
+  correct: 选择区给出 $v=2.0\times10^4\,\mathrm{m/s}$，分析区的偏转方向和轨道半径给出 $q>0$ 与 $m/|q|=5.0\times10^{-7}\,\mathrm{kg/C}$．同号粒子速度稍大时，选择区的磁力占优，初次偏转沿 $-y$．
+  incorrect: 在选择区用 $E=vB_s$ 求直行速度，再比较较快粒子刚入射时的两种力．在分析区根据 $q\boldsymbol v\times\boldsymbol B_a$ 的方向判断电荷符号，用 $|q|vB_a=mv^2/r$ 求质荷比．

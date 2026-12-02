@@ -1,0 +1,47 @@
+schema_version: 3
+id: q-001110
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.biot-savart
+type: single_choice
+choice_order: shuffle
+stem: 沿 $+z$ 方向通电的细直导线位于 $z$ 轴上．它在正 $x$ 轴上的一点产生的磁场指向哪里？
+solution: 电流元沿 $+z$，从电流元指向场点的位移在 $+x$ 的分量为正，所以叉积沿 $+y$．
+difficulty: 2
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 80
+provenance:
+  type: original
+  note: 按第 7 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+related_pages:
+- electromagnetism.magnetostatics.chapter-7.exercises
+- electromagnetism.magnetostatics.chapter-7.field-from-currents
+choices:
+- id: A
+  content: $+y$
+- id: B
+  content: $-y$
+- id: C
+  content: $+z$
+- id: D
+  content: $+x$
+answer:
+  choice: A
+feedback:
+  correct: 电流元沿 $+z$，从电流元指向场点的位移在 $+x$ 的分量为正，所以叉积沿 $+y$．
+  incorrect: 电流元沿 $+z$，从电流元指向场点的位移在 $+x$ 的分量为正，所以叉积沿 $+y$．
+  choices:
+    A: 右手拇指指向电流的 $+z$ 方向，弯曲的四指在正 $x$ 轴上指向 $+y$．
+    B: 这个方向对应沿 $-z$ 的电流．题中的电流元沿 $+z$，与指向场点的位移叉乘得到 $+y$．
+    C: 毕奥–萨伐尔定律中的叉积给出与电流元垂直的方向，因此磁场沿 $z$ 的分量为零．
+    D: 正 $x$ 是从导线指向场点的径向．磁场沿以导线为轴的圆周的切向，在这里指向 $+y$．

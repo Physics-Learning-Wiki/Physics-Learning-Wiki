@@ -1,0 +1,47 @@
+schema_version: 3
+id: q-001113
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.magnetic-flux
+type: single_choice
+choice_order: shuffle
+stem: $S_1$ 与 $S_2$ 是同一闭合曲线的两张跨面，法向都与曲线的同一个绕行方向相容．两张曲面围成区域内有一段通电导线和磁芯．两张曲面的磁通有什么关系？
+solution: 将其中一张曲面翻转后拼成闭合面．闭合面净磁通为零，因而原来两个有向磁通的差为零．
+difficulty: 2
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 80
+provenance:
+  type: original
+  note: 按第 7 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+related_pages:
+- electromagnetism.magnetostatics.chapter-7.exercises
+- electromagnetism.magnetostatics.chapter-7.flux-and-ampere-law
+choices:
+- id: A
+  content: 两张曲面的磁通都为零
+- id: B
+  content: 两者的差等于净电流乘 $\mu_0$
+- id: C
+  content: 两个磁通互为相反数
+- id: D
+  content: 两个磁通相等
+answer:
+  choice: D
+feedback:
+  correct: 将其中一张曲面翻转后拼成闭合面．闭合面净磁通为零，因而原来两个有向磁通的差为零．
+  incorrect: 将其中一张曲面翻转后拼成闭合面．闭合面净磁通为零，因而原来两个有向磁通的差为零．
+  choices:
+    A: 磁通连续性约束闭合面的净磁通，单张跨面上的磁通取决于穿过它的场．
+    B: $\mu_0$ 乘穿过跨面的净电流给出边界上的磁场环流．要比较两张面的磁通，应使用磁场的高斯定理．
+    C: 两张面按同一绕行方向定向时，需翻转一张才能拼成闭合面，故闭合面的磁通是原来两个磁通之差．
+    D: 将一张面反向并与另一张面拼成闭合面，由闭合面的净磁通为零得到 $\Phi_B(S_1)-\Phi_B(S_2)=0$．

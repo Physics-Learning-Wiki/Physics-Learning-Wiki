@@ -1,0 +1,58 @@
+schema_version: 3
+id: q-001140
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.rc-transient
+type: single_choice
+choice_order: shuffle
+stem: |-
+  未充电的 $4.0\,\mu\mathrm{F}$ 电容通过 $1.0\,\mathrm{k}\Omega$ 电阻接上 $6.0\,\mathrm{V}$ 电源．经过 $4.0\,\mathrm{ms}$ 时，电容电压最接近哪一个值？
+solution: |-
+  $RC=4.0\,\mathrm{ms}$，所以此时离终值的电压差是刚接通时的 $1/\mathrm{e}$．电容电压因此为 $6.0(1-\mathrm{e}^{-1})\,\mathrm{V}\approx3.8\,\mathrm{V}$．
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 90
+provenance:
+  type: original
+  note: 为 PLW 电磁学第 9 章独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: |-
+      $0\,\mathrm{V}$
+  - id: B
+    content: |-
+      $2.2\,\mathrm{V}$
+  - id: C
+    content: |-
+      $6.0\,\mathrm{V}$
+  - id: D
+    content: |-
+      $3.8\,\mathrm{V}$
+answer:
+  choice: D
+feedback:
+  correct: |-
+    $RC=4.0\,\mathrm{ms}$，所以此时离终值的电压差是刚接通时的 $1/\mathrm{e}$．电容电压因此为 $6.0(1-\mathrm{e}^{-1})\,\mathrm{V}\approx3.8\,\mathrm{V}$．
+  incorrect: "可以从「RC 的充电与放电」里的元件方程或判断条件开始重算．"
+  choices:
+    A: |-
+      零电压给出的是刚接通时的状态，接下来充电电流使电压升高．
+    B: |-
+      $2.2\,\mathrm{V}$ 是距离终值的偏差大小．
+    C: |-
+      电压逐渐趋向 $6.0\,\mathrm{V}$，一个时间常数后偏差约为原来的 $37\%$．
+    D: |-
+      从终值减去一个时间常数后的偏差即可得到该电压．
+related_pages:
+  - electromagnetism.chapter-9.rc-rl-transients
+  - electromagnetism.chapter-9.exercises

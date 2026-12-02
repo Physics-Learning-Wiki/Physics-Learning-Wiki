@@ -1,0 +1,58 @@
+schema_version: 3
+id: q-001147
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.rl-transient
+type: free_response
+choice_order: fixed
+stem: |-
+  $120\,\mathrm{mH}$ 的理想电感通过 $24.0\,\Omega$ 电阻接到 $12.0\,\mathrm{V}$ 电源，并已达到稳态．在 $t=0$ 闭合续流支路并移除原电源与电阻，使电感与另一只 $30.0\,\Omega$ 电阻构成闭合回路．取原稳态电流方向为正，电感电压正端取电流流入的一端．求切换后电感的初始电压、$4.00\,\mathrm{ms}$ 时的电流，并把电阻瞬时功率对时间积分，与线圈初始储能核对．
+solution: |-
+  1. 原电路达到稳态时 $u_L=0$，电流为 $12.0\,\mathrm{V}/(24.0\,\Omega)=0.500\,\mathrm{A}$．续流支路保留了电流通路，所以 $i(0^+)=0.500\,\mathrm{A}$．
+  2. 新回路满足 $u_L=-R_2i$，故初始电压为 $-15.0\,\mathrm{V}$．时间常数用新回路的电阻计算，得到 $\tau=L/R_2=4.00\,\mathrm{ms}$．所以 $i(t)=(0.500\,\mathrm{A})\mathrm{e}^{-t/\tau}$，$4.00\,\mathrm{ms}$ 时约为 $0.184\,\mathrm{A}$．
+  3. 电阻吸收的功率为 $R_2I_0^2\mathrm{e}^{-2t/\tau}$．从零积到无穷得到 $R_2I_0^2\tau/2=15.0\,\mathrm{mJ}$．用 $\tau=L/R_2$ 化简就是 $LI_0^2/2$，符合线圈初始储能全部被消耗的结果．
+difficulty: 2
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 480
+provenance:
+  type: original
+  note: 为 PLW 电磁学第 9 章独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 6000
+  rows: 9
+  placeholder: 请写出模型条件、主要方程、结果与检查过程．
+reference_answer: |-
+  1. 原电路达到稳态时 $u_L=0$，电流为 $12.0\,\mathrm{V}/(24.0\,\Omega)=0.500\,\mathrm{A}$．续流支路保留了电流通路，所以 $i(0^+)=0.500\,\mathrm{A}$．
+  2. 新回路满足 $u_L=-R_2i$，故初始电压为 $-15.0\,\mathrm{V}$．时间常数用新回路的电阻计算，得到 $\tau=L/R_2=4.00\,\mathrm{ms}$．所以 $i(t)=(0.500\,\mathrm{A})\mathrm{e}^{-t/\tau}$，$4.00\,\mathrm{ms}$ 时约为 $0.184\,\mathrm{A}$．
+  3. 电阻吸收的功率为 $R_2I_0^2\mathrm{e}^{-2t/\tau}$．从零积到无穷得到 $R_2I_0^2\tau/2=15.0\,\mathrm{mJ}$．用 $\tau=L/R_2$ 化简就是 $LI_0^2/2$，符合线圈初始储能全部被消耗的结果．
+grading:
+  mode: self_assessed
+  rubric:
+    - id: incomplete
+      label: 初值、回路方程或相量关系有误
+      points: 0
+    - id: partial
+      label: 主方程正确，后续计算或结果核对不完整
+      points: 0.5
+    - id: complete
+      label: 主方程、各问结果与物理核对均完整
+      points: 1
+feedback:
+  correct: 将每个步骤与参考解答中的结果核对．
+  incorrect: 找出第一处不一致的方程，再用该方程重算后续结果．
+related_pages:
+  - electromagnetism.chapter-9.rc-rl-transients
+  - electromagnetism.chapter-9.exercises

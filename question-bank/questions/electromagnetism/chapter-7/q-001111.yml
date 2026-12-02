@@ -1,0 +1,47 @@
+schema_version: 3
+id: q-001111
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.biot-savart
+type: single_choice
+choice_order: shuffle
+stem: 半径为 $a$ 的圆线圈位于 $xy$ 平面．轴线上 $z=a$ 处的磁场大小是圆心磁场的几倍？
+solution: 轴线场的分母为 $(a^2+z^2)^{3/2}$．代入 $z=a$，分母变为圆心处的 $2\sqrt 2$ 倍．
+difficulty: 2
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 80
+provenance:
+  type: original
+  note: 按第 7 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+related_pages:
+- electromagnetism.magnetostatics.chapter-7.exercises
+- electromagnetism.magnetostatics.chapter-7.field-from-currents
+choices:
+- id: A
+  content: $1/2$
+- id: B
+  content: $1/(2\sqrt{2})$
+- id: C
+  content: $1/4$
+- id: D
+  content: $1/\sqrt{2}$
+answer:
+  choice: B
+feedback:
+  correct: 轴线场的分母为 $(a^2+z^2)^{3/2}$．代入 $z=a$，分母变为圆心处的 $2\sqrt 2$ 倍．
+  incorrect: 轴线场的分母为 $(a^2+z^2)^{3/2}$．代入 $z=a$，分母变为圆心处的 $2\sqrt 2$ 倍．
+  choices:
+    A: 代入 $z=a$ 后，括号内的 $a^2+z^2$ 加倍，整个分母还要取 $3/2$ 次幂．
+    B: 圆心与 $z=a$ 处的分母分别为 $a^3$ 和 $(2a^2)^{3/2}$．分子相同，场强比为 $1/(2\sqrt{2})$．
+    C: 从电流元到场点的距离由 $a$ 增为 $\sqrt{2}a$，反平方因子给出 $1/2$．再乘轴向投影因子 $1/\sqrt{2}$，得到 $1/(2\sqrt{2})$．
+    D: $1/\sqrt{2}$ 是 $z=a$ 处的轴向投影因子，距离增加还使每个电流元贡献的大小减半．

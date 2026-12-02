@@ -1,0 +1,53 @@
+schema_version: 3
+id: q-001100
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.ohmic-conduction
+objectives:
+  - electromagnetism.circuits.chapter-6.ohmic-conduction.local-law
+related_pages:
+  - electromagnetism.circuits.chapter-6.ohmic-conduction
+  - electromagnetism.circuits.chapter-6.exercises
+type: single_choice
+choice_order: shuffle
+stem: |-
+  在单一载流子、线性各向同性的特鲁德模型中，两份样品所受的电场相同且非零．样品 2 的载流子数密度是样品 1 的两倍，漂移松弛时间常数是样品 1 的四分之一．载流子的电荷和质量相同．样品 2 与样品 1 的稳恒电流密度大小之比是多少？
+solution: |-
+  相同电场下，电流密度之比是电导率之比．用 $\sigma=nq^2\tau/m$ 得 $\sigma_2/\sigma_1=2/4=1/2$．
+difficulty: 1
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 100
+provenance:
+  type: original
+  note: 根据 PLW 第 6 章的学习目标独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: "$\\dfrac{1}{2}$"
+  - id: B
+    content: "$\\dfrac{1}{4}$"
+  - id: C
+    content: "$2$"
+  - id: D
+    content: "$8$"
+answer:
+  choice: A
+feedback:
+  correct: |-
+    载流子增多和平均漂移减弱都进入电导率，乘积为原来的一半．
+  incorrect: |-
+    相同电场下，电流密度之比是电导率之比．用 $\sigma=nq^2\tau/m$ 得 $\sigma_2/\sigma_1=2/4=1/2$．
+  choices:
+    A: "载流子增多和平均漂移减弱都进入电导率，乘积为原来的一半．"
+    B: "时间常数带来四分之一的因子，载流子数密度增加又带来两倍的因子．"
+    C: "数密度的两倍因子要与更短时间常数的四分之一因子相乘．"
+    D: "散射消除漂移越快，在同一电场下形成的平均漂移速度就越小．"

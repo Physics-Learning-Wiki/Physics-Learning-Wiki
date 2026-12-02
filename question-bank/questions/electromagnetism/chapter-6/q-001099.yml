@@ -1,0 +1,53 @@
+schema_version: 3
+id: q-001099
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.charge-continuity
+objectives:
+  - electromagnetism.circuits.chapter-6.current-continuity.local-conservation
+related_pages:
+  - electromagnetism.circuits.chapter-6.current-continuity
+  - electromagnetism.circuits.chapter-6.exercises
+type: single_choice
+choice_order: shuffle
+stem: |-
+  一个固定闭合面内最初有 $+1.0\,\mathrm{\mu C}$ 的净电荷．随后 $5.0\,\mathrm{ms}$ 内，穿过闭合面的净向外电流保持为 $0.60\,\mathrm{mA}$．这段时间结束时，面内的净电荷是多少？
+solution: |-
+  流出为正时，面内净电荷的变化量为 $\Delta Q=-I_{\mathrm{out}}\Delta t=-3.0\,\mathrm{\mu C}$，所以末态净电荷为 $-2.0\,\mathrm{\mu C}$．
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 90
+provenance:
+  type: original
+  note: 根据 PLW 第 6 章的学习目标独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: "$+4.0\\,\\mathrm{\\mu C}$"
+  - id: B
+    content: "$+1.0\\,\\mathrm{\\mu C}$"
+  - id: C
+    content: "$-2.0\\,\\mathrm{\\mu C}$"
+  - id: D
+    content: "$-3.0\\,\\mathrm{\\mu C}$"
+answer:
+  choice: C
+feedback:
+  correct: |-
+    从初始的正电荷量中减去净流出的电荷量，末态是负的净电荷．
+  incorrect: |-
+    流出为正时，面内净电荷的变化量为 $\Delta Q=-I_{\mathrm{out}}\Delta t=-3.0\,\mathrm{\mu C}$，所以末态净电荷为 $-2.0\,\mathrm{\mu C}$．
+  choices:
+    A: "正的净向外电流会使面内净电荷降低．"
+    B: "只要闭合面有净向外电流，面内电荷就会改变．"
+    C: "从初始的正电荷量中减去净流出的电荷量，末态是负的净电荷．"
+    D: "这个值是净电荷的变化量，求末态时要加上初值．"

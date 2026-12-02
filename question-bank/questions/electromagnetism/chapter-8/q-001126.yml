@@ -1,0 +1,62 @@
+schema_version: 3
+id: q-001126
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.induction
+concepts:
+  - induction.faraday-law
+objectives:
+  - electromagnetism.induction.oriented-flux
+related_pages:
+  - electromagnetism.induction.chapter-8.faraday-law
+type: single_choice
+choice_order: shuffle
+stem: |-
+  平面回路的面积是 $0.040\,\mathrm{m^2}$．均匀磁场的大小为 $0.50\,\mathrm T$，与回路所在平面成 $30^\circ$，并具有沿正法向的分量．求穿过回路的有向磁通量．
+solution: |-
+  1. 磁场与正法向的夹角是 $60^\circ$，所以沿正法向的分量为 $B\cos60^\circ$．
+
+  2. 将该分量乘以面积，得到 $\Phi_B=(0.50)(0.040)\cos60^\circ\,\mathrm{Wb}=+1.0\times10^{-2}\,\mathrm{Wb}$．
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 90
+provenance:
+  type: original
+  note: 根据第 8 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: |-
+      $+1.7\times10^{-2}\,\mathrm{Wb}$
+  - id: B
+    content: |-
+      $+1.0\times10^{-2}\,\mathrm{Wb}$
+  - id: C
+    content: |-
+      $-1.0\times10^{-2}\,\mathrm{Wb}$
+  - id: D
+    content: |-
+      $+2.0\times10^{-2}\,\mathrm{Wb}$
+answer:
+  choice: B
+feedback:
+  correct: |-
+    磁场的法向分量是 $B\sin30^\circ$，且方向与正法向相同．
+  incorrect: |-
+    磁场与正法向的夹角是 $60^\circ$，所以沿正法向的分量为 $B\cos60^\circ$．
+  choices:
+    A: |-
+      这个值使用了 $B\cos30^\circ$，但给定的角度是磁场与平面的夹角．
+    B: |-
+      磁场的法向分量是 $B\sin30^\circ$，且方向与正法向相同．
+    C: |-
+      磁场的法向分量沿正法向，所以磁通量应为正．
+    D: |-
+      这个值直接使用了磁场的大小，相当于令磁场垂直于回路平面．

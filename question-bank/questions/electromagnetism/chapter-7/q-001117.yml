@@ -1,0 +1,48 @@
+schema_version: 3
+id: q-001117
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.magnetic-force
+- magnetostatics.charged-particle-motion
+type: single_choice
+choice_order: shuffle
+stem: 电子以沿 $+x$ 的速度射入沿 $+z$ 的匀强磁场，场区没有电场．它进入后最初向哪里偏转，动能怎样变化？
+solution: 速度与磁场的叉积沿 $-y$，电子带负电，所以力沿 $+y$．磁力始终与速度垂直，动能不变．
+difficulty: 2
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 80
+provenance:
+  type: original
+  note: 按第 7 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+related_pages:
+- electromagnetism.magnetostatics.chapter-7.exercises
+- electromagnetism.magnetostatics.chapter-7.forces-and-particle-motion
+choices:
+- id: A
+  content: 向 $-y$ 偏转，动能不变
+- id: B
+  content: 向 $+y$ 偏转，动能增大
+- id: C
+  content: 向 $-y$ 偏转，动能减小
+- id: D
+  content: 向 $+y$ 偏转，动能不变
+answer:
+  choice: D
+feedback:
+  correct: 速度与磁场的叉积沿 $-y$，电子带负电，所以力沿 $+y$．磁力始终与速度垂直，动能不变．
+  incorrect: 速度与磁场的叉积沿 $-y$，电子带负电，所以力沿 $+y$．磁力始终与速度垂直，动能不变．
+  choices:
+    A: 动能不变的判断正确．速度与磁场的叉积沿 $-y$，再乘以电子的负电荷，磁力方向反转．
+    B: 初始偏转方向正确．磁力垂直于瞬时速度，功率为零，所以动能保持不变．
+    C: 电子的负电荷使磁力指向 $+y$．用 $\boldsymbol F\cdot\boldsymbol v$ 检查功率，所得为零．
+    D: $q<0$ 使磁力与 $\boldsymbol v\times\boldsymbol B$ 反向，初始偏转沿 $+y$．磁力始终垂直于速度，动能不变．

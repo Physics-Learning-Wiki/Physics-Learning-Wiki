@@ -1,0 +1,64 @@
+schema_version: 3
+id: q-001133
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.induction
+  - electromagnetism.magnetostatics
+concepts:
+  - induction.self-inductance
+  - magnetostatics.magnetic-energy
+objectives:
+  - electromagnetism.induction.rl-decay-energy
+related_pages:
+  - electromagnetism.induction.chapter-8.magnetic-energy
+type: single_choice
+choice_order: shuffle
+stem: |-
+  一只固定理想电感和一只电阻组成闭合回路，回路中没有电源．电感为 $0.20\,\mathrm H$，电流从 $1.2\,\mathrm A$ 减小至 $0.60\,\mathrm A$．这段时间内电阻放出了多少热量？
+solution: |-
+  1. 能量从电感磁场流向电阻，因而这段时间内的放热量为 $Q_R=\frac12 L(I_{\mathrm{初}}^2-I_{\mathrm{末}}^2)$．
+
+  2. 代入电流初值和末值，得到 $Q_R=(0.10)(1.44-0.36)\,\mathrm J=0.108\,\mathrm J$，约为 $0.11\,\mathrm J$．
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 95
+provenance:
+  type: original
+  note: 根据第 8 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: |-
+      $0.036\,\mathrm J$
+  - id: B
+    content: |-
+      $0.072\,\mathrm J$
+  - id: C
+    content: |-
+      $0.11\,\mathrm J$
+  - id: D
+    content: |-
+      $0.14\,\mathrm J$
+answer:
+  choice: C
+feedback:
+  correct: |-
+    储能减少量 $\tfrac12 L(I_{\mathrm{初}}^2-I_{\mathrm{末}}^2)$ 约为 $0.11\,\mathrm J$．
+  incorrect: |-
+    能量从电感磁场流向电阻，因而这段时间内的放热量为 $Q_R=\frac12 L(I_{\mathrm{初}}^2-I_{\mathrm{末}}^2)$．
+  choices:
+    A: |-
+      这是末态的磁场能．放热量等于初、末磁场能之差．
+    B: |-
+      电流减半时，磁场能降为原来的四分之一．
+    C: |-
+      储能减少量 $\tfrac12 L(I_{\mathrm{初}}^2-I_{\mathrm{末}}^2)$ 约为 $0.11\,\mathrm J$．
+    D: |-
+      这个值约等于初始储能，但末态仍有电流和储能．

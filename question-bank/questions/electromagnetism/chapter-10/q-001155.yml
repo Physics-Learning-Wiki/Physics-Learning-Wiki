@@ -1,0 +1,62 @@
+schema_version: 3
+id: q-001155
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.maxwell-waves
+concepts:
+  - waves.transverse-polarization
+objectives:
+  - electromagnetism.chapter-10.polarization-trajectory
+related_pages:
+  - electromagnetism.chapter-10.plane-waves
+type: single_choice
+choice_order: shuffle
+stem: |-
+  **固定位置的偏振转向**
+
+  一个沿 $+z$ 传播的平面波在 $z=0$ 处的电场分量为 $E_x=E_0\cos\omega t$ 和 $E_y=-E_0\sin\omega t$，其中 $E_0,\omega>0$．从 $+z$ 一侧朝原点看，$+x$ 向右、$+y$ 向上．这个波在该点呈什么偏振，从 $t=0$ 起如何转动？
+choices:
+  - id: A
+    content: |-
+      线偏振，沿一条斜直线往返．
+  - id: B
+    content: |-
+      圆偏振，逆时针转动．
+  - id: C
+    content: |-
+      椭圆偏振，顺时针转动．
+  - id: D
+    content: |-
+      圆偏振，顺时针转动．
+answer:
+  choice: D
+solution: |-
+  $E_x^2+E_y^2=E_0^2$，所以电场尖端在圆上．$t=0$ 时电场沿 $+x$，在随后很短的时间内 $E_y<0$，所以按指定视角从右向下转，为顺时针．
+feedback:
+  correct: |-
+    转向由给定观察方向和 $t=0$ 之后的电场分量确定．
+  incorrect: |-
+    请先按题面给出的条件写出对应方程，再核对每项中的量或方向．
+  choices:
+    A: |-
+      两个等振幅分量相差四分之一周期，尖端能绕过整个圆周．
+    B: |-
+      从略大于零的时刻取样，$E_y$ 为负，所以先向下转．
+    C: |-
+      两分量幅值相同且相差四分之一周期，电场尖端画出圆．
+    D: |-
+      转向由给定观察方向和 $t=0$ 之后的电场分量确定．
+difficulty: 2
+cognitive_level: analyze
+style: graphical
+estimated_seconds: 120
+provenance:
+  type: original
+  note: 根据第 10 章的学习目标原创，题面情境和参数为本题独立设定．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0

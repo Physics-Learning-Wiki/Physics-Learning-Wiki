@@ -1,0 +1,63 @@
+schema_version: 3
+id: q-001122
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.biot-savart
+- magnetostatics.helmholtz-coils
+- magnetostatics.field-uniformity
+type: free_response
+choice_order: fixed
+stem: 真空中有两个同轴细圆环，半径均为 $a$，圆心坐标为 $z=\pm d/2$．两个环都通有电流 $I$，磁矩沿 $+z$．写出两环在轴线上的合场，求使 $z=0$ 处二阶导数为零的 $d$，并说明为何该间距能使中心附近的轴线场更均匀．
+solution: |-
+  1. 设 $f(s)=\mu_0 I a^2/[2(a^2+s^2)^{3/2}]$．两环的场都沿 $+z$，所以 $B_z(z)=f(z-d/2)+f(z+d/2)$．
+
+  2. 合场是 $z$ 的偶函数，故一阶导数为零．对 $f$ 求两次导数得 $f''(s)=(3\mu_0 I a^2/2)(4s^2-a^2)/(a^2+s^2)^{7/2}$．于是 $B_z''(0)=2f''(d/2)$，当 $d=a$ 时为零．
+
+  3. 这一间距消去了中心轴线场的二次项，因而从中心沿轴线作小位移时，场的首个变化项是四次项．令 $d=0$ 可复核公式，它给出单环二阶导数的两倍，且符号为负．
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 720
+provenance:
+  type: original
+  note: 按第 7 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+related_pages:
+- electromagnetism.magnetostatics.chapter-7.exercises
+- electromagnetism.magnetostatics.chapter-7.field-from-currents
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 8000
+  rows: 10
+  placeholder: 请写出模型、关键方程、推导与检验．
+reference_answer: |-
+  1. 设 $f(s)=\mu_0 I a^2/[2(a^2+s^2)^{3/2}]$．两环的场都沿 $+z$，所以 $B_z(z)=f(z-d/2)+f(z+d/2)$．
+
+  2. 合场是 $z$ 的偶函数，故一阶导数为零．对 $f$ 求两次导数得 $f''(s)=(3\mu_0 I a^2/2)(4s^2-a^2)/(a^2+s^2)^{7/2}$．于是 $B_z''(0)=2f''(d/2)$，当 $d=a$ 时为零．
+
+  3. 这一间距消去了中心轴线场的二次项，因而从中心沿轴线作小位移时，场的首个变化项是四次项．令 $d=0$ 可复核公式，它给出单环二阶导数的两倍，且符号为负．
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 模型条件或主方程错误
+    points: 0
+  - id: partial
+    label: 正确叠加轴线场，但尚未求齐二阶导数、间距或局部检验
+    points: 0.5
+  - id: complete
+    label: 说明偶对称，求出间距，并用泰勒项或重合极限解释结果
+    points: 1
+feedback:
+  correct: 两环的轴线场相加后是偶函数．当 $d=a$ 时二次项也消失，中心附近的轴线场从四次项开始变化．
+  incorrect: 把单环轴线场记为轴向坐标差的函数 $f(s)$，分别代入 $s=z-d/2$ 和 $s=z+d/2$ 并相加．对合场求二阶导数，再取 $z=0$，看哪一个间距使结果为零．

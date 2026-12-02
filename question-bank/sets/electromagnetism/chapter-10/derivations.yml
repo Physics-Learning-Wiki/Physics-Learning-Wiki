@@ -1,0 +1,21 @@
+schema_version: 1
+id: electromagnetism.chapter-10.derivations
+title: 电磁学第 10 章综合推导
+description: 六道综合题，练习跨面通量、连续性、介质中的波、偏振能流和辐射压．
+status: draft
+feedback_mode: deferred
+self_assessment_timing: after_submit
+tags:
+  - 电磁学
+  - 第 10 章
+  - 麦克斯韦方程组与电磁波
+selection:
+  type: fixed
+  order: fixed
+  questions:
+    - q-001158
+    - q-001159
+    - q-001160
+    - q-001161
+    - q-001162
+    - q-001163

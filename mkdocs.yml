@@ -253,11 +253,49 @@ nav:
     - 专题导读:
       - 静电学: electromagnetism/electrostatics.md
       - 物质中的电磁场: electromagnetism/matter.md
-    - 恒定电流与电路（待建设）: electromagnetism/dc-circuit.md
-    - 恒定磁场（待建设）: electromagnetism/magnetostatics.md
-    - 电磁感应（待建设）: electromagnetism/induction.md
-    - 交流电路（待建设）: electromagnetism/ac-circuit.md
-    - 麦克斯韦方程组与电磁波（待建设）: electromagnetism/maxwell.md
+    - 第 6 章 稳恒电流与直流电路:
+      - 章节导读: electromagnetism/dc-circuit.md
+      - 电流密度与连续性方程: electromagnetism/chapter-6/current-continuity.md
+      - 局域欧姆定律与电阻: electromagnetism/chapter-6/ohmic-conduction.md
+      - 稳恒传导与界面条件: electromagnetism/chapter-6/steady-conduction.md
+      - 焦耳热与电功率: electromagnetism/chapter-6/joule-heating.md
+      - 同轴电缆的漏电流: electromagnetism/chapter-6/coaxial-leakage.md
+      - 电动势、内阻与端电压: electromagnetism/chapter-6/emf-terminal-voltage.md
+      - 基尔霍夫定律与电路求解: electromagnetism/chapter-6/kirchhoff-rules.md
+      - 综合练习与自测: electromagnetism/chapter-6/exercises.md
+    - 第 7 章 恒定磁场与磁介质:
+      - 章节导读: electromagnetism/magnetostatics.md
+      - 稳恒电流的磁场: electromagnetism/chapter-7/magnetic-field-from-currents.md
+      - 磁通与安培环路定理: electromagnetism/chapter-7/magnetic-flux-and-ampere-law.md
+      - 磁力与带电粒子运动: electromagnetism/chapter-7/magnetic-forces-and-particle-motion.md
+      - 磁矢势、磁标势与磁偶极远场: electromagnetism/chapter-7/magnetic-potentials.md
+      - 磁化、磁介质与气隙: electromagnetism/chapter-7/magnetic-media.md
+      - 综合练习与自测: electromagnetism/chapter-7/exercises.md
+    - 第 8 章 电磁感应与电感:
+      - 章节导读: electromagnetism/induction.md
+      - 磁通量与电磁感应定律: electromagnetism/chapter-8/faraday-law.md
+      - 感生电场与固定回路: electromagnetism/chapter-8/induced-electric-field.md
+      - 动生电动势与滑动杆: electromagnetism/chapter-8/motional-emf.md
+      - 自感与互感: electromagnetism/chapter-8/inductance.md
+      - 磁场能与机械功: electromagnetism/chapter-8/magnetic-energy.md
+      - 综合练习与自测: electromagnetism/chapter-8/exercises.md
+    - 第 9 章 暂态与交流电路:
+      - 章节导读: electromagnetism/ac-circuit.md
+      - 集总电路与元件方程: electromagnetism/chapter-9/lumped-circuit.md
+      - RC 与 RL 电路的暂态: electromagnetism/chapter-9/rc-rl-transients.md
+      - 串联 RLC 电路的暂态: electromagnetism/chapter-9/rlc-transients.md
+      - 正弦稳态、相量与复阻抗: electromagnetism/chapter-9/phasors-and-impedance.md
+      - 交流功率与串联谐振: electromagnetism/chapter-9/resonance-and-power.md
+      - 综合练习与自测: electromagnetism/chapter-9/exercises.md
+    - 第 10 章 麦克斯韦方程组与电磁波:
+      - 章节导读: electromagnetism/maxwell.md
+      - 位移电流: electromagnetism/chapter-10/displacement-current.md
+      - 麦克斯韦方程组: electromagnetism/chapter-10/maxwell-equations.md
+      - 电磁场的波动方程: electromagnetism/chapter-10/wave-equation.md
+      - 平面电磁波与偏振: electromagnetism/chapter-10/plane-waves.md
+      - 电磁场的能量与能流: electromagnetism/chapter-10/electromagnetic-energy.md
+      - 真空电磁波的辐射压: electromagnetism/chapter-10/radiation-pressure.md
+      - 综合练习与自测: electromagnetism/chapter-10/exercises.md
   - 光学:
     - 光学简介: optics/index.md
     - 几何光学: optics/geometric.md

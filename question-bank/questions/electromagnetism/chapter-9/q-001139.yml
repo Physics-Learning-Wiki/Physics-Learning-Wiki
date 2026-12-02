@@ -1,0 +1,53 @@
+schema_version: 3
+id: q-001139
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.rl-transient
+type: single_choice
+choice_order: shuffle
+stem: |-
+  理想电感在切换前的电流是 $0.200\,\mathrm{A}$．开关把电感接入一条含 $15.0\,\Omega$ 电阻的闭合回路，电源从回路移除．电流参考方向保持原样，电感电压正端取电流流入的一端．切换后的电感电压 $u_L(0^+)$ 为多少？
+solution: |-
+  电感电流连续，所以 $i(0^+)=0.200\,\mathrm{A}$．无源回路满足 $u_L=-Ri$，因此 $u_L(0^+)=-3.00\,\mathrm{V}$．此刻 $u_Li<0$，电感正在向电阻释放能量．
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 90
+provenance:
+  type: original
+  note: 为 PLW 电磁学第 9 章独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: |-
+      $-3.00\,\mathrm{V}$
+  - id: B
+    content: |-
+      $0$
+  - id: C
+    content: |-
+      $+3.00\,\mathrm{V}$
+answer:
+  choice: A
+feedback:
+  correct: |-
+    电感电流连续，所以 $i(0^+)=0.200\,\mathrm{A}$．无源回路满足 $u_L=-Ri$，因此 $u_L(0^+)=-3.00\,\mathrm{V}$．此刻 $u_Li<0$，电感正在向电阻释放能量．
+  incorrect: "可以从「切换时保留的量」里的元件方程或判断条件开始重算．"
+  choices:
+    A: |-
+      电压的负号对应电感开始释放磁场能．
+    B: |-
+      切换初值沿用切换前的电感电流，回路中因此立即有电阻压降．
+    C: |-
+      正的电压降属于电阻，电感吸收的功率应为负．
+related_pages:
+  - electromagnetism.chapter-9.rc-rl-transients
+  - electromagnetism.chapter-9.exercises

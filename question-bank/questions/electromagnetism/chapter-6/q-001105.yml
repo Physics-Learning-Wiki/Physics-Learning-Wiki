@@ -1,0 +1,53 @@
+schema_version: 3
+id: q-001105
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.kirchhoff-rules
+objectives:
+  - electromagnetism.circuits.chapter-6.kirchhoff-rules.network-laws
+related_pages:
+  - electromagnetism.circuits.chapter-6.kirchhoff-rules
+  - electromagnetism.circuits.chapter-6.exercises
+type: single_choice
+choice_order: shuffle
+stem: |-
+  一个连通电路由 4 个节点和 6 条支路组成．在选定支路电流正向后，最多能取几个独立的节点电流方程和几个独立的回路电压方程？
+solution: |-
+  四个节点方程相加后每条支路的电流都抵消，因而只需取 $4-1=3$ 个．先用 3 条支路连接全部节点而不闭合，之后每添一条剩余支路都可以闭合出一个独立回路，因此独立回路有 $6-3=3$ 个．
+difficulty: 2
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 130
+provenance:
+  type: original
+  note: 根据 PLW 第 6 章的学习目标独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: "4 个节点方程和 2 个回路方程．"
+  - id: B
+    content: "3 个节点方程和 2 个回路方程．"
+  - id: C
+    content: "3 个节点方程和 3 个回路方程．"
+  - id: D
+    content: "4 个节点方程和 3 个回路方程．"
+answer:
+  choice: C
+feedback:
+  correct: |-
+    从节点方程中剔除一个相加关系后，用生成树确定剩余独立回路．
+  incorrect: |-
+    四个节点方程相加后每条支路的电流都抵消，因而只需取 $4-1=3$ 个．先用 3 条支路连接全部节点而不闭合，之后每添一条剩余支路都可以闭合出一个独立回路，因此独立回路有 $6-3=3$ 个．
+  choices:
+    A: "四个节点方程中有一个可由其余三个相加得到，生成树之外也恰有三条支路．"
+    B: "生成树有三条支路，其余三条支路各能闭合出一个独立回路．"
+    C: "从节点方程中剔除一个相加关系后，用生成树确定剩余独立回路．"
+    D: "连通电路的所有节点方程相加等于零，最多可以取其中三个作独立条件．"

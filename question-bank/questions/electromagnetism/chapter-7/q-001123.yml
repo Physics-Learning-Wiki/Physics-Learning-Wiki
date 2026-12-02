@@ -1,0 +1,63 @@
+schema_version: 3
+id: q-001123
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.magnetic-potentials
+- magnetostatics.magnetic-flux
+type: free_response
+choice_order: fixed
+stem: 理想无限长螺线管的半径为 $a$，管内为匀强磁场 $B_0\boldsymbol e_z$，外部磁场为零，且 $B_0>0$．在圆柱对称的选择 $\boldsymbol A=A_\varphi(\rho)\boldsymbol e_\varphi$ 下，求管外的 $A_\varphi$．检验管外局部旋度，并判断一次单值规范变换能否让管外处处有
+  $\boldsymbol A=0$．
+solution: |-
+  1. 选对管轴同心、半径 $\rho>a$ 的圆，沿正方位角绕行．其圆盘的正法向为 $+z$，所以 $\oint\boldsymbol A\cdot\mathrm{d}\boldsymbol\ell=\pi a^2 B_0$．
+
+  2. 由圆柱对称性，环流同时等于 $2\pi\rho A_\varphi$，故 $A_\varphi=B_0a^2/(2\rho)$．此势的轴向旋度是 $\rho^{-1}\mathrm{d}(\rho A_\varphi)/\mathrm{d}\rho=0$，其余分量也为零，符合管外的场．
+
+  3. 单值函数 $\chi$ 的梯度绕闭路积分为零．因此任意这样的规范变换后，管外同心圆上的磁矢势环流仍为 $\pi a^2B_0$，无法使整个外部的磁矢势同时为零．
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 720
+provenance:
+  type: original
+  note: 按第 7 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+related_pages:
+- electromagnetism.magnetostatics.chapter-7.exercises
+- electromagnetism.magnetostatics.chapter-7.potentials
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 8000
+  rows: 10
+  placeholder: 请写出模型、关键方程、推导与检验．
+reference_answer: |-
+  1. 选对管轴同心、半径 $\rho>a$ 的圆，沿正方位角绕行．其圆盘的正法向为 $+z$，所以 $\oint\boldsymbol A\cdot\mathrm{d}\boldsymbol\ell=\pi a^2 B_0$．
+
+  2. 由圆柱对称性，环流同时等于 $2\pi\rho A_\varphi$，故 $A_\varphi=B_0a^2/(2\rho)$．此势的轴向旋度是 $\rho^{-1}\mathrm{d}(\rho A_\varphi)/\mathrm{d}\rho=0$，其余分量也为零，符合管外的场．
+
+  3. 单值函数 $\chi$ 的梯度绕闭路积分为零．因此任意这样的规范变换后，管外同心圆上的磁矢势环流仍为 $\pi a^2B_0$，无法使整个外部的磁矢势同时为零．
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 模型条件或主方程错误
+    points: 0
+  - id: partial
+    label: 正确计算了磁通或磁矢势，但欠缺旋度检验或全局规范判断
+    points: 0.5
+  - id: complete
+    label: 求出管外磁矢势，检验旋度，并用环流不变量说明全局结论
+    points: 1
+feedback:
+  correct: 管外 $A_\varphi=B_0a^2/(2\rho)$ 的旋度为零，绕管一周的环流仍为 $\pi a^2B_0$．单值规范函数的梯度沿闭路积分为零，因此这个环流保持不变．
+  incorrect: 用绕管圆周所围的整张圆盘计算磁通，计入管内的场，再用环流求磁矢势．检验时分别计算 $\rho A_\varphi$ 的径向导数和单值规范函数梯度的闭路积分．

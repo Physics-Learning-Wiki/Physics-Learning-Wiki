@@ -1,0 +1,48 @@
+schema_version: 3
+id: q-001112
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.biot-savart
+- magnetostatics.field-uniformity
+type: single_choice
+choice_order: shuffle
+stem: 在真空中，密绕螺线管的长度远大于半径．它的轴线在端面处的磁场大小约为管中央轴线磁场的几倍？
+solution: 在管中央，场点两侧的匝都贡献场．在很长的管子的端面，场点只从一侧收到同样方向的圆环贡献，所以场约为中央值的一半．
+difficulty: 2
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 80
+provenance:
+  type: original
+  note: 按第 7 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+related_pages:
+- electromagnetism.magnetostatics.chapter-7.exercises
+- electromagnetism.magnetostatics.chapter-7.field-from-currents
+choices:
+- id: A
+  content: $0$
+- id: B
+  content: $1$
+- id: C
+  content: $1/2$
+- id: D
+  content: $2$
+answer:
+  choice: C
+feedback:
+  correct: 在管中央，场点两侧的匝都贡献场．在很长的管子的端面，场点只从一侧收到同样方向的圆环贡献，所以场约为中央值的一半．
+  incorrect: 在管中央，场点两侧的匝都贡献场．在很长的管子的端面，场点只从一侧收到同样方向的圆环贡献，所以场约为中央值的一半．
+  choices:
+    A: 靠近端面的线圈仍产生轴向磁场，各匝的轴向贡献同向相加．
+    B: 用无限长管的场值估算有限管的轴线场时，场点要离两端都足够远．在端面，绕组只分布在场点的一侧．
+    C: 长管中央可近似为场点两侧各有一段很长的绕组．在端面只剩一侧的贡献，故场约为中央值的一半．
+    D: 长管中央的场约为端面场的两倍．题目求端面场与中央场之比，约为 $1/2$．

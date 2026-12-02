@@ -1,0 +1,47 @@
+schema_version: 3
+id: q-001120
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.magnetic-media
+type: single_choice
+choice_order: shuffle
+stem: 有限圆柱的磁化处处为 $\boldsymbol M=M_0\boldsymbol e_z$，其中 $M_0>0$．它的束缚电流怎样分布？
+solution: 均匀磁化的旋度为零．侧面外法向是 $\boldsymbol e_\rho$，所以 $\boldsymbol M\times\boldsymbol n=M_0\boldsymbol e_\varphi$．端面法向与轴平行，面电流为零．
+difficulty: 2
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 80
+provenance:
+  type: original
+  note: 按第 7 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+related_pages:
+- electromagnetism.magnetostatics.chapter-7.exercises
+- electromagnetism.magnetostatics.chapter-7.media
+choices:
+- id: A
+  content: 体电流沿 $+z$，各表面无电流
+- id: B
+  content: 体电流为零，侧面的束缚面电流沿 $-\boldsymbol e_\varphi$
+- id: C
+  content: 体电流为零，侧面的束缚面电流沿 $+\boldsymbol e_\varphi$
+- id: D
+  content: 体电流为零，束缚面电流仅在两个底面
+answer:
+  choice: C
+feedback:
+  correct: 均匀磁化的旋度为零．侧面外法向是 $\boldsymbol e_\rho$，所以 $\boldsymbol M\times\boldsymbol n=M_0\boldsymbol e_\varphi$．端面法向与轴平行，面电流为零．
+  incorrect: 均匀磁化的旋度为零．侧面外法向是 $\boldsymbol e_\rho$，所以 $\boldsymbol M\times\boldsymbol n=M_0\boldsymbol e_\varphi$．端面法向与轴平行，面电流为零．
+  choices:
+    A: 均匀的 $\boldsymbol M$ 旋度为零，束缚体电流为零．侧面外法向与 $\boldsymbol M$ 垂直，侧面有束缚电流．
+    B: 面电流的叉积顺序是 $\boldsymbol M\times\boldsymbol n$．在侧面有 $\boldsymbol e_z\times\boldsymbol e_\rho=\boldsymbol e_\varphi$．
+    C: $\nabla\times\boldsymbol M=0$，侧面有 $\boldsymbol M\times\boldsymbol n=M_0\boldsymbol e_\varphi$．端面的法向与磁化共线，面电流为零．
+    D: 端面的法向与 $\boldsymbol M$ 共线，束缚面电流为零．在侧面，外法向沿径向，两者叉积非零．

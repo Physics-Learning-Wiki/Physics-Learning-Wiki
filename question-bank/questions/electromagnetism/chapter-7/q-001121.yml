@@ -1,0 +1,50 @@
+schema_version: 3
+id: q-001121
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.magnetic-media
+- magnetostatics.magnetic-flux
+type: multiple_choice
+choice_order: shuffle
+stem: 两种不同磁导率的线性介质共用一个界面，界面无自由面电流．哪些分量在通过界面时必定连续？请选择所有正确项．
+solution: 磁通连续性给 $B_n$ 连续．自由面电流为零，安培环路定理给 $\boldsymbol H_t$ 连续．另两个分量由各侧的磁导率换算，可能发生跃变．
+difficulty: 2
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 80
+provenance:
+  type: original
+  note: 按第 7 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+related_pages:
+- electromagnetism.magnetostatics.chapter-7.exercises
+- electromagnetism.magnetostatics.chapter-7.media
+choices:
+- id: A
+  content: $B_n$
+- id: B
+  content: $H_n$
+- id: C
+  content: $\boldsymbol B_t$
+- id: D
+  content: $\boldsymbol H_t$
+answer:
+  choices:
+  - A
+  - D
+feedback:
+  correct: 磁通连续性给 $B_n$ 连续．自由面电流为零，安培环路定理给 $\boldsymbol H_t$ 连续．另两个分量由各侧的磁导率换算，可能发生跃变．
+  incorrect: 磁通连续性给 $B_n$ 连续．自由面电流为零，安培环路定理给 $\boldsymbol H_t$ 连续．另两个分量由各侧的磁导率换算，可能发生跃变．
+  choices:
+    A: 对跨过界面的薄柱形闭合面应用磁场的高斯定理，得到两侧法向磁感应强度相同．
+    B: 法向 $H_n$ 等于连续的 $B_n$ 除以各侧的 $\mu$．若共同的 $B_n$ 非零，两侧的 $H_n$ 不同．
+    C: 切向 $\boldsymbol B_t$ 等于连续的 $\boldsymbol H_t$ 乘以各侧的 $\mu$．若共同的 $\boldsymbol H_t$ 非零，两侧的 $\boldsymbol B_t$ 不同．
+    D: 对跨过界面的窄矩形回路应用 $\boldsymbol H$ 的安培环路定理．自由面电流为零，因此切向 $\boldsymbol H$ 连续．

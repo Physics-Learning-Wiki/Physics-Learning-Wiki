@@ -1,0 +1,65 @@
+schema_version: 3
+id: q-001154
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.maxwell-waves
+concepts:
+  - waves.propagating-modes
+  - waves.impedance-matching
+objectives:
+  - electromagnetism.chapter-10.source-free-wave-equation
+  - electromagnetism.chapter-10.plane-wave-fields
+related_pages:
+  - electromagnetism.chapter-10.wave-equation
+  - electromagnetism.chapter-10.plane-waves
+type: single_choice
+choice_order: shuffle
+stem: |-
+  **波速与波阻抗**
+
+  单频平面波在均匀、线性、各向同性、无耗且无色散的介质中传播．材料常数为 $\varepsilon=9\varepsilon_0$ 与 $\mu=4\mu_0$．相对真空中的 $c$ 与 $\eta_0$，介质中的波速 $v$ 与波阻抗 $\eta$ 分别是多少？
+choices:
+  - id: A
+    content: |-
+      $v=c/6$，$\eta=2\eta_0/3$．
+  - id: B
+    content: |-
+      $v=c/6$，$\eta=3\eta_0/2$．
+  - id: C
+    content: |-
+      $v=c/3$，$\eta=\eta_0/3$．
+  - id: D
+    content: |-
+      $v=6c$，$\eta=2\eta_0/3$．
+answer:
+  choice: A
+solution: |-
+  相速度 $v=1/\sqrt{\mu\varepsilon}$，所以 $v/c=1/\sqrt{4\times9}=1/6$．波阻抗 $\eta=\sqrt{\mu/\varepsilon}$，所以 $\eta/\eta_0=\sqrt{4/9}=2/3$．
+feedback:
+  correct: |-
+    波速用介电系数与磁导率的乘积，波阻抗用磁导率除以介电系数．
+  incorrect: |-
+    请先按题面给出的条件写出对应方程，再核对每项中的量或方向．
+  choices:
+    A: |-
+      波速用介电系数与磁导率的乘积，波阻抗用磁导率除以介电系数．
+    B: |-
+      波阻抗为 $\sqrt{\mu/\varepsilon}$．取倒数得到的是导纳．
+    C: |-
+      磁导率也改变了，必须将 $4mu_0$ 代入两式．
+    D: |-
+      波速与参数乘积的平方根成反比．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
+provenance:
+  type: original
+  note: 根据第 10 章的学习目标原创，题面情境和参数为本题独立设定．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0

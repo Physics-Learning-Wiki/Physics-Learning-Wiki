@@ -1,0 +1,64 @@
+schema_version: 3
+id: q-001134
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.induction
+concepts:
+  - induction.faraday-law
+  - induction.induced-electric-field
+objectives:
+  - electromagnetism.induction.cylindrical-induced-field
+related_pages:
+  - electromagnetism.induction.chapter-8.induced-electric-field
+type: free_response
+choice_order: fixed
+stem: |-
+  在长螺线管的中段，沿 $+\hat{\boldsymbol z}$ 的均匀磁场局限在半径 $a=6.0\,\mathrm{cm}$ 的圆柱内，且以 $\mathrm dB/\mathrm dt=-4.0\,\mathrm{T/s}$ 的速率减弱．忽略外部磁场和端部效应．取半径分别为 $3.0\,\mathrm{cm}$ 和 $12\,\mathrm{cm}$ 的两个同轴固定圆周，逆时针为正向．分别求各圆周的切向电场和感应电动势，并说明圆周长度怎样进入电动势的计算．
+solution: |-
+  1. 对半径 $3.0\,\mathrm{cm}$ 的圆，积分曲面的全部面积都在有场区域，所以 $\mathcal E_1=-\pi(0.030\,\mathrm m)^2\,\mathrm dB/\mathrm dt\simeq+0.011\,\mathrm V$．半径 $12\,\mathrm{cm}$ 的圆只围住半径 $6.0\,\mathrm{cm}$ 的有场面积，因此 $\mathcal E_2=-\pi(0.060\,\mathrm m)^2\,\mathrm dB/\mathrm dt\simeq+0.045\,\mathrm V$．
+
+  2. 圆柱对称性给出 $\mathcal E=2\pi rE_\phi$．各自除以圆周长度，两处都得到 $E_\phi=+0.060\,\mathrm{V/m}$，方向均为逆时针．
+
+  3. 外侧圆的半径是内侧圆的四倍，所以即使切向电场大小相等，沿外侧圆积分得到的电动势仍是四倍．
+difficulty: 2
+cognitive_level: analyze
+style: computational
+estimated_seconds: 480
+provenance:
+  type: original
+  note: 根据第 8 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 6000
+  rows: 8
+  placeholder: 请写出方向约定、方程和检验步骤．
+reference_answer: |-
+  1. 对半径 $3.0\,\mathrm{cm}$ 的圆，积分曲面的全部面积都在有场区域，所以 $\mathcal E_1=-\pi(0.030\,\mathrm m)^2\,\mathrm dB/\mathrm dt\simeq+0.011\,\mathrm V$．半径 $12\,\mathrm{cm}$ 的圆只围住半径 $6.0\,\mathrm{cm}$ 的有场面积，因此 $\mathcal E_2=-\pi(0.060\,\mathrm m)^2\,\mathrm dB/\mathrm dt\simeq+0.045\,\mathrm V$．
+
+  2. 圆柱对称性给出 $\mathcal E=2\pi rE_\phi$．各自除以圆周长度，两处都得到 $E_\phi=+0.060\,\mathrm{V/m}$，方向均为逆时针．
+
+  3. 外侧圆的半径是内侧圆的四倍，所以即使切向电场大小相等，沿外侧圆积分得到的电动势仍是四倍．
+grading:
+  mode: self_assessed
+  rubric:
+    - id: incomplete
+      label: 主方程或关键方向错误，尚未得到可用的推导．
+      points: 0
+    - id: partial
+      label: 主方程正确，计算或检验有遗漏．
+      points: 0.5
+    - id: complete
+      label: 两条路径的有效面积、带符号的电动势和电场均正确，并说明圆周长度的作用．
+      points: 1
+feedback:
+  correct: 对照分步解答核对方程、符号和单位．
+  incorrect: 根据分步解答定位推导中最早出现的错误．

@@ -1,0 +1,58 @@
+schema_version: 3
+id: q-001142
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.phasor-impedance
+type: single_choice
+choice_order: shuffle
+stem: |-
+  采用 $\mathrm{e}^{\mathrm{j}\omega t}$ 的相量约定．取串联回路 $R=20\,\Omega$、$L=100\,\mathrm{mH}$、$C=10\,\mu\mathrm{F}$，给定 $\omega=1250\,\mathrm{rad\,s^{-1}}$．在正弦稳态中，总复阻抗 $Z$ 及电流相对于电源电压的相位应如何写？
+solution: |-
+  感抗为 $125\,\Omega$，容抗的大小为 $80\,\Omega$．电容的阻抗虚部为负，故总电抗为 $+45\,\Omega$．计算 $\tilde I=\tilde U_s/Z$ 时须减去正的阻抗角，所以电流滞后．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 150
+provenance:
+  type: original
+  note: 为 PLW 电磁学第 9 章独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: |-
+      $Z=(20+\mathrm{j}45)\,\Omega$，电流超前
+  - id: B
+    content: |-
+      $Z=(20-\mathrm{j}45)\,\Omega$，电流滞后
+  - id: C
+    content: |-
+      $Z=(20+\mathrm{j}45)\,\Omega$，电流滞后
+  - id: D
+    content: |-
+      $Z=(20+\mathrm{j}205)\,\Omega$，电流滞后
+answer:
+  choice: C
+feedback:
+  correct: |-
+    感抗为 $125\,\Omega$，容抗的大小为 $80\,\Omega$．电容的阻抗虚部为负，故总电抗为 $+45\,\Omega$．计算 $\tilde I=\tilde U_s/Z$ 时须减去正的阻抗角，所以电流滞后．
+  incorrect: "可以从「复指数与相位参考」里的元件方程或判断条件开始重算．"
+  choices:
+    A: |-
+      电流相量要除以阻抗，所得相位须减去阻抗角．
+    B: |-
+      感抗的正贡献大于容抗的负贡献，虚部应为正．
+    C: |-
+      用电源电压作参考，正阻抗角对应负的电流相位．
+    D: |-
+      电感与电容两项的虚部符号相反，应作代数加法．
+related_pages:
+  - electromagnetism.chapter-9.phasors-and-impedance
+  - electromagnetism.chapter-9.exercises

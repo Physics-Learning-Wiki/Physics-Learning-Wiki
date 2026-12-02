@@ -1,0 +1,65 @@
+schema_version: 3
+id: q-001161
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.maxwell-waves
+concepts:
+  - waves.transverse-polarization
+  - waves.poynting-vector
+objectives:
+  - electromagnetism.chapter-10.polarization-trajectory
+  - electromagnetism.chapter-10.plane-wave-intensity
+related_pages:
+  - electromagnetism.chapter-10.plane-waves
+  - electromagnetism.chapter-10.electromagnetic-energy
+type: free_response
+choice_order: fixed
+stem: |-
+  **椭圆偏振的磁场与强度**
+
+  一束沿 $+z$ 传播的单频平面波处在无源、均匀、线性、各向同性、无耗且无色散的介质中，波阻抗为 $\eta$．电场分量是 $E_x=3 E_*\cos\theta$ 和 $E_y=4 E_*\sin\theta$，其中 $E_*>0$，$\theta=kz-\omega t$．求 $z=0$ 处电场尖端的轨迹与转向，再求磁场强度 $\boldsymbol H$、坡印廷矢量和平均波强度．从 $+z$ 一侧朝原点观察，取 $+x$ 向右、$+y$ 向上．
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 8000
+  rows: 10
+  placeholder: 请写出所用模型、带方向的关键方程和结果核对．
+grading:
+  mode: self_assessed
+  rubric:
+    - id: incomplete
+      label: 尚未写出与题目条件相符的方程
+      points: 0
+    - id: partial
+      label: 判断了轨迹或算出强度，部分相位、方向或展开欠缺
+      points: 0.5
+    - id: complete
+      label: 轨迹、转向、磁场、瞬时能流及平均值均正确并能核对
+      points: 1
+solution: &walkthrough |-
+  1. 平方相加给出 $(E_x/(3E_*))^2+(E_y/(4E_*))^2=1$，说明轨迹是椭圆．在 $z=0$，$t$ 从零开始增加时，电场从 $+x$ 转向 $-y$，所以按指定视角顺时针转动．
+
+  2. 从 $\boldsymbol H=\boldsymbol e_z\times\boldsymbol E/\eta$ 得 $\boldsymbol H=(E_*/\eta)(-4\sin\theta\,\boldsymbol e_x+3\cos\theta\,\boldsymbol e_y)$．作叉积得 $\boldsymbol S=(E_*^2/\eta)(9\cos^2\theta+16\sin^2\theta)\boldsymbol e_z$．
+
+  3. 正弦和余弦平方的周期平均各为 $1/2$，因此 $\mathcal I=25E_*^2/(2\eta)$．它介于瞬时能流的最小值 $9E_*^2/\eta$ 与最大值 $16E_*^2/\eta$ 之间．
+reference_answer: *walkthrough
+feedback:
+  correct: |-
+    轨迹、转向、磁场、瞬时能流及平均值均正确并能核对．
+  incorrect: |-
+    先核对椭圆偏振的磁场与强度所用的条件与基本方程，再依次核对推导中的方向和结果．
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 720
+provenance:
+  type: original
+  note: 根据第 10 章的学习目标原创，题面情境和参数为本题独立设定．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0

@@ -1,0 +1,47 @@
+schema_version: 3
+id: q-001115
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.ampere-law
+type: single_choice
+choice_order: shuffle
+stem: 一个整个处于匀强磁场中的矩形环路，其两条对边平行于磁场．这个环路上的磁场环流是多少？
+solution: 两条平行边的绕行方向相反，积分等大反号．另外两条边与磁场垂直，积分都为零．
+difficulty: 2
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 80
+provenance:
+  type: original
+  note: 按第 7 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+related_pages:
+- electromagnetism.magnetostatics.chapter-7.exercises
+- electromagnetism.magnetostatics.chapter-7.flux-and-ampere-law
+choices:
+- id: A
+  content: 等于平行于场的一条边长乘场强
+- id: B
+  content: 等于两条平行边的长度之和乘场强
+- id: C
+  content: 零
+- id: D
+  content: 等于穿过矩形的磁通
+answer:
+  choice: C
+feedback:
+  correct: 两条平行边的绕行方向相反，积分等大反号．另外两条边与磁场垂直，积分都为零．
+  incorrect: 两条平行边的绕行方向相反，积分等大反号．另外两条边与磁场垂直，积分都为零．
+  choices:
+    A: 一条平行边的贡献还要与对边相加，对边上的积分与它等大反号．
+    B: 环流沿选定方向积分，顺着场和逆着场的线段给出相反符号的贡献．
+    C: 与磁场垂直的两条边贡献为零，平行于磁场的两条边上的积分互相抵消．
+    D: 环流是沿矩形边界的线积分，单位为 $\mathrm{T\,m}$．磁通是对矩形所围平面的面积积分，单位为 $\mathrm{T\,m^2}$．

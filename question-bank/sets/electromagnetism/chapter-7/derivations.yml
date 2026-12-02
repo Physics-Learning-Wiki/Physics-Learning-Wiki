@@ -1,0 +1,18 @@
+schema_version: 1
+id: electromagnetism.magnetostatics.chapter-7.derivations
+title: 第 7 章恒定磁场综合题自评
+description: 与第 7 章正文和章末练习配套．
+status: draft
+tags:
+- 电磁学
+- 第 7 章
+- 恒定磁场
+feedback_mode: immediate
+selection:
+  type: fixed
+  questions:
+  - q-001122
+  - q-001123
+  - q-001124
+  - q-001125
+  order: fixed

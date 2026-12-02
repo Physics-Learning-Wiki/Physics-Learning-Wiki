@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "D:\\Programs\\Physics-Learning-Wiki",
   "reviewer": "Leafuke",
-  "reviewed_on": "2026-11-30",
+  "reviewed_on": "2026-12-02",
   "dimensions": [
     "physics",
     "pedagogy",
@@ -10,300 +10,434 @@
   ],
   "questions": [
     {
-      "id": "q-001051",
+      "id": "q-001098",
       "version": 1,
-      "content_fingerprint": "sha256:cddddcbccba944a5de7ff92faf3ddffdf4ba893de220d5e2865795db8cc516cb",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001051.yml"
+      "content_fingerprint": "sha256:43e2ad811b662835bbe47226ebf8e24127daa75985e427c80694f295d00c5ba0",
+      "path": "question-bank/questions/electromagnetism/chapter-6/q-001098.yml"
     },
     {
-      "id": "q-001052",
+      "id": "q-001099",
       "version": 1,
-      "content_fingerprint": "sha256:703b08ba43ca6f13ef691b7773213ee6aeefd5ae71d1f4fb91c7a9b9da4365f4",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001052.yml"
+      "content_fingerprint": "sha256:e3ad926899d9584b71cc117961dcd9f363eb7190991ccd7f2da989dc45007bfa",
+      "path": "question-bank/questions/electromagnetism/chapter-6/q-001099.yml"
     },
     {
-      "id": "q-001053",
+      "id": "q-001100",
       "version": 1,
-      "content_fingerprint": "sha256:e0ab64745918055c2a5dadd739231e99f4d3a9fdec44a1f414564b7da6180bce",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001053.yml"
+      "content_fingerprint": "sha256:d877e873e30cb31e47e8c837d7eac120f03b6d5c1613c2a9cc8231ea3092094b",
+      "path": "question-bank/questions/electromagnetism/chapter-6/q-001100.yml"
     },
     {
-      "id": "q-001054",
+      "id": "q-001101",
       "version": 1,
-      "content_fingerprint": "sha256:a5fd37e55cc5b10b19687053137bd0d6cc575b096b7d4e7021fd01298ddf3db4",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001054.yml"
+      "content_fingerprint": "sha256:d3e143c54f67238e856704f2c5e3b69325d9d5b6fbbc82448a5bfa63d62a13d2",
+      "path": "question-bank/questions/electromagnetism/chapter-6/q-001101.yml"
     },
     {
-      "id": "q-001055",
+      "id": "q-001102",
       "version": 1,
-      "content_fingerprint": "sha256:5c051cc90d8f40115e64b9da30b362bb1278ff224f3f9f776f60d45f54599fff",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001055.yml"
+      "content_fingerprint": "sha256:58ea952c6b7ca4c986afb1d81407f36b23a9e7aa4e986ee1edca04ec9f2f32cb",
+      "path": "question-bank/questions/electromagnetism/chapter-6/q-001102.yml"
     },
     {
-      "id": "q-001056",
+      "id": "q-001103",
       "version": 1,
-      "content_fingerprint": "sha256:d519fea41ef242754997679b06b6ea9b405f2a2a933f61db32e92bb61c7b791b",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001056.yml"
+      "content_fingerprint": "sha256:e1a919f6c77d2a4608af1e79af25310ecaf49a97d2abaedc6d5744c30fc1c275",
+      "path": "question-bank/questions/electromagnetism/chapter-6/q-001103.yml"
     },
     {
-      "id": "q-001057",
+      "id": "q-001104",
       "version": 1,
-      "content_fingerprint": "sha256:3ee74b1efeedaf077914b50e40112b3bebb59b974511d96259bef39d5e2e6c75",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001057.yml"
+      "content_fingerprint": "sha256:90c8f6b5b99ed06746cce2b8afb7bc1461c777dbfe5a8b41ca7585a2b05d6964",
+      "path": "question-bank/questions/electromagnetism/chapter-6/q-001104.yml"
     },
     {
-      "id": "q-001058",
+      "id": "q-001105",
       "version": 1,
-      "content_fingerprint": "sha256:04101d53b27c100688e72159e820f35b55bc1edfc4abe09231b0f04389ef0ff7",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001058.yml"
+      "content_fingerprint": "sha256:c781ad2a858669829efa268756d8e7ec904cce835576c828250b3f6334e27c6a",
+      "path": "question-bank/questions/electromagnetism/chapter-6/q-001105.yml"
     },
     {
-      "id": "q-001059",
+      "id": "q-001106",
       "version": 1,
-      "content_fingerprint": "sha256:6109535341b415f9c8c84a709ce605fef592c400395b760e6b95441f4666a473",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001059.yml"
+      "content_fingerprint": "sha256:235fab11df5b71ece3d462ce2d2e64e214e62795aa6a25dd7943aa3ff2cb9f2a",
+      "path": "question-bank/questions/electromagnetism/chapter-6/q-001106.yml"
     },
     {
-      "id": "q-001060",
+      "id": "q-001107",
       "version": 1,
-      "content_fingerprint": "sha256:0675bab5a65d0f638ff302d26d1d0222c5ce108ba2b0127b346c8130a5344ce1",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001060.yml"
+      "content_fingerprint": "sha256:b72a78fadc0d7d61d46aa3d4629b6615be91c6c6cd00b8359ef03f762e77e139",
+      "path": "question-bank/questions/electromagnetism/chapter-6/q-001107.yml"
     },
     {
-      "id": "q-001061",
+      "id": "q-001108",
       "version": 1,
-      "content_fingerprint": "sha256:ae4fc5602f1671e19c132f4a7e20737ab1d99f7f8d7aaaadc98ceaf398dc0305",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001061.yml"
+      "content_fingerprint": "sha256:ced1894c632c4a348ebc10280bcc91f8eaa2e3bc8c10b8da671a25a7a7d9d196",
+      "path": "question-bank/questions/electromagnetism/chapter-6/q-001108.yml"
     },
     {
-      "id": "q-001062",
+      "id": "q-001109",
       "version": 1,
-      "content_fingerprint": "sha256:bc3ee36182388189d56042773b9e929c5b86500c58e296351ed6d998556d29c3",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001062.yml"
+      "content_fingerprint": "sha256:2a2bf85dbe6040baea1cb4a741db637c9c9ad119038ccf77fd66ede9c2cf7b35",
+      "path": "question-bank/questions/electromagnetism/chapter-6/q-001109.yml"
     },
     {
-      "id": "q-001063",
+      "id": "q-001110",
       "version": 1,
-      "content_fingerprint": "sha256:30488b6ba342adf6d4d1bb67e8276e480435a0e45ac145b1d089f67a98636c3c",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001063.yml"
+      "content_fingerprint": "sha256:07f8929fda054f05fdf6bd337249002b23bab991bd39b67250e00aaac6590dde",
+      "path": "question-bank/questions/electromagnetism/chapter-7/q-001110.yml"
     },
     {
-      "id": "q-001064",
+      "id": "q-001111",
       "version": 1,
-      "content_fingerprint": "sha256:870f9fe197294f85f3fee7ef41c93d589d593562a9547557daddcafc0b4912e2",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001064.yml"
+      "content_fingerprint": "sha256:16aa854f21ed5e6e140209129e5771eb0152a4c00a8eb5c53402a21126caf7da",
+      "path": "question-bank/questions/electromagnetism/chapter-7/q-001111.yml"
     },
     {
-      "id": "q-001065",
+      "id": "q-001112",
       "version": 1,
-      "content_fingerprint": "sha256:83b2ca4bcf5a277e12335c6113b851477b3da119484e487f02089f37c43cdee5",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001065.yml"
+      "content_fingerprint": "sha256:5a5988f73005a8595926409be44ca4bffabcac8de44b5a7749aafe079583b091",
+      "path": "question-bank/questions/electromagnetism/chapter-7/q-001112.yml"
     },
     {
-      "id": "q-001066",
+      "id": "q-001113",
       "version": 1,
-      "content_fingerprint": "sha256:4cae685068a1226655946ac5e90e8a9a8ff8da3a6a6b37474fe4c3db95d96efc",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001066.yml"
+      "content_fingerprint": "sha256:877c416411b805b8444bec55ecd28ae176c52f1a5f58c708450fdd357f7439c1",
+      "path": "question-bank/questions/electromagnetism/chapter-7/q-001113.yml"
     },
     {
-      "id": "q-001067",
+      "id": "q-001114",
       "version": 1,
-      "content_fingerprint": "sha256:7d4b80c5403e2a0527aa54b156f9877b674919e7ece5481cba06292f38054ac9",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001067.yml"
+      "content_fingerprint": "sha256:b021eccbc11f89a869b6f081afbcc6406323954fa5b2b03b3b3edb14ecde1b0d",
+      "path": "question-bank/questions/electromagnetism/chapter-7/q-001114.yml"
     },
     {
-      "id": "q-001068",
+      "id": "q-001115",
       "version": 1,
-      "content_fingerprint": "sha256:78fa8b4fd8fb4939cd59ace3982289a75ac03d6863a14a98444d3bec302701b7",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001068.yml"
+      "content_fingerprint": "sha256:1e52b728045bfeb23c7866acc109cd96135c028e7605c208a334cf83c620a5b7",
+      "path": "question-bank/questions/electromagnetism/chapter-7/q-001115.yml"
     },
     {
-      "id": "q-001069",
+      "id": "q-001116",
       "version": 1,
-      "content_fingerprint": "sha256:8ff338c56e454121e4dbd5cc399198d126e194a8d6c4899115d696856ab31aef",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001069.yml"
+      "content_fingerprint": "sha256:d90b5dc82af5e20166205631af2fce232e3363a288fd3be6836291ec3ab0b3c8",
+      "path": "question-bank/questions/electromagnetism/chapter-7/q-001116.yml"
     },
     {
-      "id": "q-001070",
+      "id": "q-001117",
       "version": 1,
-      "content_fingerprint": "sha256:79ebe539dca5b5b7a61b9f31fa2e96d4f76dcddbf0d7b62d45521f06f5d9af74",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001070.yml"
+      "content_fingerprint": "sha256:9ada2b4cdd4767a81ef717c004ddc755abfe0e56e900a694f2dab77e6977bc29",
+      "path": "question-bank/questions/electromagnetism/chapter-7/q-001117.yml"
     },
     {
-      "id": "q-001071",
+      "id": "q-001118",
       "version": 1,
-      "content_fingerprint": "sha256:fd7f2f965f3a4a6849f8a41e8b5c2731019c6757c751eb99ab7419cbd55e954b",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001071.yml"
+      "content_fingerprint": "sha256:2c7dbd146e6241164b543c9ac2268b7cc89f149f98c44f3bbc2258d463f6f786",
+      "path": "question-bank/questions/electromagnetism/chapter-7/q-001118.yml"
     },
     {
-      "id": "q-001072",
+      "id": "q-001119",
       "version": 1,
-      "content_fingerprint": "sha256:bdb4a6cf6fb4f1b6d56d86c36a7a702ade47bec5c67dc9f68567999d07e44f94",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001072.yml"
+      "content_fingerprint": "sha256:b6f5de6dd88c2a71ab3b560a30e7f5a77799eb5ece854d5bbafc02a461c94a93",
+      "path": "question-bank/questions/electromagnetism/chapter-7/q-001119.yml"
     },
     {
-      "id": "q-001073",
+      "id": "q-001120",
       "version": 1,
-      "content_fingerprint": "sha256:b3bb6648ab3723eaa3034fc1030a86195b55ba1ebc1ad92c35c7f1a01a772cb7",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001073.yml"
+      "content_fingerprint": "sha256:d33bd6fa523dd6048af3fff104fc5f9fbfb4cf5bd4a72b893ad11205777c333b",
+      "path": "question-bank/questions/electromagnetism/chapter-7/q-001120.yml"
     },
     {
-      "id": "q-001074",
+      "id": "q-001121",
       "version": 1,
-      "content_fingerprint": "sha256:4e1d34c0d2530be71edd4059535c22a4c5cb4fb3c05268b9dc0ec35f795b76e6",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001074.yml"
+      "content_fingerprint": "sha256:e502099979abfb25f299341bc9fa829baf1fcedd8e5b4f9ac1e2633f810a1277",
+      "path": "question-bank/questions/electromagnetism/chapter-7/q-001121.yml"
     },
     {
-      "id": "q-001075",
+      "id": "q-001122",
       "version": 1,
-      "content_fingerprint": "sha256:91621e7571e0b706f4c06e5724bd6447002e7d36f0720a4ae3cb78a5144503d5",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001075.yml"
+      "content_fingerprint": "sha256:387806f2c9240e26f4387733f81388b479706b0b6452fb0617bede261f3cb4d8",
+      "path": "question-bank/questions/electromagnetism/chapter-7/q-001122.yml"
     },
     {
-      "id": "q-001076",
+      "id": "q-001123",
       "version": 1,
-      "content_fingerprint": "sha256:2c2d21f521d851853d0cb72d562a9605ab5f65f50fef9a9a6924696ee27e5269",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001076.yml"
+      "content_fingerprint": "sha256:30ae2c41e6af0df68ce6a5a9e723c73fda97a5677c57383ea26fbd2b826175e6",
+      "path": "question-bank/questions/electromagnetism/chapter-7/q-001123.yml"
     },
     {
-      "id": "q-001077",
+      "id": "q-001124",
       "version": 1,
-      "content_fingerprint": "sha256:f47d8a2a0079962617e3ae863b15d6eb9762f07a686476709a96464877ccc975",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001077.yml"
+      "content_fingerprint": "sha256:a38165e8fce75b99efee36df295a772eb1895b7bfb730bdc0ded2790e66fc689",
+      "path": "question-bank/questions/electromagnetism/chapter-7/q-001124.yml"
     },
     {
-      "id": "q-001078",
+      "id": "q-001125",
       "version": 1,
-      "content_fingerprint": "sha256:01b47c9b95962f26d94b11c48f8e9a89807e602d5c3e5ce84ac0424544d79090",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001078.yml"
+      "content_fingerprint": "sha256:ccdc9f6a5741dba365ef6324330eb4b8441e46c9fe78cc5f65c817c5e0156d85",
+      "path": "question-bank/questions/electromagnetism/chapter-7/q-001125.yml"
     },
     {
-      "id": "q-001079",
+      "id": "q-001126",
       "version": 1,
-      "content_fingerprint": "sha256:688d8d5ad3bf0a6d8ef90c0aab48ead2aabccd70ea301d9c85c758a05e9b7b88",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001079.yml"
+      "content_fingerprint": "sha256:65f234dc803b4002d277020373cb349324f8a17854f45cc1857f654a31f588be",
+      "path": "question-bank/questions/electromagnetism/chapter-8/q-001126.yml"
     },
     {
-      "id": "q-001080",
+      "id": "q-001127",
       "version": 1,
-      "content_fingerprint": "sha256:b07e4f03ee0a6214264966fd3ea40298f8d381b9190dd943303a295ba869adef",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001080.yml"
+      "content_fingerprint": "sha256:b2ff41a93d4acec441ef12ea7634f0d5f15803936cc60aa21f1e92d294df5347",
+      "path": "question-bank/questions/electromagnetism/chapter-8/q-001127.yml"
     },
     {
-      "id": "q-001081",
+      "id": "q-001128",
       "version": 1,
-      "content_fingerprint": "sha256:7cfafe185190cd6b65f5571491ecbdb7c298a5b9797b58cd135a869a5caf0d75",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001081.yml"
+      "content_fingerprint": "sha256:8a0bd9d668cd4a63bf08b915fefd5aa5fffcdda3cb399aa925c58d7d0169560d",
+      "path": "question-bank/questions/electromagnetism/chapter-8/q-001128.yml"
     },
     {
-      "id": "q-001082",
+      "id": "q-001129",
       "version": 1,
-      "content_fingerprint": "sha256:648afd385714d37bf672db82bcbe0eb542f3fa8fdf9090bc7e2aa5f89c0c2490",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001082.yml"
+      "content_fingerprint": "sha256:cd0d0a19e09c6e838bbec4047fd56689e2e1ab512cdae86e02d8641cb6a8f7a1",
+      "path": "question-bank/questions/electromagnetism/chapter-8/q-001129.yml"
     },
     {
-      "id": "q-001083",
+      "id": "q-001130",
       "version": 1,
-      "content_fingerprint": "sha256:053c11f31d815a6a749773f9c73605a2f23b5ab9108fb6cdac59ab17a3950814",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001083.yml"
+      "content_fingerprint": "sha256:a4cbdfe4b49b58b948a496892e3c87ce4609bf61ece2c65d872e556873ab9ba0",
+      "path": "question-bank/questions/electromagnetism/chapter-8/q-001130.yml"
     },
     {
-      "id": "q-001084",
+      "id": "q-001131",
       "version": 1,
-      "content_fingerprint": "sha256:f8fdd52a2711811f8bee177042838d49d5243085e311d7792444018e896b7b40",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001084.yml"
+      "content_fingerprint": "sha256:ec5322d2f8d5ef5bdc93da4d5d848da3b5328dd04f5087c3d86d1c98fa5816c5",
+      "path": "question-bank/questions/electromagnetism/chapter-8/q-001131.yml"
     },
     {
-      "id": "q-001085",
+      "id": "q-001132",
       "version": 1,
-      "content_fingerprint": "sha256:3fce08dd19f7ca92c78dbf7c70f689f7e262160aed4eed9d9da45135ae748e83",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001085.yml"
+      "content_fingerprint": "sha256:d7c913a5a2fb96e82693df1d914f3d345b5cb25df6873df8a827b0afab084927",
+      "path": "question-bank/questions/electromagnetism/chapter-8/q-001132.yml"
     },
     {
-      "id": "q-001086",
+      "id": "q-001133",
       "version": 1,
-      "content_fingerprint": "sha256:5de2141e0c5d21bed46515c215a61756c8657cb3bc5f6eb552bfdd6438404ed9",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001086.yml"
+      "content_fingerprint": "sha256:ca28ff65faf1d2bc34c1c42172625772066784ed6234e527f0edbf8481c10be6",
+      "path": "question-bank/questions/electromagnetism/chapter-8/q-001133.yml"
     },
     {
-      "id": "q-001087",
+      "id": "q-001134",
       "version": 1,
-      "content_fingerprint": "sha256:36443cc00579151285e0cd71af9ed7eb70e2c06b8393df916f0e293239317009",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001087.yml"
+      "content_fingerprint": "sha256:a2edc5015666b4dd0cc712171d3b64bd27eb593c00305aa3c53d88a83e616308",
+      "path": "question-bank/questions/electromagnetism/chapter-8/q-001134.yml"
     },
     {
-      "id": "q-001088",
+      "id": "q-001135",
       "version": 1,
-      "content_fingerprint": "sha256:ea7ca6d81a32e8eebd9d346c9d3c51b5bf1ba231dbefabcea66ce32e132a513e",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001088.yml"
+      "content_fingerprint": "sha256:7f15e1c000f6589f15ad7e53588e8a05a3d72e2dc9ab5b48cb94c60f62320015",
+      "path": "question-bank/questions/electromagnetism/chapter-8/q-001135.yml"
     },
     {
-      "id": "q-001089",
+      "id": "q-001136",
       "version": 1,
-      "content_fingerprint": "sha256:6d73b5b77eba1d756daa0a9cc99428408a956283e85737d5f5eca3428491236c",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001089.yml"
+      "content_fingerprint": "sha256:28bb0b020e8f5fa66f272317995dccb52b30fd418ff8e3da885e162faebb569e",
+      "path": "question-bank/questions/electromagnetism/chapter-8/q-001136.yml"
     },
     {
-      "id": "q-001090",
+      "id": "q-001137",
       "version": 1,
-      "content_fingerprint": "sha256:19fb6d817bc19878da4d3c053dfcc541e62cb20f4be1370e6477fa133af83df7",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001090.yml"
+      "content_fingerprint": "sha256:22ae739ce9b62ba375761c126ee81df148eba07a83f0f50bfdc18bfa464301df",
+      "path": "question-bank/questions/electromagnetism/chapter-8/q-001137.yml"
     },
     {
-      "id": "q-001091",
+      "id": "q-001138",
       "version": 1,
-      "content_fingerprint": "sha256:232c9d457658560077413891ab6225cd8643a0d9a86b1471485f0afc9866fbbb",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001091.yml"
+      "content_fingerprint": "sha256:497d3b5a18efc87d9b4152a7e78d3ec9c467b5c08e6dfaeebf6e506e85f1ac00",
+      "path": "question-bank/questions/electromagnetism/chapter-9/q-001138.yml"
     },
     {
-      "id": "q-001092",
+      "id": "q-001139",
       "version": 1,
-      "content_fingerprint": "sha256:9c5975b61557fa3480caa31e67191bdf56b7368b00d1183f06ae8c01b1539e0a",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001092.yml"
+      "content_fingerprint": "sha256:a0509d4543cd595d99a9e99caa94d56061c8be5fb51a454e47a6980c9d48a093",
+      "path": "question-bank/questions/electromagnetism/chapter-9/q-001139.yml"
     },
     {
-      "id": "q-001093",
+      "id": "q-001140",
       "version": 1,
-      "content_fingerprint": "sha256:edad56ea23bdc4dabbe85d8adcb37261f65d3c085374774389609270b6773d95",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001093.yml"
+      "content_fingerprint": "sha256:c1b02509e0d65cc90e6e898b864a46e69021ee158de16d2e253b16253358f88e",
+      "path": "question-bank/questions/electromagnetism/chapter-9/q-001140.yml"
     },
     {
-      "id": "q-001094",
+      "id": "q-001141",
       "version": 1,
-      "content_fingerprint": "sha256:fd09008817a81389190c29325c903b5eb6266b9983453ed1901502c67241ffb9",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001094.yml"
+      "content_fingerprint": "sha256:ae490e2f50c8195fdfcde400255c2d661ebe656ea84964a303a440be08398f2a",
+      "path": "question-bank/questions/electromagnetism/chapter-9/q-001141.yml"
     },
     {
-      "id": "q-001095",
+      "id": "q-001142",
       "version": 1,
-      "content_fingerprint": "sha256:dbb8cd5b7d5e24ca9a6ca0e2ff857b40e747c2cb855a46f6b415f206379c0769",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001095.yml"
+      "content_fingerprint": "sha256:6a9c1b8d1b14b04060d9f97528b22949f8d440867f6859fdc557f3a9ab40459b",
+      "path": "question-bank/questions/electromagnetism/chapter-9/q-001142.yml"
     },
     {
-      "id": "q-001096",
+      "id": "q-001143",
       "version": 1,
-      "content_fingerprint": "sha256:4bea68ab04aef27017d71c2a82c325b7c8eaa9b9f8b4e331726507e8331ca762",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001096.yml"
+      "content_fingerprint": "sha256:d018f7374c24b0109839fcaf32fe21341675c0e0f8ee953732f71f59895fd423",
+      "path": "question-bank/questions/electromagnetism/chapter-9/q-001143.yml"
     },
     {
-      "id": "q-001097",
+      "id": "q-001144",
       "version": 1,
-      "content_fingerprint": "sha256:2f0c52e3f5b1732730c15a75dad77d7e51a1b9dcc69e656640bae8100054a3d2",
-      "path": "question-bank/questions/electromagnetism/sysu/q-001097.yml"
+      "content_fingerprint": "sha256:01a1ce49c1f35a0e7419b67dce1be030f35788368a4488293003a9025c087cab",
+      "path": "question-bank/questions/electromagnetism/chapter-9/q-001144.yml"
+    },
+    {
+      "id": "q-001145",
+      "version": 1,
+      "content_fingerprint": "sha256:4a537a3f92b83631966a465285f00203754118cf2be7e4a5352ff49f51315302",
+      "path": "question-bank/questions/electromagnetism/chapter-9/q-001145.yml"
+    },
+    {
+      "id": "q-001146",
+      "version": 1,
+      "content_fingerprint": "sha256:827fc393a343b7d757490e89fb7ccfc943c7d134f84979b101f06dc3636ef9fa",
+      "path": "question-bank/questions/electromagnetism/chapter-9/q-001146.yml"
+    },
+    {
+      "id": "q-001147",
+      "version": 1,
+      "content_fingerprint": "sha256:bc593b06b54479c4fb6447cec1c5823a24f8d66e29adad8268991a07e57cda9e",
+      "path": "question-bank/questions/electromagnetism/chapter-9/q-001147.yml"
+    },
+    {
+      "id": "q-001148",
+      "version": 1,
+      "content_fingerprint": "sha256:46bee8a7654b64f5cc601660e3fe27da4e47d02a0f1e95c546ff015e03e3168c",
+      "path": "question-bank/questions/electromagnetism/chapter-9/q-001148.yml"
+    },
+    {
+      "id": "q-001149",
+      "version": 1,
+      "content_fingerprint": "sha256:ef7dcd50095d98516c81977871bc6ed1f6f0cc0e49b08e5e3d0cebc4a9ea7480",
+      "path": "question-bank/questions/electromagnetism/chapter-9/q-001149.yml"
+    },
+    {
+      "id": "q-001150",
+      "version": 1,
+      "content_fingerprint": "sha256:149c3994061698bac7fd95c5551edce528e4715c469d570655e5754660588b0c",
+      "path": "question-bank/questions/electromagnetism/chapter-10/q-001150.yml"
+    },
+    {
+      "id": "q-001151",
+      "version": 1,
+      "content_fingerprint": "sha256:d9835c1cfcaaef3dbdb7eb1b2c6cf0b8e315acfe53adf4053057b5f90aefc1d7",
+      "path": "question-bank/questions/electromagnetism/chapter-10/q-001151.yml"
+    },
+    {
+      "id": "q-001152",
+      "version": 1,
+      "content_fingerprint": "sha256:c20befcf1c2f0462e24bac0b1b5c38be868a03e3c1b7f0bcb9bdc1c8c1143017",
+      "path": "question-bank/questions/electromagnetism/chapter-10/q-001152.yml"
+    },
+    {
+      "id": "q-001153",
+      "version": 1,
+      "content_fingerprint": "sha256:7b195aff2846f20607d60c9336ba7928b2277ddeab175da77b88aa8b032d492d",
+      "path": "question-bank/questions/electromagnetism/chapter-10/q-001153.yml"
+    },
+    {
+      "id": "q-001154",
+      "version": 1,
+      "content_fingerprint": "sha256:a5e0c5f403c81da40eec3d8ada7d9f42c01cf348277d74076404de72b3d68bf0",
+      "path": "question-bank/questions/electromagnetism/chapter-10/q-001154.yml"
+    },
+    {
+      "id": "q-001155",
+      "version": 1,
+      "content_fingerprint": "sha256:a52d9bff113bc8c724aa113d50f027fcd7ea4a049fde26f1838532123b7ac23a",
+      "path": "question-bank/questions/electromagnetism/chapter-10/q-001155.yml"
+    },
+    {
+      "id": "q-001156",
+      "version": 1,
+      "content_fingerprint": "sha256:3cc2ac6a457fdd5e1659eb79409df43d64a6e4ad1c91c41cefc4633221b65439",
+      "path": "question-bank/questions/electromagnetism/chapter-10/q-001156.yml"
+    },
+    {
+      "id": "q-001157",
+      "version": 1,
+      "content_fingerprint": "sha256:76e9cd19fea810dd618cf6f7ffe611ae5a98a136e42548a737122b51d82681a4",
+      "path": "question-bank/questions/electromagnetism/chapter-10/q-001157.yml"
+    },
+    {
+      "id": "q-001158",
+      "version": 1,
+      "content_fingerprint": "sha256:b44c6cdfd0466a8cfa3f45c557cf959468eb25fdfedb38f9cb7bd5395888275f",
+      "path": "question-bank/questions/electromagnetism/chapter-10/q-001158.yml"
+    },
+    {
+      "id": "q-001159",
+      "version": 1,
+      "content_fingerprint": "sha256:8e057ab49655d4dafc6863264ec38a1d6ed0fd3a8c997a9328dcf8ad7d368d39",
+      "path": "question-bank/questions/electromagnetism/chapter-10/q-001159.yml"
+    },
+    {
+      "id": "q-001160",
+      "version": 1,
+      "content_fingerprint": "sha256:e276772f705942d738147708b084f738e56384d4bd8ae72eee36b5c751782c53",
+      "path": "question-bank/questions/electromagnetism/chapter-10/q-001160.yml"
+    },
+    {
+      "id": "q-001161",
+      "version": 1,
+      "content_fingerprint": "sha256:76f18fd3fd48c307b88fe914a32f239e37399b76f47d0fa46f4ba04af3d3f9d3",
+      "path": "question-bank/questions/electromagnetism/chapter-10/q-001161.yml"
+    },
+    {
+      "id": "q-001162",
+      "version": 1,
+      "content_fingerprint": "sha256:3dcadc3ad9a0bb5164fd88aefd146f64294ce8fbbd16e9f44239b0d0ae7ec4e7",
+      "path": "question-bank/questions/electromagnetism/chapter-10/q-001162.yml"
+    },
+    {
+      "id": "q-001163",
+      "version": 1,
+      "content_fingerprint": "sha256:e60c270000ee181068321b9b2235a784a3c65cbb889d38c7673443c92cdefbf7",
+      "path": "question-bank/questions/electromagnetism/chapter-10/q-001163.yml"
     }
   ],
   "related_sets": [
     {
-      "id": "electromagnetism.sysu-2017-spring-midterm",
-      "fingerprint": "sha256:517312084b66cab40ea456a8cb37654fdd8df52a54a5ad6b9f996b59bdb76532"
+      "id": "electromagnetism.chapter-10.derivations",
+      "fingerprint": "sha256:14ab54d546776829c80fe2ac2abf1a9434b7f9d1d1cd22dea621838411be7caa"
     },
     {
-      "id": "electromagnetism.sysu-2018-term2-final-a",
-      "fingerprint": "sha256:7b645484c680a40268f870c3a037fbeb8b7fa6b7d4af5ceef1568fedfdc5af7e"
+      "id": "electromagnetism.chapter-10.selftest",
+      "fingerprint": "sha256:026fc0f4cb9625870ff044ad316f27dd6b54601ab55857b7638e3929dae92984"
     },
     {
-      "id": "electromagnetism.sysu-2019-term2-final-a",
-      "fingerprint": "sha256:02b5d20162039b0ecbc97ff9a5979436681957e2d9f54d116e1b30d0f4012647"
+      "id": "electromagnetism.chapter-9.derivations",
+      "fingerprint": "sha256:a73ea8526fa004f046b02210a979926428c7be427ec4e1c872559a4b3c60515c"
+    },
+    {
+      "id": "electromagnetism.chapter-9.selftest",
+      "fingerprint": "sha256:1c9fb52d938599ee90bfa7f75cc8278137aacab7f801beb6208ec988eb782f23"
+    },
+    {
+      "id": "electromagnetism.circuits.chapter-6.selftest",
+      "fingerprint": "sha256:b109df3a9ec985344434d159a55cc8b62413f4e0c8a9a5aed59f411db17ee564"
+    },
+    {
+      "id": "electromagnetism.induction.chapter-8.selftest",
+      "fingerprint": "sha256:6084c449286d7230eb446e5dda644c2434d780ce0e7bbf0a6b03ddbfd7f17c4e"
+    },
+    {
+      "id": "electromagnetism.magnetostatics.chapter-7.derivations",
+      "fingerprint": "sha256:5e9b9c0be0fc50f642f4654512fab7301cde062301ae37f5af470200c9fc3780"
+    },
+    {
+      "id": "electromagnetism.magnetostatics.chapter-7.selftest",
+      "fingerprint": "sha256:3aed280763526d919c35aaa8a5b8085c2c3881d5e719f1fc395f46a88c05bdeb"
     }
   ]
 }

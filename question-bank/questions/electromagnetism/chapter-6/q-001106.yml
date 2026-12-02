@@ -1,0 +1,64 @@
+schema_version: 3
+id: q-001106
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.charge-continuity
+objectives:
+  - electromagnetism.circuits.chapter-6.current-continuity.local-conservation
+related_pages:
+  - electromagnetism.circuits.chapter-6.current-continuity
+  - electromagnetism.circuits.chapter-6.exercises
+type: free_response
+choice_order: fixed
+stem: |-
+  一根直导管的长度是 $L$，横截面积处处为 $S$，管侧在测量时无电荷通过．在某个时刻测得电流密度只有轴向分量 $J_x(x)=J_0(1+x/L)$，其中 $0<x<L$ 且 $J_0>0$．求管内电荷体密度的瞬时变化率和整段管内净电荷的瞬时变化率，并用端面通量核对．假如允许侧壁导电，要在两个端面的流量维持原值时达到稳恒，侧壁需要多大的净电流，流向如何？
+solution: |-
+  **管内的局部变化．** 轴向电流密度沿正方向增大，因此净电流流出每个小体积．连续性方程给出 $\partial_t\rho=-\partial_xJ_x=-J_0/L$．对体积 $SL$ 积分，净电荷变化率为 $-SJ_0$．
+  
+  **端面通量．** 左端的外法向为 $-\boldsymbol e_x$，右端为 $+\boldsymbol e_x$，所以端面合计净流出 $-SJ_0+2SJ_0=SJ_0$．侧面电流为零，这和局部变化率的积分相符．
+  
+  **稳恒所需的侧壁电流．** 如果端面的净流出仍为 $SJ_0$，侧壁就需要有大小为 $SJ_0$ 的净电流流入，才能使整个闭合面的净通量为零．
+difficulty: 2
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 480
+provenance:
+  type: original
+  note: 根据 PLW 第 6 章的学习目标独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 8000
+  rows: 10
+  placeholder: 写出条件、关键方程、计算和结果检验．
+reference_answer: |-
+  **管内的局部变化．** 轴向电流密度沿正方向增大，因此净电流流出每个小体积．连续性方程给出 $\partial_t\rho=-\partial_xJ_x=-J_0/L$．对体积 $SL$ 积分，净电荷变化率为 $-SJ_0$．
+  
+  **端面通量．** 左端的外法向为 $-\boldsymbol e_x$，右端为 $+\boldsymbol e_x$，所以端面合计净流出 $-SJ_0+2SJ_0=SJ_0$．侧面电流为零，这和局部变化率的积分相符．
+  
+  **稳恒所需的侧壁电流．** 如果端面的净流出仍为 $SJ_0$，侧壁就需要有大小为 $SJ_0$ 的净电流流入，才能使整个闭合面的净通量为零．
+grading:
+  mode: self_assessed
+  rubric:
+    - id: incomplete
+      label: 局部变化率的符号错误，或没有写出连续性方程．
+      points: 0
+    - id: partial
+      label: 局部和总变化量正确，端面通量或侧壁方向有遗漏．
+      points: 0.5
+    - id: complete
+      label: 局部变化率、端面通量和所需侧壁电流均正确．
+      points: 1
+feedback:
+  correct: 用参考解答核对每一步和结果检验．
+  incorrect: 根据参考解答找到出错的一步，再回到相关正文推导．

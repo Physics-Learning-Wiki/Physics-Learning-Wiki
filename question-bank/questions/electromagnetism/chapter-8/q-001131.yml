@@ -1,0 +1,62 @@
+schema_version: 3
+id: q-001131
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.induction
+concepts:
+  - induction.self-inductance
+objectives:
+  - electromagnetism.induction.inductor-voltage
+related_pages:
+  - electromagnetism.induction.chapter-8.inductance
+type: single_choice
+choice_order: shuffle
+stem: |-
+  一个固定理想电感的自感系数为 $0.15\,\mathrm H$．某时刻，沿参考正向的电流为 $+1.8\,\mathrm A$，变化率为 $-4.0\,\mathrm{A/s}$．以参考电流流入的端子为电压参考正端．沿回路正向的自感电动势 $\mathcal E_{\mathrm{自}}$ 和端电压 $u_L$ 各是多少？
+solution: |-
+  1. 代入 $\mathcal E_{\mathrm{自}}=-L\,\mathrm dI/\mathrm dt$，得到 $+0.60\,\mathrm V$．这一方向与正在减小的正向电流一致．
+
+  2. 端电压采用被动符号约定，所以 $u_L=-0.60\,\mathrm V$．此时 $u_LI$ 为负，电感向外电路释放能量．
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 95
+provenance:
+  type: original
+  note: 根据第 8 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: |-
+      $\mathcal E_{\mathrm{自}}=-0.60\,\mathrm V$，$u_L=+0.60\,\mathrm V$
+  - id: B
+    content: |-
+      $\mathcal E_{\mathrm{自}}=+0.60\,\mathrm V$，$u_L=+0.60\,\mathrm V$
+  - id: C
+    content: |-
+      $\mathcal E_{\mathrm{自}}=0$，$u_L=0$
+  - id: D
+    content: |-
+      $\mathcal E_{\mathrm{自}}=+0.60\,\mathrm V$，$u_L=-0.60\,\mathrm V$
+answer:
+  choice: D
+feedback:
+  correct: |-
+    自感电动势沿正向维持正在减小的电流，按题给的电压极性有 $u_L=-\mathcal E_{\mathrm{自}}$．
+  incorrect: |-
+    代入 $\mathcal E_{\mathrm{自}}=-L\,\mathrm dI/\mathrm dt$，得到 $+0.60\,\mathrm V$．这一方向与正在减小的正向电流一致．
+  choices:
+    A: |-
+      电流在减小，沿回路正向的自感电动势应为正．
+    B: |-
+      给定的是被动电压参考方向，端电压为 $L\,\mathrm dI/\mathrm dt$．
+    C: |-
+      电感固定但电流在变化，所以自感磁链的变化率非零．
+    D: |-
+      自感电动势沿正向维持正在减小的电流，按题给的电压极性有 $u_L=-\mathcal E_{\mathrm{自}}$．

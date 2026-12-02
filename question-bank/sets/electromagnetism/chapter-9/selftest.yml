@@ -1,0 +1,22 @@
+schema_version: 1
+id: electromagnetism.chapter-9.selftest
+title: 电磁学第 9 章概念与方法自测
+description: 练习集总条件、暂态初值、阻抗相位与串联谐振．
+status: draft
+tags:
+  - 电磁学
+  - 第 9 章
+  - 暂态与交流电路
+feedback_mode: immediate
+selection:
+  type: fixed
+  questions:
+    - q-001138
+    - q-001139
+    - q-001140
+    - q-001141
+    - q-001142
+    - q-001143
+    - q-001144
+    - q-001145
+  order: fixed

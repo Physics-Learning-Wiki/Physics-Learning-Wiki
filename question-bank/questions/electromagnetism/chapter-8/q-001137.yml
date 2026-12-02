@@ -1,0 +1,66 @@
+schema_version: 3
+id: q-001137
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.induction
+  - electromagnetism.magnetostatics
+concepts:
+  - induction.self-inductance
+  - induction.mutual-inductance
+  - magnetostatics.magnetic-energy
+objectives:
+  - electromagnetism.induction.coupled-coil-energy
+related_pages:
+  - electromagnetism.induction.chapter-8.magnetic-energy
+type: free_response
+choice_order: fixed
+stem: |-
+  真空中有两只固定的理想线圈，它们的自感分别为 $L_1=80\,\mathrm{mH}$ 和 $L_2=45\,\mathrm{mH}$，所选回路正向下的互感为 $M=-30\,\mathrm{mH}$．第一阶段把 $I_1$ 从零增加到 $1.5\,\mathrm A$，电源 2 保持 $I_2=0$．第二阶段把 $I_2$ 从零增加到 $2.0\,\mathrm A$，电源 1 保持 $I_1=1.5\,\mathrm A$．求终态的磁场总能量，并分别计算第二阶段两路电源对线圈做的功．检查反转线圈 2 的参考正向后，终态能量是否改变．
+solution: |-
+  1. 终态能量为 $\tfrac12 L_1I_1^2+MI_1I_2+\tfrac12 L_2I_2^2$．三项分别为 $+0.090\,\mathrm J$、$-0.090\,\mathrm J$ 和 $+0.090\,\mathrm J$，所以总能量是 $0.090\,\mathrm J$．
+
+  2. 第二阶段 $I_1$ 固定，但线圈 1 的磁链变化了 $M\Delta I_2$．所以电源 1 的功为 $I_1M\Delta I_2=-0.090\,\mathrm J$，负号表示电源吸收了能量．线圈 2 的互感磁链保持恒定，电源 2 做功 $\tfrac12 L_2 I_2^2=+0.090\,\mathrm J$．第二阶段的电源总功为零，与这段过程的总储能变化一致．
+
+  3. 反转线圈 2 的参考正向后，$I_2=-2.0\,\mathrm A$，$M=+30\,\mathrm{mH}$．交叉项的乘积 $MI_1I_2$ 不变，总储能仍为 $0.090\,\mathrm J$．
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 840
+provenance:
+  type: original
+  note: 根据第 8 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 6000
+  rows: 8
+  placeholder: 请写出方向约定、方程和检验步骤．
+reference_answer: |-
+  1. 终态能量为 $\tfrac12 L_1I_1^2+MI_1I_2+\tfrac12 L_2I_2^2$．三项分别为 $+0.090\,\mathrm J$、$-0.090\,\mathrm J$ 和 $+0.090\,\mathrm J$，所以总能量是 $0.090\,\mathrm J$．
+
+  2. 第二阶段 $I_1$ 固定，但线圈 1 的磁链变化了 $M\Delta I_2$．所以电源 1 的功为 $I_1M\Delta I_2=-0.090\,\mathrm J$，负号表示电源吸收了能量．线圈 2 的互感磁链保持恒定，电源 2 做功 $\tfrac12 L_2 I_2^2=+0.090\,\mathrm J$．第二阶段的电源总功为零，与这段过程的总储能变化一致．
+
+  3. 反转线圈 2 的参考正向后，$I_2=-2.0\,\mathrm A$，$M=+30\,\mathrm{mH}$．交叉项的乘积 $MI_1I_2$ 不变，总储能仍为 $0.090\,\mathrm J$．
+grading:
+  mode: self_assessed
+  rubric:
+    - id: incomplete
+      label: 主方程或关键方向错误，尚未得到可用的推导．
+      points: 0
+    - id: partial
+      label: 主方程正确，计算或检验有遗漏．
+      points: 0.5
+    - id: complete
+      label: 算出总储能及互感项，核对两个电源的有向功，并说明改变参考方向后的不变量．
+      points: 1
+feedback:
+  correct: 对照分步解答核对方程、符号和单位．
+  incorrect: 根据分步解答定位推导中最早出现的错误．

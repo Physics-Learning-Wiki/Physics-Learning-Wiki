@@ -1,0 +1,24 @@
+circuits.charge-continuity:
+  title: 电荷连续性方程与稳恒电流
+  topics:
+    - electromagnetism.circuits
+circuits.steady-conduction-boundaries:
+  title: 稳恒传导方程与界面条件
+  topics:
+    - electromagnetism.circuits
+circuits.joule-heating:
+  title: 焦耳热功率密度与端口功率
+  topics:
+    - electromagnetism.circuits
+circuits.radial-leakage:
+  title: 径向漏电流与电阻
+  topics:
+    - electromagnetism.circuits
+circuits.emf-terminal-voltage:
+  title: 电动势、内阻与端电压
+  topics:
+    - electromagnetism.circuits
+circuits.kirchhoff-rules:
+  title: 基尔霍夫定律与稳恒电路
+  topics:
+    - electromagnetism.circuits

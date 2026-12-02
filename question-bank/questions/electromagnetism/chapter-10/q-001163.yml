@@ -1,0 +1,65 @@
+schema_version: 3
+id: q-001163
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.maxwell-waves
+concepts:
+  - waves.radiation-pressure
+  - waves.poynting-vector
+objectives:
+  - electromagnetism.chapter-10.radiation-momentum
+  - electromagnetism.chapter-10.plane-wave-intensity
+related_pages:
+  - electromagnetism.chapter-10.radiation-pressure
+  - electromagnetism.chapter-10.electromagnetic-energy
+type: free_response
+choice_order: fixed
+stem: |-
+  **斜入射靶板上的法向力和切向力**
+
+  真空线偏振平面波的电场峰值为 $30\,\mathrm{V/m}$，照亮一块面积为 $0.60\,\mathrm{m^2}$ 的固定平板，入射方向与指向板内的法向夹角为 $60^\circ$．平板不透射，镜面反射的强度反射率为 $0.50$，其余能量被吸收．求平均法向压力，以及平板所受平均力的法向和切向分量．切向正方向取沿入射方向在板面上的投影．
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 8000
+  rows: 10
+  placeholder: 请写出所用模型、带方向的关键方程和结果核对．
+grading:
+  mode: self_assessed
+  rubric:
+    - id: incomplete
+      label: 尚未写出与题目条件相符的方程
+      points: 0
+    - id: partial
+      label: 能计算强度和入射功率，并得到一个动量分量，另一投影或反射符号有缺漏
+      points: 0.5
+    - id: complete
+      label: 区分投影面积和动量投影，正确计算两个力分量及法向压力
+      points: 1
+solution: &walkthrough |-
+  1. 强度 $\mathcal I=E_0^2/(2\eta_0)\simeq1.19\,\mathrm{W/m^2}$．板对来波的有效面积是 $A\cos\theta$，所以接收功率 $P_{\rm i}=\mathcal I A\cos\theta\simeq0.358\,\mathrm W$．
+
+  2. 反射使动量的法向分量反向，因此 $F_\perp=(1+\mathcal R)P_{\rm i}\cos\theta/c\simeq9.0\times10^{-10}\,\mathrm N$，方向指向板内．除以实际面积 $A$ 得 $p_\perp\simeq1.5\times10^{-9}\,\mathrm{Pa}$．
+
+  3. 镜面反射保持切向动量方向，因此只有吸收部分把切向动量交给板．$F_\parallel=(1-\mathcal R)P_{\rm i}\sin\theta/c\simeq5.2\times10^{-10}\,\mathrm N$，沿题定正向．让 $\mathcal R$ 趋近 1 时，切向力应趋零，法向力达到该入射条件下的最大值．
+reference_answer: *walkthrough
+feedback:
+  correct: |-
+    区分投影面积和动量投影，正确计算两个力分量及法向压力．
+  incorrect: |-
+    先核对斜入射靶板上的法向力和切向力所用的条件与基本方程，再依次核对推导中的方向和结果．
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 900
+provenance:
+  type: original
+  note: 根据第 10 章的学习目标原创，题面情境和参数为本题独立设定．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0

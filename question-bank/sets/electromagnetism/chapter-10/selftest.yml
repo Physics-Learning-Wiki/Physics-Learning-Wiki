@@ -1,0 +1,22 @@
+schema_version: 1
+id: electromagnetism.chapter-10.selftest
+title: 电磁学第 10 章概念自测
+description: 八道单选题，覆盖位移电流、场方程、行波、偏振、电磁能流与辐射压．
+status: draft
+feedback_mode: immediate
+tags:
+  - 电磁学
+  - 第 10 章
+  - 麦克斯韦方程组与电磁波
+selection:
+  type: fixed
+  order: fixed
+  questions:
+    - q-001150
+    - q-001151
+    - q-001152
+    - q-001153
+    - q-001154
+    - q-001155
+    - q-001156
+    - q-001157

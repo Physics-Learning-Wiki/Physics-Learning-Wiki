@@ -1,0 +1,62 @@
+schema_version: 3
+id: q-001157
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.maxwell-waves
+concepts:
+  - waves.radiation-pressure
+objectives:
+  - electromagnetism.chapter-10.radiation-momentum
+related_pages:
+  - electromagnetism.chapter-10.radiation-pressure
+type: single_choice
+choice_order: shuffle
+stem: |-
+  **部分反射时的辐射压**
+
+  强度 $\mathcal I$ 的真空平面波垂直照射固定平板．平板不透射，镜面反射的强度反射率为 $0.60$，其余能量被吸收．平板受到的平均法向压力是多少？
+choices:
+  - id: A
+    content: |-
+      $0.40\,\mathcal I/c$．
+  - id: B
+    content: |-
+      $1.60\,\mathcal I/c$．
+  - id: C
+    content: |-
+      $1.20\,\mathcal I/c$．
+  - id: D
+    content: |-
+      $1.00\,\mathcal I/c$．
+answer:
+  choice: B
+solution: |-
+  吸收的 $40\%$ 交给板同方向的入射动量．反射的 $60\%$ 发生法向动量反转，交给板两倍于这部分的入射动量．所以 $p=(0.40+2\times0.60)\mathcal I/c=1.60\,\mathcal I/c$．
+feedback:
+  correct: |-
+    吸收部分计一次，反射部分因动量反向而计两次．
+  incorrect: |-
+    请先按题面给出的条件写出对应方程，再核对每项中的量或方向．
+  choices:
+    A: |-
+      只有吸收部分的动量计入了这个结果，反射也会把动量交给平板．
+    B: |-
+      吸收部分计一次，反射部分因动量反向而计两次．
+    C: |-
+      这个结果计入了反射部分，余下的吸收部分也传递动量．
+    D: |-
+      完全吸收时系数才是 1，反射会反转法向动量．
+difficulty: 2
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 120
+provenance:
+  type: original
+  note: 根据第 10 章的学习目标原创，题面情境和参数为本题独立设定．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0

@@ -1,0 +1,62 @@
+schema_version: 3
+id: q-001150
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.maxwell-waves
+concepts:
+  - waves.displacement-current
+objectives:
+  - electromagnetism.chapter-10.displacement-flux
+related_pages:
+  - electromagnetism.chapter-10.displacement-current
+type: single_choice
+choice_order: shuffle
+stem: |-
+  **同一回路的两张跨面**
+
+  真空圆形平行板电容器正在缓慢充电，导线流入正极板的电流大小为 $I$．一张固定跨面切过进线，另一张绕过极板并截住整个板隙，两张跨面有同一条有向边界，轴向法向都指向负极板．按忽略边缘场的模型，穿过两张跨面的传导电流与位移电流之和各是多少？
+choices:
+  - id: A
+    content: |-
+      穿过导线的跨面为 $I$，绕进板隙的跨面为零．
+  - id: B
+    content: |-
+      两张跨面都为 $2I$．
+  - id: C
+    content: |-
+      两张跨面都为 $I$．
+  - id: D
+    content: |-
+      穿过导线的跨面为 $I$，绕进板隙的跨面为 $-I$．
+answer:
+  choice: C
+solution: |-
+  穿过导线的跨面计入 $+I$ 的传导电流．板隙中的电通量近似为 $Q/\varepsilon_0$，所以绕进板隙的跨面计入 $+I$ 的位移电流．将一张跨面翻转后与另一张拼合，会得到闭合面．传导电流的净通量与电通量变化项恰好相消，所以两个同向跨面给出相同的总贡献．
+feedback:
+  correct: |-
+    两张跨面的边界相同，定向后的总电流通量相等．
+  incorrect: |-
+    请先按题面给出的条件写出对应方程，再核对每项中的量或方向．
+  choices:
+    A: |-
+      这个结果漏掉了板隙中的电通量变化．
+    B: |-
+      要沿同一张曲面统计贡献，不能跨曲面把两份电流相加．
+    C: |-
+      两张跨面的边界相同，定向后的总电流通量相等．
+    D: |-
+      充电时沿所取法向的电通量增加，因此位移电流为正．
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
+provenance:
+  type: original
+  note: 根据第 10 章的学习目标原创，题面情境和参数为本题独立设定．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0

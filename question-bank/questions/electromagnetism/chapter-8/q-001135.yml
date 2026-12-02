@@ -1,0 +1,65 @@
+schema_version: 3
+id: q-001135
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.induction
+concepts:
+  - induction.faraday-law
+  - induction.motional-emf
+  - induction.induced-electric-field
+objectives:
+  - electromagnetism.induction.mixed-induction
+related_pages:
+  - electromagnetism.induction.chapter-8.motional-emf
+type: free_response
+choice_order: fixed
+stem: |-
+  两根无摩擦平行导轨位于 $xy$ 平面，间距 $\ell=0.25\,\mathrm m$，左侧通过 $R=0.70\,\Omega$ 的电阻闭合，右侧接滑动杆．由外力维持杆以 $v=0.50\,\mathrm{m/s}$ 向 $+x$ 方向滑动．导轨与杆的电阻、接触电阻和回路自感均忽略．外磁场在回路区域内空间均匀，沿 $+\hat{\boldsymbol z}$．某时刻，杆距电阻 $x=0.80\,\mathrm m$，磁场大小为 $0.60\,\mathrm T$，且 $\mathrm dB/\mathrm dt=-0.55\,\mathrm{T/s}$．取 $+\hat{\boldsymbol z}$ 为法向．求感生项、动生项以及电流和磁力方向，再核对感生项给回路的电功率、外力功率和焦耳热功率．
+solution: |-
+  1. 逆时针为回路正向，面积为 $\ell x$．固定瞬时面积求感生项，得 $\mathcal E_{\mathrm{感}}=-\ell x\,\mathrm dB/\mathrm dt=+0.110\,\mathrm V$．杆上 $\boldsymbol v\times\boldsymbol B$ 向下，沿正向积分得到 $\mathcal E_{\mathrm{动}}=-\ell vB=-0.075\,\mathrm V$．
+
+  2. 总电动势为 $+0.035\,\mathrm V$，所以 $I=+0.050\,\mathrm A$．电流沿杆向上，磁力 $I\ell B\,\hat{\boldsymbol x}=7.5\times10^{-3}\,\mathrm N\,\hat{\boldsymbol x}$，方向向右．
+
+  3. 为保持匀速，外力向左，功率为 $-3.75\,\mathrm{mW}$．感生项给回路的电功率为 $I\mathcal E_{\mathrm{感}}=5.50\,\mathrm{mW}$．两项相加是 $1.75\,\mathrm{mW}$，正好等于 $I^2R$．
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 900
+provenance:
+  type: original
+  note: 根据第 8 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 6000
+  rows: 8
+  placeholder: 请写出方向约定、方程和检验步骤．
+reference_answer: |-
+  1. 逆时针为回路正向，面积为 $\ell x$．固定瞬时面积求感生项，得 $\mathcal E_{\mathrm{感}}=-\ell x\,\mathrm dB/\mathrm dt=+0.110\,\mathrm V$．杆上 $\boldsymbol v\times\boldsymbol B$ 向下，沿正向积分得到 $\mathcal E_{\mathrm{动}}=-\ell vB=-0.075\,\mathrm V$．
+
+  2. 总电动势为 $+0.035\,\mathrm V$，所以 $I=+0.050\,\mathrm A$．电流沿杆向上，磁力 $I\ell B\,\hat{\boldsymbol x}=7.5\times10^{-3}\,\mathrm N\,\hat{\boldsymbol x}$，方向向右．
+
+  3. 为保持匀速，外力向左，功率为 $-3.75\,\mathrm{mW}$．感生项给回路的电功率为 $I\mathcal E_{\mathrm{感}}=5.50\,\mathrm{mW}$．两项相加是 $1.75\,\mathrm{mW}$，正好等于 $I^2R$．
+grading:
+  mode: self_assessed
+  rubric:
+    - id: incomplete
+      label: 主方程或关键方向错误，尚未得到可用的推导．
+      points: 0
+    - id: partial
+      label: 主方程正确，计算或检验有遗漏．
+      points: 0.5
+    - id: complete
+      label: 分别求出两项电动势，给出电流、磁力和外力方向，并写出带符号的功率平衡．
+      points: 1
+feedback:
+  correct: 对照分步解答核对方程、符号和单位．
+  incorrect: 根据分步解答定位推导中最早出现的错误．

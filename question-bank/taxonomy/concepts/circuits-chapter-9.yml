@@ -1,0 +1,29 @@
+circuits.lumped-element:
+  title: 集总电路的传播尺度
+  topics:
+    - electromagnetism.circuits
+
+circuits.rl-transient:
+  title: RL 电路的暂态与续流
+  topics:
+    - electromagnetism.circuits
+
+circuits.rlc-transient:
+  title: RLC 电路的暂态与阻尼
+  topics:
+    - electromagnetism.circuits
+
+circuits.phasor-impedance:
+  title: 正弦稳态、相量与复阻抗
+  topics:
+    - electromagnetism.circuits
+
+circuits.ac-power:
+  title: 交流有效值、平均功率与功率因数
+  topics:
+    - electromagnetism.circuits
+
+circuits.series-resonance:
+  title: 串联谐振与半功率带宽
+  topics:
+    - electromagnetism.circuits

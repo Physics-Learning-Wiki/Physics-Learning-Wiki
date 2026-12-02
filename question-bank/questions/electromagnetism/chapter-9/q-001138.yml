@@ -1,0 +1,53 @@
+schema_version: 3
+id: q-001138
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.circuits
+concepts:
+  - circuits.lumped-element
+type: single_choice
+choice_order: shuffle
+stem: |-
+  一段 $6.0\,\mathrm{m}$ 的电缆中，信号传播速率为 $2.0\times10^8\,\mathrm{m\,s^{-1}}$．输入脉冲的上升时间为 $10\,\mathrm{ns}$．预测接收端的上升沿时，怎样处理这段电缆？
+solution: |-
+  用长度除以传播速率得到 $t_p=30\,\mathrm{ns}$，相当于三个上升时间．因此输入端的上升沿已结束时，接收端有可能刚开始响应，模型须保留传播延迟．
+difficulty: 1
+cognitive_level: apply
+style: modeling
+estimated_seconds: 75
+provenance:
+  type: original
+  note: 为 PLW 电磁学第 9 章独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: |-
+      把整段电缆作为同一个节点，因为延迟只有 $3.0\,\mathrm{ns}$
+  - id: B
+    content: |-
+      在模型中计入传播延迟，因为延迟约为 $30\,\mathrm{ns}$
+  - id: C
+    content: |-
+      使用同一时刻的电压代表整段电缆，因为延迟远小于上升时间
+answer:
+  choice: B
+feedback:
+  correct: |-
+    用长度除以传播速率得到 $t_p=30\,\mathrm{ns}$，相当于三个上升时间．因此输入端的上升沿已结束时，接收端有可能刚开始响应，模型须保留传播延迟．
+  incorrect: "可以从「传播时间与信号尺度」里的元件方程或判断条件开始重算．"
+  choices:
+    A: |-
+      重新核对由秒换算为纳秒时的数量级．
+    B: |-
+      延迟是上升时间的三倍，足以改变对接收时刻的判断．
+    C: |-
+      把延迟和题目要求分辨的上升时间都换成纳秒再比较．
+related_pages:
+  - electromagnetism.chapter-9.lumped-circuit
+  - electromagnetism.chapter-9.exercises

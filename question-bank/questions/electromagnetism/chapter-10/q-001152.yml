@@ -1,0 +1,62 @@
+schema_version: 3
+id: q-001152
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.maxwell-waves
+concepts:
+  - waves.maxwell-equations
+objectives:
+  - electromagnetism.chapter-10.maxwell-forms
+related_pages:
+  - electromagnetism.chapter-10.maxwell-equations
+type: single_choice
+choice_order: shuffle
+stem: |-
+  **从旋度恢复环量**
+
+  一张固定开曲面的正法向与边界的正向绕行按右手定则配套．某时刻，沿正法向的磁通量变化率为 $+0.30\,\mathrm{Wb/s}$．从法拉第定律的微分式求正向电场环量，应选什么积分定理，结果是多少？
+choices:
+  - id: A
+    content: |-
+      高斯散度定理，$+0.30\,\mathrm V$．
+  - id: B
+    content: |-
+      斯托克斯定理，$+0.30\,\mathrm V$．
+  - id: C
+    content: |-
+      高斯散度定理，$-0.30\,\mathrm V$．
+  - id: D
+    content: |-
+      斯托克斯定理，$-0.30\,\mathrm V$．
+answer:
+  choice: D
+solution: |-
+  斯托克斯定理把开曲面上的 $\nabla\times\boldsymbol E$ 通量换成沿正向边界的 $\boldsymbol E$ 环量．由 $\nabla\times\boldsymbol E=-\partial_t\boldsymbol B$ 得 $\oint\boldsymbol E\cdot\mathrm d\boldsymbol l=-0.30\,\mathrm V$．
+feedback:
+  correct: |-
+    斯托克斯定理转换开曲面上的旋度通量，法拉第定律给出负号．
+  incorrect: |-
+    请先按题面给出的条件写出对应方程，再核对每项中的量或方向．
+  choices:
+    A: |-
+      旋度在开曲面上的通量对应斯托克斯定理，法拉第定律给出负号．
+    B: |-
+      法拉第定律的负号把正磁通量变化率转换为负环量．
+    C: |-
+      高斯散度定理连接体积分与闭合面通量．这里要计算边界环量．
+    D: |-
+      斯托克斯定理转换开曲面上的旋度通量，法拉第定律给出负号．
+difficulty: 2
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 120
+provenance:
+  type: original
+  note: 根据第 10 章的学习目标原创，题面情境和参数为本题独立设定．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0

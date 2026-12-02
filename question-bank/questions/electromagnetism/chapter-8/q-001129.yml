@@ -1,0 +1,63 @@
+schema_version: 3
+id: q-001129
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.induction
+concepts:
+  - induction.faraday-law
+  - induction.motional-emf
+objectives:
+  - electromagnetism.induction.motional-line-integral
+related_pages:
+  - electromagnetism.induction.chapter-8.motional-emf
+type: single_choice
+choice_order: shuffle
+stem: |-
+  一只刚性矩形导线回路在 $xy$ 平面内向 $+x$ 方向匀速平移．恒定均匀外磁场沿 $+\hat{\boldsymbol z}$，回路始终完整地处在磁场中．只计算外场造成的感应电动势，取逆时针为回路正向．关于平行于 $y$ 轴的两条边和整个回路，哪项判断成立？
+solution: |-
+  1. 整个回路各处的 $\boldsymbol u\times\boldsymbol B$ 都指向 $-\hat{\boldsymbol y}$．两条平行于 $y$ 轴的边在回路正向上的绕行方向相反，长度相同，所以动生项抵消．
+
+  2. 其余两边与叉积垂直，所以整个回路的电动势为零．这也与面积、取向和磁场始终不变相符．
+difficulty: 1
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 95
+provenance:
+  type: original
+  note: 根据第 8 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
+choices:
+  - id: A
+    content: |-
+      两条边的动生项等大反号，整个回路的电动势为零
+  - id: B
+    content: |-
+      两条边上的 $\boldsymbol u\times\boldsymbol B$ 都为零，整个回路的电动势为零
+  - id: C
+    content: |-
+      只有右边有动生项，整个回路的电动势为负
+  - id: D
+    content: |-
+      两条边的动生项同号，整个回路的电动势为负
+answer:
+  choice: A
+feedback:
+  correct: |-
+    用动生项积分可以得到零，磁通量法也给出同一结果，因为回路的面积、取向和磁场都恒定．
+  incorrect: |-
+    整个回路各处的 $\boldsymbol u\times\boldsymbol B$ 都指向 $-\hat{\boldsymbol y}$．两条平行于 $y$ 轴的边在回路正向上的绕行方向相反，长度相同，所以动生项抵消．
+  choices:
+    A: |-
+      用动生项积分可以得到零，磁通量法也给出同一结果，因为回路的面积、取向和磁场都恒定．
+    B: |-
+      速度与磁场互相垂直，其叉积沿 $-\hat{\boldsymbol y}$，两条边的投影均非零．
+    C: |-
+      整个刚性回路在同一时刻具有相同的平移速度，另一条边同样有动生项．
+    D: |-
+      两条边上的 $\boldsymbol u\times\boldsymbol B$ 同向，但两段的参考绕行方向相反．

@@ -1,0 +1,48 @@
+schema_version: 3
+id: q-001116
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.magnetic-force
+- magnetostatics.dipole-torque
+type: single_choice
+choice_order: shuffle
+stem: 一只闭合线圈的磁矩沿 $+x$，所处外磁场均匀且沿 $+z$．合力与力矩方向是什么？
+solution: 线元绕闭合回路的矢量和为零，所以合力为零．$\boldsymbol m\times\boldsymbol B$ 沿 $-y$．
+difficulty: 2
+cognitive_level: apply
+style: conceptual
+estimated_seconds: 80
+provenance:
+  type: original
+  note: 按第 7 章的学习任务独立编写．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+related_pages:
+- electromagnetism.magnetostatics.chapter-7.exercises
+- electromagnetism.magnetostatics.chapter-7.forces-and-particle-motion
+choices:
+- id: A
+  content: 合力为零，力矩沿 $+y$
+- id: B
+  content: 合力为零，力矩沿 $-y$
+- id: C
+  content: 合力沿 $-y$，力矩为零
+- id: D
+  content: 合力沿 $+x$，力矩为零
+answer:
+  choice: B
+feedback:
+  correct: 线元绕闭合回路的矢量和为零，所以合力为零．$\boldsymbol m\times\boldsymbol B$ 沿 $-y$．
+  incorrect: 线元绕闭合回路的矢量和为零，所以合力为零．$\boldsymbol m\times\boldsymbol B$ 沿 $-y$．
+  choices:
+    A: 叉积的顺序是 $\boldsymbol m\times\boldsymbol B$，从 $+x$ 转向 $+z$ 时右手拇指指向 $-y$．
+    B: 匀强场中闭合回路的线元矢量和为零，所以合力为零．磁矩与外场的叉积给出沿 $-y$ 的力矩．
+    C: $-y$ 是力矩方向．匀强场中各线元的磁力相加为零，作用点的差别仍可产生力矩．
+    D: $+x$ 是磁矩方向．匀强场中合力为零，磁矩与磁场垂直，力矩大小为 $mB$．

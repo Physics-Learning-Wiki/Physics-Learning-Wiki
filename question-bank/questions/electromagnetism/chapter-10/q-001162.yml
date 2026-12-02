@@ -1,0 +1,66 @@
+schema_version: 3
+id: q-001162
+version: 1
+status: draft
+locale: zh-CN
+topics:
+  - electromagnetism.maxwell-waves
+concepts:
+  - waves.poynting-vector
+  - waves.energy-conservation
+  - waves.displacement-current
+objectives:
+  - electromagnetism.chapter-10.capacitor-side-flux
+  - electromagnetism.chapter-10.energy-conservation
+related_pages:
+  - electromagnetism.chapter-10.electromagnetic-energy
+  - electromagnetism.chapter-10.displacement-current
+type: free_response
+choice_order: fixed
+stem: |-
+  **放电电容器的侧向能流**
+
+  真空圆形平行板电容器的极板半径为 $a$，间距 $d\ll a$，几何固定、电容为 $C$．缓慢放电时，正负板间电压为 $U(t)=U_0\mathrm e^{-t/\tau}$，其中 $U_0>0$、$\tau\gg a/c$．取 $+\boldsymbol e_z$ 从正极板指向负极板，$I=\mathrm dQ/\mathrm dt$，忽略边缘场．求通过板间半径为 $a/2$ 的同轴圆柱面向外流出的电磁功率，并用圆柱内电场能的变化率核对．
+response:
+  format: plain_text
+  required: true
+  min_chars: 20
+  max_chars: 8000
+  rows: 10
+  placeholder: 请写出所用模型、带方向的关键方程和结果核对．
+grading:
+  mode: self_assessed
+  rubric:
+    - id: incomplete
+      label: 尚未写出与题目条件相符的方程
+      points: 0
+    - id: partial
+      label: 能判断外流方向或得到电路功率关系，尚未完成体积比例与场能核验
+      points: 0.5
+    - id: complete
+      label: 从定向叉积和侧面积分求功率，并用板内电场能的导数独立核对
+      points: 1
+solution: &walkthrough |-
+  1. 由 $I=C\,\mathrm dU/\mathrm dt=-CU/\tau$，可知磁场沿 $-\boldsymbol e_\phi$，而 $\boldsymbol E\simeq (U/d)\boldsymbol e_z$．所以 $\boldsymbol S=\boldsymbol E\times\boldsymbol B/\mu_0$ 指向径向外侧，两个端面的通量为零．
+
+  2. 用 $B_\phi\simeq\mu_0 I r/(2\pi a^2)$ 得侧壁上的坡印廷矢量为 $-E_z I r/(2\pi a^2)\boldsymbol e_r$．在 $r=a/2$ 的侧壁积分，得到 $P_{\rm out}\simeq -UI/4=CU^2/(4\tau)$．
+
+  3. 圆柱体积是整个板间体积的四分之一，按均匀场计算，其电场能 $W_E\simeq CU^2/8$．对时间求导，得 $-\mathrm dW_E/\mathrm dt\simeq CU^2/(4\tau)$，与外流功率相等．慢放电使磁场能的变化为高阶修正．
+reference_answer: *walkthrough
+feedback:
+  correct: |-
+    从定向叉积和侧面积分求功率，并用板内电场能的导数独立核对．
+  incorrect: |-
+    先核对放电电容器的侧向能流所用的条件与基本方程，再依次核对推导中的方向和结果．
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 900
+provenance:
+  type: original
+  note: 根据第 10 章的学习目标原创，题面情境和参数为本题独立设定．
+  ai_assisted: true
+authors:
+  - name: Codex
+    kind: ai
+license: CC-BY-SA-4.0
