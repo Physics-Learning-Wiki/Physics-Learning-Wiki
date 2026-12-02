@@ -1,20 +1,27 @@
 schema_version: 3
 id: q-001634
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.eigenvalues
+- linalg.quadratic-forms
 choice_order: fixed
-stem: |-
-  **三.6（8分）**
+stem: '**三.6（8分）**
 
-  原卷称 $A=\begin{pmatrix}1&-2&2\\-2&-2&4\\2&41&-2\end{pmatrix}$ 实对称，给出特征值 $2,2,-7$，相应向量 $(-2,1,0)^T,(2,0,1)^T,(1,2,-2)^T$。（i）求正交 $Q$ 使 $Q^{-1}AQ=\Lambda$。（ii）用正交变换化 $f=x_1^2-2x_2^2-2x_3^2-4x_1x_2+4x_1x_3+8x_2x_3$ 为标准形。请区分卷面原矩阵与二次型的系数矩阵。
+
+  原卷称 $A=\begin{pmatrix}1&-2&2\\-2&-2&4\\2&41&-2\end{pmatrix}$ 实对称，给出特征值 $2,2,-7$，相应向量 $(-2,1,0)^T,(2,0,1)^T,(1,2,-2)^T$。（i）求正交
+  $Q$ 使 $Q^{-1}AQ=\Lambda$。（ii）用正交变换化 $f=x_1^2-2x_2^2-2x_3^2-4x_1x_2+4x_1x_3+8x_2x_3$ 为标准形。请区分卷面原矩阵与二次型的系数矩阵。'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 600
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -41,8 +48,25 @@ grading:
   - id: complete
     label: 结论及推导与核对说明相符；若原卷有歧义，能区分两种读法。
     points: 1
-reference_answer: 字面 $A_{32}=41$，第（i）问无此正交矩阵。将 $A_{32}$ 按对称性及（ii）改读作4时，$Q$ 的列可取 $(-2,1,0)^T/\sqrt5,\ (2,4,5)^T/(3\sqrt5),\ (1,2,-2)^T/3$；$x=Qy$ 给 $f=2y_1^2+2y_2^2-7y_3^2$。
+reference_answer: 字面 $A_{32}=41$，第（i）问无此正交矩阵。将 $A_{32}$ 按对称性及（ii）改读作4时，$Q$ 的列可取 $(-2,1,0)^T/\sqrt5,\ (2,4,5)^T/(3\sqrt5),\
+  (1,2,-2)^T/3$；$x=Qy$ 给 $f=2y_1^2+2y_2^2-7y_3^2$。
 solution: 正交对角化到实对角阵必有 $A=Q\Lambda Q^T$ 对称，故现有印本矛盾。按二次型的交叉项构造对称矩阵后，给出的三个向量确实属于所述特征值；对前两个做施密特正交化并单位化，第三个本已与二者正交。附解的对角结果把前两个特征值写为1、1，应为2、2。
 feedback:
   correct: 核对结论及解题步骤。
   incorrect: 对照解析检查运算及论证。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:4922af3ef8ff807663db5ddccbabb3f355ef339b7a218e5e2a25c06b7cfb0fe6
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:4922af3ef8ff807663db5ddccbabb3f355ef339b7a218e5e2a25c06b7cfb0fe6
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:4922af3ef8ff807663db5ddccbabb3f355ef339b7a218e5e2a25c06b7cfb0fe6

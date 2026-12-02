@@ -1,11 +1,13 @@
 schema_version: 3
 id: q-001447
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.calculus
-concepts: []
+concepts:
+- calculus.derivative
+- calculus.limit
 type: free_response
 choice_order: fixed
 stem: '**4（15分）**
@@ -31,8 +33,8 @@ grading:
   - id: complete
     label: 基本掌握：推导严密规范，准确得出正确结论
     points: 1
-reference_answer: 在 $(-\infty,-5),(-1,\infty)$ 递增，在 $(-5,-1)$ 递减，局部极大值为 $-27/2$，无极小值。$x<1$（除 $-1$）时向下弯，$x>1$
-  时向上弯；$(1,0)$ 为水平拐点。渐近线为 $x=-1$、$y=x-5$。
+reference_answer: 在 $(-\infty,-5),(-1,\infty)$ 递增，在 $(-5,-1)$ 递减，局部极大值为 $-27/2$，无极小值。$x<1$（除 $-1$）时向下弯，$x>1$ 时向上弯；$(1,0)$
+  为水平拐点。渐近线为 $x=-1$、$y=x-5$。
 solution: '$y''=(x-1)^2(x+5)/(x+1)^3$，$y''''=24(x-1)/(x+1)^4$。在 $x=-1$ 两侧函数均趋于 $-\infty$；除法给出 $y=x-5+12/(x+1)-8/(x+1)^2$。据此画左支从斜渐近线升至极大点再跌向竖直渐近线，右支从负无穷上升经
   $(0,-1)$、$(1,0)$ 后靠近斜渐近线。
 
@@ -41,6 +43,10 @@ solution: '$y''=(x-1)^2(x+5)/(x+1)^3$，$y''''=24(x-1)/(x+1)^4$。在 $x=-1$ 两
 feedback:
   correct: 可对照参考解答，核对关键等式与适用条件。
   incorrect: 请重读题设，对照解答查找第一个不成立的步骤。
+difficulty: 3
+cognitive_level: analyze
+style: graphical
+estimated_seconds: 480
 provenance:
   type: adapted
   source: https://github.com/ConstHall/SYSU_SDCS_Final_Exams/blob/ad4589398c8e2c55b7e0185cdcbda47867f2e8b4/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90I%20%E6%9C%9F%E6%9C%AB%E8%AF%95%E5%8D%B7/2011%E5%B9%B4%E5%8D%B7/2011%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
@@ -54,3 +60,19 @@ license: LicenseRef-Pending
 assets:
 - id: rational-curve-study
   path: math/sysu-2011-analysis-rational-curve.png
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e9df700b9abaad72db62c6618eac153b29eeaa4976cf1a748e4e6257eeb92b1a
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e9df700b9abaad72db62c6618eac153b29eeaa4976cf1a748e4e6257eeb92b1a
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e9df700b9abaad72db62c6618eac153b29eeaa4976cf1a748e4e6257eeb92b1a

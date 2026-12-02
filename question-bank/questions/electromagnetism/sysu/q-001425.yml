@@ -1,17 +1,23 @@
 schema_version: 3
 id: q-001425
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - electromagnetism.magnetostatics
+concepts:
+- waves.electromagnetic-potentials
 type: free_response
 choice_order: fixed
-stem: |-
-  **计算题：回忆条目1**
+stem: '**计算题：回忆条目1**
 
-  根据 $\mathbf B=\nabla\times\mathbf A$ 说明矢势的规范自由度。此处按回忆中“证明 $A$ 的规范性”整理，不补入未记载的规范选择。
+
+  根据 $\mathbf B=\nabla\times\mathbf A$ 说明矢势的规范自由度。此处按回忆中“证明 $A$ 的规范性”整理，不补入未记载的规范选择。'
 solution: $\nabla\times\mathbf A'=\nabla\times\mathbf A+\nabla\times\nabla\chi=\mathbf B$。反过来，在单连通且场正则的区域，两个给出同一磁场的矢势之差无旋，因而可写成梯度。此附加区域条件不能任意省略。
+difficulty: 1
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 180
 provenance:
   type: adapted
   source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Electrodynamics/README.md
@@ -47,3 +53,19 @@ grading:
 feedback:
   correct: 对照参考答案核对步骤、条件和结论．
   incorrect: 先核对自评要点，再用解析检查遗漏．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:93754969c012621a129a7fc745810abad3bba7d6dfda8fc2d1f1bbba0bddb767
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:93754969c012621a129a7fc745810abad3bba7d6dfda8fc2d1f1bbba0bddb767
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:93754969c012621a129a7fc745810abad3bba7d6dfda8fc2d1f1bbba0bddb767

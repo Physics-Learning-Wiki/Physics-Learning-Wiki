@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001310
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.taylor-series
 type: free_response
 choice_order: fixed
 stem: '**二、填空题 3（3 分）**
@@ -10,6 +14,10 @@ stem: '**二、填空题 3（3 分）**
 
   求 $z/(1-z-z^2)$ 在 $z=0$ 附近的 Taylor 级数。'
 solution: 将未知系数级数与 $1-z-z^2$ 相乘，再与 $z$ 逐阶比较即可；最近极点是 $(\sqrt5-1)/2$。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
@@ -42,3 +50,19 @@ reference_answer: $\sum_{n\ge1}F_n z^n$，$F_1=F_2=1,\ F_{n+2}=F_{n+1}+F_n$；�
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:b0907d4ab5388efb322e419dc23345df63e768cba05c34f4bc4077cc7bbf99a6
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:b0907d4ab5388efb322e419dc23345df63e768cba05c34f4bc4077cc7bbf99a6
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:b0907d4ab5388efb322e419dc23345df63e768cba05c34f4bc4077cc7bbf99a6

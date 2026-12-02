@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001252
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.taylor-series
+- complex.singularities
 type: single_choice
 choice_order: fixed
 stem: '**一、选择题 2（5 分）**
@@ -10,6 +15,10 @@ stem: '**一、选择题 2（5 分）**
 
   将 $1/(1-z+z^2)$ 以 $z=0$ 为中心展开为 Taylor 级数，其收敛半径 $R$ 满足哪项？'
 solution: 两个极点 $z=(1\pm i\sqrt3)/2$ 到原点距离均为 $1$，且分子无抵消。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/09/2010-2016%E5%AD%A6%E5%B9%B4%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
@@ -39,3 +48,19 @@ feedback:
     B: 与解析所得结论不符。
     C: 符合上述推导。
     D: 与解析所得结论不符。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:2156f4baf8d3b413fc1630e97737a86ec7a69378e78640f9057a1b63178304de
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:2156f4baf8d3b413fc1630e97737a86ec7a69378e78640f9057a1b63178304de
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:2156f4baf8d3b413fc1630e97737a86ec7a69378e78640f9057a1b63178304de

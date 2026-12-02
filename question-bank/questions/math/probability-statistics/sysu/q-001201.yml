@@ -1,10 +1,12 @@
 schema_version: 3
 id: q-001201
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.probability-statistics
+concepts:
+- statistics.sample-and-sampling-distribution
 type: free_response
 choice_order: fixed
 stem: '**二、3（4分）**
@@ -29,6 +31,10 @@ grading:
     label: 推理及结论完整正确
     points: 1
 reference_answer: $\Phi(2)-\Phi(-4)\approx0.9772$。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/09/02/2019%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
@@ -41,3 +47,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 四个观测的均值仍是正态变量，分布为 $N(3,1)$，所以概率为 $\Phi(2)-\Phi(-4)$．
+  incorrect: 标准化前先计算样本均值的方差 $\sigma^2/n$．将两个端点分别减去总体均值，再除以样本均值的标准差．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e97917f2e7c25b8a0a7d8b467a7e7c36cdf658256b5d528d81d1316ba3384b1e
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e97917f2e7c25b8a0a7d8b467a7e7c36cdf658256b5d528d81d1316ba3384b1e
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e97917f2e7c25b8a0a7d8b467a7e7c36cdf658256b5d528d81d1316ba3384b1e

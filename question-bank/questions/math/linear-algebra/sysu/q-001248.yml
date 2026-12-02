@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001248
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.linear-systems
 type: free_response
 choice_order: fixed
 stem: '**二、计算题 6（10 分）**
@@ -10,6 +14,10 @@ stem: '**二、计算题 6（10 分）**
 
   求方程组 $x_1-x_2+2x_3-3x_4=3,\ x_1-2x_2+x_3-2x_4=4,\ 2x_1-x_2+5x_3-7x_4=5$ 的通解。'
 solution: 第二式减首式给出 $x_2+x_3-x_4=-1$。第三式减首式两倍给出相同约束。代回首式得 $x_1=2-3x_3+4x_4$，令 $x_3=s,x_4=t$。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: $x=(2,-1,0,0)^T+s(-3,-1,1,0)^T+t(4,1,0,1)^T$，$s,t\in\mathbb 
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:868eec739002f4691fb2538911868f91cf67635bd6cd651cd57f15bed6d4d3a3
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:868eec739002f4691fb2538911868f91cf67635bd6cd651cd57f15bed6d4d3a3
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:868eec739002f4691fb2538911868f91cf67635bd6cd651cd57f15bed6d4d3a3

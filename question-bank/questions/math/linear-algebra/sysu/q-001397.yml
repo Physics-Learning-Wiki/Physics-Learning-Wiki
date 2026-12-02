@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001397
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.basis-coordinates
+- linalg.image-kernel
 type: free_response
 choice_order: fixed
 stem: '**四（10 分）**
@@ -10,6 +15,10 @@ stem: '**四（10 分）**
 
   $a_1,a_2,a_3$ 是 $Ax=0$ 的基础解系。证 $2a_1+a_2,\ a_2+5a_3,\ 3a_1+4a_3$ 也是基础解系。'
 solution: 以原三向量为基，新三列的坐标矩阵为 $\begin{pmatrix}2&0&3\\1&1&0\\0&5&4\end{pmatrix}$，行列式 $8+15=23$。故它们独立且张成同一三维核空间。
+difficulty: 2
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 360
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +51,19 @@ reference_answer: 三个新向量都是核空间的向量，且相对原基的�
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:bef9e6e58b7f4ea77fc548316e2ab44550326ca7c8c66405a70a48ecdcae38c7
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:bef9e6e58b7f4ea77fc548316e2ab44550326ca7c8c66405a70a48ecdcae38c7
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:bef9e6e58b7f4ea77fc548316e2ab44550326ca7c8c66405a70a48ecdcae38c7

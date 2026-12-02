@@ -1,21 +1,26 @@
 schema_version: 3
 id: q-001538
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.probability-statistics
-concepts: []
+concepts:
+- statistics.hypothesis-testing
 choice_order: fixed
 stem: '**一.8（3分）**
 
 
-  原假设为 $H_0$、备择为 $H_1$，显著性水平为 $\alpha$。依原卷选择并说明何时等号成立。A. $P(\text{接受 }H_0\mid H_0)=\alpha$；B. $P(\text{接受
-  }H_1\mid H_1)=\alpha$；C. $P(\text{接受 }H_1\mid H_0)=\alpha$；D. $P(\text{接受 }H_0\mid H_1)=\alpha$。'
+  原假设为 $H_0$、备择为 $H_1$，显著性水平为 $\alpha$。依原卷选择并说明何时等号成立。A. $P(\text{接受 }H_0\mid H_0)=\alpha$；B. $P(\text{接受 }H_1\mid H_1)=\alpha$；C.
+  $P(\text{接受 }H_1\mid H_0)=\alpha$；D. $P(\text{接受 }H_0\mid H_1)=\alpha$。'
 authors:
 - name: OpenAI Codex（GPT-6，转写、复算与校勘）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 2
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 150
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/09/02/2018%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E5%B0%8F%E6%B5%8B/
@@ -47,3 +52,19 @@ solution: 将“接受 $H_1$”读作拒绝 $H_0$。原假设为真却拒绝它�
 feedback:
   correct: 用题设再次核对计算及适用条件。
   incorrect: 请与参考解答逐步核对。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:5287196ce1c204d983ec970de9648cceb5eb2afe670822d8fc9412b17d30dcd3
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:5287196ce1c204d983ec970de9648cceb5eb2afe670822d8fc9412b17d30dcd3
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:5287196ce1c204d983ec970de9648cceb5eb2afe670822d8fc9412b17d30dcd3

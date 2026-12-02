@@ -1,21 +1,27 @@
 schema_version: 3
 id: q-001582
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.linear-systems
+- linalg.image-kernel
 choice_order: fixed
 stem: '**一.5（4分）**
 
 
-  原题将方程组称为“齐次”但又写作 $Ax=b$，设有 $m$ 个方程、$n$ 个未知量，$\operatorname{rank} A=r$。原选项：A. $r=n$ 时有唯一解；B. $m=n$ 时有唯一解；C.
-  $r<n$ 时有无穷多解；D. $r=m$ 时有解。分别按一般右端和齐次情形说明哪些结论必然成立。'
+  原题将方程组称为“齐次”但又写作 $Ax=b$，设有 $m$ 个方程、$n$ 个未知量，$\operatorname{rank} A=r$。原选项：A. $r=n$ 时有唯一解；B. $m=n$ 时有唯一解；C. $r<n$ 时有无穷多解；D.
+  $r=m$ 时有解。分别按一般右端和齐次情形说明哪些结论必然成立。'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 2
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 360
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -47,3 +53,19 @@ solution: 满行秩保证列空间为整个 $\mathbb R^m$。满列秩只保证�
 feedback:
   correct: 可将结果代回原方程或相应定义。
   incorrect: 请核对题干与解答中的关键条件。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:978568c12db02e8286636b07eefa6772e33b985f97bb7709b6d278851c4f035c
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:978568c12db02e8286636b07eefa6772e33b985f97bb7709b6d278851c4f035c
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:978568c12db02e8286636b07eefa6772e33b985f97bb7709b6d278851c4f035c

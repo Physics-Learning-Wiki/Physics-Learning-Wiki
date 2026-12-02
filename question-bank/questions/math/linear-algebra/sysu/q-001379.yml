@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001379
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.inner-product
 type: single_choice
 choice_order: fixed
 stem: '**一、选择题 7（3 分）**
@@ -10,6 +14,10 @@ stem: '**一、选择题 7（3 分）**
 
   $\alpha=(4,-1,2,-2)^T$。下列哪个是单位向量？'
 solution: $\|\alpha\|=\sqrt{16+1+4+4}=5$。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -39,3 +47,19 @@ feedback:
     B: 与解析所得结论不符。
     C: 符合上述推导。
     D: 与解析所得结论不符。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ce701a9e790598510bb703332b141a92fe36d1367f69b409bcfe63076e98d045
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ce701a9e790598510bb703332b141a92fe36d1367f69b409bcfe63076e98d045
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ce701a9e790598510bb703332b141a92fe36d1367f69b409bcfe63076e98d045

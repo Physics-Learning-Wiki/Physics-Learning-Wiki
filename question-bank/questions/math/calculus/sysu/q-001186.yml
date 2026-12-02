@@ -1,10 +1,12 @@
 schema_version: 3
 id: q-001186
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.calculus
+concepts:
+- calculus.line-integral
 type: free_response
 choice_order: fixed
 stem: '**第3题（回忆版）**
@@ -29,6 +31,10 @@ grading:
     label: 推理及结论完整正确
     points: 1
 reference_answer: $a=2$，积分为 $\pi+2\pi^2-e+\pi^4/4-1$。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://azenann.github.io/sysuclass/courses/math-analysis/resources/
@@ -41,3 +47,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 比较交叉偏导得到 $a=2$，再用势函数在终点与起点的差求积分．
+  incorrect: 先比较 $P_y$ 与 $Q_x$ 中 $y$ 项的系数．得到参数后，对 $P$ 关于 $x$ 积分，并用 $Q$ 确定剩下的仅含 $y$ 的项．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f197c1065142f225c697ee8c0b82627b86c7dd2c5a7f69d05a3b82f757115ba7
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f197c1065142f225c697ee8c0b82627b86c7dd2c5a7f69d05a3b82f757115ba7
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f197c1065142f225c697ee8c0b82627b86c7dd2c5a7f69d05a3b82f757115ba7

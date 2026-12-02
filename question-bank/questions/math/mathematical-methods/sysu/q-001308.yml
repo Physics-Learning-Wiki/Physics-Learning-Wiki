@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001308
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.harmonic-conjugate
 type: free_response
 choice_order: fixed
 stem: '**二、填空题 1（3 分）**
@@ -10,6 +14,10 @@ stem: '**二、填空题 1（3 分）**
 
   若解析函数的实部 $u(x,y)=x^2-y^2$，求虚部。'
 solution: $z^2=x^2-y^2+2ixy$。连通域内实部相同的两个解析函数只差纯虚常数。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
@@ -42,3 +50,19 @@ reference_answer: $v=2xy+C,\ C\in\mathbb R$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6f525f5f4343e3b1b9643ee28418077d9d832c4f371153a6c354af413ad435cb
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6f525f5f4343e3b1b9643ee28418077d9d832c4f371153a6c354af413ad435cb
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6f525f5f4343e3b1b9643ee28418077d9d832c4f371153a6c354af413ad435cb

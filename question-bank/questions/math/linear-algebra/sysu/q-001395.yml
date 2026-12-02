@@ -1,15 +1,25 @@
 schema_version: 3
 id: q-001395
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.linear-systems
+- linalg.matrix-operations
 type: free_response
 choice_order: fixed
 stem: '**二（10 分）**
 
 
   解矩阵方程 $\begin{pmatrix}2&1&-3\\1&2&-2\\-1&3&2\end{pmatrix}X=\begin{pmatrix}0&2\\3&1\\5&1\end{pmatrix}$。'
-solution: 将系数矩阵与右端按列拼接，整块作行变换，所得简化增广矩阵为 $\left(\begin{matrix}1 & 0 & 0 & - \frac{13}{5} & \frac{13}{5}\\0 & 1 & 0 & \frac{8}{5} & \frac{2}{5}\\0 & 0 & 1 & - \frac{6}{5} & \frac{6}{5}\end{matrix}\right)$。
+solution: 将系数矩阵与右端按列拼接，整块作行变换，所得简化增广矩阵为 $\left(\begin{matrix}1 & 0 & 0 & - \frac{13}{5} & \frac{13}{5}\\0 & 1 & 0 & \frac{8}{5}
+  & \frac{2}{5}\\0 & 0 & 1 & - \frac{6}{5} & \frac{6}{5}\end{matrix}\right)$。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +52,19 @@ reference_answer: $X=$ $\left(\begin{matrix}- \frac{13}{5} & \frac{13}{5}\\\frac
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f373b75919eb66db80c1db339151361b9800c68772050289d0b3cfbe741216ee
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f373b75919eb66db80c1db339151361b9800c68772050289d0b3cfbe741216ee
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f373b75919eb66db80c1db339151361b9800c68772050289d0b3cfbe741216ee

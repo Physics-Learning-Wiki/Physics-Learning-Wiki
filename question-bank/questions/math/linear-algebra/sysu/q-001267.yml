@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001267
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.linear-systems
 type: free_response
 choice_order: fixed
 stem: '**第 5 题（10 分）**
@@ -10,6 +14,10 @@ stem: '**第 5 题（10 分）**
 
   求方程组 $\begin{pmatrix}2&-1&0&1\\1&3&-7&4\\3&-2&1&1\end{pmatrix}x=\left[\begin{matrix}-1\\3\\-2\end{matrix}\right]$ 的通解，用向量形式表示。'
 solution: 增广矩阵的最简行阶梯形是 $\left(\begin{matrix}1 & 0 & -1 & 1 & 0\\0 & 1 & -2 & 1 & 1\\0 & 0 & 0 & 0 & 0\end{matrix}\right)$。保留非主元变量作为自由参数，将主元变量移项求出后按参数分组。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -38,7 +46,24 @@ grading:
   - id: complete
     label: 所求结果及必要理由正确
     points: 1
-reference_answer: $x=$ $\left(\begin{matrix}0\\1\\0\\0\end{matrix}\right)$ $+s$ $\left(\begin{matrix}1\\2\\1\\0\end{matrix}\right)$ $+t$ $\left(\begin{matrix}-1\\-1\\0\\1\end{matrix}\right)$，自由参数遍历实数。
+reference_answer: $x=$ $\left(\begin{matrix}0\\1\\0\\0\end{matrix}\right)$ $+s$ $\left(\begin{matrix}1\\2\\1\\0\end{matrix}\right)$
+  $+t$ $\left(\begin{matrix}-1\\-1\\0\\1\end{matrix}\right)$，自由参数遍历实数。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:239b3d86cf5743f58e5e51b91f1aee5641c556a9c49ab0653ffcc9faa4798713
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:239b3d86cf5743f58e5e51b91f1aee5641c556a9c49ab0653ffcc9faa4798713
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:239b3d86cf5743f58e5e51b91f1aee5641c556a9c49ab0653ffcc9faa4798713

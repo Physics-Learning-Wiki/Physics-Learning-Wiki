@@ -1,10 +1,12 @@
 schema_version: 3
 id: q-001209
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.probability-statistics
+concepts:
+- statistics.joint-distributions
 type: free_response
 choice_order: fixed
 stem: '**三、3（10分）**
@@ -29,6 +31,10 @@ grading:
     label: 推理及结论完整正确
     points: 1
 reference_answer: $C=2$；在 $(0,1)$ 上 $f_X(x)=3x^2$、$f_Y(y)=1+2y-3y^2$，区间外为零。不独立，所求概率为 $1/3$。
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 480
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/09/02/2019%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
@@ -41,3 +47,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 联合密度归一化得到 $C=2$，三角形支撑说明两变量不独立，限制在 $x+y\le1$ 后的概率为 $1/3$．
+  incorrect: 画出联合密度非零的三角形，分别固定 $x$ 与 $y$ 找边缘密度的积分上下限．计算最后一问时，用 $x+y\le1$ 截取该三角形的一部分．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:08ef0e3420672c22481fa249b9e8c077f7efc808a165ca4781c85aee7e1e5610
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:08ef0e3420672c22481fa249b9e8c077f7efc808a165ca4781c85aee7e1e5610
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:08ef0e3420672c22481fa249b9e8c077f7efc808a165ca4781c85aee7e1e5610

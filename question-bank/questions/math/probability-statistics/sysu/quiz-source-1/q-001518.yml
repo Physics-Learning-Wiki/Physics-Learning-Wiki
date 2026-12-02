@@ -1,11 +1,12 @@
 schema_version: 3
 id: q-001518
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.probability-statistics
-concepts: []
+concepts:
+- statistics.parameter-estimation
 choice_order: fixed
 stem: '**一.8（3分）**
 
@@ -15,6 +16,10 @@ authors:
 - name: OpenAI Codex（GPT-6，转写、复算与校勘）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/09/02/2018%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E5%B0%8F%E6%B5%8B/
@@ -42,3 +47,19 @@ feedback:
     B: 不符合本题全部条件。核对解答中的计算或判据。
     C: 不符合本题全部条件。核对解答中的计算或判据。
     D: 成立。$\sum(X_i-\bar X)^2=\sum(X_i-\mu)^2-n(\bar X-\mu)^2$，取期望得 $(n-1)\sigma^2$。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f1241f9764a91c035f8ea35bf00dceb70199255ffe22e8aea603eceeca61ee8e
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f1241f9764a91c035f8ea35bf00dceb70199255ffe22e8aea603eceeca61ee8e
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f1241f9764a91c035f8ea35bf00dceb70199255ffe22e8aea603eceeca61ee8e

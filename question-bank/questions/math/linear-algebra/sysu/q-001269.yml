@@ -1,15 +1,24 @@
 schema_version: 3
 id: q-001269
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.eigenvalues
 type: free_response
 choice_order: fixed
 stem: '**第 7 题（12 分）**
 
 
   将矩阵 $A=\begin{pmatrix}1&1&1&1\\1&1&-1&-1\\1&-1&1&-1\\1&-1&-1&1\end{pmatrix}$ 对角化，写出相似对角矩阵及相应的过渡矩阵。'
-solution: 特征多项式为 $\left(t - 2\right)^{3} \left(t + 2\right)$。解 $(A-\lambda E)v=0$ 所得的线性无关特征向量作为 $P$ 各列，按相同顺序将特征值放到对角线上。直接代入得 $AP=PD$ 且 $\det P=-4\ne0$。
+solution: 特征多项式为 $\left(t - 2\right)^{3} \left(t + 2\right)$。解 $(A-\lambda E)v=0$ 所得的线性无关特征向量作为 $P$ 各列，按相同顺序将特征值放到对角线上。直接代入得
+  $AP=PD$ 且 $\det P=-4\ne0$。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -38,7 +47,24 @@ grading:
   - id: complete
     label: 所求结果及必要理由正确
     points: 1
-reference_answer: $P=$ $\left(\begin{matrix}-1 & 1 & 1 & 1\\1 & 1 & 0 & 0\\1 & 0 & 1 & 0\\1 & 0 & 0 & 1\end{matrix}\right)$，$P^{-1}AP=$ $\left(\begin{matrix}-2 & 0 & 0 & 0\\0 & 2 & 0 & 0\\0 & 0 & 2 & 0\\0 & 0 & 0 & 2\end{matrix}\right)$。
+reference_answer: $P=$ $\left(\begin{matrix}-1 & 1 & 1 & 1\\1 & 1 & 0 & 0\\1 & 0 & 1 & 0\\1 & 0 & 0 & 1\end{matrix}\right)$，$P^{-1}AP=$
+  $\left(\begin{matrix}-2 & 0 & 0 & 0\\0 & 2 & 0 & 0\\0 & 0 & 2 & 0\\0 & 0 & 0 & 2\end{matrix}\right)$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a7484593aa93b0d6fb43c5eebdf4ae6b0f5e7bd4abbaec27f180d0a249066384
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a7484593aa93b0d6fb43c5eebdf4ae6b0f5e7bd4abbaec27f180d0a249066384
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a7484593aa93b0d6fb43c5eebdf4ae6b0f5e7bd4abbaec27f180d0a249066384

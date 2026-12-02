@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001251
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.harmonic-conjugate
+- complex.cauchy-riemann
 type: single_choice
 choice_order: fixed
 stem: '**一、选择题 1（5 分）**
@@ -10,6 +15,10 @@ stem: '**一、选择题 1（5 分）**
 
   解析函数的实部为 $u(x,y)=e^y\cos x$，下列哪一项可能是它的虚部？'
 solution: $e^{-iz}=e^y(\cos x-i\sin x)$，加上纯虚常数 $i$ 不改变实部。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/09/2010-2016%E5%AD%A6%E5%B9%B4%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
@@ -39,3 +48,19 @@ feedback:
     B: 符合上述推导。
     C: 与解析所得结论不符。
     D: 与解析所得结论不符。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e36b2270afb4fab8dd36900c5b79bcbc38bbaa87adf8659a95ec60411d90965a
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e36b2270afb4fab8dd36900c5b79bcbc38bbaa87adf8659a95ec60411d90965a
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e36b2270afb4fab8dd36900c5b79bcbc38bbaa87adf8659a95ec60411d90965a

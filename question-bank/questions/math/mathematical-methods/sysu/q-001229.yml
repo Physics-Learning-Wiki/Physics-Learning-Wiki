@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001229
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.differential-equations
+concepts:
+- math.wave-equation
+- math.boundary-data
 type: free_response
 choice_order: fixed
 stem: '**计算2（a、b各15分）**
@@ -28,6 +33,10 @@ grading:
     points: 1
 reference_answer: 对沿转轴方向的横振动，$T=\rho\omega^2(l^2-x^2)/2$，$\rho u_{tt}=(Tu_x)_x$，$u(0,t)=0,\lim_{x\to l}Tu_x=0$；$u=ax\cos(\omega
   t)$。
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 660
 provenance:
   type: adapted
   source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
@@ -41,3 +50,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 对沿转轴方向的小振动，外段的向心力需求给出 $T=\rho\omega^2(l^2-x^2)/2$．给定初形 $ax$ 产生 $u=ax\cos(\omega t)$．
+  incorrect: 先说明所取振动方向并对 $x$ 到 $l$ 的外段作受力分析．再将 $u=xg(t)$ 代入变张力方程，核对固定端、自由端及初速度条件．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ed13811c8d4526db3faece6effbd22055830516b96fa8f6ee51089b75b5933cf
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ed13811c8d4526db3faece6effbd22055830516b96fa8f6ee51089b75b5933cf
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ed13811c8d4526db3faece6effbd22055830516b96fa8f6ee51089b75b5933cf

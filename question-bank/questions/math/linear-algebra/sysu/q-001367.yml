@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001367
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.linear-systems
+- linalg.basis-coordinates
 type: free_response
 choice_order: fixed
 stem: '**二、计算 2**
@@ -10,6 +15,10 @@ stem: '**二、计算 2**
 
   已知向量组的列矩阵 $U=\begin{pmatrix}1&2&\alpha\\1&1&2\\2&3&6\\4&5&10\end{pmatrix}$，以及 $b=(-1,\beta,-1,-1)^T$。讨论变量在何值时 $b$ 不能被该向量组表示、唯一表示或有不唯一的表示。'
 solution: 矩阵的第4行等于第2行的2倍加第3行，故右端必须满足同一关系。前三行的系数行列式为 $\alpha - 4$。在参数等于4时第三列为第二列的2倍，前两列独立；代入符合条件的右端，前两列可表出它。
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 600
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +51,19 @@ reference_answer: $\beta\ne 0$ 时不能表示；$\beta=0,\alpha\ne4$ 时唯一�
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f39b7c30aa0b58d7e3661aba129eaa271df15430ca4c99f41d34cab18d045111
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f39b7c30aa0b58d7e3661aba129eaa271df15430ca4c99f41d34cab18d045111
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f39b7c30aa0b58d7e3661aba129eaa271df15430ca4c99f41d34cab18d045111

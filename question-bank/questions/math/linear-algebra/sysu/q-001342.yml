@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001342
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.basis-coordinates
 type: single_choice
 choice_order: fixed
 stem: '**二、选择题 7（4 分）**
@@ -10,6 +14,10 @@ stem: '**二、选择题 7（4 分）**
 
   $a_1,\dots,a_s$（$s\ge2$）线性相关的充要条件为？'
 solution: 将非平凡线性关系中某个非零系数移至等式另一边即可；反向移项则直接得到非平凡关系。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -39,3 +47,19 @@ feedback:
     B: 符合上述推导。
     C: 与解析所得结论不符。
     D: 与解析所得结论不符。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c11196cd57be123c28899bef14c4613880f038a2cb88c9b5d65c40ae58590176
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c11196cd57be123c28899bef14c4613880f038a2cb88c9b5d65c40ae58590176
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c11196cd57be123c28899bef14c4613880f038a2cb88c9b5d65c40ae58590176

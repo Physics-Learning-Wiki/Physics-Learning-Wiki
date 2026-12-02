@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001339
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.linear-systems
+- linalg.matrix-operations
 type: single_choice
 choice_order: fixed
 stem: '**二、选择题 4（4 分）**
@@ -10,6 +15,10 @@ stem: '**二、选择题 4（4 分）**
 
   若矩阵具有下列哪种身份，则不一定是方阵？'
 solution: 方程个数不必等于未知量个数，因此系数矩阵可为长方形。其余按本卷通常定义皆为方阵。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -39,3 +48,19 @@ feedback:
     B: 符合上述推导。
     C: 与解析所得结论不符。
     D: 与解析所得结论不符。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ce6484be41a32bed44b428512193ca3f04477c118dcbe0452bed96a005109a58
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ce6484be41a32bed44b428512193ca3f04477c118dcbe0452bed96a005109a58
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ce6484be41a32bed44b428512193ca3f04477c118dcbe0452bed96a005109a58

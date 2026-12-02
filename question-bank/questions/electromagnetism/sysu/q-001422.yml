@@ -1,17 +1,23 @@
 schema_version: 3
 id: q-001422
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - electromagnetism.induction
+concepts:
+- induction.mutual-inductance
 type: free_response
 choice_order: fixed
-stem: |-
-  **第3题（16分，残卷）**
+stem: '**第3题（16分，残卷）**
 
-  两根同轴、长直、密绕螺线管长度均为 $l$，半径分别为 $r_1,r_2$ 且 $r_1<r_2$，各有 $N_1,N_2$ 匝。求互感。
+
+  两根同轴、长直、密绕螺线管长度均为 $l$，半径分别为 $r_1,r_2$ 且 $r_1<r_2$，各有 $N_1,N_2$ 匝。求互感。'
 solution: 令外线圈流过 $I_2$，其内部 $B_2=\mu_0N_2I_2/l$。内线圈每匝截取面积为 $\pi r_1^2$，故其磁链为 $\Psi_1=N_1B_2\pi r_1^2$，用 $M=|\Psi_1/I_2|$ 即得。交换激励线圈不会改变互感大小。该题模型与2021学年B卷第4题相同，但此处保留2017重排页的题号、分值和半径编号。
+difficulty: 2
+cognitive_level: apply
+style: modeling
+estimated_seconds: 360
 provenance:
   type: adapted
   source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Electronmagnetism/%E7%94%B5%E7%A3%81%E5%AD%A6%E6%9C%9F%E6%9C%AB.zip
@@ -47,3 +53,19 @@ grading:
 feedback:
   correct: 对照参考答案核对步骤、条件和结论．
   incorrect: 先核对自评要点，再用解析检查遗漏．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6289469ead7ea75c96d2e6768c69615ec04033d41eb265d4115abf2f62e248e2
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6289469ead7ea75c96d2e6768c69615ec04033d41eb265d4115abf2f62e248e2
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6289469ead7ea75c96d2e6768c69615ec04033d41eb265d4115abf2f62e248e2

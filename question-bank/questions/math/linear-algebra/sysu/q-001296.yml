@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001296
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.quadratic-forms
+- linalg.eigenvalues
 type: free_response
 choice_order: fixed
 stem: '**十（15 分）**
@@ -10,6 +15,10 @@ stem: '**十（15 分）**
 
   给定 $f=2x_1x_2+2x_1x_3-2x_2x_3$。（1）写出矩阵；（2）用正交变换化为标准形并写出正交矩阵；（3）求秩、正负惯性指数及符号差。'
 solution: 令 $v=(1,-1,-1)^T$，则 $A=I-vv^T$。在 $v^\perp$ 上特征值为1，沿 $v$ 为 $1-\|v\|^2=-2$。依次取所列标准正交基即可。
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 480
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -38,7 +47,24 @@ grading:
   - id: complete
     label: 所求结果及必要理由正确
     points: 1
-reference_answer: 矩阵 $A=\begin{pmatrix}0&1&1\\1&0&-1\\1&-1&0\end{pmatrix}$，取 $P$ 的列为 $(1,1,0)^T/\sqrt2,(1,-1,2)^T/\sqrt6,(1,-1,-1)^T/\sqrt3$。$x=Py$ 时 $f=y_1^2+y_2^2-2y_3^2$。秩3，正、负惯性指数为2、1，符号差为1。
+reference_answer: 矩阵 $A=\begin{pmatrix}0&1&1\\1&0&-1\\1&-1&0\end{pmatrix}$，取 $P$ 的列为 $(1,1,0)^T/\sqrt2,(1,-1,2)^T/\sqrt6,(1,-1,-1)^T/\sqrt3$。$x=Py$
+  时 $f=y_1^2+y_2^2-2y_3^2$。秩3，正、负惯性指数为2、1，符号差为1。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:d0a6ccfd6b5fcde9b104ba562198419e3ec6b130d063a4a6843cc43659c6f81f
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:d0a6ccfd6b5fcde9b104ba562198419e3ec6b130d063a4a6843cc43659c6f81f
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:d0a6ccfd6b5fcde9b104ba562198419e3ec6b130d063a4a6843cc43659c6f81f

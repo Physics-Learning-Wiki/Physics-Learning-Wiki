@@ -1,15 +1,25 @@
 schema_version: 3
 id: q-001335
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.matrix-operations
+- linalg.change-of-basis
 type: free_response
 choice_order: fixed
 stem: '**一、填空题 8（8 分）**
 
 
-  设 $P=\begin{pmatrix}2&3\\1&2\end{pmatrix},\ A=\begin{pmatrix}-1&0\\0&2\end{pmatrix},\ Q=\begin{pmatrix}2&-3\\-1&2\end{pmatrix}$，$B=PAQ$。求 $QP$ 与 $B^n$。'
+  设 $P=\begin{pmatrix}2&3\\1&2\end{pmatrix},\ A=\begin{pmatrix}-1&0\\0&2\end{pmatrix},\ Q=\begin{pmatrix}2&-3\\-1&2\end{pmatrix}$，$B=PAQ$。求
+  $QP$ 与 $B^n$。'
 solution: 直接相乘得 $Q=P^{-1}$，故 $B^n=PA^nP^{-1}$。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +52,19 @@ reference_answer: $QP=I$，$B^n=P\,\mathrm{diag}((-1)^n,2^n)Q$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:4b1f296811f43349bc3f97a521b7bbdfbfc6b932cc63abfaeb521f631cfd8691
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:4b1f296811f43349bc3f97a521b7bbdfbfc6b932cc63abfaeb521f631cfd8691
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:4b1f296811f43349bc3f97a521b7bbdfbfc6b932cc63abfaeb521f631cfd8691

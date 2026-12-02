@@ -1,8 +1,14 @@
 schema_version: 3
 id: q-001260
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.differential-equations
+- math.special-functions
+concepts:
+- math.laplace-equation
+- math.legendre-polynomials
 type: free_response
 choice_order: fixed
 stem: '**二、填空题 2（15 分）**
@@ -10,6 +16,10 @@ stem: '**二、填空题 2（15 分）**
 
   在球坐标中给出轴对称边界条件下 Laplace 方程的一般解。若球面 $r=a$ 上 $u=u_0(\cos 2\theta-1)$，求球内的 $u(r,\theta)$。'
 solution: 要求对称轴上正则时，角向本征解为 Legendre 多项式；径向幂为 $\ell,-\ell-1$。球心正则排除负幂。$\cos 2\theta-1=2\cos^2\theta-2=\tfrac43(P_2(\cos\theta)-1)$，逐项匹配球面值。
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 480
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/09/2010-2016%E5%AD%A6%E5%B9%B4%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
@@ -42,3 +52,19 @@ reference_answer: $u=\sum_{\ell\ge0}(A_\ell r^\ell+B_\ell r^{-\ell-1})P_\ell(\co
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:97d3ffb25d0eab04607e64326913c08c71619c138a2573f99c2906f99d6bd009
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:97d3ffb25d0eab04607e64326913c08c71619c138a2573f99c2906f99d6bd009
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:97d3ffb25d0eab04607e64326913c08c71619c138a2573f99c2906f99d6bd009

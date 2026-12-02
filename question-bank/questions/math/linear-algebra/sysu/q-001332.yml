@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001332
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.basis-coordinates
 type: free_response
 choice_order: fixed
 stem: '**一、填空题 5（4 分）**
@@ -10,6 +14,10 @@ stem: '**一、填空题 5（4 分）**
 
   两个向量 $\alpha,\beta$ 线性相关时，它们之间有何关系？单个零向量是线性相关还是线性无关？'
 solution: 由 $c\alpha+d\beta=0$ 且 $c,d$ 不全零，解出某一向量为另一向量的倍数。$1\mathbf0=0$ 是非平凡关系。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: 至少一个是另一个的倍数；含零向量的单向量�
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:27772ae26f32812b0d61a156a0dc92111daa5cd916a33aacb0ee42960bd7e474
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:27772ae26f32812b0d61a156a0dc92111daa5cd916a33aacb0ee42960bd7e474
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:27772ae26f32812b0d61a156a0dc92111daa5cd916a33aacb0ee42960bd7e474

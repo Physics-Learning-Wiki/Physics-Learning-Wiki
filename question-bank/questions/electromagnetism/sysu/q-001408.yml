@@ -1,17 +1,25 @@
 schema_version: 3
 id: q-001408
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - electromagnetism.electrostatics
+concepts:
+- electrostatics.local-equations
+- electrostatics.electric-potential
 type: free_response
 choice_order: fixed
-stem: |-
-  **第2题（10分）**
+stem: '**第2题（10分）**
 
-  真空中有静止电荷，在 $r\ne0$ 给出静电势 $\varphi(r)=Ae^{-\lambda r}/r$，其中 $A,\lambda$ 为常数。（1）利用泊松方程求电荷密度。（2）求静电场。
-solution: 球对称下 $\partial_r\varphi=-Ae^{-\lambda r}(1+\lambda r)/r^2$；先乘 $r^2$ 再求导得 $A\lambda^2 r e^{-\lambda r}$，再除以 $r^2$ 即 $\nabla^2\varphi$。由 $\rho=-\varepsilon_0\nabla^2\varphi$、$\mathbf E=-\nabla\varphi$ 得题定区域的结果。附注：半径趋零时通量为 $4\pi A$，说明原点点源不能用普通函数密度表示。
+
+  真空中有静止电荷，在 $r\ne0$ 给出静电势 $\varphi(r)=Ae^{-\lambda r}/r$，其中 $A,\lambda$ 为常数。（1）利用泊松方程求电荷密度。（2）求静电场。'
+solution: 球对称下 $\partial_r\varphi=-Ae^{-\lambda r}(1+\lambda r)/r^2$；先乘 $r^2$ 再求导得 $A\lambda^2 r e^{-\lambda r}$，再除以 $r^2$
+  即 $\nabla^2\varphi$。由 $\rho=-\varepsilon_0\nabla^2\varphi$、$\mathbf E=-\nabla\varphi$ 得题定区域的结果。附注：半径趋零时通量为 $4\pi A$，说明原点点源不能用普通函数密度表示。
+difficulty: 2
+cognitive_level: apply
+style: modeling
+estimated_seconds: 360
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/07/24/2018%E7%BA%A7%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/2020%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
@@ -24,7 +32,8 @@ authors:
 - name: OpenAI Codex（本地转写、独立参考解答）
   kind: ai
 license: LicenseRef-Pending
-reference_answer: $r>0$ 时 $\rho=-\varepsilon_0A\lambda^2e^{-\lambda r}/r$，$\mathbf E=Ae^{-\lambda r}(1+\lambda r)\hat{\mathbf r}/r^2$。若将同一势按分布意义延拓至全空间，密度还含 $4\pi\varepsilon_0 A\delta^{(3)}(\mathbf r)$。
+reference_answer: $r>0$ 时 $\rho=-\varepsilon_0A\lambda^2e^{-\lambda r}/r$，$\mathbf E=Ae^{-\lambda r}(1+\lambda r)\hat{\mathbf
+  r}/r^2$。若将同一势按分布意义延拓至全空间，密度还含 $4\pi\varepsilon_0 A\delta^{(3)}(\mathbf r)$。
 response:
   format: plain_text
   required: true
@@ -47,3 +56,19 @@ grading:
 feedback:
   correct: 对照参考答案核对步骤、条件和结论．
   incorrect: 先核对自评要点，再用解析检查遗漏．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:35a373fb584d1f279fc3a88b708308fdc2230fdbb331a6cd2372a4e577e995c1
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:35a373fb584d1f279fc3a88b708308fdc2230fdbb331a6cd2372a4e577e995c1
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:35a373fb584d1f279fc3a88b708308fdc2230fdbb331a6cd2372a4e577e995c1

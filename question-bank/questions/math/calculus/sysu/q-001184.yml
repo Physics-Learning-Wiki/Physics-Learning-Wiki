@@ -1,10 +1,13 @@
 schema_version: 3
 id: q-001184
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.calculus
+concepts:
+- calculus.multiple-integral
+- calculus.multivariable-diff
 type: free_response
 choice_order: fixed
 stem: '**第1题（回忆版）**
@@ -31,6 +34,10 @@ grading:
     points: 1
 reference_answer: (1) $40/3$。(2) $2xf_u+2yf_v$；$2f_u+4x^2 f_{uu}+4xy(f_{uv}+f_{vu})+4y^2 f_{vv}$。(3) $\int_0^1dy\int_{\sqrt
   y}^{3-2y} f(x,y)\,dx$。
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 480
 provenance:
   type: adapted
   source: https://azenann.github.io/sysuclass/courses/math-analysis/resources/
@@ -43,3 +50,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 矩形积分为 $40/3$．二阶链式法则保留两个混合偏导项，换序后 $x$ 的下、上限分别为 $\sqrt y$ 与 $3-2y$．
+  incorrect: 按三问分别检查矩形上的积分上下限、链式法则中对 $f_u$ 与 $f_v$ 的求导，以及固定 $y$ 后横截面的左右边界．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:85bb982ae710c64937e4ab2588c19a2b0b9b8754eb400eb028e5c5db233e15c7
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:85bb982ae710c64937e4ab2588c19a2b0b9b8754eb400eb028e5c5db233e15c7
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:85bb982ae710c64937e4ab2588c19a2b0b9b8754eb400eb028e5c5db233e15c7

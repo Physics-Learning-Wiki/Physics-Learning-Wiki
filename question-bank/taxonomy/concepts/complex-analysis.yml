@@ -128,3 +128,7 @@ complex.causality-dispersion:
     - causality
     - kramers-kronig
     - feynman-prescription
+complex.analytic-continuation:
+  title: 恒等定理与解析延拓
+  topics:
+  - math.complex-analysis

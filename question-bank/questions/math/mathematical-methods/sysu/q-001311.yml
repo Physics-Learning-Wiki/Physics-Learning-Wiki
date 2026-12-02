@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001311
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.laurent-series
 type: free_response
 choice_order: fixed
 stem: '**二、填空题 4（3 分）**
@@ -10,6 +14,10 @@ stem: '**二、填空题 4（3 分）**
 
   求 $1/(z^2-3z+2)$ 在 $1<|z-2|<\infty$ 的 Laurent 级数。'
 solution: 置 $w=z-2$，分母为 $w(w+1)$，故原式为 $w^{-2}(1+w^{-1})^{-1}$，其中 $|w^{-1}|<1$。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
@@ -42,3 +50,19 @@ reference_answer: $\sum_{n=0}^\infty (-1)^n/(z-2)^{n+2}$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a2fbc6da601279835e359917404eff0e54751ee299601fb0f3f2b679227ca190
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a2fbc6da601279835e359917404eff0e54751ee299601fb0f3f2b679227ca190
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a2fbc6da601279835e359917404eff0e54751ee299601fb0f3f2b679227ca190

@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001301
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.analyticity
+- complex.cauchy-riemann
 type: single_choice
 choice_order: fixed
 stem: '**一、选择题 4（3 分）**
@@ -10,6 +15,10 @@ stem: '**一、选择题 4（3 分）**
 
   哪一个函数在整个复平面上解析？（$z=x+iy$，$z^*$ 为复共轭。）'
 solution: C 等于 $iz^2$，是整函数。其余各式对 $\bar z$ 有非平凡依赖，在开集上不满足柯西–黎曼条件。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
@@ -39,3 +48,19 @@ feedback:
     B: 与解析所得结论不符。
     C: 符合上述推导。
     D: 与解析所得结论不符。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:fb46d0488d52eb8f74c25e369525df0e3c3277df127bdfa2215010a0ed8394c4
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:fb46d0488d52eb8f74c25e369525df0e3c3277df127bdfa2215010a0ed8394c4
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:fb46d0488d52eb8f74c25e369525df0e3c3277df127bdfa2215010a0ed8394c4

@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001373
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.linear-systems
 type: single_choice
 choice_order: fixed
 stem: '**一、选择题 1（3 分）**
@@ -10,6 +14,10 @@ stem: '**一、选择题 1（3 分）**
 
   $A=\begin{pmatrix}1&1&-1&0\\-1&1&3&0\\0&2&2&0\end{pmatrix}$ 的秩为？'
 solution: 第三行是前两行之和，而前两行不成比例。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -39,3 +47,19 @@ feedback:
     B: 符合上述推导。
     C: 与解析所得结论不符。
     D: 与解析所得结论不符。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8e3eed978fc837e9f8fa3811b520b1bf6cf99ca8de91c54c4b0ed96260a98b58
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8e3eed978fc837e9f8fa3811b520b1bf6cf99ca8de91c54c4b0ed96260a98b58
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8e3eed978fc837e9f8fa3811b520b1bf6cf99ca8de91c54c4b0ed96260a98b58

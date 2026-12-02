@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001376
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.basis-coordinates
 type: free_response
 choice_order: fixed
 stem: '**一、选择题 4（3 分，末选项右缘有截字）**
@@ -10,6 +14,10 @@ stem: '**一、选择题 4（3 分，末选项右缘有截字）**
 
   向量组 $A:\alpha_1,\ldots,\alpha_s$ 秩 $r<s$。手抄选项为 A：任意 $r-1$ 个向量无关；B：$A$ 线性无关；C：任意 $r+1$ 个向量相关；D：任意 $r$ 个向量线性无…（右侧裁切）。保留可见文字，判断有证明依据的选项。'
 solution: 向量组只张成 $r$ 维空间，其中 $r+1$ 个向量必相关。秩为 $r$ 只断言存在 $r$ 个无关向量，不保证任意选取的 $r$ 个均无关。配套答案亦选C。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: C。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:bd1f7575807c8ef75aba81f23c7e23c1edb49344fb4b320d6e0b6072d6675cdf
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:bd1f7575807c8ef75aba81f23c7e23c1edb49344fb4b320d6e0b6072d6675cdf
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:bd1f7575807c8ef75aba81f23c7e23c1edb49344fb4b320d6e0b6072d6675cdf

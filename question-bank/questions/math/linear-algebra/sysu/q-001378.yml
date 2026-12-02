@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001378
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.change-of-basis
+- linalg.eigenvalues
 type: single_choice
 choice_order: fixed
 stem: '**一、选择题 6（3 分）**
@@ -10,6 +15,10 @@ stem: '**一、选择题 6（3 分）**
 
   $A,B$ 相似，哪项成立？'
 solution: 相似变换保持特征多项式；特征向量通常随基变换。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -39,3 +48,19 @@ feedback:
     B: 符合上述推导。
     C: 与解析所得结论不符。
     D: 与解析所得结论不符。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:1526f0fe0e815f68c60a4a994763692427d32ff629a15ea69e496ed2f92eeefb
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:1526f0fe0e815f68c60a4a994763692427d32ff629a15ea69e496ed2f92eeefb
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:1526f0fe0e815f68c60a4a994763692427d32ff629a15ea69e496ed2f92eeefb

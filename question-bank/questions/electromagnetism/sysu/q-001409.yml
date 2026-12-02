@@ -1,17 +1,25 @@
 schema_version: 3
 id: q-001409
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - electromagnetism.electrostatics
+concepts:
+- electrostatics.laplace-boundary
+- math.legendre-polynomials
 type: free_response
 choice_order: fixed
-stem: |-
-  **第3题（10分）**
+stem: '**第3题（10分）**
 
-  半径 $R$ 的球面电势已知为 $\varphi(\theta)=A\sin^2(\theta/2)$，$A$ 为常数，$\theta$ 为矢径与 $Z$ 轴夹角。球外真空且无电荷。用分离变量法求球外电势；卷面未指定无穷远边界。
-solution: 外域满足拉普拉斯方程，轴对称且在无穷远为零时，分离解为 $\sum_{\ell\ge0}b_\ell r^{-\ell-1}P_\ell(\cos\theta)$。在 $r=R$ 处用 $\sin^2(\theta/2)=(1-\cos\theta)/2$ 展开，匹配得 $b_0=AR/2$、$b_1=-AR^2/2$，其余为零。若仅要求无穷远有界，仍可任意加 $C(1-R/r)$，它在球面为零。
+
+  半径 $R$ 的球面电势已知为 $\varphi(\theta)=A\sin^2(\theta/2)$，$A$ 为常数，$\theta$ 为矢径与 $Z$ 轴夹角。球外真空且无电荷。用分离变量法求球外电势；卷面未指定无穷远边界。'
+solution: 外域满足拉普拉斯方程，轴对称且在无穷远为零时，分离解为 $\sum_{\ell\ge0}b_\ell r^{-\ell-1}P_\ell(\cos\theta)$。在 $r=R$ 处用 $\sin^2(\theta/2)=(1-\cos\theta)/2$
+  展开，匹配得 $b_0=AR/2$、$b_1=-AR^2/2$，其余为零。若仅要求无穷远有界，仍可任意加 $C(1-R/r)$，它在球面为零。
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 660
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/07/24/2018%E7%BA%A7%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/2020%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
@@ -47,3 +55,19 @@ grading:
 feedback:
   correct: 对照参考答案核对步骤、条件和结论．
   incorrect: 先核对自评要点，再用解析检查遗漏．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:2add3fd509ccde82ba5f8df7b98ffc0ba37d29f166ee84b6146783d8437d2a3a
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:2add3fd509ccde82ba5f8df7b98ffc0ba37d29f166ee84b6146783d8437d2a3a
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:2add3fd509ccde82ba5f8df7b98ffc0ba37d29f166ee84b6146783d8437d2a3a

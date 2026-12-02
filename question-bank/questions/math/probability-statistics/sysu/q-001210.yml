@@ -1,10 +1,12 @@
 schema_version: 3
 id: q-001210
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.probability-statistics
+concepts:
+- statistics.parameter-estimation
 type: free_response
 choice_order: fixed
 stem: '**三、4（10分）**
@@ -29,6 +31,10 @@ grading:
     label: 推理及结论完整正确
     points: 1
 reference_answer: 矩方程给 $\hat\theta=3/2-\bar X$；$0<N<n$ 时极大似然估计为 $N/n$。
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 600
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/09/02/2019%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
@@ -41,3 +47,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 矩估计为 $3/2-\bar X$．若 $0<N<n$，似然在 $N/n$ 达到最大．若 $N=0$ 或 $N=n$，似然的上确界只能在边界极限中逼近．
+  incorrect: 先按两段密度求总体均值与样本均值的关系．写出 $\theta^N(1-\theta)^{n-N}$ 后，分别检查内点及 $N=0,n$ 两个边界情形．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e5dfdf35f330664faa2167c7017730e675bc645aa935cbcaa89fe81842d93601
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e5dfdf35f330664faa2167c7017730e675bc645aa935cbcaa89fe81842d93601
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e5dfdf35f330664faa2167c7017730e675bc645aa935cbcaa89fe81842d93601

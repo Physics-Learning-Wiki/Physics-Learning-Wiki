@@ -1,17 +1,23 @@
 schema_version: 3
 id: q-001427
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - thermodynamics.states
+concepts:
+- thermal.statistical-ensembles
 type: free_response
 choice_order: fixed
-stem: |-
-  **简答题：回忆条目1**
+stem: '**简答题：回忆条目1**
 
-  热力学与统计物理的研究对象是什么？
+
+  热力学与统计物理的研究对象是什么？'
 solution: 例如，热力学用温度、体积、压强和熵描述平衡态，用第一、第二定律约束能量转换；统计物理在给定宏观约束下为微观态赋予概率，再通过平均求内能、压强等量。二者是对同类系统的不同描述，不是两套互不相关的研究对象。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Thermodynamics/README.md
@@ -47,3 +53,19 @@ grading:
 feedback:
   correct: 对照参考答案核对步骤、条件和结论．
   incorrect: 先核对自评要点，再用解析检查遗漏．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a4e31547635596b574dcc7d981745cc43bfe362b0760ce4aa3fbfc4492cc9190
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a4e31547635596b574dcc7d981745cc43bfe362b0760ce4aa3fbfc4492cc9190
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a4e31547635596b574dcc7d981745cc43bfe362b0760ce4aa3fbfc4492cc9190

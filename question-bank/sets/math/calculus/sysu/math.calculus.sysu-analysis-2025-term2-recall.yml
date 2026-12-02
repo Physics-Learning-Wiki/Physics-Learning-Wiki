@@ -2,7 +2,7 @@ schema_version: 1
 id: math.calculus.sysu-analysis-2025-term2-recall
 title: 中山大学数学分析 2025 学年期末回忆版
 description: 卷内与网页登记的2025春相冲突；来源栏和授权栏是占位文字。不可据此认定具体考试日期。 原件未附答案；参考答案与解析由 Codex 独立推导，非官方答案。
-status: draft
+status: published
 exam:
   kind: course
   school: 中山大学

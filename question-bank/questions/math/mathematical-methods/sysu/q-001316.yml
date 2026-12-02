@@ -1,15 +1,26 @@
 schema_version: 3
 id: q-001316
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- thermodynamics.statistics
+- math.calculus
+concepts:
+- thermal.speed-distribution
+- calculus.integral
 type: free_response
 choice_order: fixed
 stem: '**三、计算题 3（13 分）**
 
 
-  给定 Maxwell 速率分布 $dN=4\pi N(m/(2\pi kT))^{3/2}e^{-mv^2/(2kT)}v^2dv$，其中 $N$ 为总粒子数。求 $\langle v^2\rangle=N^{-1}\int_0^\infty v^2dN$。'
+  给定 Maxwell 速率分布 $dN=4\pi N(m/(2\pi kT))^{3/2}e^{-mv^2/(2kT)}v^2dv$，其中 $N$ 为总粒子数。求 $\langle v^2\rangle=N^{-1}\int_0^\infty
+  v^2dN$。'
 solution: 设 $a=m/(2kT)$，利用归一化，所求矩为 $\int_0^\infty v^4e^{-av^2}dv/\int_0^\infty v^2e^{-av^2}dv$。对分子分部积分，边界项为零，所得比例为 $3/(2a)$。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
@@ -42,3 +53,19 @@ reference_answer: $\langle v^2\rangle=3kT/m$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e4edca485dd6ede79fb20ed1b20ce361e7f3e0b86bc981eedab704f8fd5a6283
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e4edca485dd6ede79fb20ed1b20ce361e7f3e0b86bc981eedab704f8fd5a6283
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e4edca485dd6ede79fb20ed1b20ce361e7f3e0b86bc981eedab704f8fd5a6283

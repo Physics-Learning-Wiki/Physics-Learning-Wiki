@@ -1,11 +1,13 @@
 schema_version: 3
 id: q-001586
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.linear-systems
+- linalg.image-kernel
 choice_order: fixed
 stem: '**五（13分）**
 
@@ -16,6 +18,10 @@ authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 600
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -47,3 +53,19 @@ solution: 令Ⅰ中 $x_2=s,x_3=u$，则 $x=(-s,s,u,s)^T$。Ⅱ中的一般向量
 feedback:
   correct: 可将结果代回原方程或相应定义。
   incorrect: 请核对题干与解答中的关键条件。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:dd037d1ba8b9b2f4efad29eedcbbde947e436398ac42bfa12fabcb4247aa040e
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:dd037d1ba8b9b2f4efad29eedcbbde947e436398ac42bfa12fabcb4247aa040e
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:dd037d1ba8b9b2f4efad29eedcbbde947e436398ac42bfa12fabcb4247aa040e

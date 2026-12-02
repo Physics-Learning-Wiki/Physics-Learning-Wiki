@@ -1,17 +1,23 @@
 schema_version: 3
 id: q-001428
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - thermodynamics.first-law
+concepts:
+- thermal.throttling
 type: free_response
 choice_order: fixed
-stem: |-
-  **简答题：回忆条目2**
+stem: '**简答题：回忆条目2**
 
-  焦耳–汤姆孙系数有什么含义？写出它的定义式。
+
+  焦耳–汤姆孙系数有什么含义？写出它的定义式。'
 solution: 绝热稳流节流且忽略宏观动能、势能变化时，两端比焓相等。沿等焓线 $dT=\mu_{\rm JT}\,dp$；此系数不同于等温压缩系数。理想气体焓仅依赖温度，因而该系数为零。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Thermodynamics/README.md
@@ -24,7 +30,8 @@ authors:
 - name: OpenAI Codex（本地转写、独立参考解答）
   kind: ai
 license: LicenseRef-Pending
-reference_answer: $\mu_{\rm JT}=(\partial T/\partial p)_H$（组分固定）。它表示等焓节流时温度随压强的局部变化率。压降 $dp<0$ 时，$\mu_{\rm JT}>0$ 表示降温，$\mu_{\rm JT}<0$ 表示升温。
+reference_answer: $\mu_{\rm JT}=(\partial T/\partial p)_H$（组分固定）。它表示等焓节流时温度随压强的局部变化率。压降 $dp<0$ 时，$\mu_{\rm JT}>0$ 表示降温，$\mu_{\rm
+  JT}<0$ 表示升温。
 response:
   format: plain_text
   required: true
@@ -47,3 +54,19 @@ grading:
 feedback:
   correct: 对照参考答案核对步骤、条件和结论．
   incorrect: 先核对自评要点，再用解析检查遗漏．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ea7016ea541f2a70437ef22112d264c57da8953b7eb9f8317f248ef750e8f511
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ea7016ea541f2a70437ef22112d264c57da8953b7eb9f8317f248ef750e8f511
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ea7016ea541f2a70437ef22112d264c57da8953b7eb9f8317f248ef750e8f511

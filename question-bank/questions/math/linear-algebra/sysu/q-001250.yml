@@ -1,15 +1,25 @@
 schema_version: 3
 id: q-001250
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.quadratic-forms
+- linalg.eigenvalues
 type: free_response
 choice_order: fixed
 stem: '**二、计算题 8（18 分）**
 
 
-  设 $x=(x_1,x_2,x_3)^T$ 且 $f=3x_1^2+3x_2^2+3x_3^2-2x_1x_2-2x_1x_3-2x_2x_3$。给出正交变换 $x=Py$ 及标准形（14 分），判定正定性（2 分），求 $\|x\|=1$ 时的最大值（2 分）。'
+  设 $x=(x_1,x_2,x_3)^T$ 且 $f=3x_1^2+3x_2^2+3x_3^2-2x_1x_2-2x_1x_3-2x_2x_3$。给出正交变换 $x=Py$ 及标准形（14 分），判定正定性（2 分），求 $\|x\|=1$
+  时的最大值（2 分）。'
 solution: 矩阵为 $4E-\mathbf1\mathbf1^T$。在 $\mathbf1=(1,1,1)^T$ 上其特征值为 $1$，在正交补上为 $4$。所给三列是这两个空间的一组标准正交基。单位球面上标准形等于 $4-3y_1^2$。
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 600
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +52,19 @@ reference_answer: $P$ 的列可取 $(1,1,1)^T/\sqrt3,(1,-1,0)^T/\sqrt2,(1,1,-2)^
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:9b9aa6179f0bb9b26cda603701d3fe1abf2b2cf809ce20047b4d7d882f6acbb0
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:9b9aa6179f0bb9b26cda603701d3fe1abf2b2cf809ce20047b4d7d882f6acbb0
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:9b9aa6179f0bb9b26cda603701d3fe1abf2b2cf809ce20047b4d7d882f6acbb0

@@ -1,20 +1,26 @@
 schema_version: 3
 id: q-001626
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.determinant
+- linalg.matrix-operations
 choice_order: fixed
-stem: |-
-  **二.3（2分）**
+stem: '**二.3（2分）**
 
-  对任意 $n$ 阶矩阵 $A,B$，下列哪一式成立？
+
+  对任意 $n$ 阶矩阵 $A,B$，下列哪一式成立？'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +48,19 @@ feedback:
     B: 此项不满足题中条件。请对照解析核实。
     C: 此项不满足题中条件。请对照解析核实。
     D: 因 $A+AB=A(I+B)$，其行列式等于 $\det A\det(I+B)$。前三式分别忽略非交换性、转置次序和矩阵的零因子。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3c20690d40081b328fa190440c3135edb16ab98622af26cb40baef854fa3ab55
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3c20690d40081b328fa190440c3135edb16ab98622af26cb40baef854fa3ab55
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3c20690d40081b328fa190440c3135edb16ab98622af26cb40baef854fa3ab55

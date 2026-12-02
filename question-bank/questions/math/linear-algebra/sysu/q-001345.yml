@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001345
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.linear-systems
+- linalg.image-kernel
 type: single_choice
 choice_order: fixed
 stem: '**二、选择题 10（4 分）**
@@ -10,6 +15,10 @@ stem: '**二、选择题 10（4 分）**
 
   设 $A$ 是 $m\times n$ 矩阵，比较 $Ax=b$ 与 $Ax=0$，何者成立？'
 solution: 非齐次解集若非空，是核空间的平移。存在多解表明核非平凡，实数域上即有无穷多解。A、B 都未保证相容。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -39,3 +48,19 @@ feedback:
     B: 与解析所得结论不符。
     C: 与解析所得结论不符。
     D: 符合上述推导。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ed3569061595ee9e562614ca9309998ea55b5be7df5f6053563546dec1dd6ea2
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ed3569061595ee9e562614ca9309998ea55b5be7df5f6053563546dec1dd6ea2
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ed3569061595ee9e562614ca9309998ea55b5be7df5f6053563546dec1dd6ea2

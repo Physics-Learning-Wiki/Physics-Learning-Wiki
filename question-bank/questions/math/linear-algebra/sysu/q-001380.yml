@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001380
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.eigenvalues
 type: single_choice
 choice_order: fixed
 stem: '**一、选择题 8（3 分）**
@@ -10,6 +14,10 @@ stem: '**一、选择题 8（3 分）**
 
   三阶矩阵 $A$ 的全部元素均为2，它的非零特征值为？'
 solution: 全1方向特征值等于行和6，在正交补上为零。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -39,3 +47,19 @@ feedback:
     B: 与解析所得结论不符。
     C: 符合上述推导。
     D: 与解析所得结论不符。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:9886e60c1fbf122da8a94fc48a869b038cf13bdc80d59a2e6ba2683b61074d13
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:9886e60c1fbf122da8a94fc48a869b038cf13bdc80d59a2e6ba2683b61074d13
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:9886e60c1fbf122da8a94fc48a869b038cf13bdc80d59a2e6ba2683b61074d13

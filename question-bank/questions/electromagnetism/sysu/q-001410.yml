@@ -1,17 +1,30 @@
 schema_version: 3
 id: q-001410
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - electromagnetism.magnetostatics
+concepts:
+- magnetostatics.dipole-torque
+- magnetostatics.induced-magnetization
 type: free_response
 choice_order: fixed
-stem: |-
-  **第4题（15分）**
+stem: '**第4题（15分）**
 
-  （1）磁偶极子 $\mathbf m$ 与外磁场 $\mathbf B(\mathbf x)$ 无关，求相互作用能，导出力和力矩。（2）交变外场的复表示为 $\mathbf B_0(\mathbf x)e^{-i\omega t}$，小球的感应磁矩为 $\mathbf m(\mathbf x,t)=\beta\mathbf B_0(\mathbf x)e^{-i\omega t}/(\omega_0^2-\omega^2)$，$\beta,\omega_0$ 为实常数。求小球因磁化而获得的能量及周期平均。（3）求平均力，在小失谐 $\delta=\omega-\omega_0$ 时仅留主项。请说明能量所采用的物理定义。
-solution: 固定磁矩平移的力分量是 $F_i=\sum_jm_j\partial_i B_j$；转动 $\delta\mathbf m=\delta\boldsymbol\theta\times\mathbf m$ 给出 $\delta U=-\delta\boldsymbol\theta\cdot(\mathbf m\times\mathbf B)$。对同相无耗散的线性响应，先在力公式中代入 $\mathbf m_{\rm r}=\alpha\mathbf B_{\rm r}$，得到 $\mathbf F=(\alpha/2)\nabla|\mathbf B_{\rm r}|^2$，积分得到有效势，不能先代入固定偶极能再对感应矩求导。周期平均用 $\langle|\mathbf B_{\rm r}|^2\rangle=|\mathbf B_0|^2/2$。若（2）的“能量”仅指给定瞬时磁矩的耦合项，则该项本身为 $-\alpha|\mathbf B_{\rm r}|^2$，平均值为 $-\alpha|\mathbf B_0|^2/2$，不是机械总有效势。内部振子储能不能仅由这句话断定。近共振用 $\omega_0^2-\omega^2=-2\omega_0\delta-\delta^2$，须 $0<|\delta|\ll\omega_0$，不在无阻尼模型共振极点取值。
+
+  （1）磁偶极子 $\mathbf m$ 与外磁场 $\mathbf B(\mathbf x)$ 无关，求相互作用能，导出力和力矩。（2）交变外场的复表示为 $\mathbf B_0(\mathbf x)e^{-i\omega t}$，小球的感应磁矩为
+  $\mathbf m(\mathbf x,t)=\beta\mathbf B_0(\mathbf x)e^{-i\omega t}/(\omega_0^2-\omega^2)$，$\beta,\omega_0$ 为实常数。求小球因磁化而获得的能量及周期平均。（3）求平均力，在小失谐
+  $\delta=\omega-\omega_0$ 时仅留主项。请说明能量所采用的物理定义。'
+solution: 固定磁矩平移的力分量是 $F_i=\sum_jm_j\partial_i B_j$；转动 $\delta\mathbf m=\delta\boldsymbol\theta\times\mathbf m$ 给出 $\delta
+  U=-\delta\boldsymbol\theta\cdot(\mathbf m\times\mathbf B)$。对同相无耗散的线性响应，先在力公式中代入 $\mathbf m_{\rm r}=\alpha\mathbf B_{\rm
+  r}$，得到 $\mathbf F=(\alpha/2)\nabla|\mathbf B_{\rm r}|^2$，积分得到有效势，不能先代入固定偶极能再对感应矩求导。周期平均用 $\langle|\mathbf B_{\rm r}|^2\rangle=|\mathbf
+  B_0|^2/2$。若（2）的“能量”仅指给定瞬时磁矩的耦合项，则该项本身为 $-\alpha|\mathbf B_{\rm r}|^2$，平均值为 $-\alpha|\mathbf B_0|^2/2$，不是机械总有效势。内部振子储能不能仅由这句话断定。近共振用
+  $\omega_0^2-\omega^2=-2\omega_0\delta-\delta^2$，须 $0<|\delta|\ll\omega_0$，不在无阻尼模型共振极点取值。
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 660
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/07/24/2018%E7%BA%A7%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/2020%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
@@ -24,7 +37,10 @@ authors:
 - name: OpenAI Codex（本地转写、独立参考解答）
   kind: ai
 license: LicenseRef-Pending
-reference_answer: 固定偶极有 $U=-\mathbf m\cdot\mathbf B$、$\mathbf F=\nabla_{\mathbf x}(\mathbf m\cdot\mathbf B)|_{\mathbf m}$、$\boldsymbol\tau=\mathbf m\times\mathbf B$。令 $\alpha=\beta/(\omega_0^2-\omega^2)$，物理场 $\mathbf B_{\rm r}=\Re(\mathbf B_0e^{-i\omega t})$。诱导偶极的机械有效势为 $-\alpha|\mathbf B_{\rm r}|^2/2$，周期平均 $-\alpha|\mathbf B_0|^2/4$。$\langle\mathbf F\rangle=\alpha\nabla|\mathbf B_0|^2/4\simeq-\beta\nabla|\mathbf B_0|^2/(8\omega_0\delta)$。
+reference_answer: 固定偶极有 $U=-\mathbf m\cdot\mathbf B$、$\mathbf F=\nabla_{\mathbf x}(\mathbf m\cdot\mathbf B)|_{\mathbf m}$、$\boldsymbol\tau=\mathbf
+  m\times\mathbf B$。令 $\alpha=\beta/(\omega_0^2-\omega^2)$，物理场 $\mathbf B_{\rm r}=\Re(\mathbf B_0e^{-i\omega t})$。诱导偶极的机械有效势为
+  $-\alpha|\mathbf B_{\rm r}|^2/2$，周期平均 $-\alpha|\mathbf B_0|^2/4$。$\langle\mathbf F\rangle=\alpha\nabla|\mathbf B_0|^2/4\simeq-\beta\nabla|\mathbf
+  B_0|^2/(8\omega_0\delta)$。
 response:
   format: plain_text
   required: true
@@ -47,3 +63,19 @@ grading:
 feedback:
   correct: 对照参考答案核对步骤、条件和结论．
   incorrect: 先核对自评要点，再用解析检查遗漏．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8b67b63698daa411f2a3bdea2d2945740a719512a9732f9bc58623b290e5f86d
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8b67b63698daa411f2a3bdea2d2945740a719512a9732f9bc58623b290e5f86d
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8b67b63698daa411f2a3bdea2d2945740a719512a9732f9bc58623b290e5f86d

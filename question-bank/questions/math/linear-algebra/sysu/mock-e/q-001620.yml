@@ -1,20 +1,26 @@
 schema_version: 3
 id: q-001620
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.inner-product
+- linalg.matrix-operations
 choice_order: fixed
-stem: |-
-  **一.7（2分）**
+stem: '**一.7（2分）**
 
-  $A$ 为 $n$ 阶实正交矩阵，写出 $A^{-1}$。
+
+  $A$ 为 $n$ 阶实正交矩阵，写出 $A^{-1}$。'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 1
+cognitive_level: remember
+style: conceptual
+estimated_seconds: 60
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -46,3 +52,19 @@ solution: 正交性正是 $A^TA=I$，方阵的左逆等于其逆。
 feedback:
   correct: 核对结论及解题步骤。
   incorrect: 对照解析检查运算及论证。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6057a3ff8236e3e460bdb45cf46bab2afb1dc62fd4e3515d0d00e016729bb050
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6057a3ff8236e3e460bdb45cf46bab2afb1dc62fd4e3515d0d00e016729bb050
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6057a3ff8236e3e460bdb45cf46bab2afb1dc62fd4e3515d0d00e016729bb050

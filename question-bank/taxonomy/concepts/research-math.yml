@@ -85,3 +85,27 @@ math.green-function:
   aliases:
   - Green function
   - inverse operator
+math.fourier-series:
+  title: 傅里叶级数与正交展开
+  topics:
+  - math.transforms
+math.wave-equation:
+  title: 波动方程与振动模态
+  topics:
+  - math.differential-equations
+math.diffusion-equation:
+  title: 热传导方程及其初边值问题
+  topics:
+  - math.differential-equations
+math.laplace-equation:
+  title: 拉普拉斯方程与调和边值问题
+  topics:
+  - math.differential-equations
+math.legendre-polynomials:
+  title: 勒让德多项式及其正交性
+  topics:
+  - math.special-functions
+math.gamma-function:
+  title: 伽马函数的递推与奇点
+  topics:
+  - math.special-functions

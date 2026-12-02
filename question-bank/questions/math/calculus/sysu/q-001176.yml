@@ -1,10 +1,12 @@
 schema_version: 3
 id: q-001176
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.calculus
+concepts:
+- math.fourier-series
 type: free_response
 choice_order: fixed
 stem: '**4（10分）**
@@ -29,6 +31,10 @@ grading:
     label: 推理及结论完整正确
     points: 1
 reference_answer: $-\tfrac14\sin x+\sum_{n=2}^\infty(-1)^n n\sin(nx)/(n^2-1)$。
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 480
 provenance:
   type: adapted
   source: https://github.com/ysyisyourbrother/SYSU_Notebook/blob/76b5ff56ec343674c49668c1a262d4651c1b82fb/%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E4%B8%8B_2024%E6%98%A5/%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/2024%E5%A4%A7%E4%B8%80%E4%B8%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E6%9C%9F%E6%9C%AB.pdf
@@ -42,3 +48,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 奇性给出纯正弦展开．最低频系数为 $-1/4$，其余系数为 $(-1)^n n/(n^2-1)$．
+  incorrect: 利用奇性省去余弦项．用 $x/2$ 的正弦级数乘 $\cos x$ 时，积化和差会将频次移到相邻两项，需单独收集 $n=1$ 的贡献．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:1d1d31260645a4e35bd2fc9b8da34ca0a3d39decd5a16fdf0d7df3366d977575
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:1d1d31260645a4e35bd2fc9b8da34ca0a3d39decd5a16fdf0d7df3366d977575
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:1d1d31260645a4e35bd2fc9b8da34ca0a3d39decd5a16fdf0d7df3366d977575

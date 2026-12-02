@@ -1,10 +1,12 @@
 schema_version: 3
 id: q-001171
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.calculus
+concepts:
+- calculus.multiple-integral
 type: free_response
 choice_order: fixed
 stem: '**八（10分）**
@@ -29,6 +31,10 @@ grading:
     label: 推理及结论完整正确
     points: 1
 reference_answer: $32\pi/3$。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://github.com/ysyisyourbrother/SYSU_Notebook/blob/76b5ff56ec343674c49668c1a262d4651c1b82fb/%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E4%B8%8B_2024%E6%98%A5/%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/23%E6%95%B0%E5%88%86%E6%9C%9F%E6%9C%AB.pdf
@@ -42,3 +48,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 交线的半径为 $2$．将上表面减下表面的高度乘以极坐标面积元后积分，得到体积 $32\pi/3$．
+  incorrect: 先解 $6-r^2=r$ 定出投影区域．在极坐标下，体积来自高度差 $6-r^2-r$ 乘面积元 $r\,\mathrm{d}r\,\mathrm{d}\theta$．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:d686f9cd08033b0026369badb9e11d7c74226c1e2093877d9a380602ae174887
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:d686f9cd08033b0026369badb9e11d7c74226c1e2093877d9a380602ae174887
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:d686f9cd08033b0026369badb9e11d7c74226c1e2093877d9a380602ae174887

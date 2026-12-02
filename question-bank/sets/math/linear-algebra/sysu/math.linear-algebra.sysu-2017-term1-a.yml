@@ -1,7 +1,7 @@
 schema_version: 1
 id: math.linear-algebra.sysu-2017-term1-a
 title: 中山大学线性代数 2017 学年第 1 学期期末 A 卷（线代.zip 内线代2017期末考试卷.pdf；配套参考答案.pdf另存，有手写批注）
-status: draft
+status: published
 description: 按原题号排列。草稿待人工审核。
 tags:
 - 中山大学

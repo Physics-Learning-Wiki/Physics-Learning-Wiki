@@ -1,10 +1,13 @@
 schema_version: 3
 id: q-001192
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.calculus
+concepts:
+- calculus.integral
+- calculus.multiple-integral
 type: free_response
 choice_order: fixed
 stem: '**第9题（回忆版）**
@@ -29,6 +32,10 @@ grading:
     label: 推理及结论完整正确
     points: 1
 reference_answer: $F(a)=\ln(1+a)$。
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 600
 provenance:
   type: adapted
   source: https://azenann.github.io/sysuclass/courses/math-analysis/resources/
@@ -41,3 +48,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 参数积分的整个区间都满足 $t>-1$．交换积分后得到有向积分 $\int_0^a\mathrm{d}t/(1+t)=\ln(1+a)$．
+  incorrect: 先用 $\int_0^a x^t\,\mathrm{d}t$ 表示被积式．若 $a<0$，调换参数积分的上下限并保留负号，再验证各个 $t$ 对应的幂函数积分有限．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:b0359f0f27b9f45ff5d1b68587516005f19295df4cc195184e2ba5d6ec8d4aa3
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:b0359f0f27b9f45ff5d1b68587516005f19295df4cc195184e2ba5d6ec8d4aa3
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:b0359f0f27b9f45ff5d1b68587516005f19295df4cc195184e2ba5d6ec8d4aa3

@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001350
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.inner-product
 type: free_response
 choice_order: fixed
 stem: '**一、填空 2**
@@ -10,6 +14,10 @@ stem: '**一、填空 2**
 
   向量 $\alpha=(1,2,3)^T,\ \beta=(5,k,3)^T$ 正交，求 $k$。'
 solution: 令内积为零，即 $5+2k+9=0$。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: $-7$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:09623fb1b59162f29e9b95bbccd14fcf0a8772c5e8b4b1e1d1c1201a06ed3922
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:09623fb1b59162f29e9b95bbccd14fcf0a8772c5e8b4b1e1d1c1201a06ed3922
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:09623fb1b59162f29e9b95bbccd14fcf0a8772c5e8b4b1e1d1c1201a06ed3922

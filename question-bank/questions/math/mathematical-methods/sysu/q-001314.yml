@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001314
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.residue-theorem
 type: free_response
 choice_order: fixed
 stem: '**三、计算题 1（13 分）**
@@ -10,6 +14,10 @@ stem: '**三、计算题 1（13 分）**
 
   计算 $f(z)=1/(z^2+4)^2$ 沿正向圆 $|z-i|=2$ 的积分。'
 solution: $2i,-2i$ 到圆心距离分别为 $1,3$。仅 $2i$ 在内，其留数为 $\left.(d/dz)(z+2i)^{-2}\right|_{2i}=1/(32i)$。乘以 $2\pi i$ 即得。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
@@ -42,3 +50,19 @@ reference_answer: $\pi/16$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:86bd371d265d0d4cf100f4a33648502cbb1ee8de99350581fa16bb78dcaa7fe0
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:86bd371d265d0d4cf100f4a33648502cbb1ee8de99350581fa16bb78dcaa7fe0
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:86bd371d265d0d4cf100f4a33648502cbb1ee8de99350581fa16bb78dcaa7fe0

@@ -1,20 +1,26 @@
 schema_version: 3
 id: q-001631
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.basis-coordinates
+- linalg.linear-systems
 choice_order: fixed
-stem: |-
-  **三.3（8分）**
+stem: '**三.3（8分）**
 
-  给定 $\alpha_1=(1,1,1,1),\alpha_2=(1,-1,1,-1),\alpha_3=(2,1,2,1),\alpha_4=(1,-1,-1,1)$，选一组极大无关组并表示其余向量。
+
+  给定 $\alpha_1=(1,1,1,1),\alpha_2=(1,-1,1,-1),\alpha_3=(2,1,2,1),\alpha_4=(1,-1,-1,1)$，选一组极大无关组并表示其余向量。'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -46,3 +52,19 @@ solution: 前两列独立，其任意线性组合的第1、3分量相等，而 $
 feedback:
   correct: 核对结论及解题步骤。
   incorrect: 对照解析检查运算及论证。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3c3abd25cc2fe86d466a0b5b4731bf4adc2b5a0231ce8110e4c7e2ae0a44ddad
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3c3abd25cc2fe86d466a0b5b4731bf4adc2b5a0231ce8110e4c7e2ae0a44ddad
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3c3abd25cc2fe86d466a0b5b4731bf4adc2b5a0231ce8110e4c7e2ae0a44ddad

@@ -1,10 +1,12 @@
 schema_version: 3
 id: q-001202
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.probability-statistics
+concepts:
+- statistics.joint-distributions
 type: free_response
 choice_order: fixed
 stem: '**二、4（4分）**
@@ -29,6 +31,10 @@ grading:
     label: 推理及结论完整正确
     points: 1
 reference_answer: 对 $0<x<1$，$|y|<x$ 时密度为 $1/(2x)$，其余 $y$ 为零。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/09/02/2019%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
@@ -41,3 +47,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 当 $0<x<1$ 时，$Y$ 的条件密度在 $(-x,x)$ 上为 $1/(2x)$，支撑区间以外取零．
+  incorrect: 先固定 $x$ 并对 $y$ 积分找 $f_X(x)$．只有边缘密度为正的 $x$ 才可用联合密度除以边缘密度．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:119a696079ee57afdf03b59633c849b45b576330a6c172a65e3ed0623df90fd3
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:119a696079ee57afdf03b59633c849b45b576330a6c172a65e3ed0623df90fd3
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:119a696079ee57afdf03b59633c849b45b576330a6c172a65e3ed0623df90fd3

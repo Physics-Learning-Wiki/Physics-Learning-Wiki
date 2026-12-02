@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001245
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.eigenvalues
 type: free_response
 choice_order: fixed
 stem: '**二、计算题 3（8 分）**
@@ -10,6 +14,10 @@ stem: '**二、计算题 3（8 分）**
 
   判断 $A=\begin{pmatrix}1&1&0\\-1&3&0\\1&0&4\end{pmatrix}$ 能否相似于对角阵，并说明原因。'
 solution: 由分块三角结构，特征多项式是 $(t-2)^2(t-4)$。对于 $t=2$，解得 $x_2=x_1,\ x_3=-x_1/2$，特征空间只有一维，小于代数重数二。
+difficulty: 2
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 360
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: 不能。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f9b19e7bb3f5cf09b6d609d7293ff67f3482487c1746de43596dcc93980a9143
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f9b19e7bb3f5cf09b6d609d7293ff67f3482487c1746de43596dcc93980a9143
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f9b19e7bb3f5cf09b6d609d7293ff67f3482487c1746de43596dcc93980a9143

@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001343
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.linear-systems
+- linalg.determinant
 type: single_choice
 choice_order: fixed
 stem: '**二、选择题 8（4 分）**
@@ -10,6 +15,10 @@ stem: '**二、选择题 8（4 分）**
 
   $A$ 为 $3\times4$ 矩阵且秩为2。哪个结论不正确？'
 solution: 秩为2仅保证至少一个二阶子式非零，并不保证全部都非零。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -39,3 +48,19 @@ feedback:
     B: 符合上述推导。
     C: 与解析所得结论不符。
     D: 与解析所得结论不符。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8dbb491ad7039dc5279aca0e4d108a67bf1b8b18fdbf134c9794146307492f08
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8dbb491ad7039dc5279aca0e4d108a67bf1b8b18fdbf134c9794146307492f08
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8dbb491ad7039dc5279aca0e4d108a67bf1b8b18fdbf134c9794146307492f08

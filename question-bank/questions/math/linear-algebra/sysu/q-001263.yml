@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001263
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.determinant
 type: free_response
 choice_order: fixed
 stem: '**第 1 题（12 分）**
@@ -10,6 +14,10 @@ stem: '**第 1 题（12 分）**
 
   计算两个行列式（每小题 6 分）：（1）$\det \begin{pmatrix}4&1&0&5\\3&1&-1&2\\-2&0&6&-4\\2&5&-3&2\end{pmatrix}$；（2）$\det \begin{pmatrix}\sin\alpha&\cos\alpha&1\\\sin\beta&\cos\beta&1\\\sin\gamma&\cos\gamma&1\end{pmatrix}$。'
 solution: （1）沿第二列展开，三个非零贡献依次为 [8, -30, 240]，和为218。（2）沿第三列展开，将每个二阶行列式用正弦差角公式化简。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: （1）$218$；（2）$\sin(\alpha-\beta)+\sin(\beta-\gamma)+\
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c974720c1aa07e19afec8faef72af841d10d8eeed9639189b8a5188f85b8afb4
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c974720c1aa07e19afec8faef72af841d10d8eeed9639189b8a5188f85b8afb4
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c974720c1aa07e19afec8faef72af841d10d8eeed9639189b8a5188f85b8afb4

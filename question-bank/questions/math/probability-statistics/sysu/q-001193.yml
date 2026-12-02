@@ -1,10 +1,12 @@
 schema_version: 3
 id: q-001193
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.probability-statistics
+concepts:
+- statistics.event-probability
 type: single_choice
 choice_order: fixed
 stem: '**一、1（3分）**
@@ -31,6 +33,10 @@ feedback:
     B: 此项与推导一致。
     C: 此项与解析给出的结果不符。
     D: 此项与解析给出的结果不符。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/09/02/2019%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
@@ -43,3 +49,19 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:08622b3776fb2db4b3047ca8b37541a6ca29659385ce4a1f749d4e5970f61813
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:08622b3776fb2db4b3047ca8b37541a6ca29659385ce4a1f749d4e5970f61813
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:08622b3776fb2db4b3047ca8b37541a6ca29659385ce4a1f749d4e5970f61813

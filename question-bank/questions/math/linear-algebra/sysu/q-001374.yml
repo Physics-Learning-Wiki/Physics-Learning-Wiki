@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001374
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.basis-coordinates
+- linalg.linear-systems
 type: single_choice
 choice_order: fixed
 stem: '**一、选择题 2（3 分）**
@@ -10,6 +15,10 @@ stem: '**一、选择题 2（3 分）**
 
   两个向量组的列矩阵为 $A,B$。向量组等价的充要条件是哪一项？'
 solution: 等价即列空间相同。任一列空间都包含于拼接矩阵的列空间；三者等维保证相等。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -39,3 +48,19 @@ feedback:
     B: 与解析所得结论不符。
     C: 与解析所得结论不符。
     D: 符合上述推导。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:7880d7989c58cb59b228c26909fa7ff9194d0ef509e3653ca943b5b814827801
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:7880d7989c58cb59b228c26909fa7ff9194d0ef509e3653ca943b5b814827801
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:7880d7989c58cb59b228c26909fa7ff9194d0ef509e3653ca943b5b814827801

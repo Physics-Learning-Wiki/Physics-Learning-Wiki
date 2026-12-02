@@ -1,20 +1,25 @@
 schema_version: 3
 id: q-001629
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.determinant
 choice_order: fixed
-stem: |-
-  **三.1（8分）**
+stem: '**三.1（8分）**
 
-  求 $n$ 阶行列式：矩阵每一行为 $(a_1,\ldots,a_n)$，但第 $i$ 行第 $i$ 列再加上 $b$。
+
+  求 $n$ 阶行列式：矩阵每一行为 $(a_1,\ldots,a_n)$，但第 $i$ 行第 $i$ 列再加上 $b$。'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 480
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,7 +47,24 @@ grading:
     label: 结论及推导与核对说明相符；若原卷有歧义，能区分两种读法。
     points: 1
 reference_answer: $b^{\,n-1}(b+\sum_{i=1}^n a_i)$。
-solution: 对各列使用多线性。可写成 $bI+\mathbf1(a_1,\ldots,a_n)$；选两列或更多来自秩一矩阵时列线性相关，故为零。全选 $bI$ 得 $b^n$，恰用一次秩一列的 $n$ 项之和为 $b^{n-1}\sum_i a_i$。此法不要求 $b\ne0$。
+solution: 对各列使用多线性。可写成 $bI+\mathbf1(a_1,\ldots,a_n)$；选两列或更多来自秩一矩阵时列线性相关，故为零。全选 $bI$ 得 $b^n$，恰用一次秩一列的 $n$ 项之和为 $b^{n-1}\sum_i
+  a_i$。此法不要求 $b\ne0$。
 feedback:
   correct: 核对结论及解题步骤。
   incorrect: 对照解析检查运算及论证。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:4d83b6c3f903c56df8454f67399140c3afca91dc184eb591675b22f66a5a534a
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:4d83b6c3f903c56df8454f67399140c3afca91dc184eb591675b22f66a5a534a
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:4d83b6c3f903c56df8454f67399140c3afca91dc184eb591675b22f66a5a534a

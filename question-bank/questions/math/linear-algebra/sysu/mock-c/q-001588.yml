@@ -1,21 +1,27 @@
 schema_version: 3
 id: q-001588
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.quadratic-forms
+- linalg.eigenvalues
 choice_order: fixed
 stem: '**七（15分）**
 
 
-  已知二次型$f(x_{1},x_{2},x_{3})=5x_{1}^2+5x_{2}^2+tx_{3}^2-2x_{1}x_{2}+6x_{1}x_{3}-6x_{2}x_{3}$的秩为2。 求参数$t$；
-  用正交变换将二次型$f$化为标准形，并写出所用的正交变换； 指出方程$f(x_{1},x_{2},x_{3})=1$表示何种二次曲面。'
+  已知二次型$f(x_{1},x_{2},x_{3})=5x_{1}^2+5x_{2}^2+tx_{3}^2-2x_{1}x_{2}+6x_{1}x_{3}-6x_{2}x_{3}$的秩为2。 求参数$t$； 用正交变换将二次型$f$化为标准形，并写出所用的正交变换；
+  指出方程$f(x_{1},x_{2},x_{3})=1$表示何种二次曲面。'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 600
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -47,3 +53,19 @@ solution: 系数矩阵的行列式为 $24(t-3)$，左上二阶主子式为 24，
 feedback:
   correct: 可将结果代回原方程或相应定义。
   incorrect: 请核对题干与解答中的关键条件。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:bafc1ea77043f1ed38e2f4e31ff0fb4e8701510fedb457df20e1bf4db0f032d8
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:bafc1ea77043f1ed38e2f4e31ff0fb4e8701510fedb457df20e1bf4db0f032d8
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:bafc1ea77043f1ed38e2f4e31ff0fb4e8701510fedb457df20e1bf4db0f032d8

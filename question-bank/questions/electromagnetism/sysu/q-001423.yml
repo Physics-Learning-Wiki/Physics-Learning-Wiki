@@ -1,17 +1,25 @@
 schema_version: 3
 id: q-001423
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - electromagnetism.maxwell-waves
+concepts:
+- waves.maxwell-equations
+- waves.propagating-modes
 type: free_response
 choice_order: fixed
-stem: |-
-  **填空题：回忆条目1**
+stem: '**填空题：回忆条目1**
 
-  写出真空中的电场波动方程及平面波解。此为学生考后回忆里的填空题，无原卷空格数量及分值。
-solution: 对 $\nabla\times\mathbf E=-\partial_t\mathbf B$ 取旋度，代入 $\nabla\times\mathbf B=c^{-2}\partial_t\mathbf E$ 与 $\nabla\cdot\mathbf E=0$ 得波动方程；代入指数解给色散与横场条件。
+
+  写出真空中的电场波动方程及平面波解。此为学生考后回忆里的填空题，无原卷空格数量及分值。'
+solution: 对 $\nabla\times\mathbf E=-\partial_t\mathbf B$ 取旋度，代入 $\nabla\times\mathbf B=c^{-2}\partial_t\mathbf E$ 与 $\nabla\cdot\mathbf
+  E=0$ 得波动方程；代入指数解给色散与横场条件。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Electrodynamics/README.md
@@ -24,7 +32,8 @@ authors:
 - name: OpenAI Codex（本地转写、独立参考解答）
   kind: ai
 license: LicenseRef-Pending
-reference_answer: 在无源真空中 $\nabla^2\mathbf E-c^{-2}\partial_t^2\mathbf E=0$。单色平面波可写 $\mathbf E=\Re\{\mathbf E_0e^{i(\mathbf k\cdot\mathbf r-\omega t)}\}$，$\omega^2=c^2k^2$，$\mathbf k\cdot\mathbf E_0=0$。
+reference_answer: 在无源真空中 $\nabla^2\mathbf E-c^{-2}\partial_t^2\mathbf E=0$。单色平面波可写 $\mathbf E=\Re\{\mathbf E_0e^{i(\mathbf
+  k\cdot\mathbf r-\omega t)}\}$，$\omega^2=c^2k^2$，$\mathbf k\cdot\mathbf E_0=0$。
 response:
   format: plain_text
   required: true
@@ -47,3 +56,19 @@ grading:
 feedback:
   correct: 对照参考答案核对步骤、条件和结论．
   incorrect: 先核对自评要点，再用解析检查遗漏．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c2fb16ccb8c85819d8d267939642fbdc5aa3d4f8abd958facff87cbe8859408e
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c2fb16ccb8c85819d8d267939642fbdc5aa3d4f8abd958facff87cbe8859408e
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c2fb16ccb8c85819d8d267939642fbdc5aa3d4f8abd958facff87cbe8859408e

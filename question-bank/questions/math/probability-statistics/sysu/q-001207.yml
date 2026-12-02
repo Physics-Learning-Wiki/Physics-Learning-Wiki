@@ -1,10 +1,12 @@
 schema_version: 3
 id: q-001207
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.probability-statistics
+concepts:
+- statistics.event-probability
 type: free_response
 choice_order: fixed
 stem: '**三、1（10分）**
@@ -29,6 +31,10 @@ grading:
     label: 推理及结论完整正确
     points: 1
 reference_answer: $25/69$。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/09/02/2019%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
@@ -41,3 +47,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 甲车间提供次品的概率为 $0.0125$，全部次品概率为 $0.0345$，后验概率为 $25/69$．
+  incorrect: 将各车间的产量占比乘各自次品率，只有分母要把三项相加．分子取甲车间对应的一项．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:af105d5f2c1f56ae4abc7bf2294e76d5c01d4eecf9bce4ca5eecaba39ec7d961
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:af105d5f2c1f56ae4abc7bf2294e76d5c01d4eecf9bce4ca5eecaba39ec7d961
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:af105d5f2c1f56ae4abc7bf2294e76d5c01d4eecf9bce4ca5eecaba39ec7d961

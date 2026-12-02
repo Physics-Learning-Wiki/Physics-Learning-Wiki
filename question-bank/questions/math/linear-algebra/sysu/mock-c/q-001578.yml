@@ -1,11 +1,13 @@
 schema_version: 3
 id: q-001578
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.linear-systems
+- linalg.determinant
 choice_order: fixed
 stem: '**一.1（4分）**
 
@@ -15,6 +17,10 @@ authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -46,3 +52,19 @@ solution: 非零矩阵 $B$ 至少有一列为非零向量，被 $A$ 消去，故
 feedback:
   correct: 可将结果代回原方程或相应定义。
   incorrect: 请核对题干与解答中的关键条件。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:0708365911332122daa6ad6d825b96174ba5b36a70b30aaa6c32b6d528a1fce0
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:0708365911332122daa6ad6d825b96174ba5b36a70b30aaa6c32b6d528a1fce0
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:0708365911332122daa6ad6d825b96174ba5b36a70b30aaa6c32b6d528a1fce0

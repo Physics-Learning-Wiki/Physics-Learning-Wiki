@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001295
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.eigenvalues
 type: free_response
 choice_order: fixed
 stem: '**九（6 分）**
@@ -10,6 +14,10 @@ stem: '**九（6 分）**
 
   求 $A=\begin{pmatrix}0&0&1\\x&1&y\\1&0&0\end{pmatrix}$ 的特征值，讨论 $A$ 可对角化时 $x,y$ 应满足的条件。'
 solution: 沿特征行列式中间一列展开得 $(t-1)^2(t+1)$。对 $Av=v$，有 $v_1=v_3$ 和 $(x+y)v_1=0$。若 $x+y=0$，特征空间二维；否则仅一维。
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 600
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: $\lambda=1$（二重）与 $-1$。可对角化当且仅当 $x+
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:004f96c3617776db81b8b6ed7a9c23119ce83a478f67c07687e64f9b1ee20194
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:004f96c3617776db81b8b6ed7a9c23119ce83a478f67c07687e64f9b1ee20194
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:004f96c3617776db81b8b6ed7a9c23119ce83a478f67c07687e64f9b1ee20194

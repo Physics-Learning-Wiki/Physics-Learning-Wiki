@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001341
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.matrix-operations
 type: single_choice
 choice_order: fixed
 stem: '**二、选择题 6（4 分）**
@@ -10,6 +14,10 @@ stem: '**二、选择题 6（4 分）**
 
   $A,B$ 是 $n$ 阶矩阵，下列何项总成立？'
 solution: 矩阵积的转置交换因子顺序；其余断言分别缺少可交换性、可逆性或阶数奇偶条件。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -39,3 +47,19 @@ feedback:
     B: 与解析所得结论不符。
     C: 与解析所得结论不符。
     D: 符合上述推导。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:de674f8353fdd789c2414b5e51097dd9193eda0a46507b1640c96b669752429d
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:de674f8353fdd789c2414b5e51097dd9193eda0a46507b1640c96b669752429d
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:de674f8353fdd789c2414b5e51097dd9193eda0a46507b1640c96b669752429d

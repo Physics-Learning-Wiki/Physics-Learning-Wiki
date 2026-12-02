@@ -1,11 +1,13 @@
 schema_version: 3
 id: q-001553
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.image-kernel
+- linalg.linear-systems
 choice_order: fixed
 stem: '**一.4（3分）**
 
@@ -15,6 +17,10 @@ authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -36,3 +42,19 @@ feedback:
   choices:
     A: 正确。零空间只含零向量正是列向量无非平凡零线性组合的定义。
     B: 此项并非题设下的正确选择。核对解答给出的判据。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3e918a119d2a652afcb4daea662d2096af632c08e63a734cab644ecdfa8cec82
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3e918a119d2a652afcb4daea662d2096af632c08e63a734cab644ecdfa8cec82
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3e918a119d2a652afcb4daea662d2096af632c08e63a734cab644ecdfa8cec82

@@ -1,22 +1,28 @@
 schema_version: 3
 id: q-001566
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.change-of-basis
+- linalg.basis-coordinates
 choice_order: fixed
 stem: '**九（10分）**
 
 
-  已知四维向量空间$R^{4}$的两个基： （Ⅰ）$\alpha _{1}=(1,1,2,1),$ $\alpha _{2}=(0,2,1,2)$， $\alpha _{3}=(0,0,3,1)$ $\alpha
-  _{4}=(0,0,0,1)$； （Ⅱ）$\beta _{1}=(1,-1,0,0)$ $\beta _{2}=(1,0,0,0)$， $\beta _{3}=(0,0,2,1)$ $\beta _{4}=(0,0,3,2)$；
-  且向量$\alpha$在基（Ⅰ）下的坐标为$(0,-3,-1,1)$，求： 由基（Ⅱ）到基（Ⅰ）的过渡矩阵； 向量$\alpha$在基（Ⅱ）下的坐标。'
+  已知四维向量空间$R^{4}$的两个基： （Ⅰ）$\alpha _{1}=(1,1,2,1),$ $\alpha _{2}=(0,2,1,2)$， $\alpha _{3}=(0,0,3,1)$ $\alpha _{4}=(0,0,0,1)$；
+  （Ⅱ）$\beta _{1}=(1,-1,0,0)$ $\beta _{2}=(1,0,0,0)$， $\beta _{3}=(0,0,2,1)$ $\beta _{4}=(0,0,3,2)$； 且向量$\alpha$在基（Ⅰ）下的坐标为$(0,-3,-1,1)$，求：
+  由基（Ⅱ）到基（Ⅰ）的过渡矩阵； 向量$\alpha$在基（Ⅱ）下的坐标。'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 480
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -49,3 +55,19 @@ solution: 以两组基向量分别为列组成 $U,V$，逐列解 $Vc_j=\alpha_j$
 feedback:
   correct: 可将结果代回原方程或相应定义。
   incorrect: 请核对题干与解答中的关键条件。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:cd3f1fc54eee0e5d6a3eeef12bf2b0b569d1577a40a8eb47ba84a7d5766b52d3
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:cd3f1fc54eee0e5d6a3eeef12bf2b0b569d1577a40a8eb47ba84a7d5766b52d3
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:cd3f1fc54eee0e5d6a3eeef12bf2b0b569d1577a40a8eb47ba84a7d5766b52d3

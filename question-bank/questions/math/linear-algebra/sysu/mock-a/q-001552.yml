@@ -1,11 +1,13 @@
 schema_version: 3
 id: q-001552
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.matrix-operations
+- linalg.inner-product
 choice_order: fixed
 stem: '**一.3（3分）**
 
@@ -15,6 +17,10 @@ authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 2
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 360
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -36,3 +42,19 @@ feedback:
   choices:
     A: 正确。任意 $x$ 满足 $\|Ax\|^2=x^TA^2x=0$，故线性映射恒为零。
     B: 此项并非题设下的正确选择。核对解答给出的判据。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:7acdbbfd45f52876d9badee651fe4615c244110b6b5e17e9a5b749e6167cb70a
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:7acdbbfd45f52876d9badee651fe4615c244110b6b5e17e9a5b749e6167cb70a
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:7acdbbfd45f52876d9badee651fe4615c244110b6b5e17e9a5b749e6167cb70a

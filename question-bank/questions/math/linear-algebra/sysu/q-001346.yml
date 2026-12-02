@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001346
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.linear-systems
 type: free_response
 choice_order: fixed
 stem: '**三、解答题 1（10 分）**
@@ -10,6 +14,10 @@ stem: '**三、解答题 1（10 分）**
 
   讨论 $\begin{pmatrix}a&1&1\\1&a&1\\1&1&a\end{pmatrix}x=(1,a,a^2)^T$ 何时无解、有唯一解、有无穷多解，并求无穷多解时的通解。'
 solution: 行列式为 $(a-1)^2(a+2)$。$a=-2$ 时三行相加左边为零而右边为3，不相容；$a=1$ 时仅余独立条件 $x_1+x_2+x_3=1$。
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 600
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: $a=-2$ 无解，$a=1$ 时 $x=(1-s-t,s,t)^T$；其余有唯一�
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:9a26d77a61bc9d0036ad3ddfa0c363e48fffa48ce66f758983e84bc6546a7a62
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:9a26d77a61bc9d0036ad3ddfa0c363e48fffa48ce66f758983e84bc6546a7a62
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:9a26d77a61bc9d0036ad3ddfa0c363e48fffa48ce66f758983e84bc6546a7a62

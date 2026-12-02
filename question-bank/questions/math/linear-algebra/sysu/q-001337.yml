@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001337
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.linear-systems
+- linalg.determinant
 type: single_choice
 choice_order: fixed
 stem: '**二、选择题 2（4 分）**
@@ -10,6 +15,10 @@ stem: '**二、选择题 2（4 分）**
 
   $\lambda x-y=a,\ -x+\lambda y=b$ 有唯一解时，$\lambda$ 满足什么条件？'
 solution: 系数行列式为 $\lambda^2-1$，非零即唯一可解。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -39,3 +48,19 @@ feedback:
     B: 与解析所得结论不符。
     C: 与解析所得结论不符。
     D: 符合上述推导。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:4ace2447d52c765d5ae4dc5f1413e29d2496b209f06348fcdfe93a52a6e1a581
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:4ace2447d52c765d5ae4dc5f1413e29d2496b209f06348fcdfe93a52a6e1a581
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:4ace2447d52c765d5ae4dc5f1413e29d2496b209f06348fcdfe93a52a6e1a581

@@ -1,11 +1,13 @@
 schema_version: 3
 id: q-001569
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.basis-coordinates
+- linalg.linear-systems
 choice_order: fixed
 stem: '**一.3（5分）**
 
@@ -15,6 +17,10 @@ authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -46,3 +52,19 @@ solution: 任取一组表示，在第一系数上加 $t$ 并在第三系数上�
 feedback:
   correct: 可将结果代回原方程或相应定义。
   incorrect: 请核对题干与解答中的关键条件。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6a7991a0d274466d0b0c8b0523f65b1c75d41cbd9482ad24fc11235289d49a1f
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6a7991a0d274466d0b0c8b0523f65b1c75d41cbd9482ad24fc11235289d49a1f
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6a7991a0d274466d0b0c8b0523f65b1c75d41cbd9482ad24fc11235289d49a1f

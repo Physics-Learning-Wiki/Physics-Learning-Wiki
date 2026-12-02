@@ -1,20 +1,26 @@
 schema_version: 3
 id: q-001605
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.change-of-basis
+- linalg.eigenvalues
 choice_order: fixed
-stem: |-
-  **二.5（2分）**
+stem: '**二.5（2分）**
 
-  原题为单选：“若 $n$ 阶矩阵 $A$ 与 $B$ 相似，则（　）。” A：它们的特征矩阵相同；B：它们具有相同的特征向量；C：它们具有相同的特征矩阵；D：存在可逆矩阵 $C$ 使 $C^TAC=B$。保留原选项，说明按字面是否有成立项。
+
+  原题为单选：“若 $n$ 阶矩阵 $A$ 与 $B$ 相似，则（　）。” A：它们的特征矩阵相同；B：它们具有相同的特征向量；C：它们具有相同的特征矩阵；D：存在可逆矩阵 $C$ 使 $C^TAC=B$。保留原选项，说明按字面是否有成立项。'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 2
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 150
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,7 +48,24 @@ grading:
     label: 结论及推导与核对说明相符；若原卷有歧义，能区分两种读法。
     points: 1
 reference_answer: 没有必然成立的选项。附解选 A，若将“特征矩阵”改作“特征多项式”才正确，但原卷没有这样写。
-solution: 相似定义是 $B=P^{-1}AP$；故 $\lambda I-A$ 与 $\lambda I-B$ 相似，但未必相等。相似不要求原坐标下特征向量相同，也不保证合同。例如 $A=\operatorname{diag}(1,2)$ 经上三角剪切相似变换可得非对称 $B$，但 $C^TAC$ 始终对称。A/C 原文重复，本题改为保留选项、自评理由，不自动判错。
+solution: 相似定义是 $B=P^{-1}AP$；故 $\lambda I-A$ 与 $\lambda I-B$ 相似，但未必相等。相似不要求原坐标下特征向量相同，也不保证合同。例如 $A=\operatorname{diag}(1,2)$
+  经上三角剪切相似变换可得非对称 $B$，但 $C^TAC$ 始终对称。A/C 原文重复，本题改为保留选项、自评理由，不自动判错。
 feedback:
   correct: 核对结论及解题步骤。
   incorrect: 对照解析检查运算及论证。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3238012b08987d2c7b6e5181cf9d54b35290b888fad0827c27029efd52a9c154
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3238012b08987d2c7b6e5181cf9d54b35290b888fad0827c27029efd52a9c154
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3238012b08987d2c7b6e5181cf9d54b35290b888fad0827c27029efd52a9c154

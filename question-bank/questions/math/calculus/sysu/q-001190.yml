@@ -1,10 +1,12 @@
 schema_version: 3
 id: q-001190
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.calculus
+concepts:
+- calculus.power-series
 type: free_response
 choice_order: fixed
 stem: '**第7题（回忆版）**
@@ -29,6 +31,10 @@ grading:
     label: 推理及结论完整正确
     points: 1
 reference_answer: $R=+\infty$，和为 $(x^2+x)e^x$。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://azenann.github.io/sysuclass/courses/math-analysis/resources/
@@ -41,3 +47,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 比值法给出无限收敛半径．将 $n^2$ 拆成 $n(n-1)+n$，两部分分别给出 $x^2e^x$ 与 $xe^x$．
+  incorrect: 先做比值检验．求和时把 $n(n-1)$ 和 $n$ 分别约入 $n!$，再平移指标与指数级数对照．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:18cbee1648850ed3a1d9a501564aadbbbab10141bb5d86de18fe06bde7818760
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:18cbee1648850ed3a1d9a501564aadbbbab10141bb5d86de18fe06bde7818760
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:18cbee1648850ed3a1d9a501564aadbbbab10141bb5d86de18fe06bde7818760

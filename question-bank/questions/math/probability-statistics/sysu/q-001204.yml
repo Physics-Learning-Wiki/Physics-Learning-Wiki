@@ -1,10 +1,13 @@
 schema_version: 3
 id: q-001204
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.probability-statistics
+concepts:
+- statistics.moments-and-correlation
+- statistics.one-dimensional-random-variables-and-distributions
 type: free_response
 choice_order: fixed
 stem: '**二、6（4分）**
@@ -29,6 +32,10 @@ grading:
     label: 推理及结论完整正确
     points: 1
 reference_answer: $0.7$。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/09/02/2019%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
@@ -41,3 +48,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 两个正态分量的均值分别为 $0$ 和 $1$，按权重加权得到均值 $0.7$．
+  incorrect: 把分布函数读成两个分量的混合．$\Phi((x-1)/2)$ 对应均值为 $1$、标准差为 $2$ 的正态分量．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8e6404e847fa1647be8d3019eb1518559fa60474e725e98c9c94160d41973108
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8e6404e847fa1647be8d3019eb1518559fa60474e725e98c9c94160d41973108
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8e6404e847fa1647be8d3019eb1518559fa60474e725e98c9c94160d41973108

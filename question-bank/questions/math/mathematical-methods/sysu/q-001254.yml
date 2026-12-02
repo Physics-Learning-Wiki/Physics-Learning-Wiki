@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001254
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.differential-equations
+concepts:
+- math.diffusion-equation
 type: single_choice
 choice_order: fixed
 stem: '**一、选择题 4（5 分）**
@@ -10,6 +14,10 @@ stem: '**一、选择题 4（5 分）**
 
   一维金属细杆上有直流电流 $I$ 通过，在热传导定解问题中，$I$ 的影响表现为哪一项？'
 solution: 电阻产生焦耳热，单位长度发热率为 $I^2$ 乘单位长度电阻。热量在杆内产生，因此进入体热源项。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/09/2010-2016%E5%AD%A6%E5%B9%B4%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
@@ -39,3 +47,19 @@ feedback:
     B: 符合上述推导。
     C: 与解析所得结论不符。
     D: 与解析所得结论不符。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6a542446ca73b32887cbba2da32fa8caff91d4a77231b70adc5b7457fb3c8dbc
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6a542446ca73b32887cbba2da32fa8caff91d4a77231b70adc5b7457fb3c8dbc
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6a542446ca73b32887cbba2da32fa8caff91d4a77231b70adc5b7457fb3c8dbc

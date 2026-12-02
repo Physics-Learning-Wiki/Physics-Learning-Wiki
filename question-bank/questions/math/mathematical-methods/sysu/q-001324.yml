@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001324
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.transforms
+concepts:
+- math.generalized-functions
+- math.fourier-method
 type: single_choice
 choice_order: fixed
 stem: '**一、选择题 8（5 分）**
@@ -10,6 +15,10 @@ stem: '**一、选择题 8（5 分）**
 
   $\sqrt{2\pi}\,\delta(x^2-1)$ 的傅里叶变换是哪项？'
 solution: 按与选项匹配的对称归一化，$\delta(x^2-1)=[\delta(x-1)+\delta(x+1)]/2$，其两指数贡献平均为 $\cos k$。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
@@ -39,3 +48,19 @@ feedback:
     B: 符合上述推导。
     C: 与解析所得结论不符。
     D: 与解析所得结论不符。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:fdd5db7d6e767333fcc528668a1520014745bddbc6e41359a8c081576b208255
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:fdd5db7d6e767333fcc528668a1520014745bddbc6e41359a8c081576b208255
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:fdd5db7d6e767333fcc528668a1520014745bddbc6e41359a8c081576b208255

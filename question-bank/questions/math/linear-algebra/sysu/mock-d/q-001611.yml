@@ -1,20 +1,26 @@
 schema_version: 3
 id: q-001611
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.inner-product
+- linalg.basis-coordinates
 choice_order: fixed
-stem: |-
-  **三.6（9分）**
+stem: '**三.6（9分）**
 
-  依序把 $\alpha_1=(1,1,1)^T,\alpha_2=(-1,0,-1)^T,\alpha_3=(1,2,-3)^T$ 正交单位化，用结果表示 $\alpha=(3,2,1)^T$。
+
+  依序把 $\alpha_1=(1,1,1)^T,\alpha_2=(-1,0,-1)^T,\alpha_3=(1,2,-3)^T$ 正交单位化，用结果表示 $\alpha=(3,2,1)^T$。'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,7 +48,24 @@ grading:
     label: 结论及推导与核对说明相符；若原卷有歧义，能区分两种读法。
     points: 1
 reference_answer: $e_1=(1,1,1)^T/\sqrt3,\ e_2=(-1,2,-1)^T/\sqrt6,\ e_3=(1,0,-1)^T/\sqrt2$；$\alpha=2\sqrt3\,e_1+\sqrt2\,e_3$。
-solution: 减去在前面各方向的投影，施密特正交化给 $\alpha_2^\perp=(-1,2,-1)^T/3,\ \alpha_3^\perp=(2,0,-2)^T$。单位化后各系数即 $\alpha\cdot e_j$。附解单位化的 $e_3$ 末项误写正号，与其自己前一步不符。
+solution: 减去在前面各方向的投影，施密特正交化给 $\alpha_2^\perp=(-1,2,-1)^T/3,\ \alpha_3^\perp=(2,0,-2)^T$。单位化后各系数即 $\alpha\cdot e_j$。附解单位化的
+  $e_3$ 末项误写正号，与其自己前一步不符。
 feedback:
   correct: 核对结论及解题步骤。
   incorrect: 对照解析检查运算及论证。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c3f8aa62abba607b321cf5f3b02cdeed8a62bc8b89017221df2548b51cf65465
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c3f8aa62abba607b321cf5f3b02cdeed8a62bc8b89017221df2548b51cf65465
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c3f8aa62abba607b321cf5f3b02cdeed8a62bc8b89017221df2548b51cf65465

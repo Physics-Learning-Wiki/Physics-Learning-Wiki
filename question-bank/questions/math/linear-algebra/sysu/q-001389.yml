@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001389
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.eigenvalues
 type: free_response
 choice_order: fixed
 stem: '**三、计算 2（9 分）**
@@ -10,6 +14,10 @@ stem: '**三、计算 2（9 分）**
 
   $A=\begin{pmatrix}2&-3\\1&-2\end{pmatrix}$，求可逆矩阵 $P$ 使 $P^{-1}AP$ 为对角阵。'
 solution: 特征值为 $\pm1$。以每个特征空间的非零向量为列组成 $P$，即可得到 $AP=PD$。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: $P=$ $\left(\begin{matrix}1 & 3\\1 & 1\end{matrix}\right)$，�
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3c7f4656964102504d9f1038369c58a844f572e52944b743700c66496f574f9b
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3c7f4656964102504d9f1038369c58a844f572e52944b743700c66496f574f9b
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3c7f4656964102504d9f1038369c58a844f572e52944b743700c66496f574f9b

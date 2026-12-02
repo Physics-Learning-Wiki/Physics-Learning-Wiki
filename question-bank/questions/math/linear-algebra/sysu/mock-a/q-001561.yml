@@ -1,21 +1,26 @@
 schema_version: 3
 id: q-001561
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.linear-systems
 choice_order: fixed
 stem: '**五（15分）**
 
 
-  $\lambda$取何实值时，线性方程组 $\left\{\begin{matrix}\lambda x_{1}-x_{2}=\lambda \\ \lambda x_{2}-x_{3}=\lambda \\
-  \lambda x_{3}-x_{4}=\lambda \\ -x_{1}+\lambda x_{4}=\lambda \end{matrix}\right.$ 有唯一解、无穷多解、无解？在有无穷多解的情况求通解。'
+  $\lambda$取何实值时，线性方程组 $\left\{\begin{matrix}\lambda x_{1}-x_{2}=\lambda \\ \lambda x_{2}-x_{3}=\lambda \\ \lambda x_{3}-x_{4}=\lambda
+  \\ -x_{1}+\lambda x_{4}=\lambda \end{matrix}\right.$ 有唯一解、无穷多解、无解？在有无穷多解的情况求通解。'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 600
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -47,3 +52,19 @@ solution: 系数行列式为 $\lambda^4-1$。$\lambda=1$ 时四式相加得 $0=4
 feedback:
   correct: 可将结果代回原方程或相应定义。
   incorrect: 请核对题干与解答中的关键条件。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:d3a2f44311060618f8d4102cf4048bf893d4a681cab4377329dc98b89c103e9e
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:d3a2f44311060618f8d4102cf4048bf893d4a681cab4377329dc98b89c103e9e
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:d3a2f44311060618f8d4102cf4048bf893d4a681cab4377329dc98b89c103e9e

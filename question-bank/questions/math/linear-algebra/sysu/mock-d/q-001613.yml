@@ -1,20 +1,27 @@
 schema_version: 3
 id: q-001613
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.determinant
+- linalg.linear-systems
+- linalg.image-kernel
 choice_order: fixed
-stem: |-
-  **四.1（7分）**
+stem: '**四.1（7分）**
 
-  设 $A$ 为 $n\ge2$ 阶方阵，$r(A)=n-1$。证明其伴随矩阵 $A^*$ 的秩为1。
+
+  设 $A$ 为 $n\ge2$ 阶方阵，$r(A)=n-1$。证明其伴随矩阵 $A^*$ 的秩为1。'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 2
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 360
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -46,3 +53,19 @@ solution: 由 $\det A=0$ 知 $AA^*=0$，所以 $A^*$ 的列都在 $A$ 的一维�
 feedback:
   correct: 核对结论及解题步骤。
   incorrect: 对照解析检查运算及论证。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8f1f33c5016eff7fd966de47abbbf1993e8ceaca02b6ffee2d3f2e0760fa7684
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8f1f33c5016eff7fd966de47abbbf1993e8ceaca02b6ffee2d3f2e0760fa7684
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8f1f33c5016eff7fd966de47abbbf1993e8ceaca02b6ffee2d3f2e0760fa7684

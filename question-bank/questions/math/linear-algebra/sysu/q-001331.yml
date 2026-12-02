@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001331
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.basis-coordinates
+- linalg.linear-systems
 type: free_response
 choice_order: fixed
 stem: '**一、填空题 4（4 分）**
@@ -10,6 +15,10 @@ stem: '**一、填空题 4（4 分）**
 
   $x_1\alpha_1+\cdots+x_n\alpha_n=\beta$ 有解的充要条件是什么？'
 solution: 解的各分量就是表示该线性组合的系数，存在性等价。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +51,19 @@ reference_answer: $\beta\in\operatorname{span}\{\alpha_1,\dots,\alpha_n\}$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:0e7f1d2cfe0a2034607b44239ec507cee03df7773dde06b8c73c682651d72c17
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:0e7f1d2cfe0a2034607b44239ec507cee03df7773dde06b8c73c682651d72c17
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:0e7f1d2cfe0a2034607b44239ec507cee03df7773dde06b8c73c682651d72c17

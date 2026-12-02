@@ -1,15 +1,25 @@
 schema_version: 3
 id: q-001262
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.differential-equations
+concepts:
+- math.wave-equation
+- math.boundary-data
 type: free_response
 choice_order: fixed
 stem: '**三、计算题 2（20 分）**
 
 
   均匀弹性细杆长 $l$，$x=0$ 端固定，$x=l$ 端被压缩至 $x=l-d$（不超过弹性限度）并保持静止。$t=0$ 放开该端。求 $t>0$ 时的纵向位移 $u(x,t)$。'
-solution: 以未受力的杆为参考，均匀静压给出 $u(x,0)=-dx/l$、$u_t(x,0)=0$。释放后 $u_{tt}=c^2u_{xx}$、$u(0,t)=0$、$u_x(l,t)=0$。混合边界本征函数为 $\sin(k_nx)$，范数平方为 $l/2$。初位移的系数 $-(2d/l^2)\int_0^l x\sin(k_nx)\,dx=-2d(-1)^n/(l^2k_n^2)$。零初速度只保留余弦时间因子。
+solution: 以未受力的杆为参考，均匀静压给出 $u(x,0)=-dx/l$、$u_t(x,0)=0$。释放后 $u_{tt}=c^2u_{xx}$、$u(0,t)=0$、$u_x(l,t)=0$。混合边界本征函数为 $\sin(k_nx)$，范数平方为
+  $l/2$。初位移的系数 $-(2d/l^2)\int_0^l x\sin(k_nx)\,dx=-2d(-1)^n/(l^2k_n^2)$。零初速度只保留余弦时间因子。
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 660
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/09/2010-2016%E5%AD%A6%E5%B9%B4%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
@@ -42,3 +52,19 @@ reference_answer: 令波速为 $c$、$k_n=(n+\tfrac12)\pi/l$，则 $u(x,t)=-\fra
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:67e29aebb6ac9a4c7a9b96c275e0264f71dac580b916801ae0f74a5a0b46a2aa
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:67e29aebb6ac9a4c7a9b96c275e0264f71dac580b916801ae0f74a5a0b46a2aa
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:67e29aebb6ac9a4c7a9b96c275e0264f71dac580b916801ae0f74a5a0b46a2aa

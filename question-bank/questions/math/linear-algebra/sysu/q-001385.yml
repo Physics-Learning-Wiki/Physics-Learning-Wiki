@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001385
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.quadratic-forms
 type: free_response
 choice_order: fixed
 stem: '**二、填空题 3（3 分）**
@@ -10,6 +14,10 @@ stem: '**二、填空题 3（3 分）**
 
   $x_1^2+2x_2^2-3x_3^2$ 的正惯性指数是多少？'
 solution: 所给表达式已对角化，含两个正平方项。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: $2$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:b997c7b3ca193d7d503e47a4c48902f2077c7194076b99d88a0666dcd82572c4
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:b997c7b3ca193d7d503e47a4c48902f2077c7194076b99d88a0666dcd82572c4
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:b997c7b3ca193d7d503e47a4c48902f2077c7194076b99d88a0666dcd82572c4

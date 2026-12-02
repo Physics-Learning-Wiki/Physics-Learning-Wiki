@@ -2,7 +2,7 @@ schema_version: 1
 id: electromagnetism.sysu-electrodynamics-2018-term2-final-a
 title: 中山大学电动力学 2018 学年第 2 学期期末 A 卷
 description: 按两页原卷照片收录全部 6 道大题、100 分。文件名写的是 2019，学期按卷头。
-status: draft
+status: published
 exam:
   kind: course
   school: 中山大学

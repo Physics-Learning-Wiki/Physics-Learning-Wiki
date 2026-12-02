@@ -1,15 +1,26 @@
 schema_version: 3
 id: q-001270
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.matrix-representation
+- linalg.change-of-basis
 type: free_response
 choice_order: fixed
 stem: '**第 8 题（12 分）**
 
 
-  在 $\mathbb R^3$ 中，标准基 $e_1,e_2,e_3$ 满足 $Te_1=(-1,1,0)^T,\ Te_2=(2,1,1)^T,\ Te_3=(0,-1,-1)^T$。求 $T$ 在标准基以及按序排列的基 $(1,1,1)^T,(1,1,0)^T,(1,0,0)^T$ 下的矩阵 $A,B$。'
-solution: 将 $Te_i$ 按列排成 $A$。新基按列排成 $P=$ $\left(\begin{matrix}1 & 1 & 1\\1 & 1 & 0\\1 & 0 & 0\end{matrix}\right)$，因 $AP=PB$，可得 $B=P^{-1}AP$。
+  在 $\mathbb R^3$ 中，标准基 $e_1,e_2,e_3$ 满足 $Te_1=(-1,1,0)^T,\ Te_2=(2,1,1)^T,\ Te_3=(0,-1,-1)^T$。求 $T$ 在标准基以及按序排列的基 $(1,1,1)^T,(1,1,0)^T,(1,0,0)^T$
+  下的矩阵 $A,B$。'
+solution: 将 $Te_i$ 按列排成 $A$。新基按列排成 $P=$ $\left(\begin{matrix}1 & 1 & 1\\1 & 1 & 0\\1 & 0 & 0\end{matrix}\right)$，因 $AP=PB$，可得
+  $B=P^{-1}AP$。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -38,7 +49,24 @@ grading:
   - id: complete
     label: 所求结果及必要理由正确
     points: 1
-reference_answer: $A=$ $\left(\begin{matrix}-1 & 2 & 0\\1 & 1 & -1\\0 & 1 & -1\end{matrix}\right)$，$B=$ $\left(\begin{matrix}0 & 1 & 0\\1 & 1 & 1\\0 & -1 & -2\end{matrix}\right)$。
+reference_answer: $A=$ $\left(\begin{matrix}-1 & 2 & 0\\1 & 1 & -1\\0 & 1 & -1\end{matrix}\right)$，$B=$ $\left(\begin{matrix}0
+  & 1 & 0\\1 & 1 & 1\\0 & -1 & -2\end{matrix}\right)$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:811ca03ebff7b021e9a437dfb1faaf9c3254e2d2a0f7a82e651cb5e6f00e5745
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:811ca03ebff7b021e9a437dfb1faaf9c3254e2d2a0f7a82e651cb5e6f00e5745
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:811ca03ebff7b021e9a437dfb1faaf9c3254e2d2a0f7a82e651cb5e6f00e5745

@@ -1,7 +1,7 @@
 schema_version: 1
 id: math.calculus.sysu-2019-2020-term1-a-addendum
 title: 中山大学高等数学一 2019–2020 学年第 1 学期期末 A 卷补遗（第十至十三题）
-status: draft
+status: published
 description: math.calculus.sysu-2019-2020-term1-a 已整理原题一至九，共12条独立问题。本补遗续录同卷后四题，不重复前九题，也不是独立整卷。原十三题所求变量与附解不一致，题内分别说明两种读法。
 tags:
 - 中山大学

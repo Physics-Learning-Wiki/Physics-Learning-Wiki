@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001312
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.singularities
 type: free_response
 choice_order: fixed
 stem: '**二、填空题 5（3 分）**
@@ -10,6 +14,10 @@ stem: '**二、填空题 5（3 分）**
 
   求 $\pi\cot(\pi z)/(z^2+a^2)$ 的奇点。'
 solution: $\cot(\pi z)$ 在整数为一阶极点且在半整数有简单零点。若允许复参数，分母的根与整数重合时极点叠加，与半整数重合时简单零点抵消；原题未指定参数域。
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 600
 provenance:
   type: adapted
   source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
@@ -42,3 +50,19 @@ reference_answer: 对实非零 $a$，奇点为整数和 $\pm ia$，全为一阶�
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:807101cbb302b997dea77378425c2067c54e64c77cbfcd0f38a7ad5f408cf5d0
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:807101cbb302b997dea77378425c2067c54e64c77cbfcd0f38a7ad5f408cf5d0
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:807101cbb302b997dea77378425c2067c54e64c77cbfcd0f38a7ad5f408cf5d0

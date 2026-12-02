@@ -1,20 +1,26 @@
 schema_version: 3
 id: q-001616
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.basis-coordinates
+- linalg.linear-systems
 choice_order: fixed
-stem: |-
-  **一.3（2分）**
+stem: '**一.3（2分）**
 
-  设 $A,B$ 均为 $m\times n$ 矩阵，若 $A$ 的每个列向量都可由 $B$ 的列向量组表示，则两矩阵的秩有何关系？
+
+  设 $A,B$ 均为 $m\times n$ 矩阵，若 $A$ 的每个列向量都可由 $B$ 的列向量组表示，则两矩阵的秩有何关系？'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -46,3 +52,19 @@ solution: $\operatorname{im}A\subseteq\operatorname{im}B$。取子空间的维�
 feedback:
   correct: 核对结论及解题步骤。
   incorrect: 对照解析检查运算及论证。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:40ca71e9d0183d3ecba8cfb60cf50c295c2d90079001835a7debbf41153528f7
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:40ca71e9d0183d3ecba8cfb60cf50c295c2d90079001835a7debbf41153528f7
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:40ca71e9d0183d3ecba8cfb60cf50c295c2d90079001835a7debbf41153528f7

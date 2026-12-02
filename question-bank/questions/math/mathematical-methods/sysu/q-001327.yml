@@ -1,15 +1,25 @@
 schema_version: 3
 id: q-001327
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.transforms
+concepts:
+- math.generalized-functions
+- math.fourier-method
 type: free_response
 choice_order: fixed
 stem: '**二、计算题 3（20 分）**
 
 
   $F(k)=\int_{-\infty}^\infty\cos[k(x^2-1)]/(1+x^4)\,dx$。求 $\int_{-\infty}^\infty F(k)\,dk$。'
-solution: 令 $u=x^2-1$ 并合并正负半轴，则 $F(k)=\int_{-1}^\infty h(u)\cos(ku)du$，$h(u)=1/[\sqrt{1+u}(1+(1+u)^2)]$。将 $h$ 在 $u<-1$ 延零，它可积且在零邻域光滑。Fourier 反演（Dirichlet 积分）给出对称积分 $2\pi h(0)=\pi$。其余处的可积端点奇性不破坏零点的局部反演。
+solution: 令 $u=x^2-1$ 并合并正负半轴，则 $F(k)=\int_{-1}^\infty h(u)\cos(ku)du$，$h(u)=1/[\sqrt{1+u}(1+(1+u)^2)]$。将 $h$ 在 $u<-1$ 延零，它可积且在零邻域光滑。Fourier
+  反演（Dirichlet 积分）给出对称积分 $2\pi h(0)=\pi$。其余处的可积端点奇性不破坏零点的局部反演。
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 600
 provenance:
   type: adapted
   source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
@@ -42,3 +52,19 @@ reference_answer: $\pi$（按通常对称截断的反演极限）。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c030120772ab5349bedaca9783467adacae40c9d728afeab617f81ab37c7531b
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c030120772ab5349bedaca9783467adacae40c9d728afeab617f81ab37c7531b
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c030120772ab5349bedaca9783467adacae40c9d728afeab617f81ab37c7531b

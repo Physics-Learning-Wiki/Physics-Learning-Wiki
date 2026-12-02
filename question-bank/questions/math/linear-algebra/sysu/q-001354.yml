@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001354
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.basis-coordinates
+- linalg.linear-systems
 type: free_response
 choice_order: fixed
 stem: '**二、计算 1**
@@ -10,6 +15,10 @@ stem: '**二、计算 1**
 
   将列向量按原顺序排成矩阵 $\begin{pmatrix}1&5&3&4\\2&5&1&13\\3&3&2&4\\5&7&4&10\end{pmatrix}$。求向量组的秩和一个极大无关组，并用它表示其余向量。'
 solution: 按行化简得到 $\left(\begin{matrix}1 & 0 & 0 & 1\\0 & 1 & 0 & 3\\0 & 0 & 1 & -4\\0 & 0 & 0 & 0\end{matrix}\right)$。主元列的原向量构成极大无关组，其余向量的系数由对应的非主元列读取。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +51,19 @@ reference_answer: 秩为 3，选取第 1、2、3 列。第4列在所选组中的
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:435c014118211c1e85c8f3c8b578fc3287af282a4cdaa03bb1dc850c8cb24d17
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:435c014118211c1e85c8f3c8b578fc3287af282a4cdaa03bb1dc850c8cb24d17
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:435c014118211c1e85c8f3c8b578fc3287af282a4cdaa03bb1dc850c8cb24d17

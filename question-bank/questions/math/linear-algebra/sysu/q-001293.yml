@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001293
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.linear-systems
 type: free_response
 choice_order: fixed
 stem: '**七（15 分）**
@@ -10,6 +14,10 @@ stem: '**七（15 分）**
 
   求 $k$ 为何值时，$x_1+x_2-x_3=1,\ 2x_1+3x_2+kx_3=3,\ x_1+kx_2+3x_3=2$ 无解、有唯一解、有无穷多解。有解时求全部解。'
 solution: 第二式减首式两倍给出 $x_2+(k+2)x_3=1$，第三式减首式得 $(k-1)x_2+4x_3=1$。消去 $x_2$ 得 $(k-2)(k+3)x_3=k-2$，分别代入 $k=2,-3$ 与一般情形即得。
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 600
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: $k=-3$ 无解；$k=2$ 时 $(x_1,x_2,x_3)=(5s,1-4s,s)$；其余
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:80ec597872aa20b6e2680d08a7992ce626e02ec29fc0c82043652ca0f906ed9b
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:80ec597872aa20b6e2680d08a7992ce626e02ec29fc0c82043652ca0f906ed9b
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:80ec597872aa20b6e2680d08a7992ce626e02ec29fc0c82043652ca0f906ed9b

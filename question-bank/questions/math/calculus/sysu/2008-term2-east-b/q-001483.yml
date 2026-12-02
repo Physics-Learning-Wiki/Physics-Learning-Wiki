@@ -1,11 +1,13 @@
 schema_version: 3
 id: q-001483
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.calculus
-concepts: []
+concepts:
+- calculus.integral
+- calculus.limit
 type: free_response
 choice_order: fixed
 stem: '**三.3（4分）**
@@ -32,11 +34,15 @@ grading:
     label: 基本掌握：推导严密规范，准确得出正确结论
     points: 1
 reference_answer: 反设有远处点列使 $|f|$ 有正下界，一致连续会给出固定长度、固定同号的积分尾段，违背柯西准则。
-solution: 若 $|f(x_n)|\ge2\varepsilon$ 且 $x_n\to\infty$，由一致连续可取固定 $\delta>0$，使 $[x_n,x_n+\delta]$ 上 $f$ 与
-  $f(x_n)$ 同号且绝对值不少于 $\varepsilon$。每段积分绝对值至少 $\varepsilon\delta$，与反常积分收敛矛盾。
+solution: 若 $|f(x_n)|\ge2\varepsilon$ 且 $x_n\to\infty$，由一致连续可取固定 $\delta>0$，使 $[x_n,x_n+\delta]$ 上 $f$ 与 $f(x_n)$ 同号且绝对值不少于
+  $\varepsilon$。每段积分绝对值至少 $\varepsilon\delta$，与反常积分收敛矛盾。
 feedback:
   correct: 可对照参考解答，核对关键等式与适用条件。
   incorrect: 请重读题设，对照解答查找第一个不成立的步骤。
+difficulty: 3
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 540
 provenance:
   type: adapted
   source: https://github.com/gear0803/SEITNoteBook/blob/40603ac4ca82aaca8695293bf2f2a7151ba92449/%E5%8C%97%E5%A4%A7%E7%89%88%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6/%E8%AF%95%E5%8D%B7/%E4%B8%8B%E5%86%8C/%E9%AB%98%E6%95%B0%E4%B8%8B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95/%E4%B8%9C%E6%A0%A1%E5%8C%BA08%E7%BA%A7%E9%AB%98%E6%95%B0%E4%B8%8B%E6%9C%9F%E6%9C%ABB%E5%8D%B7.pdf
@@ -47,3 +53,19 @@ authors:
 - name: OpenAI Codex（GPT-6，转写与解答整理）
   kind: ai
 license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:79ddade233804f0482c63b0fe780e8f51d22280c2b58ae6bfc59759ce9a6ef80
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:79ddade233804f0482c63b0fe780e8f51d22280c2b58ae6bfc59759ce9a6ef80
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:79ddade233804f0482c63b0fe780e8f51d22280c2b58ae6bfc59759ce9a6ef80

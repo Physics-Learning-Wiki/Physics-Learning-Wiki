@@ -42,3 +42,11 @@ linalg.eigenvalues:
   title: 特征值、特征向量与对角化
   topics:
   - math.linear-algebra
+linalg.linear-systems:
+  title: 矩阵的秩与线性方程组
+  topics:
+  - math.linear-algebra
+linalg.quadratic-forms:
+  title: 二次型、合同与正定性
+  topics:
+  - math.linear-algebra

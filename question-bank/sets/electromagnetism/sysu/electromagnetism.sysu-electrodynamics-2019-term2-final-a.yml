@@ -2,7 +2,7 @@ schema_version: 1
 id: electromagnetism.sysu-electrodynamics-2019-term2-final-a
 title: 中山大学电动力学 2019 学年第 2 学期期末 A 卷
 description: 2020 年 6 月 30 日开卷，150 分钟，原卷 7 道大题、100 分。原第七题常数异常并列解释。
-status: draft
+status: published
 exam:
   kind: course
   school: 中山大学

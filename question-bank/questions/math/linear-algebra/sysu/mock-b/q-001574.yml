@@ -1,22 +1,27 @@
 schema_version: 3
 id: q-001574
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.linear-systems
 choice_order: fixed
 stem: '**五（15分）**
 
 
-  $\lambda$取何值时，线性方程组 $\left\{\begin{matrix}(2\lambda +1)x_{1}-\lambda x_{2}+(\lambda +1)x_{3}=\lambda -1
-  \\ (\lambda -2)x_{1}+(\lambda -1)x_{2}+(\lambda -2)x_{3}=\lambda \\ (2\lambda -1)x_{1}+(\lambda -1)x_{2}+(2\lambda
-  -1)x_{3}=\lambda \end{matrix}\right.$ 有唯一解、无解、无穷多解？在有无穷多解时求通解。'
+  $\lambda$取何值时，线性方程组 $\left\{\begin{matrix}(2\lambda +1)x_{1}-\lambda x_{2}+(\lambda +1)x_{3}=\lambda -1 \\ (\lambda -2)x_{1}+(\lambda
+  -1)x_{2}+(\lambda -2)x_{3}=\lambda \\ (2\lambda -1)x_{1}+(\lambda -1)x_{2}+(2\lambda -1)x_{3}=\lambda \end{matrix}\right.$
+  有唯一解、无解、无穷多解？在有无穷多解时求通解。'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 600
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -44,8 +49,24 @@ grading:
     label: 基本掌握：推导严密规范，准确得出正确结论
     points: 1
 reference_answer: $\lambda\notin\{-1,0,1\}$ 时唯一解；$\lambda=0,1$ 时无解；$\lambda=-1$ 时解为 $(1,-1,0)^T+k(-3,-3,5)^T$。
-solution: 行列式为 $\lambda(\lambda-1)(\lambda+1)$。代入零时第2、3式相减可得与第1式矛盾；代入一时第2、3式分别要求 $-x_1-x_3=1$ 和 $x_1+x_3=1$。代入负一后消元得
-  $x_1=1-3x_3/5,\ x_2=-1-3x_3/5$。
+solution: 行列式为 $\lambda(\lambda-1)(\lambda+1)$。代入零时第2、3式相减可得与第1式矛盾；代入一时第2、3式分别要求 $-x_1-x_3=1$ 和 $x_1+x_3=1$。代入负一后消元得 $x_1=1-3x_3/5,\
+  x_2=-1-3x_3/5$。
 feedback:
   correct: 可将结果代回原方程或相应定义。
   incorrect: 请核对题干与解答中的关键条件。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:56f519ad5dd887486ad71fbcf249f935fe7fd2d4f040024fc31eae47320612f4
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:56f519ad5dd887486ad71fbcf249f935fe7fd2d4f040024fc31eae47320612f4
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:56f519ad5dd887486ad71fbcf249f935fe7fd2d4f040024fc31eae47320612f4

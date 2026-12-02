@@ -1,17 +1,25 @@
 schema_version: 3
 id: q-001424
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - electromagnetism.maxwell-waves
+concepts:
+- waves.electromagnetic-potentials
+- relativity.lorentz-transformation
 type: free_response
 choice_order: fixed
-stem: |-
-  **填空题：回忆条目2**
+stem: '**填空题：回忆条目2**
 
-  写出真空中洛伦兹规范和达朗贝尔方程的四维形式。原卷指标顺序未保存在回忆中，请说明所用约定。
-solution: 第一式展开为 $c^{-2}\partial_t\varphi+\nabla\cdot\mathbf A=0$。由非齐次麦克斯韦方程 $\partial_\mu F^{\mu\nu}=\mu_0J^\nu$ 及 $F^{\mu\nu}=\partial^\mu A^\nu-\partial^\nu A^\mu$，得 $\Box A^\nu-\partial^\nu(\partial_\mu A^\mu)=\mu_0J^\nu$，在该规范下即化为上式。
+
+  写出真空中洛伦兹规范和达朗贝尔方程的四维形式。原卷指标顺序未保存在回忆中，请说明所用约定。'
+solution: 第一式展开为 $c^{-2}\partial_t\varphi+\nabla\cdot\mathbf A=0$。由非齐次麦克斯韦方程 $\partial_\mu F^{\mu\nu}=\mu_0J^\nu$ 及 $F^{\mu\nu}=\partial^\mu
+  A^\nu-\partial^\nu A^\mu$，得 $\Box A^\nu-\partial^\nu(\partial_\mu A^\mu)=\mu_0J^\nu$，在该规范下即化为上式。
+difficulty: 2
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 150
 provenance:
   type: adapted
   source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Electrodynamics/README.md
@@ -24,7 +32,8 @@ authors:
 - name: OpenAI Codex（本地转写、独立参考解答）
   kind: ai
 license: LicenseRef-Pending
-reference_answer: 取 $x^\mu=(ct,\mathbf r)$、度规 $(+---)$、$A^\mu=(\varphi/c,\mathbf A)$，则 $\partial_\mu A^\mu=0$，$\Box A^\mu=\mu_0J^\mu$，其中 $J^\mu=(c\rho,\mathbf j)$，$\Box=c^{-2}\partial_t^2-\nabla^2$。无源真空时右端为零。
+reference_answer: 取 $x^\mu=(ct,\mathbf r)$、度规 $(+---)$、$A^\mu=(\varphi/c,\mathbf A)$，则 $\partial_\mu A^\mu=0$，$\Box A^\mu=\mu_0J^\mu$，其中
+  $J^\mu=(c\rho,\mathbf j)$，$\Box=c^{-2}\partial_t^2-\nabla^2$。无源真空时右端为零。
 response:
   format: plain_text
   required: true
@@ -47,3 +56,19 @@ grading:
 feedback:
   correct: 对照参考答案核对步骤、条件和结论．
   incorrect: 先核对自评要点，再用解析检查遗漏．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e3052b6d2f0afdb4c497cf62b7dd62173ac881a33f5d84974940656d0b830e1e
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e3052b6d2f0afdb4c497cf62b7dd62173ac881a33f5d84974940656d0b830e1e
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e3052b6d2f0afdb4c497cf62b7dd62173ac881a33f5d84974940656d0b830e1e

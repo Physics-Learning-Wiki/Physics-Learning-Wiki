@@ -1,15 +1,24 @@
 schema_version: 3
 id: q-001256
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.eigenfunction-greens
+concepts:
+- math.green-function
 type: free_response
 choice_order: fixed
 stem: '**一、选择题 6（5 分；保留原选项，自评）**
 
 
-  域 $D$ 内 $\nabla^2u=0$，边界上 $u=\varphi$。设内点为 $\mathbf r_0$。原卷问 Green 函数 $G$ 的域内方程与边界值应分别取何式。以下每项依次列出 $\nabla^2G$ 与 $G|_{\partial D}$，记 $\delta_0=\delta(\mathbf r-\mathbf r_0)$。A：$-\delta_0,-\delta_0$；B：$0,0$；C：$0,-\delta_0$；D：$-\delta_0,0$。请选择并解释。'
+  域 $D$ 内 $\nabla^2u=0$，边界上 $u=\varphi$。设内点为 $\mathbf r_0$。原卷问 Green 函数 $G$ 的域内方程与边界值应分别取何式。以下每项依次列出 $\nabla^2G$ 与 $G|_{\partial
+  D}$，记 $\delta_0=\delta(\mathbf r-\mathbf r_0)$。A：$-\delta_0,-\delta_0$；B：$0,0$；C：$0,-\delta_0$；D：$-\delta_0,0$。请选择并解释。'
 solution: 原卷采用 $-\nabla^2G=\delta_0$ 的号规。Dirichlet Green 函数在边界取零，以便 Green 恒等式仅保留已知的 $u|_{\partial D}$。由于 A 的形式有前述数学等价性，本题沿用原选项但采用自评。
+difficulty: 2
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 150
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/09/2010-2016%E5%AD%A6%E5%B9%B4%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
@@ -42,3 +51,19 @@ reference_answer: D 是标准写法。若说明 $\mathbf r_0$ 严格在域内，
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e81eb8a2080fb3fba9916789dcd9bb8f1fc50698e4fd1e92eef8f304bf24d396
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e81eb8a2080fb3fba9916789dcd9bb8f1fc50698e4fd1e92eef8f304bf24d396
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e81eb8a2080fb3fba9916789dcd9bb8f1fc50698e4fd1e92eef8f304bf24d396

@@ -1,15 +1,26 @@
 schema_version: 3
 id: q-001257
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.eigenfunction-greens
+- electromagnetism.electrostatics
+concepts:
+- math.green-function
+- electrostatics.images
 type: single_choice
 choice_order: fixed
 stem: '**一、选择题 7（5 分）**
 
 
-  圆内一点 $\boldsymbol\rho_0$ 处放二维点电荷 $e_0$。求圆内 Laplace 方程第一边值问题的 Green 函数时，在圆外反演点 $\boldsymbol\rho_0^\prime=(a^2/\rho_0^2)\boldsymbol\rho_0$ 应放多大镜像电荷？$a$ 为半径。'
+  圆内一点 $\boldsymbol\rho_0$ 处放二维点电荷 $e_0$。求圆内 Laplace 方程第一边值问题的 Green 函数时，在圆外反演点 $\boldsymbol\rho_0^\prime=(a^2/\rho_0^2)\boldsymbol\rho_0$
+  应放多大镜像电荷？$a$ 为半径。'
 solution: 圆周上到两电荷的距离比恒为 $a/\rho_0$。二维点电势为对数，只有取等量反号的电荷，两势之和才化为与边界位置无关的常数；再减此常数即可。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/09/2010-2016%E5%AD%A6%E5%B9%B4%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
@@ -39,3 +50,19 @@ feedback:
     B: 与解析所得结论不符。
     C: 与解析所得结论不符。
     D: 与解析所得结论不符。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c73dffa5963dbd95fbb5acf284a01c20173d0e46c25adcb7bc38a9e8a1cff43a
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c73dffa5963dbd95fbb5acf284a01c20173d0e46c25adcb7bc38a9e8a1cff43a
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c73dffa5963dbd95fbb5acf284a01c20173d0e46c25adcb7bc38a9e8a1cff43a

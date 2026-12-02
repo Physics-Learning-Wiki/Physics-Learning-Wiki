@@ -2,7 +2,7 @@ schema_version: 1
 id: electromagnetism.sysu-em-2017-term2-final-a-extract
 title: 中山大学电磁学 2017–2018 学年第 2 学期期末 A 卷（残卷节选）
 description: 据第三方重排，仅可恢复第 1–3 题。第 4 题缺电路图，第 5–8 题缺失。不是完整试卷。
-status: draft
+status: published
 exam:
   kind: course
   school: 中山大学

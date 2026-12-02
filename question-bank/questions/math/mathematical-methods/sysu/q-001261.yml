@@ -1,15 +1,25 @@
 schema_version: 3
 id: q-001261
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.residue-theorem
+- complex.contour-evaluation
 type: free_response
 choice_order: fixed
 stem: '**三、计算题 1（15 分）**
 
 
   求 $I=\int_0^\pi (1-2p\cos\varphi+p^2)^{-2}\,d\varphi$，其中 $0<p<1$。'
-solution: 先令 $a>|b|$。用 $t=\tan(\varphi/2)$ 得 $\int_0^\pi d\varphi/(a-b\cos\varphi)=2\int_0^\infty dt/[(a-b)+(a+b)t^2]=\pi/\sqrt{a^2-b^2}$。保持 $b$ 固定，取负的 $a$ 导数（分母有正下界）后得 $\pi a/(a^2-b^2)^{3/2}$。代 $a=1+p^2,b=2p$ 即得。
+solution: 先令 $a>|b|$。用 $t=\tan(\varphi/2)$ 得 $\int_0^\pi d\varphi/(a-b\cos\varphi)=2\int_0^\infty dt/[(a-b)+(a+b)t^2]=\pi/\sqrt{a^2-b^2}$。保持
+  $b$ 固定，取负的 $a$ 导数（分母有正下界）后得 $\pi a/(a^2-b^2)^{3/2}$。代 $a=1+p^2,b=2p$ 即得。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/09/2010-2016%E5%AD%A6%E5%B9%B4%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
@@ -42,3 +52,19 @@ reference_answer: $I=\pi(1+p^2)/(1-p^2)^3$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:2dc6a8abda5cced2b8acfb63e4ee64d35713fd1b241953b24883d5925f4aa1a6
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:2dc6a8abda5cced2b8acfb63e4ee64d35713fd1b241953b24883d5925f4aa1a6
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:2dc6a8abda5cced2b8acfb63e4ee64d35713fd1b241953b24883d5925f4aa1a6

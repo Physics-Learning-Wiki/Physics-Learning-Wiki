@@ -1,17 +1,26 @@
 schema_version: 3
 id: q-001412
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - electromagnetism.maxwell-waves
+concepts:
+- relativity.lorentz-transformation
+- waves.propagating-modes
 type: free_response
 choice_order: fixed
-stem: |-
-  **第6题（20分）**
+stem: '**第6题（20分）**
 
-  系 $\Sigma$ 中一角频率为 $\omega$ 的平面电磁波沿 $+Y$ 方向传播。（1）按原卷 $\mu=1,2,3,4$ 的顺序写四维波矢及其分量关系。（2）$\Sigma'$ 以 $v$ 沿 $+X$ 方向相对 $\Sigma$ 运动。原卷变换矩阵非零元为 $a_{11}=a_{44}=\gamma,\ a_{22}=a_{33}=1,\ a_{14}=i\beta\gamma,\ a_{41}=-i\beta\gamma$，求新波矢。（3）其空间部分在哪一平面、哪一象限？（4）自行定义角度，给出新传播方向的关系式。
-solution: 令 $\beta=v/c,\gamma=(1-\beta^2)^{-1/2}$。逐行矩阵乘法给 $k'_1=\gamma k_1+i\beta\gamma k_4=-\gamma\beta\omega/c$，$k'_2=\omega/c$，$k'_3=0$，$k'_4=-i\beta\gamma k_1+\gamma k_4=i\gamma\omega/c$。于是 $\omega'=\gamma\omega$，$|\mathbf k'|=\gamma\omega/c$；将空间分量除以该模长即得方向余弦。
+
+  系 $\Sigma$ 中一角频率为 $\omega$ 的平面电磁波沿 $+Y$ 方向传播。（1）按原卷 $\mu=1,2,3,4$ 的顺序写四维波矢及其分量关系。（2）$\Sigma''$ 以 $v$ 沿 $+X$ 方向相对 $\Sigma$
+  运动。原卷变换矩阵非零元为 $a_{11}=a_{44}=\gamma,\ a_{22}=a_{33}=1,\ a_{14}=i\beta\gamma,\ a_{41}=-i\beta\gamma$，求新波矢。（3）其空间部分在哪一平面、哪一象限？（4）自行定义角度，给出新传播方向的关系式。'
+solution: 令 $\beta=v/c,\gamma=(1-\beta^2)^{-1/2}$。逐行矩阵乘法给 $k'_1=\gamma k_1+i\beta\gamma k_4=-\gamma\beta\omega/c$，$k'_2=\omega/c$，$k'_3=0$，$k'_4=-i\beta\gamma
+  k_1+\gamma k_4=i\gamma\omega/c$。于是 $\omega'=\gamma\omega$，$|\mathbf k'|=\gamma\omega/c$；将空间分量除以该模长即得方向余弦。
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 660
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/07/24/2018%E7%BA%A7%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/2020%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
@@ -24,7 +33,8 @@ authors:
 - name: OpenAI Codex（本地转写、独立参考解答）
   kind: ai
 license: LicenseRef-Pending
-reference_answer: 用虚时间约定 $k_4=i\omega/c$，$k_\mu=(0,\omega/c,0,i\omega/c)$，$\sum_{\mu=1}^4 k_\mu^2=0$。变换后为 $(-\gamma\beta\omega/c,\omega/c,0,i\gamma\omega/c)$。若 $0<v<c$，空间部分在 $xy$ 平面第二象限。从 $+x'$ 朝 $+y'$ 量角 $\theta'$，有 $\cos\theta'=-\beta,\ \sin\theta'=1/\gamma$。
+reference_answer: 用虚时间约定 $k_4=i\omega/c$，$k_\mu=(0,\omega/c,0,i\omega/c)$，$\sum_{\mu=1}^4 k_\mu^2=0$。变换后为 $(-\gamma\beta\omega/c,\omega/c,0,i\gamma\omega/c)$。若
+  $0<v<c$，空间部分在 $xy$ 平面第二象限。从 $+x'$ 朝 $+y'$ 量角 $\theta'$，有 $\cos\theta'=-\beta,\ \sin\theta'=1/\gamma$。
 response:
   format: plain_text
   required: true
@@ -47,3 +57,19 @@ grading:
 feedback:
   correct: 对照参考答案核对步骤、条件和结论．
   incorrect: 先核对自评要点，再用解析检查遗漏．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:d89e1e32b6b03a31385ab02c5712ded7d8612a92bdb5f606f1e579d706c76ed0
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:d89e1e32b6b03a31385ab02c5712ded7d8612a92bdb5f606f1e579d706c76ed0
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:d89e1e32b6b03a31385ab02c5712ded7d8612a92bdb5f606f1e579d706c76ed0

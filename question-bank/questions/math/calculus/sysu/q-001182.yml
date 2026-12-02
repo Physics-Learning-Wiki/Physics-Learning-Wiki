@@ -1,10 +1,12 @@
 schema_version: 3
 id: q-001182
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.calculus
+concepts:
+- calculus.surface-integral
 type: free_response
 choice_order: fixed
 stem: '**10（8分）**
@@ -29,6 +31,10 @@ grading:
     label: 推理及结论完整正确
     points: 1
 reference_answer: 净流量为零。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://github.com/ysyisyourbrother/SYSU_Notebook/blob/76b5ff56ec343674c49668c1a262d4651c1b82fb/%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E4%B8%8B_2024%E6%98%A5/%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/2024%E5%A4%A7%E4%B8%80%E4%B8%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E6%9C%9F%E6%9C%AB.pdf
@@ -42,3 +48,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 柱侧的外法向只有径向分量，通量的角向因子是 $\cos^3\theta$，完整一周积分为零．
+  incorrect: 先写柱侧面的外法向和面积元，再求速度的法向分量．题目给出的柱面只包含侧面，积分的角度范围为一整周．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6d59acd40609c4fdc0c3312a736930cb097e1f3bab2eba66ae511b0029e4f8c0
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6d59acd40609c4fdc0c3312a736930cb097e1f3bab2eba66ae511b0029e4f8c0
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6d59acd40609c4fdc0c3312a736930cb097e1f3bab2eba66ae511b0029e4f8c0

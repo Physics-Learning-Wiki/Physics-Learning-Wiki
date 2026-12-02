@@ -1,11 +1,12 @@
 schema_version: 3
 id: q-001550
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.determinant
 choice_order: fixed
 stem: '**一.1（3分）**
 
@@ -15,6 +16,10 @@ authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +47,19 @@ feedback:
     B: 正确。行列式乘法给出 $\det(AB)=\det A\det B$。奇异非零矩阵的乘积既可能为零也可能非零，不能推出其余各项。
     C: 此项并非题设下的正确选择。核对解答给出的判据。
     D: 此项并非题设下的正确选择。核对解答给出的判据。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:63a6d7d7e332fc54305f1a5025279cb7ce66bfc3308c0ba5c23e86c5907ec366
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:63a6d7d7e332fc54305f1a5025279cb7ce66bfc3308c0ba5c23e86c5907ec366
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:63a6d7d7e332fc54305f1a5025279cb7ce66bfc3308c0ba5c23e86c5907ec366

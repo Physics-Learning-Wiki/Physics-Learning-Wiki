@@ -1,17 +1,25 @@
 schema_version: 3
 id: q-001426
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - electromagnetism.electrostatics
+concepts:
+- electrostatics.laplace-boundary
+- math.eigenfunction-expansion
 type: free_response
 choice_order: fixed
-stem: |-
-  **计算题：回忆条目2**
+stem: '**计算题：回忆条目2**
 
-  在无电荷的二维矩形区域求拉普拉斯方程的解。按回忆给出的边界，用 $0<x<a,\ 0<y<b$ 作坐标约定，$\varphi(x,0)=\varphi(x,b)=0$，左边 $\partial_n\varphi=0$，右边 $\varphi(a,y)=U_0$。角点不另指定值。
-solution: 上下接地要求 $Y_n=\sin(n\pi y/b)$，相应 $X_n''=(n\pi/b)^2X_n$。左边沿外法线的导数为 $-\partial_x\varphi$，故只留 $\cosh(n\pi x/b)$。右边把常数 $U_0$ 作正弦展开，系数为 $(2/b)\int_0^b U_0\sin(n\pi y/b)\,dy=2U_0[1-(-1)^n]/(n\pi)$。将每项归一到 $x=a$ 得式；不在右侧两个不连续的角点要求同时满足两种电势。
+
+  在无电荷的二维矩形区域求拉普拉斯方程的解。按回忆给出的边界，用 $0<x<a,\ 0<y<b$ 作坐标约定，$\varphi(x,0)=\varphi(x,b)=0$，左边 $\partial_n\varphi=0$，右边 $\varphi(a,y)=U_0$。角点不另指定值。'
+solution: 上下接地要求 $Y_n=\sin(n\pi y/b)$，相应 $X_n''=(n\pi/b)^2X_n$。左边沿外法线的导数为 $-\partial_x\varphi$，故只留 $\cosh(n\pi x/b)$。右边把常数
+  $U_0$ 作正弦展开，系数为 $(2/b)\int_0^b U_0\sin(n\pi y/b)\,dy=2U_0[1-(-1)^n]/(n\pi)$。将每项归一到 $x=a$ 得式；不在右侧两个不连续的角点要求同时满足两种电势。
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 660
 provenance:
   type: adapted
   source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Electrodynamics/README.md
@@ -24,7 +32,8 @@ authors:
 - name: OpenAI Codex（本地转写、独立参考解答）
   kind: ai
 license: LicenseRef-Pending
-reference_answer: 在矩形内部，$\varphi(x,y)=\frac{4U_0}{\pi}\sum_{m=0}^{\infty}\frac{\cosh[(2m+1)\pi x/b]}{(2m+1)\cosh[(2m+1)\pi a/b]}\sin[(2m+1)\pi y/b]$。
+reference_answer: 在矩形内部，$\varphi(x,y)=\frac{4U_0}{\pi}\sum_{m=0}^{\infty}\frac{\cosh[(2m+1)\pi x/b]}{(2m+1)\cosh[(2m+1)\pi
+  a/b]}\sin[(2m+1)\pi y/b]$。
 response:
   format: plain_text
   required: true
@@ -47,3 +56,19 @@ grading:
 feedback:
   correct: 对照参考答案核对步骤、条件和结论．
   incorrect: 先核对自评要点，再用解析检查遗漏．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:418b62bd8a04042b957994d2ab1126b2eb6a3de232d0029907acfe1c489d8b39
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:418b62bd8a04042b957994d2ab1126b2eb6a3de232d0029907acfe1c489d8b39
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:418b62bd8a04042b957994d2ab1126b2eb6a3de232d0029907acfe1c489d8b39

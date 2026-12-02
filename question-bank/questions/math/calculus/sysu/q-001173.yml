@@ -1,10 +1,12 @@
 schema_version: 3
 id: q-001173
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.calculus
+concepts:
+- calculus.uniform-convergence
 type: free_response
 choice_order: fixed
 stem: '**1（8分）**
@@ -29,6 +31,10 @@ grading:
     label: 推理及结论完整正确
     points: 1
 reference_answer: 一致收敛于零。
+difficulty: 1
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 180
 provenance:
   type: adapted
   source: https://github.com/ysyisyourbrother/SYSU_Notebook/blob/76b5ff56ec343674c49668c1a262d4651c1b82fb/%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E4%B8%8B_2024%E6%98%A5/%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/2024%E5%A4%A7%E4%B8%80%E4%B8%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E6%9C%9F%E6%9C%AB.pdf
@@ -42,3 +48,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 误差在 $[0,1]$ 上的最大值为 $1/(1+n)$，这个上界随 $n$ 趋于零．
+  incorrect: 检查 $f_n(x)$ 在区间上的单调性，找出 $|f_n(x)|$ 最大的点，再判断最大值是否趋于零．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3b4ff0cbab93562b7e284022f4e8ee235cc3a9dd626bd0dd46e62a8fe9c9b130
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3b4ff0cbab93562b7e284022f4e8ee235cc3a9dd626bd0dd46e62a8fe9c9b130
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3b4ff0cbab93562b7e284022f4e8ee235cc3a9dd626bd0dd46e62a8fe9c9b130

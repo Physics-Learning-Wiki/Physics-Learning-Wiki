@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001299
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.multivalued
 type: free_response
 choice_order: fixed
 stem: '**一、选择题 2（3 分；沿用原选项，自评）**
@@ -10,6 +14,10 @@ stem: '**一、选择题 2（3 分；沿用原选项，自评）**
 
   $\ln i$ 等于哪项？A：$i\pi/2$；B：$-i\pi/2$；C：$i(\pi/2+2k\pi)$；D：$-i(\pi/2+2k\pi)$。'
 solution: 令 $e^{u+iv}=i$，比较模与幅角得 $u=0,\ v=\pi/2+2k\pi$。原题没有指明分支。
+difficulty: 2
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 150
 provenance:
   type: adapted
   source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
@@ -42,3 +50,19 @@ reference_answer: 全体值为 C，$k\in\mathbb Z$。如采用主值约定，A �
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c3d6787843cc7dbc5d3f92f36d3210f81a192cdfa6028d8817aae45b7ee47812
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c3d6787843cc7dbc5d3f92f36d3210f81a192cdfa6028d8817aae45b7ee47812
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c3d6787843cc7dbc5d3f92f36d3210f81a192cdfa6028d8817aae45b7ee47812

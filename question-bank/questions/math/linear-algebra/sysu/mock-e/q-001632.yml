@@ -1,20 +1,27 @@
 schema_version: 3
 id: q-001632
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.matrix-operations
+- linalg.linear-systems
 choice_order: fixed
-stem: |-
-  **三.4（8分）**
+stem: '**三.4（8分）**
 
-  给定 $A=\begin{pmatrix}2&1&-1\\2&1&0\\1&-1&1\end{pmatrix},\ B=\begin{pmatrix}1&-1&3\\4&3&2\end{pmatrix}$。（i）求 $A^{-1}$。（ii）解矩阵方程 $XA=B$。
+
+  给定 $A=\begin{pmatrix}2&1&-1\\2&1&0\\1&-1&1\end{pmatrix},\ B=\begin{pmatrix}1&-1&3\\4&3&2\end{pmatrix}$。（i）求 $A^{-1}$。（ii）解矩阵方程
+  $XA=B$。'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -46,3 +53,19 @@ solution: $\det A=3$，其伴随矩阵为分子内的整数矩阵，代 $A^{-1}=
 feedback:
   correct: 核对结论及解题步骤。
   incorrect: 对照解析检查运算及论证。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:aa435a41252ea130074a4f1d4983134d6e19699c9a9fc011402ae925364ea6ee
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:aa435a41252ea130074a4f1d4983134d6e19699c9a9fc011402ae925364ea6ee
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:aa435a41252ea130074a4f1d4983134d6e19699c9a9fc011402ae925364ea6ee

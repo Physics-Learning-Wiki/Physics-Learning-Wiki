@@ -105,3 +105,11 @@ calculus.ode:
   - differential equation
   - linear ODE
   - separation of variables
+calculus.uniform-convergence:
+  title: 函数列与函数项级数的一致收敛
+  topics:
+  - math.calculus
+calculus.polynomial-interpolation:
+  title: 多项式的零点与插值唯一性
+  topics:
+  - math.calculus

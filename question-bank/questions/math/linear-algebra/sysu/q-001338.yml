@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001338
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.matrix-operations
 type: single_choice
 choice_order: fixed
 stem: '**二、选择题 3（4 分）**
@@ -10,6 +14,10 @@ stem: '**二、选择题 3（4 分）**
 
   $A,B,C$ 的阶数依次为 $3\times4,4\times3,3\times3$。哪项运算可行？'
 solution: $BC$ 为 $4\times3$，乘法内维相同。$AC$ 的内维不匹配，$AB,BC$ 尺寸不同。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -39,3 +47,19 @@ feedback:
     B: 符合上述推导。
     C: 与解析所得结论不符。
     D: 与解析所得结论不符。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a9619ce6a2177b888740916aa1aafc3d6ef7cad9d03dcfca4896955d059bfa2b
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a9619ce6a2177b888740916aa1aafc3d6ef7cad9d03dcfca4896955d059bfa2b
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a9619ce6a2177b888740916aa1aafc3d6ef7cad9d03dcfca4896955d059bfa2b

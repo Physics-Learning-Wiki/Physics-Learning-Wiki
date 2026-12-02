@@ -1,11 +1,13 @@
 schema_version: 3
 id: q-001575
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.eigenvalues
+- linalg.determinant
 choice_order: fixed
 stem: '**六（10分）**
 
@@ -15,6 +17,10 @@ authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 2
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 360
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -46,3 +52,19 @@ solution: $Av=\lambda v$ 给出 $\lambda^2v=\lambda v$。实对称矩阵有一�
 feedback:
   correct: 可将结果代回原方程或相应定义。
   incorrect: 请核对题干与解答中的关键条件。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:24e84014e162b4c3dfc9c8d1ed0cd4cb4037b7b62a3563e5acddf1eb8106a2f9
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:24e84014e162b4c3dfc9c8d1ed0cd4cb4037b7b62a3563e5acddf1eb8106a2f9
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:24e84014e162b4c3dfc9c8d1ed0cd4cb4037b7b62a3563e5acddf1eb8106a2f9

@@ -6,3 +6,15 @@ waves.radiation-pressure:
   title: 真空电磁波的动量与辐射压
   topics:
   - electromagnetism.maxwell-waves
+waves.electromagnetic-potentials:
+  title: 电磁势、规范条件与推迟势
+  topics:
+  - electromagnetism.maxwell-waves
+waves.electromagnetic-radiation:
+  title: 电磁辐射与偶极场
+  topics:
+  - electromagnetism.maxwell-waves
+waves.skin-effect:
+  title: 导体中的电磁波与趋肤效应
+  topics:
+  - electromagnetism.maxwell-waves

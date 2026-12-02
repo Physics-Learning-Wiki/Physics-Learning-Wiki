@@ -1,10 +1,13 @@
 schema_version: 3
 id: q-001211
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.probability-statistics
+concepts:
+- statistics.hypothesis-testing
+- statistics.sample-and-sampling-distribution
 type: free_response
 choice_order: fixed
 stem: '**三、5（10分）**
@@ -31,6 +34,10 @@ grading:
     label: 推理及结论完整正确
     points: 1
 reference_answer: 各作双侧检验，均不拒绝未变的原假设；这不是证明两参数相等。
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 480
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/09/02/2019%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
@@ -43,3 +50,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 均值的 $t$ 统计量约为 $-0.1025$，方差的卡方统计量约为 $2.9766$，两项均落在各自的双侧不拒绝区间内．
+  incorrect: 先由 9 个观测求样本均值和用 8 个自由度计算的样本方差．均值用 $t$ 统计量，标准差的假设改写成方差假设后用卡方统计量，各自查双侧临界值．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e0d00cda5d13af8020aadf5e767513a8931963a8bee24345cc41139ddf2675be
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e0d00cda5d13af8020aadf5e767513a8931963a8bee24345cc41139ddf2675be
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e0d00cda5d13af8020aadf5e767513a8931963a8bee24345cc41139ddf2675be

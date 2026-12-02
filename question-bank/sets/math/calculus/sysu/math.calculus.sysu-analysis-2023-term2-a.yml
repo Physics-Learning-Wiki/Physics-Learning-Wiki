@@ -2,7 +2,7 @@ schema_version: 1
 id: math.calculus.sysu-analysis-2023-term2-a
 title: 中山大学数学分析 II 2023 学年期末 A
 description: 原 PDF 页2是第1–5题，页1是第6–9题；OCR 将课程名 II 误识、多个积分与上下标漏识，图像可辨。卷头标计算机学院。 原件未附答案；参考答案与解析由 Codex 独立推导，非官方答案。
-status: draft
+status: published
 exam:
   kind: course
   school: 中山大学

@@ -1,20 +1,26 @@
 schema_version: 3
 id: q-001604
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.basis-coordinates
+- linalg.linear-systems
 choice_order: fixed
-stem: |-
-  **二.4（2分）**
+stem: '**二.4（2分）**
 
-  $A=(\alpha_1,\alpha_2,\alpha_3,\alpha_4)$ 经初等行变换得到 $\begin{pmatrix}1&1&1&3\\0&1&1&2\\0&0&1&1\end{pmatrix}$，且秩为3。下列哪个关系成立？
+
+  $A=(\alpha_1,\alpha_2,\alpha_3,\alpha_4)$ 经初等行变换得到 $\begin{pmatrix}1&1&1&3\\0&1&1&2\\0&0&1&1\end{pmatrix}$，且秩为3。下列哪个关系成立？'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +48,19 @@ feedback:
     B: 此项不满足题中条件。请对照解析核实。
     C: 此项不满足题中条件。请对照解析核实。
     D: 此项不满足题中条件。请对照解析核实。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:34968e6140617031d60713973fb3e12fad604e0a817727eea48e4e274fb2931d
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:34968e6140617031d60713973fb3e12fad604e0a817727eea48e4e274fb2931d
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:34968e6140617031d60713973fb3e12fad604e0a817727eea48e4e274fb2931d

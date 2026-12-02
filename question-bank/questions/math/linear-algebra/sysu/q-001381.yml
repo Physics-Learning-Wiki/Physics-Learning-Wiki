@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001381
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.determinant
+- linalg.eigenvalues
 type: single_choice
 choice_order: fixed
 stem: '**一、选择题 9（3 分）**
@@ -10,6 +15,10 @@ stem: '**一、选择题 9（3 分）**
 
   三阶矩阵 $A$ 的特征值为 $-1,1,2$。$|A|$ 为？'
 solution: 行列式等于全部特征值之积。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -39,3 +48,19 @@ feedback:
     B: 与解析所得结论不符。
     C: 与解析所得结论不符。
     D: 与解析所得结论不符。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:75563400586268b1beb7ccd66c6d3c75ac389d831b7cf3840884419ade680757
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:75563400586268b1beb7ccd66c6d3c75ac389d831b7cf3840884419ade680757
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:75563400586268b1beb7ccd66c6d3c75ac389d831b7cf3840884419ade680757

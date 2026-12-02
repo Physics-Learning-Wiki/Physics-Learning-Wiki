@@ -1,11 +1,12 @@
 schema_version: 3
 id: q-001494
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.calculus
-concepts: []
+concepts:
+- calculus.power-series
 type: free_response
 choice_order: fixed
 stem: '**二.1（6分）**
@@ -36,6 +37,10 @@ solution: 拆成 $1-1/(n+1)$ 两部分，由 $\sum_{n\ge1}x^n=x/(1-x)$ 及 $\sum
 feedback:
   correct: 可对照参考解答，核对关键等式与适用条件。
   incorrect: 请重读题设，对照解答查找第一个不成立的步骤。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://github.com/gear0803/SEITNoteBook/blob/40603ac4ca82aaca8695293bf2f2a7151ba92449/%E5%8C%97%E5%A4%A7%E7%89%88%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6/%E8%AF%95%E5%8D%B7/%E4%B8%8B%E5%86%8C/%E9%AB%98%E6%95%B0%E4%B8%8B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95/%E4%B8%9C%E6%A0%A1%E5%8C%BA09%E7%BA%A7%E9%AB%98%E6%95%B0%E4%B8%8B%E6%9C%9F%E6%9C%ABA%E5%8D%B7%281%29.pdf
@@ -46,3 +51,19 @@ authors:
 - name: OpenAI Codex（GPT-6，转写与解答整理）
   kind: ai
 license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f559f04d07ef9847641d73ecac26c50a786441c2e2b8b6a4ebac37271cea8f51
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f559f04d07ef9847641d73ecac26c50a786441c2e2b8b6a4ebac37271cea8f51
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f559f04d07ef9847641d73ecac26c50a786441c2e2b8b6a4ebac37271cea8f51

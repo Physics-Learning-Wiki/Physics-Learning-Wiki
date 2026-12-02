@@ -1,20 +1,26 @@
 schema_version: 3
 id: q-001624
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.linear-systems
+- linalg.determinant
 choice_order: fixed
-stem: |-
-  **二.1（2分）**
+stem: '**二.1（2分）**
 
-  齐次系统 $kx_1+x_2+x_3=0,\ x_1+kx_2-x_3=0,\ 2x_1-x_2+x_3=0$ 何时仅有零解？
+
+  齐次系统 $kx_1+x_2+x_3=0,\ x_1+kx_2-x_3=0,\ 2x_1-x_2+x_3=0$ 何时仅有零解？'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +48,19 @@ feedback:
     B: 此项不满足题中条件。请对照解析核实。
     C: 系数行列式按第一行展开为 $k(k-1)-3-1-2k=(k-4)(k+1)$，非零等价于所选条件。
     D: 此项不满足题中条件。请对照解析核实。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c7b07694e2853df7cd8fe39f8161a0b9fd5709df760d8dac1bfc5b6d204b529d
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c7b07694e2853df7cd8fe39f8161a0b9fd5709df760d8dac1bfc5b6d204b529d
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c7b07694e2853df7cd8fe39f8161a0b9fd5709df760d8dac1bfc5b6d204b529d

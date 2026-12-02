@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001384
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.inner-product
 type: free_response
 choice_order: fixed
 stem: '**二、填空题 2（3 分）**
@@ -10,6 +14,10 @@ stem: '**二、填空题 2（3 分）**
 
   设 $\alpha=(1,2,3)^T,\beta=(2,3,1)^T$，求其内积。'
 solution: $1\cdot2+2\cdot3+3\cdot1=11$。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: $11$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:9516546dfa61eb30c69a4ae66272f6869d6bc4583729486a8ce7f5a1c6a31a39
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:9516546dfa61eb30c69a4ae66272f6869d6bc4583729486a8ce7f5a1c6a31a39
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:9516546dfa61eb30c69a4ae66272f6869d6bc4583729486a8ce7f5a1c6a31a39

@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001364
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.quadratic-forms
 type: free_response
 choice_order: fixed
 stem: '**一、填空 4**
@@ -10,6 +14,10 @@ stem: '**一、填空 4**
 
   二次型 $f=x_1^2-3x_2^2+3x_3^2+4x_4^2$ 的正惯性指数是多少？'
 solution: 此式已呈标准形，数出指定符号的非零平方项系数即可。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: $3$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:0906ee3bc7cb7089dd0bc4e1856f7fba284be78abe3ce8bfe10a4ff581a5f014
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:0906ee3bc7cb7089dd0bc4e1856f7fba284be78abe3ce8bfe10a4ff581a5f014
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:0906ee3bc7cb7089dd0bc4e1856f7fba284be78abe3ce8bfe10a4ff581a5f014

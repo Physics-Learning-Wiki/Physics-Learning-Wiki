@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001286
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.determinant
 type: free_response
 choice_order: fixed
 stem: '**一、填空题 5（每空 2 分）**
@@ -10,6 +14,10 @@ stem: '**一、填空题 5（每空 2 分）**
 
   对行列式 $\det \begin{pmatrix}1&1&1&1\\2&3&4&5\\-2&7&2&3\\5&4&3&7\end{pmatrix}$，求代数余子式之和 $A_{41}+A_{42}+A_{43}+A_{44}$。'
 solution: 将第四行换成全1之后沿该行展开，得到的正是所求之和；此行与第一行相同。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: $0$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:20090084efc92e97820ea6d6a8740abbbca9f48675ae79cde62029c814fee973
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:20090084efc92e97820ea6d6a8740abbbca9f48675ae79cde62029c814fee973
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:20090084efc92e97820ea6d6a8740abbbca9f48675ae79cde62029c814fee973

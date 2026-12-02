@@ -56,3 +56,7 @@ thermal.free-energy:
   title: 自由能与平衡判据
   topics:
   - thermodynamics.second-law
+thermal.statistical-ensembles:
+  title: 统计系综、系综平均与配分函数
+  topics:
+  - thermodynamics.statistics

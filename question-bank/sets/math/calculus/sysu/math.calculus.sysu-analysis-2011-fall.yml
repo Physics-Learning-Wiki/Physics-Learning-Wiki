@@ -2,7 +2,7 @@ schema_version: 1
 id: math.calculus.sysu-analysis-2011-fall
 title: 中山大学2011年秋季《数学分析 I》期末
 description: 据《2011期末考试.pdf》原卷题序编排，共 20 道独立作答项。未附原答案，参考答案为独立推导。
-status: draft
+status: published
 tags:
 - 课程真题
 - 中山大学

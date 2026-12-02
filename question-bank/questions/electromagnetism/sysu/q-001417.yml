@@ -1,17 +1,25 @@
 schema_version: 3
 id: q-001417
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - electromagnetism.maxwell-waves
+concepts:
+- relativity.lorentz-transformation
 type: free_response
 choice_order: fixed
-stem: |-
-  **第4题（15分）**
+stem: '**第4题（15分）**
 
-  从麦克斯韦方程所给的真空光速不随惯性参照系改变，以及相对性原理出发，导出洛伦兹变换。
-solution: 时空均匀性和惯性运动的保持给出线性变换。设 $x'=A(v)(x-vt)$，$t'=B(v)t+C(v)x$。把两条光线 $x=\pm ct$ 分别代入 $x'=\pm ct'$，给出 $A(c-v)=c(B+cC)$ 与 $A(-c-v)=-c(B-cC)$。加减得 $B=A,\ C=-Av/c^2$。相对性原理令逆变换同形而 $v\mapsto-v$；空间各向同性给 $A(-v)=A(v)$。代入逆变换得 $A^2(1-v^2/c^2)=1$，取 $v=0$ 连续的正根。横向尺度乘子在逆变换中互为倒数，又由各向同性相同，故取1。代回可验证 $c^2t'^2-x'^2-y'^2-z'^2=c^2t^2-x^2-y^2-z^2$。
+
+  从麦克斯韦方程所给的真空光速不随惯性参照系改变，以及相对性原理出发，导出洛伦兹变换。'
+solution: 时空均匀性和惯性运动的保持给出线性变换。设 $x'=A(v)(x-vt)$，$t'=B(v)t+C(v)x$。把两条光线 $x=\pm ct$ 分别代入 $x'=\pm ct'$，给出 $A(c-v)=c(B+cC)$ 与
+  $A(-c-v)=-c(B-cC)$。加减得 $B=A,\ C=-Av/c^2$。相对性原理令逆变换同形而 $v\mapsto-v$；空间各向同性给 $A(-v)=A(v)$。代入逆变换得 $A^2(1-v^2/c^2)=1$，取 $v=0$
+  连续的正根。横向尺度乘子在逆变换中互为倒数，又由各向同性相同，故取1。代回可验证 $c^2t'^2-x'^2-y'^2-z'^2=c^2t^2-x^2-y^2-z^2$。
+difficulty: 3
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 540
 provenance:
   type: adapted
   source: https://raw.githubusercontent.com/sysuexam/SYSU-Exam/master/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2019%E5%B9%B4-%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
@@ -24,7 +32,8 @@ authors:
 - name: OpenAI Codex（本地转写、独立参考解答）
   kind: ai
 license: LicenseRef-Pending
-reference_answer: 选标准构型：两系原点在 $t=t'=0$ 重合，坐标轴平行，$\Sigma'$ 以 $v$ 沿 $+x$ 匀速运动。可得 $x'=\gamma(x-vt),\ t'=\gamma(t-vx/c^2),\ y'=y,\ z'=z$，其中 $\gamma=(1-v^2/c^2)^{-1/2}$。
+reference_answer: 选标准构型：两系原点在 $t=t'=0$ 重合，坐标轴平行，$\Sigma'$ 以 $v$ 沿 $+x$ 匀速运动。可得 $x'=\gamma(x-vt),\ t'=\gamma(t-vx/c^2),\ y'=y,\
+  z'=z$，其中 $\gamma=(1-v^2/c^2)^{-1/2}$。
 response:
   format: plain_text
   required: true
@@ -47,3 +56,19 @@ grading:
 feedback:
   correct: 对照参考答案核对步骤、条件和结论．
   incorrect: 先核对自评要点，再用解析检查遗漏．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:edd304b1ae533da61836624553358c73602935f85f7bfd9fec7d0213a3df223d
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:edd304b1ae533da61836624553358c73602935f85f7bfd9fec7d0213a3df223d
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:edd304b1ae533da61836624553358c73602935f85f7bfd9fec7d0213a3df223d

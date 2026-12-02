@@ -1,10 +1,12 @@
 schema_version: 3
 id: q-001191
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.calculus
+concepts:
+- calculus.multivariable-diff
 type: free_response
 choice_order: fixed
 stem: '**第8题（回忆版）**
@@ -29,6 +31,10 @@ grading:
     label: 推理及结论完整正确
     points: 1
 reference_answer: 若在内点有局部极大值，沿两坐标方向二阶导数均不大于零，与假设矛盾。
+difficulty: 2
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 360
 provenance:
   type: adapted
   source: https://azenann.github.io/sysuclass/courses/math-analysis/resources/
@@ -41,3 +47,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 若在内点取到局部极大值，沿两个坐标方向的二阶导数均非正，与 $f_{xx}+f_{yy}>0$ 矛盾．
+  incorrect: 把二元函数分别限制在经过候选点的两条坐标直线上，用一元函数取极大值的二阶必要条件估计偏导数之和．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:be9233981698b96f622b6ff54725e5ca52e07f9eb98ae75740f2a774eb4e9aae
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:be9233981698b96f622b6ff54725e5ca52e07f9eb98ae75740f2a774eb4e9aae
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:be9233981698b96f622b6ff54725e5ca52e07f9eb98ae75740f2a774eb4e9aae

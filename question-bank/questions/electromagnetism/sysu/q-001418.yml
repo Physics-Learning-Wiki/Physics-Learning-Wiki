@@ -1,17 +1,28 @@
 schema_version: 3
 id: q-001418
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - electromagnetism.maxwell-waves
+concepts:
+- waves.maxwell-equations
+- waves.poynting-vector
 type: free_response
 choice_order: fixed
-stem: |-
-  **第5题（15分）**
+stem: '**第5题（15分）**
 
-  （a）从麦克斯韦方程导出无源介质中磁感应强度的波动方程。（b）验证平面波解并求频率与波矢关系。（c）写平面波瞬时能量密度、能流密度及其时间平均。原题提示 $\nabla\times(\nabla\times\mathbf A)=\nabla(\nabla\cdot\mathbf A)-\nabla^2\mathbf A$。
-solution: 用 $\nabla\times\mathbf B=\mu\varepsilon\partial_t\mathbf E$ 取旋度，并代入 $\nabla\times\mathbf E=-\partial_t\mathbf B$ 与 $\nabla\cdot\mathbf B=0$，得 $-\nabla^2\mathbf B=-\mu\varepsilon\partial_t^2\mathbf B$。代 $\mathbf B_0e^{i(\mathbf k\cdot\mathbf x-\omega t)}$ 得色散关系，且 $\mathbf k\cdot\mathbf B_0=0$、$\mathbf B_0=\mathbf k\times\mathbf E_0/\omega$。能量及能流来自坡印廷定理；取实场再用 $\langle\Re(ae^{-i\omega t})\Re(be^{-i\omega t})\rangle=\Re(ab^*)/2$ 即得平均。若允许耗散或色散，题面未给足本构信息，不能沿用本能量公式。
+
+  （a）从麦克斯韦方程导出无源介质中磁感应强度的波动方程。（b）验证平面波解并求频率与波矢关系。（c）写平面波瞬时能量密度、能流密度及其时间平均。原题提示 $\nabla\times(\nabla\times\mathbf A)=\nabla(\nabla\cdot\mathbf
+  A)-\nabla^2\mathbf A$。'
+solution: 用 $\nabla\times\mathbf B=\mu\varepsilon\partial_t\mathbf E$ 取旋度，并代入 $\nabla\times\mathbf E=-\partial_t\mathbf B$
+  与 $\nabla\cdot\mathbf B=0$，得 $-\nabla^2\mathbf B=-\mu\varepsilon\partial_t^2\mathbf B$。代 $\mathbf B_0e^{i(\mathbf k\cdot\mathbf
+  x-\omega t)}$ 得色散关系，且 $\mathbf k\cdot\mathbf B_0=0$、$\mathbf B_0=\mathbf k\times\mathbf E_0/\omega$。能量及能流来自坡印廷定理；取实场再用 $\langle\Re(ae^{-i\omega
+  t})\Re(be^{-i\omega t})\rangle=\Re(ab^*)/2$ 即得平均。若允许耗散或色散，题面未给足本构信息，不能沿用本能量公式。
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 660
 provenance:
   type: adapted
   source: https://raw.githubusercontent.com/sysuexam/SYSU-Exam/master/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2019%E5%B9%B4-%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
@@ -24,7 +35,9 @@ authors:
 - name: OpenAI Codex（本地转写、独立参考解答）
   kind: ai
 license: LicenseRef-Pending
-reference_answer: 在均匀、各向同性、线性、无损耗且不色散，$\varepsilon,\mu$ 为正常数的介质中，$\nabla^2\mathbf B-\mu\varepsilon\partial_t^2\mathbf B=0$，$k^2=\mu\varepsilon\omega^2$。瞬时 $u=(\varepsilon E^2+B^2/\mu)/2$、$\mathbf S=\mathbf E\times\mathbf B/\mu$；峰值复振幅约定下 $\langle u\rangle=(\varepsilon|\mathbf E_0|^2+|\mathbf B_0|^2/\mu)/4$，$\langle\mathbf S\rangle=\Re(\mathbf E_0\times\mathbf B_0^*)/(2\mu)$。
+reference_answer: 在均匀、各向同性、线性、无损耗且不色散，$\varepsilon,\mu$ 为正常数的介质中，$\nabla^2\mathbf B-\mu\varepsilon\partial_t^2\mathbf B=0$，$k^2=\mu\varepsilon\omega^2$。瞬时
+  $u=(\varepsilon E^2+B^2/\mu)/2$、$\mathbf S=\mathbf E\times\mathbf B/\mu$；峰值复振幅约定下 $\langle u\rangle=(\varepsilon|\mathbf
+  E_0|^2+|\mathbf B_0|^2/\mu)/4$，$\langle\mathbf S\rangle=\Re(\mathbf E_0\times\mathbf B_0^*)/(2\mu)$。
 response:
   format: plain_text
   required: true
@@ -47,3 +60,19 @@ grading:
 feedback:
   correct: 对照参考答案核对步骤、条件和结论．
   incorrect: 先核对自评要点，再用解析检查遗漏．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:36236fadccb10382c1eb456c509ab6f5cb78c8de1dcf113f09d9c759ea409224
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:36236fadccb10382c1eb456c509ab6f5cb78c8de1dcf113f09d9c759ea409224
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:36236fadccb10382c1eb456c509ab6f5cb78c8de1dcf113f09d9c759ea409224

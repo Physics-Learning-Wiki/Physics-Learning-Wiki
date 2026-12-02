@@ -1,10 +1,12 @@
 schema_version: 3
 id: q-001196
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.probability-statistics
+concepts:
+- statistics.moments-and-correlation
 type: single_choice
 choice_order: fixed
 stem: '**一、4（3分）**
@@ -31,6 +33,10 @@ feedback:
     B: 此项与推导一致。
     C: 此项与解析给出的结果不符。
     D: 此项与解析给出的结果不符。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/09/02/2019%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
@@ -43,3 +49,19 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f408b3c85eccc4e8362411bc67bd4bbccbb211b826c994f4b86a3b4bdf94fc3b
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f408b3c85eccc4e8362411bc67bd4bbccbb211b826c994f4b86a3b4bdf94fc3b
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f408b3c85eccc4e8362411bc67bd4bbccbb211b826c994f4b86a3b4bdf94fc3b

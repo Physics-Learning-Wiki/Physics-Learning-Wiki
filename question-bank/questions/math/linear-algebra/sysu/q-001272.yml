@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001272
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.quadratic-forms
+- linalg.eigenvalues
 type: free_response
 choice_order: fixed
 stem: '**第 10 题（12 分）**
@@ -10,6 +15,10 @@ stem: '**第 10 题（12 分）**
 
   用正交变换化 $f=2x_1x_2+2x_3x_4$ 为标准型，写出坐标变换。'
 solution: 每一对和、差方向正交且归一。由平方差恒等式，两对平方差分别复原原来的两项。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +51,19 @@ reference_answer: 取 $y_1=(x_1+x_2)/\sqrt2,\ y_2=(x_1-x_2)/\sqrt2,\ y_3=(x_3+x_
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:b310bf938572ebaa5ec5f9c0f1c3c20fd8710640729ec9257d237f8e01c3d23d
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:b310bf938572ebaa5ec5f9c0f1c3c20fd8710640729ec9257d237f8e01c3d23d
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:b310bf938572ebaa5ec5f9c0f1c3c20fd8710640729ec9257d237f8e01c3d23d

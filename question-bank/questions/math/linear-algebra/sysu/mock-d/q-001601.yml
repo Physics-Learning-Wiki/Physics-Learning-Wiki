@@ -1,20 +1,25 @@
 schema_version: 3
 id: q-001601
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.determinant
 choice_order: fixed
-stem: |-
-  **二.1（2分）**
+stem: '**二.1（2分）**
 
-  原卷用方括号排矩阵，题意为行列式。若 $\begin{vmatrix}a_{11}&a_{12}\\a_{21}&a_{22}\end{vmatrix}=6$，求 $\begin{vmatrix}a_{12}&2a_{11}&0\\a_{22}&2a_{21}&0\\0&-2&-1\end{vmatrix}$。
+
+  原卷用方括号排矩阵，题意为行列式。若 $\begin{vmatrix}a_{11}&a_{12}\\a_{21}&a_{22}\end{vmatrix}=6$，求 $\begin{vmatrix}a_{12}&2a_{11}&0\\a_{22}&2a_{21}&0\\0&-2&-1\end{vmatrix}$。'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +47,19 @@ feedback:
     B: 此项不满足题中条件。请对照解析核实。
     C: 此项不满足题中条件。请对照解析核实。
     D: 此项不满足题中条件。请对照解析核实。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ccd6b704cc40b6bbd6f50381295b903fa97682033b64bba3a5cde8a88cfc2417
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ccd6b704cc40b6bbd6f50381295b903fa97682033b64bba3a5cde8a88cfc2417
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ccd6b704cc40b6bbd6f50381295b903fa97682033b64bba3a5cde8a88cfc2417

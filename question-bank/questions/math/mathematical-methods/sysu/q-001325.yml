@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001325
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.laurent-series
 type: free_response
 choice_order: fixed
 stem: '**二、计算题 1（20 分）**
@@ -10,6 +14,10 @@ stem: '**二、计算题 1（20 分）**
 
   设 $0<a<b$。将 $1/[(z-a)(z-b)^2]$ 在 $a<|z|<b$ 内作 Laurent 展开。'
 solution: 部分分式为 $(a-b)^{-2}[(z-a)^{-1}-(z-b)^{-1}]+(b-a)^{-1}(z-b)^{-2}$。第一项在 $|z|>a$ 按 $a/z$ 展开，含 $b$ 的两项在 $|z|<b$ 分别按几何级数及其导数展开。
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 480
 provenance:
   type: adapted
   source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
@@ -42,3 +50,19 @@ reference_answer: $\frac1{(a-b)^2}\sum_{n=0}^\infty a^n z^{-n-1}+\sum_{n=0}^\inf
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:fc007162dc1321cd104208e6c77e6c4a1b2e422bb444a19c710231c465f5fe86
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:fc007162dc1321cd104208e6c77e6c4a1b2e422bb444a19c710231c465f5fe86
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:fc007162dc1321cd104208e6c77e6c4a1b2e422bb444a19c710231c465f5fe86

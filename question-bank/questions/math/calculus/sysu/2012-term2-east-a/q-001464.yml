@@ -1,11 +1,12 @@
 schema_version: 3
 id: q-001464
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.calculus
-concepts: []
+concepts:
+- calculus.power-series
 type: free_response
 choice_order: fixed
 stem: '**二.7（8分）**
@@ -36,6 +37,10 @@ solution: 令 $t=x-1$。对几何级数逐项求导并乘 $t$，得 $\sum nt^n=t
 feedback:
   correct: 可对照参考解答，核对关键等式与适用条件。
   incorrect: 请重读题设，对照解答查找第一个不成立的步骤。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
 provenance:
   type: adapted
   source: https://github.com/ConstHall/SYSU_SDCS_Final_Exams/blob/ad4589398c8e2c55b7e0185cdcbda47867f2e8b4/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90II%20%E6%9C%9F%E6%9C%AB%E8%AF%95%E5%8D%B7/12%E5%B9%B4%E5%8D%B7%EF%BC%88%E6%9C%89%E7%AD%94%E6%A1%88%EF%BC%89/12%E5%B9%B4A%E5%8D%B7.pdf
@@ -46,3 +51,19 @@ authors:
 - name: OpenAI Codex（GPT-6，转写与解答整理）
   kind: ai
 license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:71ab5d93002efbaaf50dfa5a1c8e7136945b48fa59fe0f964f72e82b9df8bf32
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:71ab5d93002efbaaf50dfa5a1c8e7136945b48fa59fe0f964f72e82b9df8bf32
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:71ab5d93002efbaaf50dfa5a1c8e7136945b48fa59fe0f964f72e82b9df8bf32

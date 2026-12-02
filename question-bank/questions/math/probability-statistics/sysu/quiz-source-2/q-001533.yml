@@ -1,11 +1,12 @@
 schema_version: 3
 id: q-001533
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.probability-statistics
-concepts: []
+concepts:
+- statistics.one-dimensional-random-variables-and-distributions
 choice_order: fixed
 stem: '**一.3（3分）**
 
@@ -15,6 +16,10 @@ authors:
 - name: OpenAI Codex（GPT-6，转写、复算与校勘）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/09/02/2018%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E5%B0%8F%E6%B5%8B/
@@ -42,3 +47,19 @@ feedback:
     B: 成立。前两次失败，第三次成功。独立性给出三项概率乘积 $(0.25)^2(0.75)$。
     C: 不符合本题全部条件。核对解答中的计算或判据。
     D: 不符合本题全部条件。核对解答中的计算或判据。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:d359c502aeaa7dfc27c6863438d7ed4f96f2ced9ad707f986ae0c86a1ae55274
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:d359c502aeaa7dfc27c6863438d7ed4f96f2ced9ad707f986ae0c86a1ae55274
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:d359c502aeaa7dfc27c6863438d7ed4f96f2ced9ad707f986ae0c86a1ae55274

@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001336
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.determinant
 type: single_choice
 choice_order: fixed
 stem: '**二、选择题 1（4 分）**
@@ -10,6 +14,10 @@ stem: '**二、选择题 1（4 分）**
 
   反对角矩阵 $\det \begin{pmatrix}0&0&0&1\\0&0&2&0\\0&3&0&0\\4&0&0&0\end{pmatrix}$ 等于多少？'
 solution: 反序排列有6个逆序，符号为正，乘积为24。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -39,3 +47,19 @@ feedback:
     B: 符合上述推导。
     C: 与解析所得结论不符。
     D: 与解析所得结论不符。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:48d1bd2f353d85f94b62fcc7bf9810ae01d8d684ea017883f3adc5730adfd0ac
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:48d1bd2f353d85f94b62fcc7bf9810ae01d8d684ea017883f3adc5730adfd0ac
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:48d1bd2f353d85f94b62fcc7bf9810ae01d8d684ea017883f3adc5730adfd0ac

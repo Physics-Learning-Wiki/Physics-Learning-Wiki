@@ -2,7 +2,7 @@ schema_version: 1
 id: thermodynamics.sysu-statistical-physics-20250625-recall
 title: 中山大学热力学与统计物理 2025 年 6 月 25 日期末回忆节选
 description: 保留三条简答、两条计算，以回忆条目定位；未明确的数值、条件和原卷题号不补写。
-status: draft
+status: published
 exam:
   kind: course
   school: 中山大学

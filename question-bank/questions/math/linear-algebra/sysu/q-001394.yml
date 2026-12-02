@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001394
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.determinant
 type: free_response
 choice_order: fixed
 stem: '**一（10 分）**
@@ -10,6 +14,10 @@ stem: '**一（10 分）**
 
   计算 $\det \begin{pmatrix}1&2&3&4\\2&3&4&1\\3&4&1&2\\4&1&2&3\end{pmatrix}$，写出过程。'
 solution: 沿首行展开，各项（含符号）依次是 [-36, 8, 12, 176]，相加得到所求行列式。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: 160。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:46dfc0948c05b8dfbd9093849eee82cdd47820cff66c63a623fa52f45c3909f2
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:46dfc0948c05b8dfbd9093849eee82cdd47820cff66c63a623fa52f45c3909f2
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:46dfc0948c05b8dfbd9093849eee82cdd47820cff66c63a623fa52f45c3909f2

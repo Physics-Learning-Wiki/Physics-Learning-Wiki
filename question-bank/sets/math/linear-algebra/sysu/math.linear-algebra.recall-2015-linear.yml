@@ -1,7 +1,7 @@
 schema_version: 1
 id: math.linear-algebra.recall-2015-linear
 title: 线性代数手抄题（2015 年文件标记，非认证原卷）
-status: draft
+status: published
 description: 按原题号排列。草稿待人工审核。
 tags:
 - 中山大学

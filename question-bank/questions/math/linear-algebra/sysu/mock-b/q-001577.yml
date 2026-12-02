@@ -1,11 +1,13 @@
 schema_version: 3
 id: q-001577
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.quadratic-forms
+- linalg.inner-product
 choice_order: fixed
 stem: '**八（5分）**
 
@@ -15,6 +17,10 @@ authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 2
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 360
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -46,3 +52,19 @@ solution: 该矩阵实对称，任意 $x\ne0$ 有 $x^T(I+A^TA)x=\|x\|^2+\|Ax\|^2
 feedback:
   correct: 可将结果代回原方程或相应定义。
   incorrect: 请核对题干与解答中的关键条件。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:d6f3a891eff91db550d5f43db04be9759852029c8058489ed021e65660d99e85
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:d6f3a891eff91db550d5f43db04be9759852029c8058489ed021e65660d99e85
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:d6f3a891eff91db550d5f43db04be9759852029c8058489ed021e65660d99e85

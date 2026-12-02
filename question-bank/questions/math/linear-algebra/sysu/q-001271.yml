@@ -1,15 +1,25 @@
 schema_version: 3
 id: q-001271
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.inner-product
+- linalg.linear-systems
 type: free_response
 choice_order: fixed
 stem: '**第 9 题（12 分）**
 
 
-  在 $\mathbb R^4$ 中，$\alpha=(1,0,3,0),\ \beta=(0,3,-2,1),\ v=(1,1,0,0)$。求 $\xi=v+k_1\alpha+k_2\beta$，使 $\xi$ 与 $\alpha,\beta$ 均正交。'
+  在 $\mathbb R^4$ 中，$\alpha=(1,0,3,0),\ \beta=(0,3,-2,1),\ v=(1,1,0,0)$。求 $\xi=v+k_1\alpha+k_2\beta$，使 $\xi$ 与 $\alpha,\beta$
+  均正交。'
 solution: 正交给出 $10k_1-6k_2=-1,\ -6k_1+14k_2=-3$。解得 $k_1=-4/13,k_2=-9/26$，回代得到所列向量。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +52,19 @@ reference_answer: $k_1=-4/13,\ k_2=-9/26$，$\xi=(18,-1,-6,-9)/26$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:1322ffbe1cd9d5d9c92424a60117c5ef9e0c53f6fddc8fd4aa16fb45d1b8b78c
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:1322ffbe1cd9d5d9c92424a60117c5ef9e0c53f6fddc8fd4aa16fb45d1b8b78c
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:1322ffbe1cd9d5d9c92424a60117c5ef9e0c53f6fddc8fd4aa16fb45d1b8b78c

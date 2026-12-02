@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001387
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.eigenvalues
+- linalg.determinant
 type: free_response
 choice_order: fixed
 stem: '**二、填空题 5（3 分）**
@@ -10,6 +15,10 @@ stem: '**二、填空题 5（3 分）**
 
   三阶矩阵 $A,B$ 相似，$A$ 的特征值为1、2、3。求 $|B+E|$。'
 solution: 平移后特征值为2、3、4，其乘积为24。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +51,19 @@ reference_answer: $24$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ddeb37f525a0a8cd32416b67d252cb3e93a1d7fdb0db1f935882081029cbda56
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ddeb37f525a0a8cd32416b67d252cb3e93a1d7fdb0db1f935882081029cbda56
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ddeb37f525a0a8cd32416b67d252cb3e93a1d7fdb0db1f935882081029cbda56

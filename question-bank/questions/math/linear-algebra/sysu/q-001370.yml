@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001370
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.eigenvalues
 type: free_response
 choice_order: fixed
 stem: '**二、计算 5**
@@ -10,6 +14,10 @@ stem: '**二、计算 5**
 
   判断矩阵 $A=\begin{pmatrix}-1&1&0\\-4&3&0\\2&0&3\end{pmatrix}$ 能否相似对角化，说明原因。'
 solution: 特征多项式为 $\left(t - 3\right) \left(t - 1\right)^{2}$。特征值 $1$ 的代数重数为 2，而 $\dim\ker(A-1I)=1$。特征值 $3$ 的代数重数为 1，而 $\dim\ker(A-3I)=1$。所有特征空间的维数之和小于3。
+difficulty: 2
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 360
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: 不能。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:497dbc2c5024c02b25a1a38df83e92082f650d67176b46c2488b3e1af76dde81
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:497dbc2c5024c02b25a1a38df83e92082f650d67176b46c2488b3e1af76dde81
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:497dbc2c5024c02b25a1a38df83e92082f650d67176b46c2488b3e1af76dde81

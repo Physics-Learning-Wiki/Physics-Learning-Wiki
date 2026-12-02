@@ -1,15 +1,24 @@
 schema_version: 3
 id: q-001265
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.matrix-operations
 type: free_response
 choice_order: fixed
 stem: '**第 3 题（6 分）**
 
 
   已知 $A=\begin{pmatrix}1&2&1\\2&-1&0\\1&1&0\end{pmatrix},B=\begin{pmatrix}0&1&0\\2&1&0\\0&2&1\end{pmatrix}$，求 $2A+3B$ 和 $AB-BA$。'
-solution: 第一项逐元素线性组合。对交换子，先算 $AB=$ $\left(\begin{matrix}4 & 5 & 1\\-2 & 1 & 0\\2 & 2 & 0\end{matrix}\right)$ 与 $BA=$ $\left(\begin{matrix}2 & -1 & 0\\4 & 3 & 2\\5 & -1 & 0\end{matrix}\right)$，逐元素相减。
+solution: 第一项逐元素线性组合。对交换子，先算 $AB=$ $\left(\begin{matrix}4 & 5 & 1\\-2 & 1 & 0\\2 & 2 & 0\end{matrix}\right)$ 与 $BA=$ $\left(\begin{matrix}2
+  & -1 & 0\\4 & 3 & 2\\5 & -1 & 0\end{matrix}\right)$，逐元素相减。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -38,7 +47,24 @@ grading:
   - id: complete
     label: 所求结果及必要理由正确
     points: 1
-reference_answer: $\left(\begin{matrix}2 & 7 & 2\\10 & 1 & 0\\2 & 8 & 3\end{matrix}\right)$；$\left(\begin{matrix}2 & 6 & 1\\-6 & -2 & -2\\-3 & 3 & 0\end{matrix}\right)$。
+reference_answer: $\left(\begin{matrix}2 & 7 & 2\\10 & 1 & 0\\2 & 8 & 3\end{matrix}\right)$；$\left(\begin{matrix}2 & 6 & 1\\-6
+  & -2 & -2\\-3 & 3 & 0\end{matrix}\right)$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8f4bd36ccd1187e62364e961e16642a28f33702e9e5817067b5e5949a643469a
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8f4bd36ccd1187e62364e961e16642a28f33702e9e5817067b5e5949a643469a
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8f4bd36ccd1187e62364e961e16642a28f33702e9e5817067b5e5949a643469a

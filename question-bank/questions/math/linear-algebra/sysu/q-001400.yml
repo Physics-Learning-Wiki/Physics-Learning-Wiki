@@ -1,15 +1,25 @@
 schema_version: 3
 id: q-001400
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.quadratic-forms
+- linalg.eigenvalues
 type: free_response
 choice_order: fixed
 stem: '**七（15 分）**
 
 
   $f=ax_1^2+ax_2^2+(a-1)x_3^2+2x_1x_3-2x_2x_3$。若规范型为 $y_1^2+y_2^2$，求 $a$，并求一个正交变换化该二次型为标准形。'
-solution: 矩阵为 $aI+\begin{pmatrix}0&0&1\\0&0&-1\\1&-1&-1\end{pmatrix}$，常数块特征值为 $0,1,-2$。规范型要求恰有两个正特征值和一个零特征值，故 $a=2$。上述三列分别为特征值 $2,3,0$ 的标准正交特征向量。
+solution: 矩阵为 $aI+\begin{pmatrix}0&0&1\\0&0&-1\\1&-1&-1\end{pmatrix}$，常数块特征值为 $0,1,-2$。规范型要求恰有两个正特征值和一个零特征值，故 $a=2$。上述三列分别为特征值
+  $2,3,0$ 的标准正交特征向量。
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 600
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +52,19 @@ reference_answer: $a=2$。正交变换的列向量可取 $(1,1,0)^T/\sqrt2,(1,-1
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:675ee3110c56e1a352f04eaa16ddf9742f04ff191f8cf77a62c87638f89ae32a
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:675ee3110c56e1a352f04eaa16ddf9742f04ff191f8cf77a62c87638f89ae32a
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:675ee3110c56e1a352f04eaa16ddf9742f04ff191f8cf77a62c87638f89ae32a

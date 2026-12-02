@@ -1,20 +1,26 @@
 schema_version: 3
 id: q-001597
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.eigenvalues
+- linalg.determinant
 choice_order: fixed
-stem: |-
-  **一.7（2分）**
+stem: '**一.7（2分）**
 
-  方阵 $A$ 的一个特征值为 $2$。求 $\det(A-2I)$。
+
+  方阵 $A$ 的一个特征值为 $2$。求 $\det(A-2I)$。'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -46,3 +52,19 @@ solution: 存在非零向量 $x$ 使 $(A-2I)x=0$，故该矩阵奇异。
 feedback:
   correct: 核对结论及解题步骤。
   incorrect: 对照解析检查运算及论证。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:b8314accb9093d50269dea636cb477bb117a0b2f702b242f9295a4018a76a0ce
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:b8314accb9093d50269dea636cb477bb117a0b2f702b242f9295a4018a76a0ce
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:b8314accb9093d50269dea636cb477bb117a0b2f702b242f9295a4018a76a0ce

@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001284
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.inner-product
 type: free_response
 choice_order: fixed
 stem: '**一、填空题 3（每空 2 分）**
@@ -10,6 +14,10 @@ stem: '**一、填空题 3（每空 2 分）**
 
   求 $(1,2,-1)^T$ 与 $(2,3,1)^T$ 的内积。'
 solution: $1\times2+2\times3-1\times1=7$。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: $7$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a6c4e26f91d365c6393789e27f1dfae1ad4615c1bc21a87813554a14e7402eee
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a6c4e26f91d365c6393789e27f1dfae1ad4615c1bc21a87813554a14e7402eee
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a6c4e26f91d365c6393789e27f1dfae1ad4615c1bc21a87813554a14e7402eee

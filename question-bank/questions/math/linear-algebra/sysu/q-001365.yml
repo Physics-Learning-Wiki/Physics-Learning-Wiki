@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001365
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.quadratic-forms
 type: free_response
 choice_order: fixed
 stem: '**一、填空 5**
@@ -10,6 +14,10 @@ stem: '**一、填空 5**
 
   对称阵 $A=\begin{pmatrix}5&0&0\\0&2&-4\\0&-4&t\end{pmatrix}$ 正定，求 $t$。'
 solution: 顺序主子式前两项为正；最后的二阶块行列式应为正，给出 $2t-16>0$。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: $t>8$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8024de27046bfb5a80b159ba522a6e84cb83e3be03eecc1b25f674f66310e1da
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8024de27046bfb5a80b159ba522a6e84cb83e3be03eecc1b25f674f66310e1da
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8024de27046bfb5a80b159ba522a6e84cb83e3be03eecc1b25f674f66310e1da

@@ -1,7 +1,7 @@
 schema_version: 1
 id: math.mathematical-methods.sysu-2024-midterm-extract
 title: 中山大学数学物理方法 2024 期中小测题页节选（SYSU数理方法真题集锦.zip，数理期中小测1.jpg、2.jpg；不含无法核准指数的选择7）
-status: draft
+status: published
 description: 按原题号排列。草稿待人工审核。
 tags:
 - 中山大学

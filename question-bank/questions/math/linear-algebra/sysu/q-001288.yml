@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001288
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.determinant
 type: free_response
 choice_order: fixed
 stem: '**二、计算行列式（两小题各 5 分）**
@@ -10,6 +14,10 @@ stem: '**二、计算行列式（两小题各 5 分）**
 
   （1）求三阶行列式 $\det[1+x_i y_j]_{i,j=1}^3$；（2）求 $n$ 阶行列式 $\det[i^j]_{i,j=1}^n$。'
 solution: 第一矩阵各列在全1向量和 $(x_1,x_2,x_3)^T$ 张成的空间中，秩不超过2。第二矩阵从第 $i$ 行提出 $i$，剩余 Vandermonde 行列式等于 $\prod_{i<j}(j-i)=\prod_{j=2}^n(j-1)!$。
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 600
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: （1）$0$；（2）$n!\prod_{j=1}^{n-1} j!$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e0f79e1c86c1f4d11166ecd3ccd289c93a8457a0e753a032be187d9ac7feee33
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e0f79e1c86c1f4d11166ecd3ccd289c93a8457a0e753a032be187d9ac7feee33
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e0f79e1c86c1f4d11166ecd3ccd289c93a8457a0e753a032be187d9ac7feee33

@@ -14,3 +14,7 @@ magnetostatics.magnetic-circuits:
   title: 磁通、磁阻与有气隙磁路
   topics:
   - electromagnetism.magnetostatics
+magnetostatics.current-loop-moment:
+  title: 电流环的磁偶极矩
+  topics:
+  - electromagnetism.magnetostatics

@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001212
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.multivalued
 type: single_choice
 choice_order: fixed
 stem: '**选择1（5分）**
@@ -29,6 +33,10 @@ feedback:
     B: 此项与解析给出的结果不符。
     C: 此项与推导一致。
     D: 此项与解析给出的结果不符。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
@@ -41,3 +49,19 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:88c1d378d1c33397a729f08037e5d18724d0777925f4928b5f9b0918ae0059b1
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:88c1d378d1c33397a729f08037e5d18724d0777925f4928b5f9b0918ae0059b1
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:88c1d378d1c33397a729f08037e5d18724d0777925f4928b5f9b0918ae0059b1

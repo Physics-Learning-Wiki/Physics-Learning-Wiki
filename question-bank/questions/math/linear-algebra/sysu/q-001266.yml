@@ -1,15 +1,24 @@
 schema_version: 3
 id: q-001266
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.linear-systems
 type: free_response
 choice_order: fixed
 stem: '**第 4 题（6 分）**
 
 
   求 $A=\begin{pmatrix}1&\lambda&-1&2\\2&-1&\lambda&5\\1&10&-6&1\end{pmatrix}$ 的秩。'
-solution: 第2行减首行的2倍、第3行减首行得到两行 $(0,-1-2\lambda,\lambda+2,1)$、$(0,10-\lambda,-5,-1)$。它们的和是 $(0,9-3\lambda,\lambda-3,0)$。$\lambda=3$ 时此和为零，否则此和与最后一个元素非零的第二行线性无关。
+solution: 第2行减首行的2倍、第3行减首行得到两行 $(0,-1-2\lambda,\lambda+2,1)$、$(0,10-\lambda,-5,-1)$。它们的和是 $(0,9-3\lambda,\lambda-3,0)$。$\lambda=3$
+  时此和为零，否则此和与最后一个元素非零的第二行线性无关。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +51,19 @@ reference_answer: $\lambda=3$ 时为 $2$，否则为 $3$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:9ec2e6c946ee9926ee39c34a8d1f40301408dcf142fa91b16797a1e18aa28e27
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:9ec2e6c946ee9926ee39c34a8d1f40301408dcf142fa91b16797a1e18aa28e27
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:9ec2e6c946ee9926ee39c34a8d1f40301408dcf142fa91b16797a1e18aa28e27

@@ -1,10 +1,12 @@
 schema_version: 3
 id: q-001188
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.calculus
+concepts:
+- calculus.limit
 type: free_response
 choice_order: fixed
 stem: '**第5题（回忆版）**
@@ -29,6 +31,10 @@ grading:
     label: 推理及结论完整正确
     points: 1
 reference_answer: 二元极限不存在，两个累次极限均为零。
+difficulty: 2
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 360
 provenance:
   type: adapted
   source: https://azenann.github.io/sysuclass/courses/math-analysis/resources/
@@ -41,3 +47,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 两种累次极限都是零．沿 $y=x^2$ 得到 $1/2$，沿 $y=0$ 得到零，因此二元极限不存在．
+  incorrect: 分别固定一个坐标计算内层极限，再用曲线 $y=x^2$ 检验两坐标同时变化时的函数值．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:5a574e56450cb05e37eedb86cd58d6e378a729d450f744800a0604263aca1228
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:5a574e56450cb05e37eedb86cd58d6e378a729d450f744800a0604263aca1228
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:5a574e56450cb05e37eedb86cd58d6e378a729d450f744800a0604263aca1228

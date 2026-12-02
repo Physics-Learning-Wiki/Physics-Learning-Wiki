@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001239
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.determinant
 type: free_response
 choice_order: fixed
 stem: '**一、填空题 2（3 分）**
@@ -10,6 +14,10 @@ stem: '**一、填空题 2（3 分）**
 
   三阶矩阵 $A$ 的伴随矩阵为 $A^*$，$|A|=3$。求 $|2A^*|$。'
 solution: $AA^*=|A|E$ 给出 $|A^*|=|A|^2=9$。三阶行列式乘入因子 $2^3$。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: $72$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c6709a042366d1248095a3a0f6a391a4896fe20f3587b0de63fa811730dcad88
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c6709a042366d1248095a3a0f6a391a4896fe20f3587b0de63fa811730dcad88
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c6709a042366d1248095a3a0f6a391a4896fe20f3587b0de63fa811730dcad88

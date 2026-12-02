@@ -1,11 +1,12 @@
 schema_version: 3
 id: q-001587
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.eigenvalues
 choice_order: fixed
 stem: '**六（13分）**
 
@@ -16,6 +17,10 @@ authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 600
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -47,3 +52,19 @@ solution: $Ax=(-1,2+a,1+b)^T=\lambda(1,1,-1)^T$ 给出三个值。用得到的�
 feedback:
   correct: 可将结果代回原方程或相应定义。
   incorrect: 请核对题干与解答中的关键条件。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:912443e7227f625dba24a58eb7368f28bc2584c2dfd9217a74f56e3fd77a82ed
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:912443e7227f625dba24a58eb7368f28bc2584c2dfd9217a74f56e3fd77a82ed
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:912443e7227f625dba24a58eb7368f28bc2584c2dfd9217a74f56e3fd77a82ed

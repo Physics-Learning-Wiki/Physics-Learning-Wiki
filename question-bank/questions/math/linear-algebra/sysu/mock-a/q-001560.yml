@@ -1,21 +1,27 @@
 schema_version: 3
 id: q-001560
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.matrix-operations
+- linalg.linear-systems
 choice_order: fixed
 stem: '**四（10分）**
 
 
-  求解矩阵方程 $X[\begin{matrix}1 & 2 & 3 \\ 2 & 3 & 1 \\ 3 & 1 & 2\end{matrix}]=[\begin{matrix}6 & 6 & 6 \\ 5 &
-  4 & 3 \\ 3 & 1 & 2\end{matrix}]$'
+  求解矩阵方程 $X[\begin{matrix}1 & 2 & 3 \\ 2 & 3 & 1 \\ 3 & 1 & 2\end{matrix}]=[\begin{matrix}6 & 6 & 6 \\ 5 & 4 & 3 \\ 3 & 1
+  & 2\end{matrix}]$'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -47,3 +53,19 @@ solution: 左侧右因子行列式为 $-18$，故解唯一。右端三行分别�
 feedback:
   correct: 可将结果代回原方程或相应定义。
   incorrect: 请核对题干与解答中的关键条件。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:1df78e3b7991910b24e5303262df292e792cb65077635485117ecf9c143df0ce
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:1df78e3b7991910b24e5303262df292e792cb65077635485117ecf9c143df0ce
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:1df78e3b7991910b24e5303262df292e792cb65077635485117ecf9c143df0ce

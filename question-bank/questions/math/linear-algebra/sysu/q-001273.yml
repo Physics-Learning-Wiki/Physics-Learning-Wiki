@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001273
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.determinant
 type: free_response
 choice_order: fixed
 stem: '**第 1 题（12 分）**
@@ -10,6 +14,10 @@ stem: '**第 1 题（12 分）**
 
   计算行列式（每小题 6 分）：（1）$\det \begin{pmatrix}a&b&c\\a&a+b&a+b+c\\a&2a+b&3a+2b+c\end{pmatrix}$；（2）$\det \begin{pmatrix}a&1&0&0\\-1&b&1&0\\0&-1&c&1\\0&0&-1&d\end{pmatrix}$。'
 solution: （1）由下往上依次作邻行相减，再将第三行减去变换后的第二行，得上三角矩阵，其对角均等于 $a$。（2）顺序主子式满足 $D_j=d_jD_{j-1}+D_{j-2}$，其中 $d_j=a,b,c,d$，$D_0=1,D_1=a$。逐次代入即得。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: $a^3$；$abcd+ab+ad+cd+1$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a9f8d8d27a8974cb0ab5acf98f20ec85cd69e9b343223aeef3cf3c343556a2d2
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a9f8d8d27a8974cb0ab5acf98f20ec85cd69e9b343223aeef3cf3c343556a2d2
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a9f8d8d27a8974cb0ab5acf98f20ec85cd69e9b343223aeef3cf3c343556a2d2

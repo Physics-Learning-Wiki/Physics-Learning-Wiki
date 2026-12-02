@@ -1,8 +1,9 @@
 schema_version: 1
 id: math.linear-algebra.sysu-source-mock-e
 title: 线性代数模拟试题 E（同资料包自测试题二）
-description: A028／A030，《线代.zip》内《模拟试题E.doc》《模拟试题E答案.doc》与《自测试题二.doc》《自测试题二答案.doc》。题目和答案仅标题不同，不是两套不同试卷，未见实际考试学年和学校卷头。 保留全部 24 个原作答项；原题文字与配套解答不相符之处随题说明。
-status: draft
+description: A028／A030，《线代.zip》内《模拟试题E.doc》《模拟试题E答案.doc》与《自测试题二.doc》《自测试题二答案.doc》。题目和答案仅标题不同，不是两套不同试卷，未见实际考试学年和学校卷头。 保留全部
+  24 个原作答项；原题文字与配套解答不相符之处随题说明。
+status: published
 tags:
 - 线性代数
 - 模拟试题

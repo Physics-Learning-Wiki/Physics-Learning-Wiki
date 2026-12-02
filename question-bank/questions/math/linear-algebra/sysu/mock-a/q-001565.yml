@@ -1,11 +1,13 @@
 schema_version: 3
 id: q-001565
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.quadratic-forms
+- linalg.eigenvalues
 choice_order: fixed
 stem: '**八（12分）**
 
@@ -15,6 +17,10 @@ authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 480
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,8 +48,24 @@ grading:
     label: 基本掌握：推导严密规范，准确得出正确结论
     points: 1
 reference_answer: $x=Py$，$P$ 三列可取 $(-2,1,0)^T/\sqrt5,\ (2,4,5)^T/(3\sqrt5),\ (-1,-2,2)^T/3$；标准形 $y_1^2+y_2^2+10y_3^2$。
-solution: 二次型矩阵为 $H=\begin{pmatrix}2&2&-2\\2&5&-4\\-2&-4&5\end{pmatrix}$，$H-I=vv^T$，其中 $v=(-1,-2,2)^T$。在 $v^\perp$
-  上特征值为1，在 $v$ 方向为10；所给三列两两正交且归一。
+solution: 二次型矩阵为 $H=\begin{pmatrix}2&2&-2\\2&5&-4\\-2&-4&5\end{pmatrix}$，$H-I=vv^T$，其中 $v=(-1,-2,2)^T$。在 $v^\perp$ 上特征值为1，在
+  $v$ 方向为10；所给三列两两正交且归一。
 feedback:
   correct: 可将结果代回原方程或相应定义。
   incorrect: 请核对题干与解答中的关键条件。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:431a73e2a61a9f3e3740297b6602cd8ff71795523591dc9dbdfbbb1c8deaca81
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:431a73e2a61a9f3e3740297b6602cd8ff71795523591dc9dbdfbbb1c8deaca81
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:431a73e2a61a9f3e3740297b6602cd8ff71795523591dc9dbdfbbb1c8deaca81

@@ -1,10 +1,12 @@
 schema_version: 3
 id: q-001185
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.calculus
+concepts:
+- calculus.uniform-convergence
 type: free_response
 choice_order: fixed
 stem: '**第2题（回忆版）**
@@ -29,6 +31,10 @@ grading:
     label: 推理及结论完整正确
     points: 1
 reference_answer: 逐点绝对收敛，但不一致收敛。
+difficulty: 3
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 540
 provenance:
   type: adapted
   source: https://azenann.github.io/sysuclass/courses/math-analysis/resources/
@@ -41,3 +47,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 固定 $x$ 时，可用 $x/n^2$ 控制通项．取 $x=N$ 后，从第 $N$ 到第 $2N$ 项的和有与 $N$ 无关的正下界，故无法一致收敛．
+  incorrect: 逐点判定时固定 $x$．检验一致柯西条件时，可让 $x$ 随尾和起点 $N$ 改变，并估计 $N\le n\le2N$ 时每项的大小．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c02b39e19e7f85380f3b1c934f0590f72772e264c1a0f240a2b10b1f75ba500e
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c02b39e19e7f85380f3b1c934f0590f72772e264c1a0f240a2b10b1f75ba500e
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c02b39e19e7f85380f3b1c934f0590f72772e264c1a0f240a2b10b1f75ba500e

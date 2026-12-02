@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001402
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.quadratic-forms
 type: free_response
 choice_order: fixed
 stem: '**九（10 分）**
@@ -10,6 +14,10 @@ stem: '**九（10 分）**
 
   已知 $A,B$ 为 $n$ 阶对称正定矩阵。证明（1）$A+B$ 对称正定；（2）若1不是 $A$ 的特征值，则 $A^2-A+E$ 对称正定。'
 solution: 对 $x\ne0$，$x^T(A+B)x=x^TAx+x^TBx>0$。又 $A^2-A+E=(A-\tfrac12E)^2+\tfrac34 E$，其二次型为 $\|(A-\tfrac12E)x\|^2+\tfrac34\|x\|^2>0$。对称性由各式直接得到。
+difficulty: 2
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 360
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: 两项均成立，且第二项实际不需排除特征值1。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:0ebe2879d34a4c71957d8c12e1149028c0d29782d00223ba916e83e265b16146
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:0ebe2879d34a4c71957d8c12e1149028c0d29782d00223ba916e83e265b16146
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:0ebe2879d34a4c71957d8c12e1149028c0d29782d00223ba916e83e265b16146

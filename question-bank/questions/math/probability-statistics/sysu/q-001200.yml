@@ -1,10 +1,12 @@
 schema_version: 3
 id: q-001200
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.probability-statistics
+concepts:
+- statistics.one-dimensional-random-variables-and-distributions
 type: free_response
 choice_order: fixed
 stem: '**二、2（4分）**
@@ -29,6 +31,10 @@ grading:
     label: 推理及结论完整正确
     points: 1
 reference_answer: $y>0$ 时 $f_Y(y)=f(\ln(y/3))/y$，其余为零。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/09/02/2019%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
@@ -41,3 +47,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 题中变换单调，$y>0$ 时密度为 $f(\ln(y/3))/y$．
+  incorrect: 先确定 $Y$ 的取值范围，再求反函数 $x=\ln(y/3)$．代换密度时乘上反函数导数的绝对值．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:2018a0c458c112e08b615be864d1bc0c3dae2dda7a886379020c4a5132e6efaf
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:2018a0c458c112e08b615be864d1bc0c3dae2dda7a886379020c4a5132e6efaf
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:2018a0c458c112e08b615be864d1bc0c3dae2dda7a886379020c4a5132e6efaf

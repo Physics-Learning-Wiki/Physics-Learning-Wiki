@@ -1,11 +1,12 @@
 schema_version: 3
 id: q-001583
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.determinant
 choice_order: fixed
 stem: '**二（10分）**
 
@@ -15,6 +16,10 @@ authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 480
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -47,3 +52,19 @@ solution: 右乘反序置换矩阵 $J$，得 $AJ=\mathbf1\mathbf1^T-(n+1)I$。�
 feedback:
   correct: 可将结果代回原方程或相应定义。
   incorrect: 请核对题干与解答中的关键条件。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a224bb27948e948007f47cd1bf1f473e4064a542898f7785f209ff19efb4d68a
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a224bb27948e948007f47cd1bf1f473e4064a542898f7785f209ff19efb4d68a
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a224bb27948e948007f47cd1bf1f473e4064a542898f7785f209ff19efb4d68a

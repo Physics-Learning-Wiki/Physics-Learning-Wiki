@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001391
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.linear-systems
 type: free_response
 choice_order: fixed
 stem: '**三、计算 4（10 分）**
@@ -10,6 +14,10 @@ stem: '**三、计算 4（10 分）**
 
   讨论 $a$ 为何值时 $\begin{pmatrix}1&1&1&1\\1&2&2&2\\0&1&1&-1\\1&-1&-1&5\end{pmatrix}x=(0,1,1,a)^T$ 有解，并求解。'
 solution: 第2式减第1式得 $x_2+x_3+x_4=1$，与第3式相减得 $x_4=0$。故 $x_2+x_3=1,x_1=-1$，最后一式左边恒为 $-2$。来源答案另列的第二个自由方向不满足所抄题面，不沿用。
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 600
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: $a=-2$ 时 $x=(-1,1-s,s,0)^T$，否则无解。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6098d1ae27a05f3d302c2a8da7b30809f7668f28d6bff4a1d8e73c2edb8a7d41
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6098d1ae27a05f3d302c2a8da7b30809f7668f28d6bff4a1d8e73c2edb8a7d41
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6098d1ae27a05f3d302c2a8da7b30809f7668f28d6bff4a1d8e73c2edb8a7d41

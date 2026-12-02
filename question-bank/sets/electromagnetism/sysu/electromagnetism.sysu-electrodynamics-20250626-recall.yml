@@ -2,7 +2,7 @@ schema_version: 1
 id: electromagnetism.sysu-electrodynamics-20250626-recall
 title: 中山大学电动力学 2025 年 6 月 26 日期末回忆节选
 description: 按学生回忆的先后，保留两条填空及两条计算。填空以短文本作答；不虚构分值、完整题号与空数。
-status: draft
+status: published
 exam:
   kind: course
   school: 中山大学

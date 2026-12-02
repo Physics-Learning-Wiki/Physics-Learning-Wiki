@@ -1,17 +1,25 @@
 schema_version: 3
 id: q-001431
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - thermodynamics.statistics
+concepts:
+- thermal.statistical-ensembles
+- thermal.ideal-gas
 type: free_response
 choice_order: fixed
-stem: |-
-  **计算题：回忆条目4（仅保留明确的两问）**
+stem: '**计算题：回忆条目4（仅保留明确的两问）**
 
-  用正则系综求单原子气体的物态方程和内能。回忆只明确这两项，未保留原题其余问法；以下按经典、非相对论、无相互作用的单原子理想气体作答。
-solution: 取 $\beta=1/(k_{\rm B}T)$ 与热波长 $\lambda_T=h/\sqrt{2\pi m k_{\rm B}T}$。对 $N$ 个全同经典粒子，动量高斯积分与位置体积因子给正则配分函数 $Z_N=(V/\lambda_T^3)^N/N!$。由 $P=k_{\rm B}T(\partial_V\ln Z_N)_{T,N}$ 与 $U=-\partial_\beta\ln Z_N|_{V,N}$，加上 $\lambda_T\propto\sqrt\beta$ 得上述两式。若气体非理想或发生量子简并，回忆没有给出相应本构信息，不能直接沿用此结果。
+
+  用正则系综求单原子气体的物态方程和内能。回忆只明确这两项，未保留原题其余问法；以下按经典、非相对论、无相互作用的单原子理想气体作答。'
+solution: 取 $\beta=1/(k_{\rm B}T)$ 与热波长 $\lambda_T=h/\sqrt{2\pi m k_{\rm B}T}$。对 $N$ 个全同经典粒子，动量高斯积分与位置体积因子给正则配分函数 $Z_N=(V/\lambda_T^3)^N/N!$。由
+  $P=k_{\rm B}T(\partial_V\ln Z_N)_{T,N}$ 与 $U=-\partial_\beta\ln Z_N|_{V,N}$，加上 $\lambda_T\propto\sqrt\beta$ 得上述两式。若气体非理想或发生量子简并，回忆没有给出相应本构信息，不能直接沿用此结果。
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 660
 provenance:
   type: adapted
   source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Thermodynamics/README.md
@@ -47,3 +55,19 @@ grading:
 feedback:
   correct: 对照参考答案核对步骤、条件和结论．
   incorrect: 先核对自评要点，再用解析检查遗漏．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3fb13b180f8f8b5cd6e45a17c29de1dab85c48bb0dc219c73fb5ccfebfcfc9be
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3fb13b180f8f8b5cd6e45a17c29de1dab85c48bb0dc219c73fb5ccfebfcfc9be
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3fb13b180f8f8b5cd6e45a17c29de1dab85c48bb0dc219c73fb5ccfebfcfc9be

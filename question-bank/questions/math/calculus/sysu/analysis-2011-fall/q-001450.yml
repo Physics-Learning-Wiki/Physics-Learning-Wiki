@@ -1,11 +1,13 @@
 schema_version: 3
 id: q-001450
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.calculus
-concepts: []
+concepts:
+- calculus.mean-value-theorem
+- calculus.limit
 type: free_response
 choice_order: fixed
 stem: '**6（8分）**
@@ -32,11 +34,14 @@ grading:
     label: 基本掌握：推导严密规范，准确得出正确结论
     points: 1
 reference_answer: 非恒定函数在有限区间内部取得高于共同极限的最大值或低于它的最小值。
-solution: 记共同有限极限为 $L$。若 $f$ 不恒等于 $L$，取 $x_0$ 使 $f(x_0)>L$（另一情形对 $-f$ 用相同论证）。取 $R>|x_0|$ 使 $f(\pm R)<f(x_0)$。在
-  $[-R,R]$ 上连续函数的最大值在内点，故该点导数为零。恒定情形处处导数为零。
+solution: 记共同有限极限为 $L$。若 $f$ 不恒等于 $L$，取 $x_0$ 使 $f(x_0)>L$（另一情形对 $-f$ 用相同论证）。取 $R>|x_0|$ 使 $f(\pm R)<f(x_0)$。在 $[-R,R]$ 上连续函数的最大值在内点，故该点导数为零。恒定情形处处导数为零。
 feedback:
   correct: 可对照参考解答，核对关键等式与适用条件。
   incorrect: 请重读题设，对照解答查找第一个不成立的步骤。
+difficulty: 2
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 360
 provenance:
   type: adapted
   source: https://github.com/ConstHall/SYSU_SDCS_Final_Exams/blob/ad4589398c8e2c55b7e0185cdcbda47867f2e8b4/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90I%20%E6%9C%9F%E6%9C%AB%E8%AF%95%E5%8D%B7/2011%E5%B9%B4%E5%8D%B7/2011%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
@@ -47,3 +52,19 @@ authors:
 - name: OpenAI Codex（GPT-6，转写与解答整理）
   kind: ai
 license: LicenseRef-Pending
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c4e62fb787c6c063ebc69cd67ee5c54ac73744aa725851daa5b078c3f42469e4
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c4e62fb787c6c063ebc69cd67ee5c54ac73744aa725851daa5b078c3f42469e4
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:c4e62fb787c6c063ebc69cd67ee5c54ac73744aa725851daa5b078c3f42469e4

@@ -1,0 +1,12 @@
+statistics.event-probability:
+  title: 随机事件、条件概率与独立性
+  topics:
+  - math.probability-statistics
+statistics.joint-distributions:
+  title: 联合分布、边缘分布与条件分布
+  topics:
+  - math.probability-statistics
+statistics.moments-and-correlation:
+  title: 期望、方差、协方差与相关系数
+  topics:
+  - math.probability-statistics

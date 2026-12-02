@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001377
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.linear-systems
+- linalg.image-kernel
 type: single_choice
 choice_order: fixed
 stem: '**一、选择题 5（3 分）**
@@ -10,6 +15,10 @@ stem: '**一、选择题 5（3 分）**
 
   三元非齐次组 $Ax=b$ 的两个解为 $\alpha,\beta$ 且 $R(A)=2$。任意常数 $k,k_1,k_2$ 下，哪个表达式给出通解？'
 solution: 核空间为一维；按题意将两个解理解为不同的解，则 $\beta-\alpha$ 是非零核向量。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -39,3 +48,19 @@ feedback:
     B: 与解析所得结论不符。
     C: 与解析所得结论不符。
     D: 符合上述推导。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:64c24bc764065e36d8421d8812ff4d0ebdca90e6e80b5060ffcbc54fbff57944
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:64c24bc764065e36d8421d8812ff4d0ebdca90e6e80b5060ffcbc54fbff57944
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:64c24bc764065e36d8421d8812ff4d0ebdca90e6e80b5060ffcbc54fbff57944

@@ -1,17 +1,23 @@
 schema_version: 3
 id: q-001429
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - thermodynamics.statistics
+concepts:
+- thermal.statistical-ensembles
 type: free_response
 choice_order: fixed
-stem: |-
-  **简答题：回忆条目4**
+stem: '**简答题：回忆条目4**
 
-  什么是系综平均？分别列出微正则、正则、巨正则系综中固定的参量。
+
+  什么是系综平均？分别列出微正则、正则、巨正则系综中固定的参量。'
 solution: 微正则系综的可及微观态位于指定能壳内；正则系综中系统可和热库交换能量但不交换粒子；巨正则系综可同时交换能量和粒子。宏观固定参量没有要求每个微观态的能量和粒子数在三个系综中都一样。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Thermodynamics/README.md
@@ -47,3 +53,19 @@ grading:
 feedback:
   correct: 对照参考答案核对步骤、条件和结论．
   incorrect: 先核对自评要点，再用解析检查遗漏．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a0ce3fcc108be8b7ca6d2c31eb797ccf8844ae36e2c43edec7a9d450ee62dfda
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a0ce3fcc108be8b7ca6d2c31eb797ccf8844ae36e2c43edec7a9d450ee62dfda
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a0ce3fcc108be8b7ca6d2c31eb797ccf8844ae36e2c43edec7a9d450ee62dfda

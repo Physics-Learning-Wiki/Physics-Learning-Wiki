@@ -1,15 +1,24 @@
 schema_version: 3
 id: q-001406
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.calculus
+concepts:
+- calculus.multivariable-diff
 type: free_response
 choice_order: fixed
 stem: '**十三（7 分；原题与附解变量不一致）**
 
 
   设 $f(x,y)$ 有连续二阶偏导数，$z=f(x_0+t(x_1-x_0),y_0+t(y_1-y_0))$。原题末行写“求 $d^2y/dt^2$”，附解实际计算 $d^2z/dt^2$。请区分字面结果与附解所求。'
-solution: 令 $x=x_0+t(x_1-x_0),y=y_0+t(y_1-y_0)$。两者的一阶导均为常数，二阶导均为零。对 $z$ 用一次链式法则得 $z^\prime=f_x\,x^\prime+f_y\,y^\prime$（即两项分别是偏导与对应坐标速度的乘积）。再求导得 $z^{\prime\prime}=f_{xx}(x^\prime)^2+(f_{xy}+f_{yx})x^\prime y^\prime+f_{yy}(y^\prime)^2$。因二阶偏导连续，混合偏导相等。
+solution: 令 $x=x_0+t(x_1-x_0),y=y_0+t(y_1-y_0)$。两者的一阶导均为常数，二阶导均为零。对 $z$ 用一次链式法则得 $z^\prime=f_x\,x^\prime+f_y\,y^\prime$（即两项分别是偏导与对应坐标速度的乘积）。再求导得
+  $z^{\prime\prime}=f_{xx}(x^\prime)^2+(f_{xy}+f_{yx})x^\prime y^\prime+f_{yy}(y^\prime)^2$。因二阶偏导连续，混合偏导相等。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://github.com/HorseRunningWild/Adavanced-Mathematics-I/blob/main/%E9%AB%98%E6%95%B01%E7%9C%9F%E9%A2%98%282%29.zip
@@ -38,7 +47,24 @@ grading:
   - id: complete
     label: 所求结果及必要理由正确
     points: 1
-reference_answer: 沿题给直线，$d^2y/dt^2=0$。若按附解求 $d^2z/dt^2$，则为 $(x_1-x_0)^2 f_{xx}+2(x_1-x_0)(y_1-y_0)f_{xy}+(y_1-y_0)^2 f_{yy}$，各偏导在题给直线上相应的 $t$ 点取值。
+reference_answer: 沿题给直线，$d^2y/dt^2=0$。若按附解求 $d^2z/dt^2$，则为 $(x_1-x_0)^2 f_{xx}+2(x_1-x_0)(y_1-y_0)f_{xy}+(y_1-y_0)^2 f_{yy}$，各偏导在题给直线上相应的
+  $t$ 点取值。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e7462c9fa1cc99ad558891bd5dc8e3d7f73ea4e22d5a3fd06d872c34b0d4dc0c
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e7462c9fa1cc99ad558891bd5dc8e3d7f73ea4e22d5a3fd06d872c34b0d4dc0c
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:e7462c9fa1cc99ad558891bd5dc8e3d7f73ea4e22d5a3fd06d872c34b0d4dc0c

@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001399
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.eigenvalues
 type: free_response
 choice_order: fixed
 stem: '**六（12 分）**
@@ -10,6 +14,10 @@ stem: '**六（12 分）**
 
   矩阵 $A=\begin{pmatrix}2&2&0\\8&2&a\\0&0&6\end{pmatrix}$ 相似于对角矩阵 $\Lambda$。求 $a$ 和可逆阵 $P$ 使 $P^{-1}AP=\Lambda$。'
 solution: 左上块特征值为 $2\pm4$，故重根为6。$A-6I$ 的前两行是 $(-4,2,0),(8,-4,a)$，其秩为1当且仅当 $a=0$，恰保证重根有两个独立特征向量。
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 480
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: $a=0$，可取 $P=\begin{pmatrix}1&1&0\\-2&2&0\\0&0&1\end{pmat
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ffb29a7521eea24b38afa9141584c12ac37daf62166a33ba564ac6bf44c28638
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ffb29a7521eea24b38afa9141584c12ac37daf62166a33ba564ac6bf44c28638
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:ffb29a7521eea24b38afa9141584c12ac37daf62166a33ba564ac6bf44c28638

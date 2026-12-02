@@ -1,17 +1,24 @@
 schema_version: 3
 id: q-001430
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - thermodynamics.second-law
+concepts:
+- thermal.carnot
+- thermal.entropy
 type: free_response
 choice_order: fixed
-stem: |-
-  **计算题：回忆条目1**
+stem: '**计算题：回忆条目1**
 
-  一大块冰为 $0\,^\circ\mathrm C$，铁球质量为 $10\,\mathrm{kg}$、初温 $1000\,^\circ\mathrm C$。用卡诺定理求铁球降温至可达最低温度时能对外给出的最大功。回忆称卷面给了铁球热容，但没有保留其具体数值；请保留热容参数作答。
+
+  一大块冰为 $0\,^\circ\mathrm C$，铁球质量为 $10\,\mathrm{kg}$、初温 $1000\,^\circ\mathrm C$。用卡诺定理求铁球降温至可达最低温度时能对外给出的最大功。回忆称卷面给了铁球热容，但没有保留其具体数值；请保留热容参数作答。'
 solution: 在微元降温中，把铁球放出的热量 $-C(T)dT$ 送入可逆机，最大微元功为 $-(1-T_c/T)C(T)dT$。随温度降到 $T_c$，温差和可输出的功率趋零；再降温需要另行输入功或提供更冷热库。积分即得结果；不可把初温下的卡诺效率用于全部显热。
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 660
 provenance:
   type: adapted
   source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Thermodynamics/README.md
@@ -24,7 +31,8 @@ authors:
 - name: OpenAI Codex（本地转写、独立参考解答）
   kind: ai
 license: LicenseRef-Pending
-reference_answer: 取冰作为恒温冷源，$T_c=273.15\,\mathrm K,\ T_i=1273.15\,\mathrm K$。最大输出功为 $W_{\max}=\int_{T_c}^{T_i}C(T)(1-T_c/T)\,dT$。若整球热容是常量 $C$，则 $W_{\max}=C[T_i-T_c-T_c\ln(T_i/T_c)]$；若给的是比热，则 $C=(10\,\mathrm{kg})c_{\rm Fe}$。
+reference_answer: 取冰作为恒温冷源，$T_c=273.15\,\mathrm K,\ T_i=1273.15\,\mathrm K$。最大输出功为 $W_{\max}=\int_{T_c}^{T_i}C(T)(1-T_c/T)\,dT$。若整球热容是常量
+  $C$，则 $W_{\max}=C[T_i-T_c-T_c\ln(T_i/T_c)]$；若给的是比热，则 $C=(10\,\mathrm{kg})c_{\rm Fe}$。
 response:
   format: plain_text
   required: true
@@ -47,3 +55,19 @@ grading:
 feedback:
   correct: 对照参考答案核对步骤、条件和结论．
   incorrect: 先核对自评要点，再用解析检查遗漏．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:7bdec29c9f11e59bd376c9569c3968f6a044da10573bf4cbd2dd327116b4084d
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:7bdec29c9f11e59bd376c9569c3968f6a044da10573bf4cbd2dd327116b4084d
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:7bdec29c9f11e59bd376c9569c3968f6a044da10573bf4cbd2dd327116b4084d

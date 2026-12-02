@@ -1,21 +1,26 @@
 schema_version: 3
 id: q-001548
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.probability-statistics
-concepts: []
+concepts:
+- statistics.hypothesis-testing
 choice_order: fixed
 stem: '**三.3（包装机，原卷重号；10分）**
 
 
-  食盐净重服从正态分布，规定均值500克且标准差不超过10克。抽9袋得 $\bar X=499,\ S^2=16.03^2$。在 $\alpha=0.05$ 下分别检验 $H_0:\mu=500$ 对
-  $\mu\ne500$，以及 $H_0:\sigma^2\le100$ 对 $\sigma^2>100$，判断运行情况。给定 $t_{0.025}(8)=2.306,\chi^2_{0.05}(8)=15.507$。'
+  食盐净重服从正态分布，规定均值500克且标准差不超过10克。抽9袋得 $\bar X=499,\ S^2=16.03^2$。在 $\alpha=0.05$ 下分别检验 $H_0:\mu=500$ 对 $\mu\ne500$，以及 $H_0:\sigma^2\le100$
+  对 $\sigma^2>100$，判断运行情况。给定 $t_{0.025}(8)=2.306,\chi^2_{0.05}(8)=15.507$。'
 authors:
 - name: OpenAI Codex（GPT-6，转写、复算与校勘）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 480
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/09/02/2018%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E5%B0%8F%E6%B5%8B/
@@ -47,3 +52,19 @@ solution: 均值统计量为 $(499-500)/(16.03/3)=-0.1872$，绝对值小于 2.3
 feedback:
   correct: 用题设再次核对计算及适用条件。
   incorrect: 请与参考解答逐步核对。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:37134e2c072d0d2dce7251705353349b144dc4f86d6e74987c6374fb1906c2b4
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:37134e2c072d0d2dce7251705353349b144dc4f86d6e74987c6374fb1906c2b4
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:37134e2c072d0d2dce7251705353349b144dc4f86d6e74987c6374fb1906c2b4

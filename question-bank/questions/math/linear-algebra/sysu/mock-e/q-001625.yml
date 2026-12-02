@@ -1,20 +1,25 @@
 schema_version: 3
 id: q-001625
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.basis-coordinates
 choice_order: fixed
-stem: |-
-  **二.2（2分）**
+stem: '**二.2（2分）**
 
-  向量组 $\alpha_1,\ldots,\alpha_s$（$s\ge2$）线性无关的充要条件是哪项？
+
+  向量组 $\alpha_1,\ldots,\alpha_s$（$s\ge2$）线性无关的充要条件是哪项？'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +47,19 @@ feedback:
     B: 此项不满足题中条件。请对照解析核实。
     C: 此项不满足题中条件。请对照解析核实。
     D: 相关等价于存在某一个向量可由其余向量表示，否定这一命题得到“每一个均不可以”。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:bcc8fc3e4182526051bbfbf5b4f05295dc59fe94dd1998508c5f24e9c5e632f0
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:bcc8fc3e4182526051bbfbf5b4f05295dc59fe94dd1998508c5f24e9c5e632f0
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:bcc8fc3e4182526051bbfbf5b4f05295dc59fe94dd1998508c5f24e9c5e632f0

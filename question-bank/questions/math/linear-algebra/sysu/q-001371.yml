@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001371
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.eigenvalues
 type: free_response
 choice_order: fixed
 stem: '**二、计算 6**
@@ -10,6 +14,10 @@ stem: '**二、计算 6**
 
   设 $A=\begin{pmatrix}4&-6\\3&-5\end{pmatrix}$，求可逆阵 $P$ 使 $P^{-1}AP$ 对角化，并求 $A^n$。'
 solution: 直接解特征方程 $\det(tI-A)=0$，得到特征值 -2,1。相应特征向量按列排列得所示 $P$；幂运算仅对对角元取幂。
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 480
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -38,7 +46,24 @@ grading:
   - id: complete
     label: 所求结果及必要理由正确
     points: 1
-reference_answer: $P=$ $\left(\begin{matrix}1 & 2\\1 & 1\end{matrix}\right)$，$P^{-1}AP=$ $\left(\begin{matrix}-2 & 0\\0 & 1\end{matrix}\right)$，$A^n=P\,\mathrm{diag}((-2)^n,(1)^n)P^{-1}$，其中 $P^{-1}=$ $\left(\begin{matrix}-1 & 2\\1 & -1\end{matrix}\right)$。
+reference_answer: $P=$ $\left(\begin{matrix}1 & 2\\1 & 1\end{matrix}\right)$，$P^{-1}AP=$ $\left(\begin{matrix}-2 & 0\\0 &
+  1\end{matrix}\right)$，$A^n=P\,\mathrm{diag}((-2)^n,(1)^n)P^{-1}$，其中 $P^{-1}=$ $\left(\begin{matrix}-1 & 2\\1 & -1\end{matrix}\right)$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:2362a36a450c79da3c5c66f8e3f39ab07571df45a7f5cb45358c6056f7cd6852
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:2362a36a450c79da3c5c66f8e3f39ab07571df45a7f5cb45358c6056f7cd6852
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:2362a36a450c79da3c5c66f8e3f39ab07571df45a7f5cb45358c6056f7cd6852

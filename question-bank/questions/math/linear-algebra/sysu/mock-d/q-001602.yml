@@ -1,20 +1,25 @@
 schema_version: 3
 id: q-001602
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.matrix-operations
 choice_order: fixed
-stem: |-
-  **二.2（2分）**
+stem: '**二.2（2分）**
 
-  $A,B$ 为 $n$ 阶方阵，$AB=0$。下列哪项一定成立？
+
+  $A,B$ 为 $n$ 阶方阵，$AB=0$。下列哪项一定成立？'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +47,19 @@ feedback:
     B: 此项不满足题中条件。请对照解析核实。
     C: 若两者都可逆，其积必可逆，与零矩阵矛盾。一方为单位阵、另一方为零阵说明两者不必都不可逆。
     D: 此项不满足题中条件。请对照解析核实。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f757a7d7d5c94e312897311d3f1f47353004101665bb1dbbbbc32d8ad5e81369
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f757a7d7d5c94e312897311d3f1f47353004101665bb1dbbbbc32d8ad5e81369
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:f757a7d7d5c94e312897311d3f1f47353004101665bb1dbbbbc32d8ad5e81369

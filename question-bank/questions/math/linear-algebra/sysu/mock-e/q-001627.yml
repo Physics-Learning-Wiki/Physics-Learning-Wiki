@@ -1,20 +1,26 @@
 schema_version: 3
 id: q-001627
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.basis-coordinates
+- linalg.linear-systems
 choice_order: fixed
-stem: |-
-  **二.4（2分）**
+stem: '**二.4（2分）**
 
-  设 $n$ 阶矩阵 $A$ 的秩是 $r<n$。关于其 $n$ 个行向量，下列哪项一定正确？
+
+  设 $n$ 阶矩阵 $A$ 的秩是 $r<n$。关于其 $n$ 个行向量，下列哪项一定正确？'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +48,19 @@ feedback:
     B: 此项不满足题中条件。请对照解析核实。
     C: 此项不满足题中条件。请对照解析核实。
     D: 此项不满足题中条件。请对照解析核实。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6a4033cba0c77159612114a4f26eb6c5d5c3fc77b1870609bb17c7b400dd1cb8
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6a4033cba0c77159612114a4f26eb6c5d5c3fc77b1870609bb17c7b400dd1cb8
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6a4033cba0c77159612114a4f26eb6c5d5c3fc77b1870609bb17c7b400dd1cb8

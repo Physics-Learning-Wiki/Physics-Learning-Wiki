@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001319
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.analyticity
 type: single_choice
 choice_order: fixed
 stem: '**一、选择题 2（5 分）**
@@ -10,6 +14,10 @@ stem: '**一、选择题 2（5 分）**
 
   下列哪个关于 $z$ 的复函数在复平面上处处不可导？'
 solution: 实值径向函数在 $r>0$ 只有径向导数为零才可能复可导。B 的径向导数 $3r^2-2r+1>0$，且在零点首项为 $|z|$，差商依方向而异。A、C 径向导数都有正根；D 在零点导数为零。
+difficulty: 2
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 150
 provenance:
   type: adapted
   source: https://github.com/HorseRunningWild/Method-of-Mathmatical-Physics/blob/main/SYSU%E6%95%B0%E7%90%86%E6%96%B9%E6%B3%95%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.zip
@@ -39,3 +47,19 @@ feedback:
     B: 符合上述推导。
     C: 与解析所得结论不符。
     D: 与解析所得结论不符。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6f5769be54d71f6a67358ceeb09aa705cc32802df817f8e738fbf85c45569ca2
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6f5769be54d71f6a67358ceeb09aa705cc32802df817f8e738fbf85c45569ca2
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6f5769be54d71f6a67358ceeb09aa705cc32802df817f8e738fbf85c45569ca2

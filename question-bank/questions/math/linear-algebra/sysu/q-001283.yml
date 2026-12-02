@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001283
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.basis-coordinates
 type: free_response
 choice_order: fixed
 stem: '**一、填空题 2（每空 2 分）**
@@ -10,6 +14,10 @@ stem: '**一、填空题 2（每空 2 分）**
 
   判断向量 $(1,0,2)^T,(3,2,0)^T,(-2,-1,1)^T,(2,3,5)^T$ 的线性相关性。'
 solution: 四个向量都在三维空间内，向量个数大于维数。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: 线性相关。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8df18dc4c337aa834a5ab0d6098e002c046f699aab2badee3b5a2fae7562e00e
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8df18dc4c337aa834a5ab0d6098e002c046f699aab2badee3b5a2fae7562e00e
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:8df18dc4c337aa834a5ab0d6098e002c046f699aab2badee3b5a2fae7562e00e

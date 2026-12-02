@@ -2,7 +2,7 @@ schema_version: 1
 id: math.probability-statistics.sysu-quiz-source-2
 title: 概率统计试卷（二）· 学生分享小测
 description: S006；test2.pdf 与配套 answer2.pdf。原卷无学校、学年；2018学年及小测归类来自学生帖而非卷面。 90分钟；共 19 个独立作答项。保留原题序、选项与卷面分值。
-status: draft
+status: published
 tags:
 - 概率与数理统计
 - 学生整理

@@ -1,10 +1,12 @@
 schema_version: 3
 id: q-001187
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.calculus
+concepts:
+- math.fourier-series
 type: free_response
 choice_order: fixed
 stem: '**第4题（回忆版）**
@@ -29,6 +31,10 @@ grading:
     label: 推理及结论完整正确
     points: 1
 reference_answer: $f(x)=2\pi^2/3+4\sum_{n\ge1}(-1)^{n+1}\cos(nx)/n^2$。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://azenann.github.io/sysuclass/courses/math-analysis/resources/
@@ -41,3 +47,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 偶性消去正弦项，平均值为 $2\pi^2/3$，第 $n$ 个余弦系数为 $4(-1)^{n+1}/n^2$．
+  incorrect: 先由周期平均求常数项．计算余弦系数时可在 $[0,\pi]$ 上对 $x^2\cos(nx)$ 分部积分两次，保留边界的 $(-1)^n$．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:183e056e895c9cf8420e917bd480e1959623cce4253869c2b45fcaa8aae4ca99
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:183e056e895c9cf8420e917bd480e1959623cce4253869c2b45fcaa8aae4ca99
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:183e056e895c9cf8420e917bd480e1959623cce4253869c2b45fcaa8aae4ca99

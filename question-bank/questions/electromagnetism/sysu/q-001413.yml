@@ -1,17 +1,28 @@
 schema_version: 3
 id: q-001413
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - electromagnetism.maxwell-waves
+concepts:
+- relativity.relativistic-dynamics
+- waves.electromagnetic-radiation
 type: free_response
 choice_order: fixed
-stem: |-
-  **第7题（20分）**
+stem: '**第7题（20分）**
 
-  一电子的速度垂直于 $B=1\,\mathrm T$ 的磁场。给定 $m_0c^2=0.50\times10^6\,\mathrm{eV},\ E=5.0\times10^8\,\mathrm{eV}$，辐射损失远小于 $E$，近似作匀速圆周运动。（1）推导速率。（2）求相对论动量大小。（3）求角速度、半径。（4）用 $P=q^2|\dot{\mathbf v}|^2\gamma^4/(6\pi\varepsilon_0c^3)$、$|\dot{\mathbf v}|=v\dot\theta$ 求每周辐射能量。保留两位有效数字；原卷给 $1\,\mathrm{eV}=1.6\times10^{-19}\,\mathrm J,\ c=3.0\times10^8\,\mathrm{m/s},\ 1/(2\pi\varepsilon_0)=9\times10^9\,\mathrm{N\,m^2/C^2}$（最后一个常数的写法与标准 SI 值不同）。
-solution: 视 $E$ 为相对论总能量。$E=\gamma m_0c^2$ 给 $\gamma$，由 $v/c=\sqrt{1-\gamma^{-2}}$ 得速率，$p=Ev/c^2$。洛伦兹力大小 $|q|vB=pv/R$，故 $R=p/(|q|B)$、$\dot\theta=|q|Bc^2/E$。周期为 $2\pi/\dot\theta$，所以 $\Delta E=P(2\pi/\dot\theta)=q^2v^2\dot\theta\gamma^4/(3\varepsilon_0c^3)$。用电子电荷量 $1.6\times10^{-19}\,\mathrm C$ 代入，按题给常数得 $2.9\times10^{-16}\,\mathrm J$；仅改用物理常数的标准值将结果增大一倍。两值均远小于总能量。
+
+  一电子的速度垂直于 $B=1\,\mathrm T$ 的磁场。给定 $m_0c^2=0.50\times10^6\,\mathrm{eV},\ E=5.0\times10^8\,\mathrm{eV}$，辐射损失远小于 $E$，近似作匀速圆周运动。（1）推导速率。（2）求相对论动量大小。（3）求角速度、半径。（4）用
+  $P=q^2|\dot{\mathbf v}|^2\gamma^4/(6\pi\varepsilon_0c^3)$、$|\dot{\mathbf v}|=v\dot\theta$ 求每周辐射能量。保留两位有效数字；原卷给 $1\,\mathrm{eV}=1.6\times10^{-19}\,\mathrm
+  J,\ c=3.0\times10^8\,\mathrm{m/s},\ 1/(2\pi\varepsilon_0)=9\times10^9\,\mathrm{N\,m^2/C^2}$（最后一个常数的写法与标准 SI 值不同）。'
+solution: 视 $E$ 为相对论总能量。$E=\gamma m_0c^2$ 给 $\gamma$，由 $v/c=\sqrt{1-\gamma^{-2}}$ 得速率，$p=Ev/c^2$。洛伦兹力大小 $|q|vB=pv/R$，故 $R=p/(|q|B)$、$\dot\theta=|q|Bc^2/E$。周期为
+  $2\pi/\dot\theta$，所以 $\Delta E=P(2\pi/\dot\theta)=q^2v^2\dot\theta\gamma^4/(3\varepsilon_0c^3)$。用电子电荷量 $1.6\times10^{-19}\,\mathrm
+  C$ 代入，按题给常数得 $2.9\times10^{-16}\,\mathrm J$；仅改用物理常数的标准值将结果增大一倍。两值均远小于总能量。
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 660
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/07/24/2018%E7%BA%A7%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/2020%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
@@ -24,7 +35,8 @@ authors:
 - name: OpenAI Codex（本地转写、独立参考解答）
   kind: ai
 license: LicenseRef-Pending
-reference_answer: $\gamma=1000,\ v=c\sqrt{1-10^{-6}}\simeq3.0\times10^8\,\mathrm{m/s}$（略小于 $c$），$p=2.7\times10^{-19}\,\mathrm{kg\,m/s}$，$\dot\theta=1.8\times10^8\,\mathrm{s^{-1}},\ R=1.7\,\mathrm m$。照原卷常数得每周 $1.8\times10^3\,\mathrm{eV}$；若按标准 SI 的 $1/(4\pi\varepsilon_0)\simeq9\times10^9$，则为 $3.6\times10^3\,\mathrm{eV}$。
+reference_answer: $\gamma=1000,\ v=c\sqrt{1-10^{-6}}\simeq3.0\times10^8\,\mathrm{m/s}$（略小于 $c$），$p=2.7\times10^{-19}\,\mathrm{kg\,m/s}$，$\dot\theta=1.8\times10^8\,\mathrm{s^{-1}},\
+  R=1.7\,\mathrm m$。照原卷常数得每周 $1.8\times10^3\,\mathrm{eV}$；若按标准 SI 的 $1/(4\pi\varepsilon_0)\simeq9\times10^9$，则为 $3.6\times10^3\,\mathrm{eV}$。
 response:
   format: plain_text
   required: true
@@ -47,3 +59,19 @@ grading:
 feedback:
   correct: 对照参考答案核对步骤、条件和结论．
   incorrect: 先核对自评要点，再用解析检查遗漏．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:524c091dd2e8985c8d49cc80cfe60a0ee1c0016cbc4aeb904e5516752293816d
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:524c091dd2e8985c8d49cc80cfe60a0ee1c0016cbc4aeb904e5516752293816d
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:524c091dd2e8985c8d49cc80cfe60a0ee1c0016cbc4aeb904e5516752293816d

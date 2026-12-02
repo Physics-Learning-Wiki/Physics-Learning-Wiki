@@ -1,20 +1,26 @@
 schema_version: 3
 id: q-001610
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.eigenvalues
+- linalg.change-of-basis
 choice_order: fixed
-stem: |-
-  **三.5（9分）**
+stem: '**三.5（9分）**
 
-  矩阵 $A=\begin{pmatrix}1&1&0\\1&1&0\\0&0&3\end{pmatrix}$ 与 $B=\operatorname{diag}(0,3,x)$ 相似。（i）求 $x$。（ii）求可逆 $P$ 使 $P^{-1}AP=B$。
+
+  矩阵 $A=\begin{pmatrix}1&1&0\\1&1&0\\0&0&3\end{pmatrix}$ 与 $B=\operatorname{diag}(0,3,x)$ 相似。（i）求 $x$。（ii）求可逆 $P$ 使 $P^{-1}AP=B$。'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -46,3 +52,19 @@ solution: 由左上 $2\times2$ 块的特征值 $0,2$ 及第三个特征值3确�
 feedback:
   correct: 核对结论及解题步骤。
   incorrect: 对照解析检查运算及论证。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:77512f72cf72f0bda7284685f99e6677c670cb1a61115eb7a8e77b1cca40ccc3
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:77512f72cf72f0bda7284685f99e6677c670cb1a61115eb7a8e77b1cca40ccc3
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:77512f72cf72f0bda7284685f99e6677c670cb1a61115eb7a8e77b1cca40ccc3

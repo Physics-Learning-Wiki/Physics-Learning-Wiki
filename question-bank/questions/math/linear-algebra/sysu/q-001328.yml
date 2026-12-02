@@ -1,8 +1,12 @@
 schema_version: 3
 id: q-001328
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.determinant
 type: free_response
 choice_order: fixed
 stem: '**一、填空题 1（4 分）**
@@ -10,6 +14,10 @@ stem: '**一、填空题 1（4 分）**
 
   五阶行列式中，排印项 $a_{13}a_{24}a_{32}a_{41}a_{35}$ 前应取何符号？末因子下标按现存页照录。'
 solution: 现式重复第3行并缺第5行。修正末因子行指标后，列序列 $3,4,2,1,5$ 有5个逆序，系数 $(-1)^5=-1$。
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +50,19 @@ reference_answer: 按现有排印，不是五阶行列式展开项。若末项�
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:0368bfdb676c017bf020588d0b39986b430ec444d99e3a85fde41f64a759e216
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:0368bfdb676c017bf020588d0b39986b430ec444d99e3a85fde41f64a759e216
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:0368bfdb676c017bf020588d0b39986b430ec444d99e3a85fde41f64a759e216

@@ -1,20 +1,25 @@
 schema_version: 3
 id: q-001603
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.basis-coordinates
 choice_order: fixed
-stem: |-
-  **二.3（2分）**
+stem: '**二.3（2分）**
 
-  $\alpha_1,\ldots,\alpha_s$ 线性相关的充要条件是哪项？
+
+  $\alpha_1,\ldots,\alpha_s$ 线性相关的充要条件是哪项？'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +47,19 @@ feedback:
     B: 此项不满足题中条件。请对照解析核实。
     C: 此项不满足题中条件。请对照解析核实。
     D: 非平凡零组合中至少有一个系数非零，将对应向量移到等式一侧即可。反向把表示式移项即得非平凡零组合。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6016b1da9bcf373652489a59cb44102ced6b64ee5c47f5f91f4f7dce86485054
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6016b1da9bcf373652489a59cb44102ced6b64ee5c47f5f91f4f7dce86485054
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:6016b1da9bcf373652489a59cb44102ced6b64ee5c47f5f91f4f7dce86485054

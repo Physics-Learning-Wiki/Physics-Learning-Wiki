@@ -1,11 +1,12 @@
 schema_version: 3
 id: q-001572
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.matrix-operations
 choice_order: fixed
 stem: '**三（10分）**
 
@@ -15,6 +16,10 @@ authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -46,3 +51,19 @@ solution: 移项得 $B(A-I)=A$。$A-I$ 两个二阶对角块的行列式均为 1
 feedback:
   correct: 可将结果代回原方程或相应定义。
   incorrect: 请核对题干与解答中的关键条件。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:0f5c5f054e1dbad3d0d958fbdc7f562081329d616da81d83d438db902519353c
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:0f5c5f054e1dbad3d0d958fbdc7f562081329d616da81d83d438db902519353c
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:0f5c5f054e1dbad3d0d958fbdc7f562081329d616da81d83d438db902519353c

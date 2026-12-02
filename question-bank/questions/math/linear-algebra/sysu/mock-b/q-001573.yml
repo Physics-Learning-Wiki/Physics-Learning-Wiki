@@ -1,22 +1,28 @@
 schema_version: 3
 id: q-001573
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.change-of-basis
+- linalg.basis-coordinates
 choice_order: fixed
 stem: '**四（15分）**
 
 
   已知 $\alpha_1,\alpha_2,\alpha_3$ 为 $\mathbb R^3$ 的基，$\beta_1=2\alpha_1+3\alpha_2+3\alpha_3,\ \beta_2=2\alpha_1+\alpha_2+2\alpha_3,\
-  \beta_3=\alpha_1+5\alpha_2+3\alpha_3$。（1）证明 $\beta$ 组也是基；（2）求由 $\beta$ 基到 $\alpha$ 基的过渡矩阵；（3）某向量在 $\alpha$
-  基下为 $(1,-2,0)^T$，求其在 $\beta$ 基下的坐标。'
+  \beta_3=\alpha_1+5\alpha_2+3\alpha_3$。（1）证明 $\beta$ 组也是基；（2）求由 $\beta$ 基到 $\alpha$ 基的过渡矩阵；（3）某向量在 $\alpha$ 基下为 $(1,-2,0)^T$，求其在
+  $\beta$ 基下的坐标。'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 480
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -43,9 +49,24 @@ grading:
   - id: complete
     label: 基本掌握：推导严密规范，准确得出正确结论
     points: 1
-reference_answer: 过渡矩阵按 $U_\alpha=U_\beta C$ 定义，为 $C=\begin{pmatrix}-7&-4&9\\6&3&-7\\3&2&-4\end{pmatrix}$；坐标为
-  $(1,0,-1)^T$。
+reference_answer: 过渡矩阵按 $U_\alpha=U_\beta C$ 定义，为 $C=\begin{pmatrix}-7&-4&9\\6&3&-7\\3&2&-4\end{pmatrix}$；坐标为 $(1,0,-1)^T$。
 solution: $\beta$ 组在 $\alpha$ 基下的列矩阵为 $H=\begin{pmatrix}2&2&1\\3&1&5\\3&2&3\end{pmatrix}$，$\det H=1$，所以三列成基；$C=H^{-1}$，左乘原坐标即得新坐标。
 feedback:
   correct: 可将结果代回原方程或相应定义。
   incorrect: 请核对题干与解答中的关键条件。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a79c10f5818aee2ef20a8e73a342f9b99df393aa9e6e9f70a4698ab75a75efad
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a79c10f5818aee2ef20a8e73a342f9b99df393aa9e6e9f70a4698ab75a75efad
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:a79c10f5818aee2ef20a8e73a342f9b99df393aa9e6e9f70a4698ab75a75efad

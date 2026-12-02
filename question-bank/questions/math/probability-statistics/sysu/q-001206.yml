@@ -1,10 +1,12 @@
 schema_version: 3
 id: q-001206
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.probability-statistics
+concepts:
+- statistics.parameter-estimation
 type: free_response
 choice_order: fixed
 stem: '**二、8（4分）**
@@ -29,6 +31,10 @@ grading:
     label: 推理及结论完整正确
     points: 1
 reference_answer: $[4.71,5.69]$。
+difficulty: 1
+cognitive_level: apply
+style: computational
+estimated_seconds: 120
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/09/02/2019%E5%AD%A6%E5%B9%B4%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/
@@ -41,3 +47,22 @@ authors:
 - name: Codex
   kind: ai
 license: LicenseRef-Pending
+feedback:
+  correct: 总体方差已知，区间半宽为 $1.96/4=0.49$，所以区间为 $[4.71,5.69]$．
+  incorrect: 用标准正态的双侧临界值，乘上样本均值的标准误 $1/\sqrt{16}$，再在 $\bar X$ 两侧各加减该半宽．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3c78cc3ef51c1ff29b20543b8edcdf60c9238de767ad5ec7381f141213f420be
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3c78cc3ef51c1ff29b20543b8edcdf60c9238de767ad5ec7381f141213f420be
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3c78cc3ef51c1ff29b20543b8edcdf60c9238de767ad5ec7381f141213f420be

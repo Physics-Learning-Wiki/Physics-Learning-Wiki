@@ -1,17 +1,24 @@
 schema_version: 3
 id: q-001416
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - electromagnetism.maxwell-waves
+concepts:
+- waves.skin-effect
 type: free_response
 choice_order: fixed
-stem: |-
-  **第3题（10分）**
+stem: '**第3题（10分）**
 
-  微波频段，良导体的有效相对电容率为 $\varepsilon_r(\omega)\simeq-\text{常数}+i\sigma_c/(\varepsilon_0\omega)\simeq i\sigma_c/(\varepsilon_0\omega)$。求时谐电场在导体中传播的表达式，画传播示意图，求穿透深度。
-solution: 用色散式 $k^2=\omega^2\mu\varepsilon_0\varepsilon_r\simeq i\omega\mu\sigma_c$。在 $e^{ikz-i\omega t}$ 约定下取 $\Im k>0$ 以保证深入材料后不发散。因 $(1+i)^2=2i$，实部与虚部都等于 $\sqrt{\omega\mu\sigma_c/2}$。场振幅降至表面值的 $1/e$ 的距离为 $1/\Im k=\delta_s$；功率衰减的 $1/e$ 距离只有其一半。非磁性时可令 $\mu=\mu_0$。
+
+  微波频段，良导体的有效相对电容率为 $\varepsilon_r(\omega)\simeq-\text{常数}+i\sigma_c/(\varepsilon_0\omega)\simeq i\sigma_c/(\varepsilon_0\omega)$。求时谐电场在导体中传播的表达式，画传播示意图，求穿透深度。'
+solution: 用色散式 $k^2=\omega^2\mu\varepsilon_0\varepsilon_r\simeq i\omega\mu\sigma_c$。在 $e^{ikz-i\omega t}$ 约定下取 $\Im k>0$ 以保证深入材料后不发散。因
+  $(1+i)^2=2i$，实部与虚部都等于 $\sqrt{\omega\mu\sigma_c/2}$。场振幅降至表面值的 $1/e$ 的距离为 $1/\Im k=\delta_s$；功率衰减的 $1/e$ 距离只有其一半。非磁性时可令 $\mu=\mu_0$。
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 660
 provenance:
   type: adapted
   source: https://raw.githubusercontent.com/sysuexam/SYSU-Exam/master/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2019%E5%B9%B4-%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
@@ -24,7 +31,8 @@ authors:
 - name: OpenAI Codex（本地转写、独立参考解答）
   kind: ai
 license: LicenseRef-Pending
-reference_answer: 取均匀导体占 $z>0$ 且磁导率为实数 $\mu$，时间因子取 $e^{-i\omega t}$，则 $k=(1+i)/\delta_s$、$\delta_s=\sqrt{2/(\mu\sigma_c\omega)}$。在 $z=0$ 的电场沿 $x$，可写 $E_x(z,t)=E_0 e^{-z/\delta_s}\cos(z/\delta_s-\omega t)$。示意图应画出沿 $+z$ 前进、振幅被两条指数包络夹住的波。
+reference_answer: 取均匀导体占 $z>0$ 且磁导率为实数 $\mu$，时间因子取 $e^{-i\omega t}$，则 $k=(1+i)/\delta_s$、$\delta_s=\sqrt{2/(\mu\sigma_c\omega)}$。在
+  $z=0$ 的电场沿 $x$，可写 $E_x(z,t)=E_0 e^{-z/\delta_s}\cos(z/\delta_s-\omega t)$。示意图应画出沿 $+z$ 前进、振幅被两条指数包络夹住的波。
 response:
   format: plain_text
   required: true
@@ -47,3 +55,19 @@ grading:
 feedback:
   correct: 对照参考答案核对步骤、条件和结论．
   incorrect: 先核对自评要点，再用解析检查遗漏．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:cc8740310101a9696c131b99e3146ba2f7f281e31b93700e9dfc974a583f164e
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:cc8740310101a9696c131b99e3146ba2f7f281e31b93700e9dfc974a583f164e
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:cc8740310101a9696c131b99e3146ba2f7f281e31b93700e9dfc974a583f164e

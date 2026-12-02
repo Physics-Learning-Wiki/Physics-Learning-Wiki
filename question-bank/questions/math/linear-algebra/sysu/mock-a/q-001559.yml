@@ -1,21 +1,26 @@
 schema_version: 3
 id: q-001559
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - math.linear-algebra
-concepts: []
+concepts:
+- linalg.eigenvalues
+- linalg.matrix-operations
 choice_order: fixed
 stem: '**三（10分）**
 
 
-  $\alpha=(a_1,\ldots,a_n),\beta=(b_1,\ldots,b_n)$ 为行向量，求 $A=\alpha^T\beta$ 的全部特征值。原卷第二向量的末标印成3，这里按乘积为 $n$
-  阶方阵解释。'
+  $\alpha=(a_1,\ldots,a_n),\beta=(b_1,\ldots,b_n)$ 为行向量，求 $A=\alpha^T\beta$ 的全部特征值。原卷第二向量的末标印成3，这里按乘积为 $n$ 阶方阵解释。'
 authors:
 - name: OpenAI Codex（GPT-6，公式转写与独立校核）
   kind: ai
 license: LicenseRef-Pending
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -47,3 +52,19 @@ solution: $A$ 的秩至多一，若 $\beta\ne0$，则 $\ker\beta$ 的 $n-1$ 维�
 feedback:
   correct: 可将结果代回原方程或相应定义。
   incorrect: 请核对题干与解答中的关键条件。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:bcb2a036791596bd790f6302a40c9ec745319b7687accc388fd294a20d677b9b
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:bcb2a036791596bd790f6302a40c9ec745319b7687accc388fd294a20d677b9b
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:bcb2a036791596bd790f6302a40c9ec745319b7687accc388fd294a20d677b9b

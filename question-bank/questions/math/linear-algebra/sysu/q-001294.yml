@@ -1,8 +1,13 @@
 schema_version: 3
 id: q-001294
 version: 1
-status: draft
+status: published
 locale: zh-CN
+topics:
+- math.linear-algebra
+concepts:
+- linalg.eigenvalues
+- linalg.determinant
 type: free_response
 choice_order: fixed
 stem: '**八**
@@ -10,6 +15,10 @@ stem: '**八**
 
   三阶方阵 $A$ 的特征值为 $1,2,-3$。求（1）$|A|,|A^{-1}|$；（2）$|A^*+3A+2I|$，其中 $A^*$ 表示伴随矩阵。'
 solution: $|A|=-6$，故 $A^*=-6A^{-1}$。在特征值为 $\lambda$ 的特征向量上，后一矩阵的特征值是 $-6/\lambda+3\lambda+2$，分别为 $-1,5,-5$；相乘得 $25$。
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 300
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/11/10/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E5%A4%A7%E7%A4%BC%E5%8C%85/
@@ -42,3 +51,19 @@ reference_answer: $-6,-1/6$；$25$。
 feedback:
   correct: 核对参考解答；等价的表达也可。
   incorrect: 检查条件、计算步骤及最终形式。
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3a8272d77752c071ce725fef15b192ef64435f1e51b92937efac426ca4abe554
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3a8272d77752c071ce725fef15b192ef64435f1e51b92937efac426ca4abe554
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:3a8272d77752c071ce725fef15b192ef64435f1e51b92937efac426ca4abe554

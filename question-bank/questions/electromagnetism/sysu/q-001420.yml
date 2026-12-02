@@ -1,17 +1,24 @@
 schema_version: 3
 id: q-001420
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - electromagnetism.circuits
+concepts:
+- circuits.ohmic-conduction
 type: free_response
 choice_order: fixed
-stem: |-
-  **第1题（12分，残卷）**
+stem: '**第1题（12分，残卷）**
 
-  按现存重排页的数据，铜每立方米有 $8.5\times10^{29}$ 个原子，每个原子提供一个自由电子。铜导线横截面上的电流密度为 $10\,\mathrm{A/mm^2}$，求自由电子平均漂移速度。
-solution: $\mathbf j=n(-e)\mathbf v_d$，故 $\mathbf v_d=-\mathbf j/(ne)$。把 $10\,\mathrm{A/mm^2}$ 换为 $10^7\,\mathrm{A/m^2}$，用 $e\simeq1.60\times10^{-19}\,\mathrm C$ 得上述结果。数密度指数已核对重排页，但尚无原卷可验证转录者的数据。
+
+  按现存重排页的数据，铜每立方米有 $8.5\times10^{29}$ 个原子，每个原子提供一个自由电子。铜导线横截面上的电流密度为 $10\,\mathrm{A/mm^2}$，求自由电子平均漂移速度。'
+solution: $\mathbf j=n(-e)\mathbf v_d$，故 $\mathbf v_d=-\mathbf j/(ne)$。把 $10\,\mathrm{A/mm^2}$ 换为 $10^7\,\mathrm{A/m^2}$，用
+  $e\simeq1.60\times10^{-19}\,\mathrm C$ 得上述结果。数密度指数已核对重排页，但尚无原卷可验证转录者的数据。
+difficulty: 2
+cognitive_level: apply
+style: modeling
+estimated_seconds: 360
 provenance:
   type: adapted
   source: https://raw.githubusercontent.com/HorseRunningWild/Treasure-for-Undergraduate/main/Electronmagnetism/%E7%94%B5%E7%A3%81%E5%AD%A6%E6%9C%9F%E6%9C%AB.zip
@@ -47,3 +54,19 @@ grading:
 feedback:
   correct: 对照参考答案核对步骤、条件和结论．
   incorrect: 先核对自评要点，再用解析检查遗漏．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:911e41456657d429cd974d2a3c05d310b6ad9727b608fc07afb9b79c7d95dc09
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:911e41456657d429cd974d2a3c05d310b6ad9727b608fc07afb9b79c7d95dc09
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:911e41456657d429cd974d2a3c05d310b6ad9727b608fc07afb9b79c7d95dc09

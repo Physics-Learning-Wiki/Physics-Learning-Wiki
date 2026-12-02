@@ -1,17 +1,27 @@
 schema_version: 3
 id: q-001411
 version: 1
-status: draft
+status: published
 locale: zh-CN
 topics:
 - electromagnetism.maxwell-waves
+concepts:
+- waves.electromagnetic-potentials
+- waves.propagating-modes
 type: free_response
 choice_order: fixed
-stem: |-
-  **第5题（15分）**
+stem: '**第5题（15分）**
 
-  矢势为 $\mathbf A(z,t)=\hat{\mathbf x}\sum_k[a_k(t)e^{ikz}+a_k^*(t)e^{-ikz}]$。（1）真空中取标势为常数，证明洛伦兹规范成立。（2）利用矢势波动方程求 $a_k(t)$；初值为 $a_k(0)=a_0\delta_{k,k_0}$、$\dot a_k(0)=-icka_0\delta_{k,k_0}$，$a_0$ 为实数。（3）求 $\mathbf B,\mathbf E$ 与周期平均能量密度、能流密度。
-solution: $\nabla\cdot\mathbf A=\partial_x A_x=0$，且 $\partial_t\varphi=0$。独立傅里叶模的方程为 $\ddot a_k+c^2k^2a_k=0$；初始导数选出负时间指数支。与共轭项相加得到 $A_x=2a_0\cos\psi$。用 $E_x=-\partial_t A_x$、$B_y=\partial_z A_x$ 得场。两场等能，故 $u=\varepsilon_0 E_x^2$，$S_z=E_xB_y/\mu_0=cu$；$\langle\sin^2\psi\rangle=1/2$ 给出所求。
+
+  矢势为 $\mathbf A(z,t)=\hat{\mathbf x}\sum_k[a_k(t)e^{ikz}+a_k^*(t)e^{-ikz}]$。（1）真空中取标势为常数，证明洛伦兹规范成立。（2）利用矢势波动方程求 $a_k(t)$；初值为
+  $a_k(0)=a_0\delta_{k,k_0}$、$\dot a_k(0)=-icka_0\delta_{k,k_0}$，$a_0$ 为实数。（3）求 $\mathbf B,\mathbf E$ 与周期平均能量密度、能流密度。'
+solution: $\nabla\cdot\mathbf A=\partial_x A_x=0$，且 $\partial_t\varphi=0$。独立傅里叶模的方程为 $\ddot a_k+c^2k^2a_k=0$；初始导数选出负时间指数支。与共轭项相加得到
+  $A_x=2a_0\cos\psi$。用 $E_x=-\partial_t A_x$、$B_y=\partial_z A_x$ 得场。两场等能，故 $u=\varepsilon_0 E_x^2$，$S_z=E_xB_y/\mu_0=cu$；$\langle\sin^2\psi\rangle=1/2$
+  给出所求。
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 660
 provenance:
   type: adapted
   source: https://physchtest.github.io/2021/07/24/2018%E7%BA%A7%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98/2020%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf
@@ -24,7 +34,9 @@ authors:
 - name: OpenAI Codex（本地转写、独立参考解答）
   kind: ai
 license: LicenseRef-Pending
-reference_answer: $a_k=a_0\delta_{k,k_0}e^{-ick_0t}$。令 $\psi=k_0(z-ct)$，则 $\mathbf E=-2a_0ck_0\sin\psi\,\hat{\mathbf x}$，$\mathbf B=-2a_0k_0\sin\psi\,\hat{\mathbf y}$。$\langle u\rangle=2\varepsilon_0 a_0^2c^2k_0^2$，$\langle\mathbf S\rangle=c\langle u\rangle\hat{\mathbf z}$。
+reference_answer: $a_k=a_0\delta_{k,k_0}e^{-ick_0t}$。令 $\psi=k_0(z-ct)$，则 $\mathbf E=-2a_0ck_0\sin\psi\,\hat{\mathbf x}$，$\mathbf
+  B=-2a_0k_0\sin\psi\,\hat{\mathbf y}$。$\langle u\rangle=2\varepsilon_0 a_0^2c^2k_0^2$，$\langle\mathbf S\rangle=c\langle u\rangle\hat{\mathbf
+  z}$。
 response:
   format: plain_text
   required: true
@@ -47,3 +59,19 @@ grading:
 feedback:
   correct: 对照参考答案核对步骤、条件和结论．
   incorrect: 先核对自评要点，再用解析检查遗漏．
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:b3bcbb81d03622ff176fad8d945e41db3f14191d00720bd9dd5f7ee666c1c286
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:b3bcbb81d03622ff176fad8d945e41db3f14191d00720bd9dd5f7ee666c1c286
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-02'
+    question_version: 1
+    content_fingerprint: sha256:b3bcbb81d03622ff176fad8d945e41db3f14191d00720bd9dd5f7ee666c1c286

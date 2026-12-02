@@ -2,7 +2,7 @@ schema_version: 1
 id: math.linear-algebra.sysu-source-mock-a
 title: 线性代数模拟试题 A（学生资料）
 description: A024；线代.zip 内《模拟试题A.doc》《模拟试题A答案.doc》。无卷面校名、学年或正式考试标识。 共 17 个独立作答项。保留原分值和组题顺序。
-status: draft
+status: published
 tags:
 - 线性代数
 - 模拟试题
