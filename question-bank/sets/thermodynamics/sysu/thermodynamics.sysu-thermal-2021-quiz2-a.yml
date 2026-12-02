@@ -1,0 +1,35 @@
+schema_version: 1
+id: thermodynamics.sysu-thermal-2021-quiz2-a
+title: 中山大学热学 2021–2022 学年第 1 学期第二次过程考试 A 卷
+description: 收录资料版两道选择、两道简答及一道计算．共收录 5 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 热学
+  paper: 过程考试二 A 卷
+  year: 2021
+  term: 1
+tags:
+- 课程真题
+- 中山大学
+- 热学
+- 过程考试二 A 卷
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-t-thermal-2021-quiz2-a-choice1
+  - sysu-t-thermal-2021-quiz2-a-choice2
+  - sysu-t-thermal-2021-quiz2-a-short1
+  - sysu-t-thermal-2021-quiz2-a-short2
+  - sysu-t-thermal-2021-quiz2-a-calc1
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2021-quiz2-a
+  note: 资料为《2021-热学-小测2-答案.pdf》、《21级热学第二次过程考试.pdf》．收录资料版两道选择、两道简答及一道计算．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

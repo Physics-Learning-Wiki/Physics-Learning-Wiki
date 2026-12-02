@@ -1,0 +1,53 @@
+schema_version: 3
+id: sysu-t-thermal-2025-term1-exemption-choice2
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.statistics
+concepts:
+- thermal.speed-distribution
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: single_choice
+choice_order: fixed
+stem: |-
+  **选择题第 2 题（2 分）**
+
+  三维热平衡且无宏观流动时，质量为 $m$ 的粒子的 $\langle v_x\rangle$ 和 $\sqrt{\langle v_x^2\rangle}$ 分别是什么？
+solution: 在静止气体中，$v_x$ 分布关于零对称，一个平动自由度满足 $m\langle v_x^2\rangle/2=k_{\mathrm B}T/2$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2025 年第 1 学期免修考试（资料选录），选择题第 2 题（2 分）．转写依据为《2025-热学-免修.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term1-exemption
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $0,\sqrt{3k_{\mathrm B}T/m}$
+- id: B
+  content: $\sqrt{8k_{\mathrm B}T/(\pi m)},\sqrt{3k_{\mathrm B}T/m}$
+- id: C
+  content: $0,\sqrt{k_{\mathrm B}T/m}$
+- id: D
+  content: $\sqrt{8k_{\mathrm B}T/(\pi m)},\sqrt{k_{\mathrm B}T/m}$
+answer:
+  choice: C
+feedback:
+  correct: 已选中正确选项．
+  incorrect: 区分一维速度分量与三维速率．
+  choices:
+    A: 第二项是三维速率的方均根．
+    B: 两项均为三维速率统计量．
+    C: 速度分量均值为零、二阶矩由一项能均分得到．
+    D: 第一项是三维平均速率．

@@ -1,0 +1,53 @@
+schema_version: 3
+id: sysu-t-thermal-2025-term1-exemption-choice4
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.statistics
+concepts:
+- thermal.transport
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: single_choice
+choice_order: fixed
+stem: |-
+  **选择题第 4 题（2 分）**
+
+  在稀薄硬球气体近似下，哪一种温度 $T$、压强 $p$ 的改变一定增大自扩散系数？
+solution: $D\sim\bar v\lambda/3$，$\bar v\propto T^{1/2}$，固定截面下 $\lambda\propto T/p$，所以 $D\propto T^{3/2}/p$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2025 年第 1 学期免修考试（资料选录），选择题第 4 题（2 分）．转写依据为《2025-热学-免修.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term1-exemption
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: 升温、升压
+- id: B
+  content: 降温、升压
+- id: C
+  content: 升温、降压
+- id: D
+  content: 降温、降压
+answer:
+  choice: C
+feedback:
+  correct: 已选中正确选项．
+  incorrect: 把自由程中的数密度换为温度和压强．
+  choices:
+    A: 两者对扩散系数的影响相反．
+    B: 两者都减小扩散系数．
+    C: 两者都增大扩散系数．
+    D: 两者影响相反，须比较变化幅度．

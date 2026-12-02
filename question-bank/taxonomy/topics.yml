@@ -68,6 +68,21 @@ modern.special-relativity:
   title: 狭义相对论
   parent: modern
 
+thermodynamics:
+  title: 热学与统计物理
+thermodynamics.states:
+  title: 温度、物态与相平衡
+  parent: thermodynamics
+thermodynamics.statistics:
+  title: 分子运动与统计分布
+  parent: thermodynamics
+thermodynamics.first-law:
+  title: 热力学第一定律与过程
+  parent: thermodynamics
+thermodynamics.second-law:
+  title: 熵、循环与热力学第二定律
+  parent: thermodynamics
+
 math.differential-geometry:
   title: 微分几何
   parent: math

@@ -1,0 +1,53 @@
+schema_version: 3
+id: sysu-t-thermal-2025-term1-exemption-choice5
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.second-law
+concepts:
+- thermal.entropy
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: single_choice
+choice_order: fixed
+stem: |-
+  **选择题第 5 题（2 分）**
+
+  定量理想气体等温可逆膨胀时，焓与熵如何变化？
+solution: 理想气体的焓只依赖温度，膨胀时 $\Delta S=\nu R\ln(V_2/V_1)>0$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2025 年第 1 学期免修考试（资料选录），选择题第 5 题（2 分）．转写依据为《2025-热学-免修.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term1-exemption
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $\Delta H=0,\Delta S=0$
+- id: B
+  content: $\Delta H=0,\Delta S>0$
+- id: C
+  content: $\Delta H>0,\Delta S=0$
+- id: D
+  content: $\Delta H>0,\Delta S>0$
+answer:
+  choice: B
+feedback:
+  correct: 已选中正确选项．
+  incorrect: 分别判断焓与熵的状态变量依赖．
+  choices:
+    A: 气体可逆吸热，熵增加．
+    B: 等温固定焓，膨胀增加熵．
+    C: 等温理想气体焓不变且熵增加．
+    D: 熵的判断正确，焓的判断错误．

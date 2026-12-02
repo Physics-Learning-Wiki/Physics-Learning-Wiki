@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2025-term1-exemption-choice6
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.second-law
+concepts:
+- thermal.entropy
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **选择题第 6 题（2 分，按存留选项改编）**
+
+  判断并修正这两句话．① 任意过程里系统熵变等于热温比积分．② 只要系统 $\Delta S\ge0$，该过程就是自发过程．
+solution: 闭系统的熵平衡是 $\Delta S=\int\delta Q/T_b+S_{\rm gen}$，其中 $T_b$ 为换热处的边界温度．非孤立子系统熵可增加也可减少；可逆等温膨胀也能使气体熵增加，故不能据其符号单独判断自发性．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2025 年第 1 学期免修考试（资料选录），选择题第 6 题（2 分，按存留选项改编）．转写依据为《2025-热学-免修.pdf》．原资料选项 C、D 缺失，B 的原表述也注明存疑．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term1-exemption
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: ① 可逆过程取等；一般有熵产生项．② 自发性须结合约束与环境，孤立体系的自发不可逆过程总熵增加．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 分别给出热温比等式与熵增判据的适用条件
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

@@ -1,0 +1,62 @@
+schema_version: 3
+id: sysu-t-thermal-2023-term2-final-q1
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.second-law
+concepts:
+- thermal.carnot
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 1 题**
+
+  一定量理想气体沿 $p$–$V$ 平面三角形 $A(V_0,p_0)\to B(2V_0,3p_0)\to C(2V_0,p_0)\to A$ 循环，各段是直线．总等体热容 $C_V$ 取常量．求各段吸热量，判断机器类型并计算相应性能指标，再求工作在 $A,B$ 两态温度之间的卡诺热机效率．
+
+  ![横轴为体积，纵轴为压强．A 在左下，B 在右上，C 在右下．沿 A、B、C、A 顺时针行进．](asset:triangular-cycle)
+solution: 图中无顶点字母，此处把左下、右上、右下依次标为 $A,B,C$．三个温度成 $1:6:2$，功分别为 $2X,0,-X$．对每段用 $Q=C_V\Delta T+A$，循环净功为 $X>0$，仅 $AB$ 吸热．
+difficulty: 2
+cognitive_level: apply
+style: graphical
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2023 年第 2 学期期末（资料选录），第 1 题．转写依据为《2023-热学-期末.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2023-term2-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 令 $X=p_0V_0$、$c=C_V/(\nu R)$．$Q_{AB}=(5c+2)X$，$Q_{BC}=-4cX$，$Q_{CA}=-(c+1)X$．这是热机，$\eta=1/(5c+2)$，卡诺效率为 $5/6$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 按指定顶点顺序求状态温度、每段热与功以及两种效率
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．
+assets:
+- id: triangular-cycle
+  path: thermodynamics/sysu/triangular-cycle.svg

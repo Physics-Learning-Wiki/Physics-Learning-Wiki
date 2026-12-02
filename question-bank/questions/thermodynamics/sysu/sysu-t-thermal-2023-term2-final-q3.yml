@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2023-term2-final-q3
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.statistics
+concepts:
+- thermal.speed-distribution
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 3 题**
+
+  二维速度空间中，$N$ 个粒子的数密度为 $f(\boldsymbol v)=A$（$|\boldsymbol v|\le v_0$），盘外为零．求速率的粒子数分布密度、$A$ 和速率方差．
+solution: 在速度平面用半径为 $v$ 的环带积分．归一化概率密度为 $2v/v_0^2$，一阶、二阶矩分别为 $2v_0/3$、$v_0^2/2$，两者给出方差．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2023 年第 2 学期期末（资料选录），第 3 题．转写依据为《2023-热学-期末.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2023-term2-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $g(v)=2\pi Av$（$0\le v\le v_0$），$A=N/(\pi v_0^2)$，$\operatorname{Var}(v)=v_0^2/18$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 用二维环带面积归一化并正确计算方差
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

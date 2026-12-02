@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2023-term2-final-short1
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.statistics
+concepts:
+- thermal.equipartition
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **论述题第 1 题**
+
+  为什么经典固体的摩尔等体热容在足够高温时约为 $3R$？用能均分定理解释．
+solution: 使用简谐晶格模型和经典高温近似．六个二次项各分得 $k_{\mathrm B}T/2$；低温时振动模的量子占据使能均分近似失效．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2023 年第 2 学期期末（资料选录），论述题第 1 题．转写依据为《2023-热学-期末.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2023-term2-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 每个原子的三个振动方向各有动能和弹性势能两个二次项，共贡献平均能量 $3k_{\mathrm B}T$，因而 $C_{V,m}\simeq3R$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 同时计入三个方向的动能、势能并指明高温条件
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

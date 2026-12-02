@@ -1,0 +1,33 @@
+schema_version: 1
+id: thermodynamics.sysu-thermal-2020-quiz2-a
+title: 中山大学热学 2020–2021 学年第 1 学期小测二 A 卷（资料选录）
+description: 卷头称 5 题，现有文件只显示第 1–3 题．共收录 3 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 热学
+  paper: 小测二 A 卷
+  year: 2020
+  term: 1
+tags:
+- 课程真题
+- 中山大学
+- 热学
+- 小测二 A 卷
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-t-thermal-2020-quiz2-a-q1
+  - sysu-t-thermal-2020-quiz2-a-q2
+  - sysu-t-thermal-2020-quiz2-a-q3
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2020-quiz2-a
+  note: 资料为《2020-热学-小测2-答案.pdf》．卷头称 5 题，现有文件只显示第 1–3 题．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

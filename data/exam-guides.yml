@@ -14,6 +14,11 @@
   title: 中山大学电磁学历年真题集
   description: 比较期中与期末卷的范围、题型和分值，定位要复习的电磁学主题．
 - school: 中山大学
+  course: 热学
+  page: courses/sysu-thermodynamics-exams.md
+  title: 中山大学热学历年真题集
+  description: 按学期选择小测、过程考试、期末或免修试卷．
+- school: 中山大学
   course: 力学
   page: courses/sysu-mechanics-exams.md
   title: 中山大学力学期末真题

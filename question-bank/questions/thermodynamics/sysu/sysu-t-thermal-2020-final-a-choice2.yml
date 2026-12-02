@@ -1,0 +1,53 @@
+schema_version: 3
+id: sysu-t-thermal-2020-final-a-choice2
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.statistics
+concepts:
+- thermal.equipartition
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: single_choice
+choice_order: fixed
+stem: |-
+  **选择题第 2 题**
+
+  已知双原子理想气体的摩尔等体热容约为 $5R/2$．比较振动特征温度 $\Theta_{\rm v}$、转动特征温度 $\Theta_{\rm r}$ 与气体温度 $T$．
+solution: 转动激发要求 $T\gg\Theta_{\rm r}$，振动冻结要求 $T\ll\Theta_{\rm v}$．卷面将热容误写为含 $T$ 的式子，此处按正确量纲转写．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2020–2021 学年第 1 学期期末 A 卷（资料选录），选择题第 2 题．转写依据为《2020-热学-期末-答案.pdf》、《20物理学院热学期末考试试卷_all_pages.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2020-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $\Theta_{\rm v}\gg T,\Theta_{\rm r}\gg T$
+- id: B
+  content: $\Theta_{\rm v}\gg T,\Theta_{\rm r}\ll T$
+- id: C
+  content: $\Theta_{\rm v}\ll T,\Theta_{\rm r}\gg T$
+- id: D
+  content: $\Theta_{\rm v}\ll T,\Theta_{\rm r}\ll T$
+answer:
+  choice: B
+feedback:
+  correct: 已选中正确选项．
+  incorrect: 检查转动与振动能级各自是否能热激发．
+  choices:
+    A: 两种内部模式都近乎冻结，只有平动贡献．
+    B: 有三个平动与两个转动自由度．
+    C: 振动而非转动激发，与题给热容的通常模型不符．
+    D: 转动和振动都充分激发，热容更高．

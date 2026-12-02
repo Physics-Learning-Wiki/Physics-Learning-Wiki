@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2025-term1-exemption-choice7
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.second-law
+concepts:
+- thermal.carnot
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **选择题第 7 题（2 分，按存留选项改编）**
+
+  判断且说明理由．① 焓直接给出闭系统的等体热量．② 第二类永动机不违反能量守恒，但违反热力学第二定律．
+solution: 系统等体时 $A=0$．在等压条件下，$Q=\Delta U+p\Delta V=\Delta H$．从单一热源吸热并全部转化为功并不亏损能量，却不可能作为循环装置的唯一效果．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2025 年第 1 学期免修考试（资料选录），选择题第 7 题（2 分，按存留选项改编）．转写依据为《2025-热学-免修.pdf》．原资料选项 A、D 缺失．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term1-exemption
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: ① 错．在仅有体积功时，等体热量等于内能差，等压且满足机械平衡时的热量等于焓差．② 对．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 说明何时用内能或焓，以及第二类永动机违反的限制
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

@@ -1,0 +1,53 @@
+schema_version: 3
+id: sysu-t-thermal-2025-term1-exemption-choice10
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.statistics
+concepts:
+- thermal.quantum-gas
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: single_choice
+choice_order: fixed
+stem: |-
+  **选择题第 10 题（2 分）**
+
+  白矮星内部主要由哪种压强抗衡自引力？
+solution: 致密电子构成简并费米气体，泡利不相容原理使电子在很低温度也有非零简并压．白矮星与由中子物质主导的致密星不同． [NASA 白矮星资料](https://imagine.gsfc.nasa.gov/science/objects/dwarfs1.html)．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2025 年第 1 学期免修考试（资料选录），选择题第 10 题（2 分）．转写依据为《2025-热学-免修.pdf》．原资料把本题也编号为 9．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term1-exemption
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: 自引力
+- id: B
+  content: 电子简并压
+- id: C
+  content: 中子简并压
+- id: D
+  content: 辐射压
+answer:
+  choice: B
+feedback:
+  correct: 已选中正确选项．
+  incorrect: 区分自引力与提供向外支撑的压强．
+  choices:
+    A: 引力趋向收缩．
+    B: 电子简并压提供主要支撑．
+    C: 这是中子星入门模型中的一项支撑．
+    D: 辐射压可以参与高温恒星的支撑，白矮星主要靠电子简并压．

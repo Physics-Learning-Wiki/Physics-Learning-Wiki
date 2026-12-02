@@ -1,0 +1,58 @@
+thermal.temperature:
+  title: 测温与温标
+  topics:
+  - thermodynamics.states
+thermal.phase-equilibrium:
+  title: 相变与相平衡
+  topics:
+  - thermodynamics.states
+thermal.ideal-gas:
+  title: 理想气体物态方程与分子模型
+  topics:
+  - thermodynamics.states
+  - thermodynamics.statistics
+  - thermodynamics.first-law
+thermal.real-gas:
+  title: 范德瓦尔斯气体
+  topics:
+  - thermodynamics.states
+thermal.speed-distribution:
+  title: 速率分布与速度矩
+  topics:
+  - thermodynamics.statistics
+thermal.equipartition:
+  title: 能均分与热容
+  topics:
+  - thermodynamics.statistics
+thermal.transport:
+  title: 分子输运、扩散与黏滞
+  topics:
+  - thermodynamics.statistics
+thermal.quantum-gas:
+  title: 量子气体与费米简并
+  topics:
+  - thermodynamics.statistics
+thermal.adiabatic:
+  title: 绝热过程与绝热自由膨胀
+  topics:
+  - thermodynamics.first-law
+thermal.throttling:
+  title: 焦耳–汤姆孙节流与焓
+  topics:
+  - thermodynamics.first-law
+thermal.entropy:
+  title: 熵差、熵产生与可逆性
+  topics:
+  - thermodynamics.second-law
+thermal.mixing:
+  title: 混合熵与热平衡
+  topics:
+  - thermodynamics.second-law
+thermal.carnot:
+  title: 热力学循环与卡诺定理
+  topics:
+  - thermodynamics.second-law
+thermal.free-energy:
+  title: 自由能与平衡判据
+  topics:
+  - thermodynamics.second-law

@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2020-quiz1-a-q5
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.states
+concepts:
+- thermal.real-gas
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 5 题**
+
+  用分子间平均吸引说明范德瓦尔斯压力修正的大小为什么正比于摩尔密度平方．
+solution: 一侧受吸引的分子数量随密度增加，每个分子受到的平均吸引又随邻近分子密度增加．于是吸引的平均场贡献按密度平方缩放，吸引降低对器壁的压强．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2020–2021 学年第 1 学期小测一 A 卷（资料选录），第 5 题．转写依据为《2020-热学-小测1-答案.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2020-quiz1-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 平均场近似下压力的吸引贡献为 $-a(\nu/V)^2$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 解释平方的两个密度因子和负号
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2021-final-a-short3
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.first-law
+concepts:
+- thermal.adiabatic
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 3 题**
+
+  在刚性绝热容器中向真空自由膨胀，分别判断理想气体和实际气体的 $\Delta U,A,Q,\Delta T$．
+solution: 第一定律不随理想化而变．实际气体可通过微观动能与相互作用能重新分配改变温度；范德瓦尔斯气体的 $U=C_VT-a\nu^2/V+\mathrm{const}$ 给出膨胀降温的例子．资料中「实际气体吸热且内能增加」与题设边界不相容．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2021–2022 学年第 1 学期期末 A 卷（资料选录），简答题第 3 题．转写依据为《2021-热学-期末-答案.pdf》、《2021级第一学期物理学院热学试题解析_all_pages.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2021-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 两类气体均有 $A=Q=\Delta U=0$．理想气体 $\Delta T=0$，实际气体温度可能改变，符号依内能函数而定．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 用封闭绝热自由膨胀的边界检验能量收支，并区分两种模型
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2025-term2-final-short5
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.second-law
+concepts:
+- thermal.entropy
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 5 题**
+
+  定量的理想气体满足 $\mathrm dU=T\,\mathrm dS-p\,\mathrm dV$．假定总等体热容 $C_V$ 为常量，推导两平衡态的熵变．再求绝热自由膨胀到 $V_2>V_1$ 的熵变并判断可逆性．
+solution: 代入 $\mathrm dU=C_V\,\mathrm dT$、$p=\nu RT/V$，两项都是全微分，积分得结果．自由膨胀无热交换且外界对膨胀不做边界功，故 $\Delta U=0$；理想气体首末温度相同．熵变公式只需要首末平衡态．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2025 年第 2 学期期末，简答题第 5 题．转写依据为《2025-热学-期末.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term2-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $\Delta S=C_V\ln(T_2/T_1)+\nu R\ln(V_2/V_1)$．自由膨胀时 $\Delta S=\nu R\ln(V_2/V_1)>0$，过程不可逆．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 推导熵差并分别用第一、第二定律判断温度和可逆性
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

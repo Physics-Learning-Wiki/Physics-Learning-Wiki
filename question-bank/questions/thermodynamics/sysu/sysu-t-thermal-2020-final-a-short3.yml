@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2020-final-a-short3
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.statistics
+concepts:
+- thermal.quantum-gas
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 3 题**
+
+  用引力和量子气体知识说明白矮星如何形成，以及为何能够稳定存在．
+solution: 核燃料逐步耗尽后，热压支撑变化并伴随外层物质脱离．核心压缩使电子密度上升，费米粒子在低温仍有简并压；这一支撑只在适当的残余质量范围内成立． [NASA 白矮星资料](https://imagine.gsfc.nasa.gov/science/objects/dwarfs1.html)．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2020–2021 学年第 1 学期期末 A 卷（资料选录），简答题第 3 题．转写依据为《2020-热学-期末-答案.pdf》、《20物理学院热学期末考试试卷_all_pages.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2020-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 适当质量的恒星演化后留下致密核心．核心收缩，直至电子简并压能够平衡自引力，形成白矮星．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 说明演化后核心的引力收缩、简并压力和质量限制
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

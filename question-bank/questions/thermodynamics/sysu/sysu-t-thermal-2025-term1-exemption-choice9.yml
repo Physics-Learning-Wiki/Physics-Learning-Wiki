@@ -1,0 +1,53 @@
+schema_version: 3
+id: sysu-t-thermal-2025-term1-exemption-choice9
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.statistics
+concepts:
+- thermal.transport
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: single_choice
+choice_order: fixed
+stem: |-
+  **选择题第 9 题（2 分）**
+
+  在相同硬球分子模型、分子碰撞截面固定时，平均自由程直接由哪个量决定？
+solution: $\lambda=1/(\sqrt2 n\sigma)$．若改用压强表达，还必须同时给出温度才能确定数密度．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2025 年第 1 学期免修考试（资料选录），选择题第 9 题（2 分）．转写依据为《2025-热学-免修.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term1-exemption
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: 数密度 $n$
+- id: B
+  content: 压强 $p$
+- id: C
+  content: 温度 $T$
+- id: D
+  content: 碰撞频率 $f$
+answer:
+  choice: A
+feedback:
+  correct: 已选中正确选项．
+  incorrect: 写出含碰撞截面的自由程表达式．
+  choices:
+    A: 固定截面时自由程与数密度成反比．
+    B: 同压但不同温度可以有不同数密度．
+    C: 同温但不同压强可以有不同数密度．
+    D: 还须知道相应的速度尺度才能由频率推出长度．

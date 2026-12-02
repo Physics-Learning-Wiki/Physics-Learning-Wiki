@@ -1,0 +1,53 @@
+schema_version: 3
+id: sysu-t-thermal-2020-final-a-choice4
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.statistics
+concepts:
+- thermal.ideal-gas
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: single_choice
+choice_order: fixed
+stem: |-
+  **选择题第 4 题**
+
+  三种理想气体的质量密度相同，方均根速率比为 $1:2:4$，求压强比．
+solution: 由分子动理论 $p=\rho v_{\rm rms}^2/3$．已知同质量密度，压强比等于速率比的平方．资料遗漏了密度条件，此处补明．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2020–2021 学年第 1 学期期末 A 卷（资料选录），选择题第 4 题．转写依据为《2020-热学-期末-答案.pdf》、《20物理学院热学期末考试试卷_all_pages.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2020-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $1:2:4$
+- id: B
+  content: $1:8:64$
+- id: C
+  content: $1:4:16$
+- id: D
+  content: $1:\sqrt2:2$
+answer:
+  choice: C
+feedback:
+  correct: 已选中正确选项．
+  incorrect: 区分方均根速率与均方速率．
+  choices:
+    A: 这是速率一次方比例．
+    B: 压强不与速率的立方成正比．
+    C: 固定质量密度时对速率比逐项平方．
+    D: 开平方得到的比例与动理论关系相反．

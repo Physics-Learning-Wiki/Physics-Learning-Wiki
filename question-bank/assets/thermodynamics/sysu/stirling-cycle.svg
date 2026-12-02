@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="280" viewBox="0 0 400 280">
+  <title>斯特林循环的两条等温线和两条等体线</title>
+  <rect width="400" height="280" rx="8" fill="#fff"/>
+  <defs>
+    <marker id="axis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#334155"/>
+    </marker>
+    <marker id="direction" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#0e7490"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="#334155" stroke-width="2" marker-end="url(#axis)">
+    <path d="M60 224H366"/>
+    <path d="M60 224V33"/>
+  </g>
+  <path d="M123 155V224 M306 201V224" fill="none" stroke="#94a3b8" stroke-dasharray="5 4"/>
+  <path d="M123 61C167 95 230 117 306 128V201C230 197 166 183 123 155Z" fill="#ecfeff" stroke="#0e7490" stroke-width="3"/>
+  <g fill="none" stroke="#0e7490" stroke-width="2" marker-end="url(#direction)">
+    <path d="M205 105 225 111"/>
+    <path d="M306 151V176"/>
+    <path d="M220 192 199 187"/>
+    <path d="M123 120V97"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="17" fill="#0f172a">
+    <text x="101" y="61">A</text>
+    <text x="315" y="132">B</text>
+    <text x="315" y="206">C</text>
+    <text x="101" y="160">D</text>
+    <text x="217" y="91">T₁</text>
+    <text x="208" y="176">T₂</text>
+    <text x="115" y="249">V₁</text>
+    <text x="297" y="249">V₂</text>
+    <text x="52" y="27" font-style="italic">p</text>
+    <text x="371" y="232" font-style="italic">V</text>
+  </g>
+</svg>

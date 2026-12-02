@@ -1,0 +1,53 @@
+schema_version: 3
+id: sysu-t-thermal-2020-final-a-choice5
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.states
+concepts:
+- thermal.phase-equilibrium
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: single_choice
+choice_order: fixed
+stem: |-
+  **选择题第 5 题**
+
+  常压沸点附近，饱和水蒸气的摩尔体积约为液态水的多少倍？
+solution: 蒸气近似理想，摩尔体积 $RT/p\sim3\times10^{-2}\,\mathrm{m^3/mol}$；液态水的摩尔体积约 $2\times10^{-5}\,\mathrm{m^3/mol}$，比值量级为 $10^3$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2020–2021 学年第 1 学期期末 A 卷（资料选录），选择题第 5 题．转写依据为《2020-热学-期末-答案.pdf》、《20物理学院热学期末考试试卷_all_pages.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2020-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $10^2$
+- id: B
+  content: $10^3$
+- id: C
+  content: $10^4$
+- id: D
+  content: $10^5$
+answer:
+  choice: B
+feedback:
+  correct: 已选中正确选项．
+  incorrect: 用同一单位比较两相的摩尔体积．
+  choices:
+    A: 低估约一个数量级．
+    B: 与比值约 $1.5\times10^3$ 相符．
+    C: 比估算值高约一个数量级．
+    D: 比估算值高约两个数量级．

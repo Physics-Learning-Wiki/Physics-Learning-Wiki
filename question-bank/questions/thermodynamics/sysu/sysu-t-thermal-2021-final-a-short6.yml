@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2021-final-a-short6
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.statistics
+concepts:
+- thermal.speed-distribution
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 6 题**
+
+  用热学解释为什么月球难以形成稠密大气，火星保有以二氧化碳为主的大气，木星可以保有大量氢和氦．
+solution: 典型速率随 $\sqrt{T/m}$ 变化，气体热逃逸由速度分布尾部决定．组成还受高层温度、形成演化和非热损失影响． [NASA 火星逃逸研究](https://science.nasa.gov/solar-system/planets/mars/nasas-hubble-maven-help-solve-the-mystery-of-mars-escaping-water/)．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2021–2022 学年第 1 学期期末 A 卷（资料选录），简答题第 6 题．转写依据为《2021-热学-期末-答案.pdf》、《2021级第一学期物理学院热学试题解析_all_pages.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2021-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 比较各天体的逃逸速度与大气粒子的热速率分布．较强引力更利于保有轻分子，质量较大的分子越过给定逃逸速度的机会较小．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 用逃逸速度与分子速率比较解释趋势，并限定解释范围
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

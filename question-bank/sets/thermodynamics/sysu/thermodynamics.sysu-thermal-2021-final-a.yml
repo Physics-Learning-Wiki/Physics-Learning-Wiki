@@ -1,0 +1,42 @@
+schema_version: 1
+id: thermodynamics.sysu-thermal-2021-final-a
+title: 中山大学热学 2021–2022 学年第 1 学期期末 A 卷（资料选录）
+description: 卷面回忆中的选择题第 5 题及简答题第 5 题缺完整题目，计算 3 题均收录．共收录 12 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 热学
+  paper: 期末 A 卷选录
+  year: 2021
+  term: 1
+tags:
+- 课程真题
+- 中山大学
+- 热学
+- 期末 A 卷选录
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-t-thermal-2021-final-a-choice1
+  - sysu-t-thermal-2021-final-a-choice2
+  - sysu-t-thermal-2021-final-a-choice3
+  - sysu-t-thermal-2021-final-a-choice4
+  - sysu-t-thermal-2021-final-a-short1
+  - sysu-t-thermal-2021-final-a-short2
+  - sysu-t-thermal-2021-final-a-short3
+  - sysu-t-thermal-2021-final-a-short4
+  - sysu-t-thermal-2021-final-a-short6
+  - sysu-t-thermal-2021-final-a-calc1
+  - sysu-t-thermal-2021-final-a-calc2
+  - sysu-t-thermal-2021-final-a-calc3
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2021-final-a
+  note: 资料为《2021-热学-期末-答案.pdf》、《2021级第一学期物理学院热学试题解析_all_pages.pdf》．卷面回忆中的选择题第 5 题及简答题第 5 题缺完整题目，计算 3 题均收录．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

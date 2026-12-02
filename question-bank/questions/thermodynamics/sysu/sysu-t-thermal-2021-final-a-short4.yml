@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2021-final-a-short4
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.second-law
+concepts:
+- thermal.entropy
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 4 题**
+
+  干燥环境的气温高于人体温度时，汗液蒸发仍可能把能量从人体带走．为什么这可与热力学第二定律相容？
+solution: 比较皮肤附近液面平衡水蒸气分压与环境的实际分压．蒸发吸收潜热，水分又在空气中扩散，熵核算需要把人体、汗液和环境纳入系统．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2021–2022 学年第 1 学期期末 A 卷（资料选录），简答题第 4 题．转写依据为《2021-热学-期末-答案.pdf》、《2021级第一学期物理学院热学试题解析_all_pages.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2021-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 蒸发还伴随物态变化与水蒸气的净迁移；它利用了干燥空气中的水蒸气分压差，净结果并非仅有热量从低温传到高温．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 说明蒸发条件并区分相变扩散和单纯传热
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

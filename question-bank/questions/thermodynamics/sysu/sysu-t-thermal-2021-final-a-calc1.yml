@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2021-final-a-calc1
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.second-law
+concepts:
+- thermal.entropy
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **计算题第 1 题**
+
+  绝热混合 $2\,\mathrm{kg}$、$100\,^\circ\mathrm C$ 的热水与 $0\,^\circ\mathrm C$ 的冰，最后得到 $50\,^\circ\mathrm C$ 的水．取水的比热容 $4.2\times10^3\,\mathrm{J/(kg\,K)}$、冰的熔化潜热 $3.35\times10^5\,\mathrm{J/kg}$．求冰的初始质量、两部分各自的熵变与总熵变．
+solution: 热水降温给出的能量等于冰熔化和融水升温所需能量．用可逆等效路径计算熵：热水用 $mc\ln(T_f/T_i)$，冰的过程包括 $mL/T_m$ 和融水升温的对数项．所有温度比使用开尔文．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 360
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2021–2022 学年第 1 学期期末 A 卷（资料选录），计算题第 1 题．转写依据为《2021-热学-期末-答案.pdf》、《2021级第一学期物理学院热学试题解析_all_pages.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2021-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 冰约 $0.77\,\mathrm{kg}$；热水约 $-1.21\times10^3\,\mathrm{J/K}$，冰熔化并升温约 $1.49\times10^3\,\mathrm{J/K}$，总增量约 $2.81\times10^2\,\mathrm{J/K}$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 列出能量平衡并把冰的熵变分成两段
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

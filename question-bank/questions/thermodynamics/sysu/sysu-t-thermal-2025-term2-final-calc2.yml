@@ -1,0 +1,62 @@
+schema_version: 3
+id: sysu-t-thermal-2025-term2-final-calc2
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.second-law
+concepts:
+- thermal.carnot
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **计算题第 2 题**
+
+  一摩尔范德瓦尔斯气体满足 $(p+a/V^2)(V-b)=RT$、$U=C_{V,m}T-a/V+\mathrm{const}$．气体在高温 $T_1$ 等温膨胀，由 $V_1$ 到 $V_2$，等体冷却至 $T_2$，低温等温压缩回 $V_1$，再等体加热闭合循环．设 $T_1>T_2$，$V_2>V_1>b$，工质位于稳定单气相，无回热，等体段另有热源供热或吸热．求热机效率和反转时在低温等温段取热的制冷系数．
+
+  ![上方是高温等温膨胀曲线 AB，下方是低温等温压缩曲线 CD，左右两段为等体线．](asset:stirling-cycle)
+solution: 等温段同时有压力中的 $-a/V^2$ 功项和内能中的 $-a/V$ 项，二者在 $Q=\Delta U+A$ 中抵消．正向等温净功为 $K\Delta T$，等体不做功，且等体加热也要计入热机吸热．逆向从指定的低温热源取得 $KT_2$，等体升温的热交换属于另设的热源．如果有理想完全回热，正向外部吸热只剩 $KT_1$，效率变成卡诺值．
+difficulty: 2
+cognitive_level: apply
+style: graphical
+estimated_seconds: 360
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2025 年第 2 学期期末，计算题第 2 题．转写依据为《2025-热学-期末.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term2-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 令 $K=R\ln[(V_2-b)/(V_1-b)]$、$\Delta T=T_1-T_2$．热机效率 $\eta=K\Delta T/(KT_1+C_{V,m}\Delta T)$，逆循环低温热源的制冷系数为 $T_2/\Delta T$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 列出四段热量并区分总输入热量、外功和从指定冷端取热
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．
+assets:
+- id: stirling-cycle
+  path: thermodynamics/sysu/stirling-cycle.svg

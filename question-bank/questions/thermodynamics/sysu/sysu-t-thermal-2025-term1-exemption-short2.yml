@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2025-term1-exemption-short2
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.second-law
+concepts:
+- thermal.entropy
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **论述题第 2 题（10 分）**
+
+  有人把冬季出汗后汗液蒸发描述成「低温环境的热量自发传到较热的人体」．这一解释和据此对第二定律的质疑是否成立？
+solution: 蒸发发生时有相变与水蒸气的扩散．其方向还取决于皮肤表面和空气中的水蒸气分压，不能用只有传热的两个恒温热源替代．对人体和环境整体计入传热、相变及混合，第二定律仍成立．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2025 年第 1 学期免修考试（资料选录），论述题第 2 题（10 分）．转写依据为《2025-热学-免修.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term1-exemption
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 一般不成立．汗液汽化需吸热，热量可由皮肤、汗液和环境共同提供；单靠蒸发不能推出热量自发净流入较热人体．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 指出热流方向不能由题面断定，并把相变及物质扩散纳入系统
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

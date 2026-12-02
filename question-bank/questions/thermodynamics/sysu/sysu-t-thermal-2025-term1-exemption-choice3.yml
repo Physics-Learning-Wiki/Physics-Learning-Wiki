@@ -1,0 +1,53 @@
+schema_version: 3
+id: sysu-t-thermal-2025-term1-exemption-choice3
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.statistics
+concepts:
+- thermal.equipartition
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: single_choice
+choice_order: fixed
+stem: |-
+  **选择题第 3 题（2 分）**
+
+  常温下理想氮气的摩尔等体热容用能均分近似为多少？
+solution: 三项平动和两项转动可按经典能均分处理，分子振动在常温下大多冻结，故 $C_{V,m}\simeq5R/2$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2025 年第 1 学期免修考试（资料选录），选择题第 3 题（2 分）．转写依据为《2025-热学-免修.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term1-exemption
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $4R$
+- id: B
+  content: $5R/2$
+- id: C
+  content: $7R/2$
+- id: D
+  content: $3R$
+answer:
+  choice: B
+feedback:
+  correct: 已选中正确选项．
+  incorrect: 分别判断平动、转动和振动是否有效．
+  choices:
+    A: 相当于计入八个经典二次项，超出这里的有效模式．
+    B: 五个有效二次项各贡献 $R/2$．
+    C: 另计入一个完全激发的振动模．
+    D: 六项能均分适用于经典简谐固体的简化模型．

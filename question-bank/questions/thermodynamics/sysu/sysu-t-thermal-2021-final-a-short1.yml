@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2021-final-a-short1
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.statistics
+concepts:
+- thermal.transport
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 1 题**
+
+  从分子运动解释流体中的黏滞作用．
+solution: 快层输往慢层的分子平均具有更大的切向动量．因此跨层的净动量流由快到慢，并与相邻流层速度梯度有关．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2021–2022 学年第 1 学期期末 A 卷（资料选录），简答题第 1 题．转写依据为《2021-热学-期末-答案.pdf》、《2021级第一学期物理学院热学试题解析_all_pages.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2021-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 分子跨越相邻流层并搬运动量，使相邻流层的平均切向速度趋同．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 说明动量来自哪一侧以及黏滞使何种差异减小
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

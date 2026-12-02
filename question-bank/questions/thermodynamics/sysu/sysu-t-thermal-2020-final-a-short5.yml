@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2020-final-a-short5
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.statistics
+concepts:
+- thermal.transport
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 5 题**
+
+  用微观图像解释气体的黏滞现象．
+solution: 分子跨层后经碰撞把自身携带的动量交给新流层．平均速度较快的一侧失去较多动量，较慢一侧得到较多，宏观上表现为剪切阻力．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2020–2021 学年第 1 学期期末 A 卷（资料选录），简答题第 5 题．转写依据为《2020-热学-期末-答案.pdf》、《20物理学院热学期末考试试卷_all_pages.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2020-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 热运动使分子从一层进入另一层并传递切向动量，净传递从平均速度高的层流向平均速度低的层．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 指出传输量是切向动量并判断净通量方向
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

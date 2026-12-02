@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2020-quiz1-a-q3
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.states
+concepts:
+- thermal.ideal-gas
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 3 题**
+
+  说明描述稀薄理想气体的几个分子模型假设，并解释内能的来源．
+solution: 单原子经典理想气体的内能来自平动动能．多原子理想气体还可能有内部的转动、振动能；忽略的是分子间相互作用能．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2020–2021 学年第 1 学期小测一 A 卷（资料选录），第 3 题．转写依据为《2020-热学-小测1-答案.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2020-quiz1-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 分子物理尺寸相对间距可忽略，非碰撞过程中分子间作用可忽略，分子作经典运动，理想平衡容器中的碰撞守恒能量．内能来自分子的微观自由度．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 交代点粒子、相互作用、碰撞和内能模型的适用范围
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

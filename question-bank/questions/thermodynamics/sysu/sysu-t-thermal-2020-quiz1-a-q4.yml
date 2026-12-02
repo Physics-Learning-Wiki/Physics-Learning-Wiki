@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2020-quiz1-a-q4
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.states
+concepts:
+- thermal.phase-equilibrium
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 4 题**
+
+  充足压强一定能通过等温压缩把任意气体变成液体吗？说明理由．
+solution: 气液共存线终止于临界点．超临界区可以把流体连续压密，不能因此得到有相界面的液化过程．温度很低时还须考虑固相．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2020–2021 学年第 1 学期小测一 A 卷（资料选录），第 4 题．转写依据为《2020-热学-小测1-答案.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2020-quiz1-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 不能保证．高于临界温度时等温加压不会跨越气液共存曲线；适当低于临界温度并处在有液相的范围才可发生通常的气液相变．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 区分压密与气液相变，指出临界温度约束
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

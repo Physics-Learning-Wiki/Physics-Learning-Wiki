@@ -1,0 +1,48 @@
+schema_version: 1
+id: thermodynamics.sysu-thermal-2025-term1-exemption
+title: 中山大学热学 2025 年第 1 学期免修考试（资料选录）
+description: 资料中有两道选择题选项缺失，改为仅基于可核实选项的短答；重复编号的白矮星题按条目顺序列作第 10 题．共收录 18 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 热学
+  paper: 免修
+  year: 2025
+  term: 1
+tags:
+- 课程真题
+- 中山大学
+- 热学
+- 免修
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-t-thermal-2025-term1-exemption-choice1
+  - sysu-t-thermal-2025-term1-exemption-choice2
+  - sysu-t-thermal-2025-term1-exemption-choice3
+  - sysu-t-thermal-2025-term1-exemption-choice4
+  - sysu-t-thermal-2025-term1-exemption-choice5
+  - sysu-t-thermal-2025-term1-exemption-choice6
+  - sysu-t-thermal-2025-term1-exemption-choice7
+  - sysu-t-thermal-2025-term1-exemption-choice8
+  - sysu-t-thermal-2025-term1-exemption-choice9
+  - sysu-t-thermal-2025-term1-exemption-choice10
+  - sysu-t-thermal-2025-term1-exemption-short1
+  - sysu-t-thermal-2025-term1-exemption-short2
+  - sysu-t-thermal-2025-term1-exemption-short3
+  - sysu-t-thermal-2025-term1-exemption-short4
+  - sysu-t-thermal-2025-term1-exemption-calc1
+  - sysu-t-thermal-2025-term1-exemption-calc2
+  - sysu-t-thermal-2025-term1-exemption-calc3
+  - sysu-t-thermal-2025-term1-exemption-calc4
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term1-exemption
+  note: 资料为《2025-热学-免修.pdf》．资料中有两道选择题选项缺失，改为仅基于可核实选项的短答；重复编号的白矮星题按条目顺序列作第 10 题．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

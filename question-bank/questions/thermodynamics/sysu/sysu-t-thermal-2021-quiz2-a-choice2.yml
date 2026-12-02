@@ -1,0 +1,53 @@
+schema_version: 3
+id: sysu-t-thermal-2021-quiz2-a-choice2
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.states
+concepts:
+- thermal.phase-equilibrium
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: single_choice
+choice_order: fixed
+stem: |-
+  **选择题第 2 题（10 分）**
+
+  在水的气液共存温压（约 $373\,\mathrm K$、$101.4\,\mathrm{kPa}$）下，等温等压将给定量饱和水蒸气变为液态水．下列哪项成立？
+solution: 气液共存时化学势相同，对给定量纯物质有 $\Delta G=0$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2021–2022 学年第 1 学期第二次过程考试 A 卷，选择题第 2 题（10 分）．转写依据为《2021-热学-小测2-答案.pdf》、《21级热学第二次过程考试.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2021-quiz2-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $\Delta S=0$
+- id: B
+  content: $\Delta A=0$，$A$ 表示系统对外功
+- id: C
+  content: $\Delta H=0$
+- id: D
+  content: $\Delta G=0$
+answer:
+  choice: D
+feedback:
+  correct: 已选中正确选项．
+  incorrect: 用共存条件判断吉布斯自由能．
+  choices:
+    A: 凝结释放潜热，水的熵下降．
+    B: 该过程体积缩小，系统的体积功非零．
+    C: 凝结时系统焓减少．
+    D: 共存时同量两相的吉布斯自由能相同．

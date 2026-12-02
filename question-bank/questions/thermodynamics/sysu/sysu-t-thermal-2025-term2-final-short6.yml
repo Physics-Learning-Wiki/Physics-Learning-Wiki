@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2025-term2-final-short6
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.statistics
+concepts:
+- thermal.speed-distribution
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 6 题**
+
+  比较同种气体在两个温度下归一化的麦克斯韦速率曲线．若把两份仅温度不同的同种理想气体在刚性绝热容器中混合，描述达到平衡后的曲线．
+solution: 最概然速率 $v_p=\sqrt{2k_{\mathrm B}T/m}$，相同归一化面积下温度升高也降低峰高．对于相同且恒定的摩尔等体热容，能量守恒给出粒子数加权的平衡温度．初始分布的叠加只描述混合后尚未热化的瞬时模型．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2025 年第 2 学期期末，简答题第 6 题．转写依据为《2025-热学-期末.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term2-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 高温曲线峰值位置偏右、峰较低且较宽．热平衡后只有一条与平衡温度对应的分布，峰位介于初始两者之间．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 从速度尺度和能量守恒说明三条曲线的相对位置
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

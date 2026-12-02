@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2025-term2-final-short4
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.second-law
+concepts:
+- thermal.carnot
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 4 题**
+
+  描述可逆卡诺热机的四个过程，并画出带方向和高低温等温线标记的 $p$–$V$ 图，或写出各段方向和曲线相对位置．
+solution: 高温等温段吸热，绝热膨胀使温度降至 $T_{\mathrm c}$．低温等温压缩放热，最后绝热压缩回到高温．以理想气体绘图时 $pV^\gamma$ 为绝热段常量，其斜率的绝对值比同一点的等温线大．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2025 年第 2 学期期末，简答题第 4 题．转写依据为《2025-热学-期末.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term2-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 依次为高温等温膨胀、可逆绝热膨胀、低温等温压缩、可逆绝热压缩，闭合曲线为顺时针．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 标清四段、两条等温线及热机循环方向
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

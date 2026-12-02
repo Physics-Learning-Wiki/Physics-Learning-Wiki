@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2023-term2-final-short4
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.statistics
+concepts:
+- thermal.quantum-gas
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **论述题第 4 题**
+
+  太阳演化到晚期会成为黑洞吗？从气体压强、引力及电子简并的角度解释通常的演化结局．
+solution: 核燃料逐步耗尽会改变核心的热压支撑．演化中外层脱离，剩余核心压缩，电子遵守泡利不相容原理，产生低温下也存在的简并压．黑洞结局取决于核心质量和演化途径． [NASA 的太阳演化说明](https://www.nasa.gov/image-article/why-sun-wont-become-black-hole/)．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2023 年第 2 学期期末（资料选录），论述题第 4 题．转写依据为《2023-热学-期末.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2023-term2-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 太阳的预期结局是白矮星．内核由电子简并压支撑；太阳的质量不足以在其通常演化中发生形成黑洞所需的核心坍缩．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 区分热压与简并压，并说明遗留核心质量的重要性
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

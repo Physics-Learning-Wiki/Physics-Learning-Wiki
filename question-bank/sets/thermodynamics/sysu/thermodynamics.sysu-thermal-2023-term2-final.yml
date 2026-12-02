@@ -1,0 +1,38 @@
+schema_version: 1
+id: thermodynamics.sysu-thermal-2023-term2-final
+title: 中山大学热学 2023 年第 2 学期期末（资料选录）
+description: 按资料题序收录，末尾重复的论述问题只录一次．共收录 8 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 热学
+  paper: 期末选录
+  year: 2023
+  term: 2
+tags:
+- 课程真题
+- 中山大学
+- 热学
+- 期末选录
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-t-thermal-2023-term2-final-q1
+  - sysu-t-thermal-2023-term2-final-q2
+  - sysu-t-thermal-2023-term2-final-q3
+  - sysu-t-thermal-2023-term2-final-short1
+  - sysu-t-thermal-2023-term2-final-short2
+  - sysu-t-thermal-2023-term2-final-short3
+  - sysu-t-thermal-2023-term2-final-short4
+  - sysu-t-thermal-2023-term2-final-short5
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2023-term2-final
+  note: 资料为《2023-热学-期末.pdf》．按资料题序收录，末尾重复的论述问题只录一次．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

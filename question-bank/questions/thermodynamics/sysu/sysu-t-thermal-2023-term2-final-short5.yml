@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2023-term2-final-short5
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.second-law
+concepts:
+- thermal.carnot
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **论述题第 5 题**
+
+  一体式空调的冷端与热端都置于同一绝热房间，热量和物质无法穿过房间边界，但电源可以供功．它能否让整个房间持续降温？
+solution: 蒸发器吸走 $Q_{\mathrm c}$，冷凝器在同一房间放出 $Q_{\mathrm c}+W$，净输入为电功 $W>0$．可从房间整体的第一定律直接得到，循环设计只重新分配房间内的热量．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2023 年第 2 学期期末（资料选录），论述题第 5 题．转写依据为《2023-热学-期末.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2023-term2-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 不能．房间内的局部冷端可以降温，整个房间的能量因输入电功而增加．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 选择整个房间为系统并列出能量收支
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

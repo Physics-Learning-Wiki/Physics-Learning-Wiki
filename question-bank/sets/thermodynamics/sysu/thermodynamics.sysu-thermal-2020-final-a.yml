@@ -1,0 +1,40 @@
+schema_version: 1
+id: thermodynamics.sysu-thermal-2020-final-a
+title: 中山大学热学 2020–2021 学年第 1 学期期末 A 卷（资料选录）
+description: 两份资料内容一致，计算题部分标为略．有重复选项或缺失条件时按可辨考点改编．共收录 10 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 热学
+  paper: 期末 A 卷选录
+  year: 2020
+  term: 1
+tags:
+- 课程真题
+- 中山大学
+- 热学
+- 期末 A 卷选录
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-t-thermal-2020-final-a-choice1
+  - sysu-t-thermal-2020-final-a-choice2
+  - sysu-t-thermal-2020-final-a-choice3
+  - sysu-t-thermal-2020-final-a-choice4
+  - sysu-t-thermal-2020-final-a-choice5
+  - sysu-t-thermal-2020-final-a-short1
+  - sysu-t-thermal-2020-final-a-short2
+  - sysu-t-thermal-2020-final-a-short3
+  - sysu-t-thermal-2020-final-a-short4
+  - sysu-t-thermal-2020-final-a-short5
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2020-final-a
+  note: 资料为《2020-热学-期末-答案.pdf》、《20物理学院热学期末考试试卷_all_pages.pdf》．两份资料内容一致，计算题部分标为略．有重复选项或缺失条件时按可辨考点改编．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

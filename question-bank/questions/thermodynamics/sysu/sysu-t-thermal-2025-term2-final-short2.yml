@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2025-term2-final-short2
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.first-law
+concepts:
+- thermal.adiabatic
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 2 题**
+
+  用山地地形降水和焚风解释喜马拉雅山南麓较湿润、背风侧较干燥的原因．设此时湿润气流从南侧迎山而上．
+solution: 气团上升时外界气压降低，膨胀做功而冷却，达到饱和后水汽凝结降水并释放潜热．越岭后下沉的气团压缩升温，此时饱和水汽压升高而实际水汽较少，因此背风侧较干．此解释对应题设的来流条件． [NOAA 地形降水资料](https://oceantoday.noaa.gov/teekandtom/educators-guide/educators-guide.pdf#page=38)．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2025 年第 2 学期期末，简答题第 2 题．转写依据为《2025-热学-期末.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term2-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 迎风坡抬升降温并降水；空气越岭后含水量减少，下沉压缩升温，相对湿度下降．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 分别说明迎风抬升、凝结降水和背风下沉增温
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

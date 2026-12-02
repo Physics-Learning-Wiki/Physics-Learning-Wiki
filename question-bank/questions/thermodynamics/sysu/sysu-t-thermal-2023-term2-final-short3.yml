@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2023-term2-final-short3
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.second-law
+concepts:
+- thermal.entropy
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **论述题第 3 题**
+
+  过冷水在 $263\,\mathrm K$ 等温凝固为冰，水和冰组成的系统熵下降．这与熵增原理相容吗？说明热浴的作用．
+solution: 在相同温压下，低于熔点时冰的吉布斯自由能低于液态水．以恒温热浴为环境并只交换体积功，有 $\Delta S_{\mathrm{tot}}=-\Delta G/T>0$．只追踪水和冰时，凝固放热意味着子系统可以熵减．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2023 年第 2 学期期末（资料选录），论述题第 3 题．转写依据为《2023-热学-期末.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2023-term2-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 相容．凝固释放热量，热浴增熵，可以补偿水和冰的熵减．总熵仍非减．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 分清子系统与整体，并给出热浴补偿熵减的理由
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

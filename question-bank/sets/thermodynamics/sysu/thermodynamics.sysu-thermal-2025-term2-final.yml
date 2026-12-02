@@ -1,0 +1,39 @@
+schema_version: 1
+id: thermodynamics.sysu-thermal-2025-term2-final
+title: 中山大学热学 2025 年第 2 学期期末
+description: 收录资料版全部题目，计算题的模型补注明示于题面与解析．共收录 9 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 热学
+  paper: 期末
+  year: 2025
+  term: 2
+tags:
+- 课程真题
+- 中山大学
+- 热学
+- 期末
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-t-thermal-2025-term2-final-short1
+  - sysu-t-thermal-2025-term2-final-short2
+  - sysu-t-thermal-2025-term2-final-short3
+  - sysu-t-thermal-2025-term2-final-short4
+  - sysu-t-thermal-2025-term2-final-short5
+  - sysu-t-thermal-2025-term2-final-short6
+  - sysu-t-thermal-2025-term2-final-calc1
+  - sysu-t-thermal-2025-term2-final-calc2
+  - sysu-t-thermal-2025-term2-final-calc3
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term2-final
+  note: 资料为《2025-热学-期末.pdf》．收录资料版全部题目，计算题的模型补注明示于题面与解析．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

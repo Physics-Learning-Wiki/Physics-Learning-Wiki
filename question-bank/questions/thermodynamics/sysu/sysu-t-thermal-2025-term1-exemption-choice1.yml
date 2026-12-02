@@ -1,0 +1,53 @@
+schema_version: 3
+id: sysu-t-thermal-2025-term1-exemption-choice1
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.states
+concepts:
+- thermal.ideal-gas
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: single_choice
+choice_order: fixed
+stem: |-
+  **选择题第 1 题（2 分）**
+
+  同温的氧气与 $0.10\,\mathrm{kg}$ 氢气隔开，活动挡板平衡时位于密闭容器中央．两侧气体均视为理想气体，氧气质量为多少？
+solution: 活塞两边压强、体积、温度相同，由 $pV=\nu RT$ 得物质的量相等，故质量比为摩尔质量之比 $32:2$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2025 年第 1 学期免修考试（资料选录），选择题第 1 题（2 分）．转写依据为《2025-热学-免修.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term1-exemption
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $0.10\,\mathrm{kg}$
+- id: B
+  content: $1.6\,\mathrm{kg}$
+- id: C
+  content: $0.80\,\mathrm{kg}$
+- id: D
+  content: $1.0\,\mathrm{kg}$
+answer:
+  choice: B
+feedback:
+  correct: 已选中正确选项．
+  incorrect: 先确定机械平衡给出的条件．
+  choices:
+    A: 同物质的量不要求同质量．
+    B: 氧的摩尔质量是氢的 16 倍．
+    C: 两边都以双原子分子计，摩尔质量比为 16．
+    D: 同温同压同体积给出 16 倍质量关系．

@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2020-quiz1-a-q6
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.states
+concepts:
+- thermal.phase-equilibrium
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 6 题**
+
+  解释液态水在常压下从接近 $0\,^\circ\mathrm C$ 升至 $4\,^\circ\mathrm C$ 时体积反常收缩的原因．
+solution: 注意这里是液态水的结构竞争；更高温时普通热膨胀占主导．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2020–2021 学年第 1 学期小测一 A 卷（资料选录），第 6 题．转写依据为《2020-热学-小测1-答案.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2020-quiz1-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 水在接近冰点时有较多疏松的局部氢键结构．升温使这种结构减少，分子排列更紧密，压过普通热运动导致的膨胀效应，密度在约 $4\,^\circ\mathrm C$ 达到最大．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 说明疏松氢键结构与正常热膨胀的竞争
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

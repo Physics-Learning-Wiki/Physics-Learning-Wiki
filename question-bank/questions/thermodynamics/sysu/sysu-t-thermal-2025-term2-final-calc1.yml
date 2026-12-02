@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2025-term2-final-calc1
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.statistics
+concepts:
+- thermal.speed-distribution
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **计算题第 1 题**
+
+  有 $N$ 个质量均为 $m$ 的粒子，其速率概率密度在 $0<v<v_0$ 时为 $Av$，在 $v\ge v_0$ 时为 $Av_0^5/v^4$，其他速率处为零．求 $A$、平均速率、方均根速率，以及 $v<v_0$ 粒子的平均平动动能．
+solution: 两段归一化积分分别为 $Av_0^2/2$ 和 $Av_0^2/3$．加权一阶、二阶矩得 $\langle v\rangle=A v_0^3(1/3+1/2)$、$\langle v^2\rangle=Av_0^4(1/4+1)$．低速段必须除以该段概率，得到 $\langle v^2\mid v<v_0\rangle=v_0^2/2$．资料的第二段分子写成 $Av_0^4$，与第一段量纲不合；这里按分段连续且第二段保持 $v^{-4}$ 修订．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 360
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2025 年第 2 学期期末，计算题第 1 题．转写依据为《2025-热学-期末.pdf》．资料中的分段式量纲冲突，题面已注明按连续形式修订．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term2-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $A=6/(5v_0^2)$，$\langle v\rangle=v_0$，$v_{\mathrm{rms}}=\sqrt{3/2}v_0$，条件平均动能为 $mv_0^2/4$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 正确归一化并计算整段速度矩与低速段条件均值
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

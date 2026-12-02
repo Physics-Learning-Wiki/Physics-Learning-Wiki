@@ -1,0 +1,53 @@
+schema_version: 3
+id: sysu-t-thermal-2025-term1-exemption-choice8
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.first-law
+concepts:
+- thermal.throttling
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: single_choice
+choice_order: fixed
+stem: |-
+  **选择题第 8 题（2 分）**
+
+  理想气体稳流经过无轴功的绝热节流装置，压强降低，进出口动能和重力势能差可忽略．温度与熵如何变化？
+solution: 稳流能量守恒给出等比焓，理想气体温度不变．熵变为 $\nu R\ln(p_1/p_2)>0$，表明有熵产生．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2025 年第 1 学期免修考试（资料选录），选择题第 8 题（2 分）．转写依据为《2025-热学-免修.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term1-exemption
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: $\Delta T=0,\Delta S=0$
+- id: B
+  content: $\Delta T=0,\Delta S>0$
+- id: C
+  content: $\Delta T<0,\Delta S=0$
+- id: D
+  content: $\Delta T<0,\Delta S>0$
+answer:
+  choice: B
+feedback:
+  correct: 已选中正确选项．
+  incorrect: 结合稳流能量方程与理想气体熵差．
+  choices:
+    A: 节流是有压降的不可逆过程．
+    B: 等焓保证等温，压降增加熵．
+    C: 温度不变，且节流产生熵．
+    D: 实际气体可能降温，这里是理想气体．

@@ -1,0 +1,53 @@
+schema_version: 3
+id: sysu-t-thermal-2020-final-a-choice1
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.states
+concepts:
+- thermal.ideal-gas
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: single_choice
+choice_order: fixed
+stem: |-
+  **选择题第 1 题**
+
+  定量理想气体膨胀，过程满足 $pV^2=C$，其中 $C>0$．气体温度如何变化？
+solution: $T=pV/(\nu R)=C/(\nu RV)$，体积增大时温度下降．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2020–2021 学年第 1 学期期末 A 卷（资料选录），选择题第 1 题．转写依据为《2020-热学-期末-答案.pdf》、《20物理学院热学期末考试试卷_all_pages.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2020-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: 上升
+- id: B
+  content: 下降
+- id: C
+  content: 不变
+- id: D
+  content: 不能确定
+answer:
+  choice: B
+feedback:
+  correct: 已选中正确选项．
+  incorrect: 把过程关系代入理想气体物态方程．
+  choices:
+    A: 温度与体积成反比．
+    B: 体积增大，乘积 $pV$ 减小．
+    C: 等温理想气体满足 $pV$ 不变．
+    D: 过程关系与物态方程足以确定温度趋势．

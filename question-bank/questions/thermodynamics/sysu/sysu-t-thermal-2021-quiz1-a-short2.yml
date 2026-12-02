@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2021-quiz1-a-short2
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.states
+concepts:
+- thermal.phase-equilibrium
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 2 题（30 分）**
+
+  给纯物质画示意 $p$–$V$ 等温线与 $p$–$T$ 相图，标出要求的临界点、三相共存和气液、气固两相共存．解释理想气体方程为何不能描述气液相变，以及范德瓦尔斯模型提供了什么．
+solution: 理想气体等温线上 $p=\nu RT/V$ 单调且没有两相共存结构．范德瓦尔斯模型加入吸引和排除体积，在临界温度以下可出现非单调回线，须用稳定性和麦克斯韦等面积条件确定实际气液平台．范德瓦尔斯气体模型在这里描述气液共存，不需要用它预测固相．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2021–2022 学年第 1 学期第一次过程考试 A 卷（资料选录），简答题第 2 题（30 分）．转写依据为《2021-热学-小测1-答案.pdf》、《21级第一次热学过程考试.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2021-quiz1-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $p$–$T$ 三条共存线交于三相点，气液线终止于临界点．$p$–$V$ 等温线上的两相共存段在给定温度下保持压力，气液平台在临界点收缩为一点；三相温度的共存压力固定．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 在两个相图上定位各共存结构，并说明气液平台与两种物态方程的关系
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

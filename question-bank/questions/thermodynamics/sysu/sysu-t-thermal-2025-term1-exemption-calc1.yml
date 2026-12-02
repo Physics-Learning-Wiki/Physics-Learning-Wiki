@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2025-term1-exemption-calc1
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.statistics
+concepts:
+- thermal.equipartition
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **计算题第 1 题（10 分）**
+
+  温度为 $400\,\mathrm K$、体积为 $1\,\mathrm{m^3}$ 的容器内有 $1.0\times10^{25}$ 个氢分子和 $4.0\times10^{25}$ 个氧分子，视为理想混合气体．求所有分子的总平动动能平均值和气体压强．
+solution: 总分子数 $N=5.0\times10^{25}$．每个分子的平均平动动能为 $3k_{\mathrm B}T/2$，混合气的压强由 $Nk_{\mathrm B}T/V$ 得到．资料将体积单位写成了面积单位，这里按立方米计算．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 360
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2025 年第 1 学期免修考试（资料选录），计算题第 1 题（10 分）．转写依据为《2025-热学-免修.pdf》．资料版体积单位按量纲修正为立方米．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term1-exemption
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 总平均平动动能约 $4.1\times10^5\,\mathrm J$，压强约 $2.8\times10^5\,\mathrm{Pa}$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 使用总粒子数、三个平动自由度和正确体积单位
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

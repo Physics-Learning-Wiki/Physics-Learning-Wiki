@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2025-term1-exemption-calc3
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.second-law
+concepts:
+- thermal.carnot
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **计算题第 3 题（10 分）**
+
+  卡诺热机原在 $27\,^\circ\mathrm C$、$127\,^\circ\mathrm C$ 间循环，每次输出 $8000\,\mathrm J$．保持低温热源和两条可逆绝热线不变，提高高温热源温度后每次输出 $10000\,\mathrm J$．求新效率和高温热源温度．
+solution: 两条绝热线各自熵恒定，故循环传递的熵量 $\Delta S$ 保持不变，净功为 $(T_{\mathrm h}-T_{\mathrm c})\Delta S$．温差由 $100\,\mathrm K$ 增至 $125\,\mathrm K$，代入 $\eta'=1-T_{\mathrm c}/T'_{\mathrm h}$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 360
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2025 年第 1 学期免修考试（资料选录），计算题第 3 题（10 分）．转写依据为《2025-热学-免修.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term1-exemption
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $T'_{\mathrm h}\simeq425\,\mathrm K$，即约 $152\,^\circ\mathrm C$；$\eta'\simeq29.4\%$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 由固定绝热线确定熵跨度不变，并用开尔文温标算新效率
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

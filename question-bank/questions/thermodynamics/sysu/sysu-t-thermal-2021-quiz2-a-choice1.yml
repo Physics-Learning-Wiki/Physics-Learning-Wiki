@@ -1,0 +1,53 @@
+schema_version: 3
+id: sysu-t-thermal-2021-quiz2-a-choice1
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.second-law
+concepts:
+- thermal.entropy
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: single_choice
+choice_order: fixed
+stem: |-
+  **选择题第 1 题（10 分）**
+
+  下列哪项说法错误？
+solution: 对有初末平衡态的闭系统，熵平衡为 $\Delta S=\int\delta Q/T_b+S_{\rm gen}$，其中 $S_{\rm gen}\ge0$，故热温比积分不大于熵变．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2021–2022 学年第 1 学期第二次过程考试 A 卷，选择题第 1 题（10 分）．转写依据为《2021-热学-小测2-答案.pdf》、《21级热学第二次过程考试.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2021-quiz2-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+choices:
+- id: A
+  content: 理想卡诺循环可输出功而仍为可逆循环
+- id: B
+  content: 有有限压降的实际气体节流不可逆
+- id: C
+  content: 热温比积分大于等于系统熵变
+- id: D
+  content: 不可逆变化也可能需要外界驱动
+answer:
+  choice: C
+feedback:
+  correct: 已选中正确选项．
+  incorrect: 检查克劳修斯不等式的方向．
+  choices:
+    A: 可逆指系统和环境可一同复原，输出功不构成不可逆性．
+    B: 实际节流有熵产生．
+    C: 该不等号方向反了．
+    D: 受驱动的变化也可能有摩擦耗散等熵产生．

@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2025-term2-final-short3
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.statistics
+concepts:
+- thermal.transport
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **简答题第 3 题**
+
+  用 $\eta\simeq\rho\bar v\lambda/3$ 说明稀薄气体的动力黏度如何随压强和温度变化．采用固定碰撞截面的硬球模型．
+solution: 质量密度 $\rho=mn$，平均自由程 $\lambda=1/(\sqrt2 n\sigma)$，两式中的数密度 $n$ 抵消．平均速率 $\bar v\propto\sqrt T$，于是固定分子质量和碰撞截面时得到结果．真实气体的截面可以随碰撞能量变化．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2025 年第 2 学期期末，简答题第 3 题．转写依据为《2025-热学-期末.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2025-term2-final
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 稀薄连续介质范围内动力黏度近似与压强无关，随温度大致按 $\sqrt T$ 增长．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 用数密度抵消解释压强依赖，再解释温度趋势和近似
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

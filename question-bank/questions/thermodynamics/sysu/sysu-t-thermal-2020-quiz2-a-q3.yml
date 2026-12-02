@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2020-quiz2-a-q3
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.second-law
+concepts:
+- thermal.entropy
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 3 题**
+
+  $\nu$ 摩尔理想气体从体积 $V_1$ 绝热自由膨胀到 $V_2>V_1$，再可逆绝热压缩回体积 $V_1$．求全程气体熵变．
+solution: 自由膨胀不做体积功且不吸热，故理想气体首末温度相同，用可逆等温路径计算该段熵差．随后的可逆绝热压缩等熵，但回到原体积时温度通常高于初态．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2020–2021 学年第 1 学期小测二 A 卷（资料选录），第 3 题．转写依据为《2020-热学-小测2-答案.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2020-quiz2-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $\Delta S=\nu R\ln(V_2/V_1)>0$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 分别判断两段熵变并区分回到体积与回到原状态
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

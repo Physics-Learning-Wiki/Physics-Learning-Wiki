@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-t-thermal-2020-quiz2-a-q1
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- thermodynamics.second-law
+concepts:
+- thermal.carnot
+related_pages:
+- courses.sysu-thermodynamics-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 1 题**
+
+  某热机声称在 $400\,\mathrm K$ 与 $250\,\mathrm K$ 之间循环，吸收 $2.5\times10^7\,\mathrm{cal}$ 时输出 $20\,\mathrm{kW\,h}$ 的功．以热化学卡计算，数据是否可能？
+solution: 热化学卡取 $1\,\mathrm{cal}=4.184\,\mathrm J$，输出功为 $7.2\times10^7\,\mathrm J$．吸热为 $1.046\times10^8\,\mathrm J$．原附解的热量换算因子有误；修正后仍违反卡诺定理． [NIST 单位换算](https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9)．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院热学，2020–2021 学年第 1 学期小测二 A 卷（资料选录），第 1 题．转写依据为《2020-热学-小测2-答案.pdf》．
+  source: urn:plw:exam-source:sysu-thermodynamics:thermal-2020-quiz2-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 不可能．声称的效率约为 $68.8\%$，超过卡诺上限 $37.5\%$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 正确换算热与功并比较卡诺效率
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．
