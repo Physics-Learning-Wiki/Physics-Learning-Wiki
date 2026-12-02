@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="title desc"><title id="title">同轴电缆的漏电路径</title><desc id="desc">同轴电缆的截面和半径为 r 的圆柱面。电流从高电势内电极沿径向流向外电极。</desc>
+<rect width="720" height="380" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#475569"/></marker></defs>
+<g font-family="Arial, Microsoft YaHei, sans-serif" font-size="17" fill="#172033">
+<text x="24" y="30" fill="#172033" font-size="17">同轴电缆的漏电路径</text>
+<text x="48" y="69" fill="#172033" font-size="17">横截面</text>
+<text x="410" y="69" fill="#172033" font-size="17">半径 r 的圆柱面</text>
+<circle cx="184" cy="198" r="119" fill="#a7b5c5" stroke="#475569" stroke-width="2"/>
+<circle cx="184" cy="198" r="110" fill="#e4f2fb" stroke="#475569" stroke-width="2"/>
+<circle cx="184" cy="198" r="36" fill="#f7c3a2" stroke="#ba2636" stroke-width="2"/>
+<circle cx="184" cy="198" r="73" fill="none" stroke="#155da0" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="171" y="191" fill="#ba2636" font-size="17">U</text>
+<text x="292" y="102" fill="#475569" font-size="17">0</text>
+<path d="M287 106 L269 119" fill="none" stroke="#475569" stroke-width="2"/>
+<path d="M184 198 L212 220" fill="none" stroke="#475569" stroke-width="2"/>
+<text x="210" y="237" fill="#172033" font-size="17">a</text>
+<path d="M184 198 L132 249" fill="none" stroke="#475569" stroke-width="2"/>
+<text x="145" y="249" fill="#172033" font-size="17">r</text>
+<path d="M184 198 L232 297" fill="none" stroke="#475569" stroke-width="2"/>
+<text x="224" y="277" fill="#172033" font-size="17">b</text>
+<path d="M184 153 L184 100" fill="none" stroke="#155da0" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M140 198 L83 198" fill="none" stroke="#155da0" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M230 198 L285 198" fill="none" stroke="#155da0" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="266" y="178" fill="#155da0" font-size="17">Jᵣ</text>
+<path d="M414 122 V279 A98 31 0 0 0 610 279 V122Z" fill="#d6edf8" stroke="#155da0" stroke-width="2"/>
+<ellipse cx="512" cy="122" rx="98" ry="31" fill="#f0f8fc" stroke="#155da0" stroke-width="2"/>
+<path d="M414 279 A98 31 0 0 1 610 279" fill="none" stroke="#155da0" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M512 122 L607 122" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="552" y="114" fill="#172033" font-size="17">r</text>
+<path d="M611 210 L662 210" fill="none" stroke="#155da0" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="632" y="198" fill="#155da0" font-size="17">Jᵣ</text>
+<path d="M686 122 L686 279" fill="none" stroke="#475569" stroke-width="2"/>
+<path d="M678 122 L693 122" fill="none" stroke="#475569" stroke-width="2"/>
+<path d="M678 279 L693 279" fill="none" stroke="#475569" stroke-width="2"/>
+<text x="696" y="206" fill="#172033" font-size="17">L</text>
+<text x="461" y="230" fill="#155da0" font-size="17">S = 2πrL</text>
+<text x="24" y="362" fill="#475569" font-size="15">截面与圆柱面均为示意图</text>
+</g></svg>

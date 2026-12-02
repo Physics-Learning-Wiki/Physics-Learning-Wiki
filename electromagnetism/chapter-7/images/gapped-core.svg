@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="title desc"><title id="title">带气隙的磁芯</title><desc id="desc">磁通沿磁芯顺时针循环，在上方由左向右横穿宽为 g 的气隙。左臂为通有电流 I 的 N 匝绕组。</desc>
+<rect width="720" height="380" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#475569"/></marker></defs>
+<g font-family="Arial, Microsoft YaHei, sans-serif" font-size="17" fill="#172033">
+<text x="24" y="30" fill="#172033" font-size="17">带气隙的磁芯</text>
+<path d="M 391 72 H 235 V 318 H 558 V 72 H 423 V 129 H 502 V 261 H 292 V 129 H 391 Z" fill="#e5edf5" stroke="#475569" stroke-width="2"/>
+<path d="M266 100 L527 100" fill="none" stroke="#155da0" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<path d="M395 100 L420 100" fill="none" stroke="#155da0" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M527 100 L527 289" fill="none" stroke="#155da0" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<path d="M527 289 L266 289" fill="none" stroke="#155da0" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<path d="M266 289 L266 100" fill="none" stroke="#155da0" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<ellipse cx="264" cy="166" rx="48" ry="7" fill="none" stroke="#ba2636" stroke-width="2"/>
+<ellipse cx="264" cy="184" rx="48" ry="7" fill="none" stroke="#ba2636" stroke-width="2"/>
+<ellipse cx="264" cy="202" rx="48" ry="7" fill="none" stroke="#ba2636" stroke-width="2"/>
+<ellipse cx="264" cy="220" rx="48" ry="7" fill="none" stroke="#ba2636" stroke-width="2"/>
+<path d="M391 52 L423 52" fill="none" stroke="#475569" stroke-width="2"/>
+<path d="M391 46 L391 58" fill="none" stroke="#475569" stroke-width="2"/>
+<path d="M423 46 L423 58" fill="none" stroke="#475569" stroke-width="2"/>
+<text x="402" y="44" fill="#172033" font-size="22">g</text>
+<text x="570" y="108" fill="#172033" font-size="22">磁通 Φ</text>
+<text x="70" y="196" fill="#ba2636" font-size="22">N 匝，电流 I</text>
+<text x="317" y="226" fill="#172033" font-size="22">虚线为平均磁路</text>
+</g></svg>

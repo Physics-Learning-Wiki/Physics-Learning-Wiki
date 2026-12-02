@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 275" width="390" height="275">
+  <title>长直导线与右侧共面的矩形回路</title>
+  <defs>
+    <marker id="current" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#155e75"/>
+    </marker>
+    <marker id="dimension" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="388" height="273" rx="8" fill="#fff" stroke="#cbd5e1"/>
+  <path d="M62 28V242 M178 69H306V170H178Z" fill="none" stroke="#0f172a" stroke-width="3"/>
+  <path d="M62 139V79" fill="none" stroke="#155e75" stroke-width="3" marker-end="url(#current)"/>
+  <g fill="none" stroke="#94a3b8" stroke-width="1">
+    <path d="M178 170V218 M306 170V248 M62 218V248"/>
+    <path d="M306 69H345 M306 170H345"/>
+  </g>
+  <g fill="none" stroke="#475569" stroke-width="1.5" marker-start="url(#dimension)" marker-end="url(#dimension)">
+    <path d="M63 202H177"/>
+    <path d="M63 235H305"/>
+    <path d="M335 70V169"/>
+  </g>
+  <g fill="#0f172a" font-family="sans-serif" font-size="17">
+    <text x="17" y="115" font-style="italic">i(t)</text>
+    <text x="169" y="59">A</text>
+    <text x="301" y="59">B</text>
+    <text x="301" y="188">C</text>
+    <text x="160" y="188">D</text>
+    <text x="119" y="195" text-anchor="middle" font-style="italic">a</text>
+    <text x="183" y="228" text-anchor="middle" font-style="italic">b</text>
+    <text x="348" y="123" font-style="italic">l</text>
+  </g>
+</svg>
