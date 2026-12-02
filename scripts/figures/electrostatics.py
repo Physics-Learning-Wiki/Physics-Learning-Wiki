@@ -44,8 +44,10 @@ class SVG:
         self.circle(x, y, 15, '#fff1f2' if label.startswith('+') else '#e4f2ff', RED if label.startswith('+') else BLUE)
         self.text(x-10, y+6, label, size=14)
 
+    footer = 'PLW 原创 · 示意图非比例；曲线按正文公式采样'
+
     def finish(self):
-        self.text(24, 365, 'PLW 原创 · 示意图非比例；曲线按正文公式采样', GRAY, 13)
+        self.text(24, 365, self.footer, GRAY, 13)
         return '\n'.join(self.items + ['</g></svg>']) + '\n'
 
 
@@ -100,6 +102,117 @@ def dipole_lines():
     return s
 
 
+def image_sphere():
+    s = SVG('球面上的两条距离', 'O 为球心，P 为任意球面点．d₁、d₂ 分别通向真实电荷 q 和像电荷 q′．')
+    cx, cy, radius, distance = 210, 205, 115, 345
+    real_x = cx + distance
+    image_x = cx + radius**2 / distance
+    theta = math.radians(58)
+    px = cx + radius * math.cos(theta)
+    py = cy - radius * math.sin(theta)
+    s.circle(cx, cy, radius, '#edf2f7')
+    s.line(65, cy, 650, cy, GRAY, True)
+    s.text(657, cy + 6, 'z')
+    s.line(cx, cy, px, py)
+    s.line(px, py, real_x, cy, RED)
+    s.line(px, py, image_x, cy, BLUE)
+    s.path([(cx + 27*math.cos(theta*i/25), cy - 27*math.sin(theta*i/25)) for i in range(26)], GRAY)
+    s.circle(cx, cy, 3, GRAY)
+    s.circle(px, py, 4, GRAY)
+    s.charge(real_x, cy, '+q')
+    s.charge(image_x, cy, 'q′')
+    for x, y, label in [(cx-17,cy+24,'O'),(px-6,py-12,'P'),(cx+17,cy-38,'θ'),
+                        (cx+8,cy-69,'R'),(image_x+26,cy-47,'d₂'),(cx+194,cy-71,'d₁')]:
+        s.text(x, y, label, size=23)
+    s.line(cx, 249, image_x, 249, BLUE)
+    s.text(cx+12, 276, 'b', BLUE, 22)
+    s.line(cx, 317, real_x, 317, RED)
+    s.text((cx+real_x)/2, 340, 'a', RED, 22)
+    return s
+
+
+def polarization_loop():
+    s = SVG('一次完整的极化循环', '上支向左，下支向右．纵轴截距给出剩余极化，横轴截距给出矫顽场．')
+    s.footer = '示意回线，坐标无刻度；回线形状取决于材料和测量条件．'
+    s.line(80, 196, 660, 196, GRAY, True)
+    s.line(355, 316, 355, 60, GRAY, True)
+    s.text(665, 202, 'E', size=22)
+    s.text(365, 65, 'P', size=22)
+
+    def point(t):
+        field = math.cos(t)
+        polarization = math.tanh(2.4*(field + 0.42*math.sin(t)))
+        return (355 + 245*field, 196 - 97*polarization)
+
+    s.path([point(i*math.pi/140) for i in range(281)], BLUE)
+    for t in (1.1, math.pi+1.1):
+        s.line(*point(t), *point(t+0.12), BLUE, True)
+    for t, label, dx, dy in [(math.pi/2, 'Pᵣ', 8, -7),
+                             (math.pi-math.atan(1/0.42), '−E꜀', -52, 22)]:
+        x, y = point(t)
+        s.circle(x, y, 4, RED)
+        s.text(x+dx, y+dy, label, RED, 20)
+    return s
+
+
+def dielectric_sphere_methods():
+    s = SVG('匀强外场中的介质球', '从退极化场和本构关系，或从球面边界条件计算球内场．')
+    s.footer = '球外为真空，界面无自由面电荷，球内为均匀各向同性线性介质．'
+    for x, lines in [(35, ('先求极化电荷的场', 'E′ = −P/(3ε₀)', 'Eᵢₙ = E₀ + E′', 'P = ε₀(εᵣ − 1) Eᵢₙ')),
+                     (365, ('先写球内外的势', '球内匀强，球外加偶极项', '在球面匹配电势', '匹配 D 的法向分量'))]:
+        s.rect(x, 57, 315, 156, '#eef5fa', BLUE)
+        for i, line in enumerate(lines):
+            s.text(x+14, 88+34*i, line, size=20)
+    s.line(195, 214, 309, 262, BLUE, True)
+    s.line(525, 214, 411, 262, BLUE, True)
+    s.rect(140, 267, 440, 52, '#fff4e9', RED)
+    s.text(175, 300, '共同结果　Eᵢₙ = 3E₀ / (εᵣ + 2)', size=22)
+    return s
+
+
+def sphere_field_potential():
+    """Both panels use the same radius scale. Keep the shell limits disconnected."""
+    parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 368" role="img" aria-labelledby="title desc">',
+             '<title id="title">同半径、同电荷的实心球和薄球壳</title>',
+             '<desc id="desc">上图为归一化径向场，下图为电势．球壳表面的内侧场为零，外侧为一，两侧电势均为一．</desc>',
+             '<g id="sphere-axes" font-family="sans-serif" font-size="16" fill="#172033">',
+             '<rect width="540" height="368" fill="white"/>']
+    left, step = 58, 150
+    for bottom, label in [(140, '径向场  Eᵣ / (kQ/R²)'), (310, '电势  φ / (kQ/R)')]:
+        parts.append(f'<text x="12" y="{bottom-113}">{label}</text>')
+        for tick in (0, 1, 2, 3):
+            x = left + step*tick
+            parts.append(f'<path d="M{x} {bottom-99}v99" stroke="#c8cbd0" stroke-dasharray="3 3"/>')
+            parts.append(f'<text x="{x}" y="{bottom+19}" text-anchor="middle">{tick}</text>')
+        parts.append(f'<path d="M{left} {bottom-102}V{bottom}h450" stroke="#434c58" fill="none"/>')
+        for value in ((0, 1) if bottom == 140 else (0, 1, 1.5)):
+            parts.append(f'<text x="48" y="{bottom-64*value+5}" text-anchor="end">{value:g}</text>')
+    parts.append('<text x="480" y="351">r/R</text></g>')
+
+    def trace(radii, value, bottom):
+        points = ' '.join(f'{left+step*r:.2f},{bottom-64*value(r):.2f}' for r in radii)
+        return f'<polyline points="{points}"/>'
+
+    for name, color, solid in [('solid', BLUE, True), ('shell', RED, False)]:
+        style = 'stroke-width="4"' if solid else 'stroke-width="2.6" stroke-dasharray="7 4"'
+        parts.append(f'<g id="sphere-{name}" fill="none" stroke="{color}" {style}>')
+        inner = [i/100 for i in range(101)]
+        outer = [1+i/100 for i in range(201)]
+        for bottom, inside, outside in [
+            (140, (lambda r: r) if solid else (lambda r: 0), lambda r: 1/r**2),
+            (310, (lambda r: (3-r*r)/2) if solid else (lambda r: 1), lambda r: 1/r),
+        ]:
+            parts.append(trace(inner, inside, bottom))
+            parts.append(trace(outer, outside, bottom))
+        if not solid:
+            for y in (140, 76):
+                parts.append(f'<circle cx="208" cy="{y}" r="4" stroke-dasharray="none" fill="white"/>')
+        x = 80 if solid else 288
+        label = '实心球' if solid else '薄球壳'
+        parts.append(f'<path d="M{x} 350h30"/><text x="{x+38}" y="356" font-family="sans-serif" font-size="17" stroke="none" fill="{color}">{label}</text></g>')
+    return '\n'.join(parts+['</svg>'])+'\n'
+
+
 def artifacts():
     out={}
     def save(ch,name,s): out[f'chapter-{ch}/images/{name}.svg']=s.finish()
@@ -113,10 +226,24 @@ def artifacts():
     s.line(65,150,240,150,BLUE); s.line(120,150,150,150,RED); s.text(70,205,'dq = λ dl')
     s.rect(285,100,130,100); s.rect(330,130,25,25,'#ffe4e6',RED); s.text(280,235,'dq = σ dS')
     s.rect(495,90,130,140); s.rect(535,135,35,35,'#ffe4e6',RED); s.text(490,265,'dq = ρ dV'); save(1,'charge-elements',s)
-    s=SVG('圆环轴线上的投影与环形微元','圆环横向场抵消，轴向投影因子为 z/sqrt(a²+z²)；圆盘由同心环组成．')
-    s.circle(230,190,85); s.charge(230,105,'dq'); s.circle(535,190,5,BLUE)
-    s.line(80,190,630,190,arrow=True); s.line(230,105,535,190,BLUE,True)
-    s.line(230,190,230,105,RED); s.text(250,145,'a'); s.text(365,220,'z'); s.text(370,135,'R'); s.text(525,225,'P'); save(1,'ring-axis',s)
+    s = SVG('圆环轴线上的电场', '圆环平面垂直于 z 轴，镜面对称的两个电荷元在 P 点产生相反的横向场分量．')
+    s.items.append('<ellipse cx="205" cy="195" rx="42" ry="95" fill="none" stroke="#155da0" stroke-width="3"/>')
+    s.line(95, 195, 660, 195, GRAY, True)
+    s.text(669, 202, 'z', size=22)
+    s.line(205, 195, 205, 100, RED)
+    s.text(177, 155, 'a', size=21)
+    for source_y in (100, 290):
+        s.circle(205, source_y, 5, BLUE)
+        s.line(205, source_y, 486, 195, BLUE, False, source_y > 195)
+    s.text(175, 85, 'dq', size=21)
+    s.text(335, 132, 'R', size=21)
+    s.circle(486, 195, 5, GRAY)
+    s.text(472, 230, 'P', size=22)
+    s.text(335, 221, 'z', size=21)
+    s.line(486, 195, 577, 226, RED, True)
+    s.line(486, 195, 577, 164, RED, True)
+    s.text(525, 263, '轴向分量相加', size=20)
+    save(1, 'ring-axis', s)
     s=SVG('有向通量与立体角','闭合面取外法向；从点电荷看面元，dΩ = cosθ dS / R²．')
     s.circle(265,195,110); s.charge(215,205); s.rect(350,105,45,55,'#e5edf5',BLUE)
     s.line(225,195,365,130,BLUE,True); s.line(375,130,440,80,RED,True)
@@ -137,8 +264,14 @@ def artifacts():
     s=SVG('线四极子与平面方框四极子','左：+q, −2q, +q；右：方框相邻异号、对角同号，两者总电荷与偶极矩均为零．')
     for x,label in [(95,'+q'),(195,'−2q'),(295,'+q')]: s.charge(x,190,label)
     s.line(95,220,295,220); s.text(135,250,'a'); s.text(235,250,'a')
-    for x,y,label in [(465,115,'+q'),(600,115,'−q'),(600,250,'+q'),(465,250,'−q')]:s.charge(x,y,label)
-    s.rect(465,115,135,135,'none'); save(2,'quadrupoles',s)
+    s.rect(465, 115, 135, 135, 'none')
+    s.line(425, 182.5, 650, 182.5, GRAY, True)
+    s.line(532.5, 280, 532.5, 70, GRAY, True)
+    s.text(657, 190, 'x', size=20)
+    s.text(543, 76, 'y', size=20)
+    for x, y, label in [(465,115,'−q'), (600,115,'+q'), (600,250,'−q'), (465,250,'+q')]:
+        s.charge(x, y, label)
+    save(2, 'quadrupoles', s)
     s=SVG('导体表面的小柱与小回路','静电平衡材料内场为零；小柱给法向跃变，小回路给切向连续．')
     s.rect(60,200,600,110); s.rect(295,145,80,115,'none',RED)
     for x in (130,230,430,530): s.line(x,200,x,95,BLUE,True); s.text(x-4,225,'+')
@@ -159,10 +292,7 @@ def artifacts():
     s=SVG('接地平面的镜像构造','实线右侧为物理求解区域；左侧虚设电荷只用于构造右半空间解．')
     s.rect(340,65,15,245); s.line(347,60,347,320,GRAY,False,True)
     s.charge(505,185); s.charge(190,185,'−q'); s.text(455,100,'真实区域 z > 0'); s.text(110,280,'虚设镜像'); s.text(390,280,'φ = 0'); s.line(355,235,505,235); s.text(415,260,'d'); save(3,'image-plane',s)
-    s=SVG('接地球与孤立球的镜像','球外点电荷 q，球内像 q′ 位于 b=R²/a；孤立球另加中心像 Q0−q′．')
-    s.circle(280,195,100,'#edf2f7'); s.line(95,195,650,195,GRAY,False,True)
-    s.charge(580,195); s.charge(320,195,'q′'); s.circle(280,195,5,RED)
-    s.text(230,85,'半径 R'); s.text(230,285,'O'); s.text(305,240,'b'); s.line(280,310,580,310); s.text(415,335,'a'); save(3,'image-sphere',s)
+    save(3, 'image-sphere', image_sphere())
     s=SVG('平板、球形与同轴圆柱电容器','几何与边界决定 C；双导体之间以等量异号电荷定义两端电容．')
     s.rect(90,115,12,160);s.rect(195,115,12,160);s.text(125,305,'d')
     for r in (45,95):s.circle(365,195,r)
@@ -204,6 +334,9 @@ def artifacts():
     s=SVG('介质插入平行板电容器','插入长度 x 增大时电容增大；准静态力指向插入方向，固定电压时计入电源功．')
     s.rect(160,90,470,12);s.rect(160,280,470,12);s.rect(80,120,300,140,'#d6e8f5',BLUE)
     s.line(230,190,460,190,RED,True);s.text(320,170,'F，x 增大');s.text(490,220,'真空');save(5,'dielectric-insert',s)
+    save(5, 'polarization-loop', polarization_loop())
+    save(5, 'dielectric-sphere-methods', dielectric_sphere_methods())
+    out['chapter-2/images/sphere-field-potential.svg'] = sphere_field_potential()
     return out
 
 

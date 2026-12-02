@@ -28,7 +28,13 @@ $$
 
 实心球表面连续；薄壳表面有 $E_{\mathrm{out}}-E_{\mathrm{in}}=\sigma/\varepsilon_0$ 的跃变．两种分布不能仅因总电荷相同就混用内部解．
 
-[![同总电荷同半径的实心球与薄球壳分段场强](./images/symmetric-fields.svg)](./images/symmetric-fields.svg)
+取 $Q>0$．上图把径向电场除以球面外侧的值 $kQ/R^2$，因此可以直接比较同一半径处的场．从球心向外移动，先预测哪一种分布的场会随半径增大，再检查 $r/R=0.5$ 和 $r/R=1$ 的读数．下图的电势在[第 2 章](../chapter-2/potential-calculation.md#场积分球壳与均匀实心球)中推导．
+
+<div data-plw-sphere-fields markdown="1">
+
+[![同总电荷同半径的实心球与薄球壳：上图为径向场，下图为电势；球面上壳的内外场分别为 0 和 1，两种电势均连续](../chapter-2/images/sphere-field-potential.svg)](../chapter-2/images/sphere-field-potential.svg)
+
+</div>
 
 ## 柱对称：不仅需要绕轴对称
 

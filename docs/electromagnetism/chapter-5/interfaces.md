@@ -41,7 +41,7 @@ $$
 
 ## 完整例题二：均匀外场中的介质球
 
-半径 $R$、介电系数 $\varepsilon$ 的球置于真空中，远处场为 $E_0\boldsymbol e_z$，界面无自由电荷．利用轴对称和均匀场的角依赖构造：
+半径 $R$、介电系数 $\varepsilon$ 的球置于真空中，远处场为 $E_0\boldsymbol e_z$，界面无自由电荷．远处匀强场的势为 $-E_0z=-E_0r\cos\theta$．球面上介电系数的跃变与角度无关，因此可以先试只含 $\cos\theta$ 的势．球内保留与 $z$ 成正比的正则解；球外再加一个在远处衰减、具有同一角分布的偶极势．只要能逐点满足界面条件，唯一性就保证该构造给出整个解．设
 
 $$
 \varphi_{\mathrm{in}}=-Ar\cos\theta,\qquad
@@ -58,6 +58,10 @@ $$
 球内场为 $A\boldsymbol e_z$，外部附加场对应偶极矩 $p=4\pi\varepsilon_0B$．由 $\boldsymbol P=(\varepsilon-\varepsilon_0)A\boldsymbol e_z$ 再乘球体积，可独立得到同一个总偶极矩．
 
 若 $\varepsilon=\varepsilon_0$，球的影响消失；$\varepsilon/\varepsilon_0\to\infty$ 的理想静态极限给内部零场与导体球外形的场解．常规正介电系数模型的唯一性也可由差函数积分 $\int\varepsilon|\nabla w|^2$ 推出，需指定同一远处外场．
+
+[![介质球内场的两种解法，从给定极化的退极化场或从球面上的势与电位移条件得到同一球内场](./images/dielectric-sphere-methods.svg)](./images/dielectric-sphere-methods.svg)
+
+图中 $E'$ 表示退极化场．沿左路，从[均匀极化球的附加场](./polarization-field.md#完整例题均匀极化球)出发，在哪一步必须知道材料的 $\varepsilon_r$？沿右路重算时，球面上的哪个条件首次用到了它？左路把极化写成总场的线性响应，右路在匹配法向电位移时用到同一个本构关系．
 
 ## 即时辨析与迁移练习
 

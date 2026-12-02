@@ -52,6 +52,7 @@ const FEATURE_ORDER = new Map(
     "math",
     "mermaid",
     "bessel-curves",
+    "sphere-fields",
     "quiz",
     "submit",
     "question-contribute",
@@ -368,6 +369,10 @@ const featureRegistry: FeatureRegistry = {
   },
   math: mathFeatureDefinition,
   mermaid: { moduleUrl: "_static/js/features/mermaid.js" },
+  "sphere-fields": {
+    stylesheet: "_static/css/features/sphere-fields.css",
+    moduleUrl: "_static/js/features/sphere-fields.js"
+  },
   "bessel-curves": {
     stylesheet: "_static/css/features/bessel-curves.css",
     moduleUrl: "_static/js/features/bessel-curves.js"

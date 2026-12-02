@@ -76,7 +76,9 @@ await buildMermaid();
 for (const [source, asset] of [
   ["concept-reference.ts", "js/features/concept-reference.js"],
   ["bessel-curves.ts", "js/features/bessel-curves.js"],
-  ["bessel-curves.css", "css/features/bessel-curves.css"]
+  ["bessel-curves.css", "css/features/bessel-curves.css"],
+  ["sphere-fields.ts", "js/features/sphere-fields.js"],
+  ["sphere-fields.css", "css/features/sphere-fields.css"]
 ]) {
   const output = path.join(ROOT, "docs/_static", asset);
   const result = await build({

@@ -43,7 +43,13 @@ $$
 
 分段积分产生的常数由势连续及统一零点决定．这里没有理想偶极层，势连续；表面面电荷可以使法向导数跃变．
 
-[![同总电荷同半径的球壳与实心球电势，均在表面连续](./images/potential-curves.svg)](./images/potential-curves.svg)
+取 $Q>0$，把场强和电势分别除以 $kQ/R^2$ 和 $kQ/R$．在 $r/R=0.5$ 处，薄球壳内的电势曲线是水平的，实心球内的曲线已有斜率．对照同一位置的径向场，可以检查 $E_r=-\mathrm d\varphi/\mathrm dr$ 的负号．将观察位置移到球面，比较薄球壳内外两侧的场强与电势．
+
+<div data-plw-sphere-fields markdown="1">
+
+[![同总电荷同半径的实心球与薄球壳：上图为径向场，下图为电势；球面上壳的内外场分别为 0 和 1，两种电势均连续](./images/sphere-field-potential.svg)](./images/sphere-field-potential.svg)
+
+</div>
 
 ## 完整例题：无限长圆柱的势差
 

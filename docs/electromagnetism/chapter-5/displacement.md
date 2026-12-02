@@ -63,6 +63,26 @@ $$
 
 同一种介质在板、球等不同几何中的内部场减弱因子不同，不能一律写成外场除以 $\varepsilon_r$．
 
+## 局域场与分子极化率
+
+前面给定了宏观介电常数．如果实验测得的是单个分子的极化率 $\alpha$，能否算出整块材料的响应？沿用[感生偶极](../chapter-4/dipole-energy.md#感生偶极建立响应也需要能量)的 SI 约定 $\boldsymbol p=\alpha\boldsymbol E_{\rm loc}$，其中 $\boldsymbol E_{\rm loc}$ 为分子处由其他电荷产生的局域场．设单位体积有 $n$ 个相同分子，弱场中 $\boldsymbol P=n\alpha\boldsymbol E_{\rm loc}$．
+
+在均匀介质中，以一个分子为心画出一个 **洛伦兹球**．球的半径应远大于分子间距，又足够小，使宏观极化在球内近乎均匀．先把球内连续极化的贡献从宏观场中扣掉．已知均匀极化球在内部产生 $-\boldsymbol P/(3\varepsilon_0)$，扣掉它便得到 $\boldsymbol E+\boldsymbol P/(3\varepsilon_0)$．接着要加回球内其他离散偶极的场．如果局部排列具有立方对称性，或无序各向同性模型中近邻贡献平均为零，就得到
+
+$$
+\boldsymbol E_{\rm loc}=\boldsymbol E+\dfrac{\boldsymbol P}{3\varepsilon_0},
+\qquad
+\boldsymbol P=n\alpha\left(\boldsymbol E+\dfrac{\boldsymbol P}{3\varepsilon_0}\right)
+$$
+
+把 $\boldsymbol P=\varepsilon_0(\varepsilon_r-1)\boldsymbol E$ 代入上式，得到 Clausius–Mossotti 关系
+
+$$
+\dfrac{\varepsilon_r-1}{\varepsilon_r+2}=\dfrac{n\alpha}{3\varepsilon_0}
+$$
+
+稀薄气体若满足 $n\alpha/\varepsilon_0\ll1$，则 $\varepsilon_r-1\simeq n\alpha/\varepsilon_0$．分子排得更密时，周围的极化会改变每个分子所受的场；若有强烈近邻关联或发生自发极化，就要重新建立材料模型．有的教材把极化率定义为体积，此时 $\boldsymbol p=\varepsilon_0\alpha_{\rm vol}\boldsymbol E_{\rm loc}$，两种约定满足 $\alpha=\varepsilon_0\alpha_{\rm vol}$．[局域场推导与记号对照](https://farside.ph.utexas.edu/teaching/jk1/Electromagnetism/node45.html)．
+
 ## 即时辨析与迁移练习
 
 介质中没有自由电荷，是否 $\boldsymbol D=0$？只知其散度为零，不能推出场为零．

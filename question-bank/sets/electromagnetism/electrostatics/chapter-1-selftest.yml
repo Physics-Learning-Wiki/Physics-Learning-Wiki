@@ -1,7 +1,7 @@
 schema_version: 1
 id: electromagnetism.electrostatics.chapter-1.selftest
 title: 静电学第 1 章概念与方法自测
-description: 与五章静电学正文配套；新增内容待人工审核．
+description: 每题选答后可核对理由，并在对应章末页按错题回看推导．正方形通量题取正点电荷；带符号的外向通量为总通量的六分之一，负电荷的通量大小应取绝对值．
 status: published
 tags:
 - 电磁学

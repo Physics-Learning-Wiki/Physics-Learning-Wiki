@@ -17,7 +17,15 @@ prerequisites:
 
 ## 从充电功到能量密度
 
-在线性固定几何体系中，逐步把自由电荷和场从零按比例建立，充电功给 $W=\dfrac12\int\rho_f\varphi\,\mathrm{d}V$，也包含边界导体的自由面电荷项．用 $\rho_f=\nabla\cdot\boldsymbol D$ 分部积分，在相容边界项处理后：
+在线性介质中固定几何形状，把自由电荷从零按比例加到终值，电势也按同一比例增长．累加充电功得到 $W=\tfrac12\int\rho_f\varphi\,\mathrm dV$，其中自由电荷包括电极上的面电荷．为看清能量分布，取一个包住电荷的体积 $V$，把 $\rho_f=\nabla\cdot\boldsymbol D$ 代入．对 $\varphi\boldsymbol D$ 用乘积求导，再用散度定理得
+
+$$
+\frac12\int_V\varphi\rho_f\,\mathrm dV
+=\frac12\oint_{\partial V}\varphi\boldsymbol D\cdot\mathrm d\boldsymbol S
++\frac12\int_V\boldsymbol E\cdot\boldsymbol D\,\mathrm dV
+$$
+
+末项的正号来自 $\nabla\varphi=-\boldsymbol E$．例如真空中有限大小的带电装置，取无穷远为零势；半径 $r$ 很大时，电势为 $O(1/r)$，而 $D_r=O(1/r^2)$．即使乘上球面面积，第一项仍趋于零．若只取极板间的一段体积，就须保留两端的表面积分．取全空间并满足上述衰减条件，在线性各向同性介质中得到
 
 $$
 W=\dfrac12\int\boldsymbol E\cdot\boldsymbol D\,\mathrm{d}V,
@@ -26,6 +34,14 @@ W=\dfrac12\int\boldsymbol E\cdot\boldsymbol D\,\mathrm{d}V,
 $$
 
 这里的宏观储能包括可逆极化过程．对更一般但仍可逆的响应，应沿实际充电路径积分 $\mathrm{d}w=\boldsymbol E\cdot\mathrm{d}\boldsymbol D$；有滞回或损耗时，不能仅用终态 $\boldsymbol E,\boldsymbol D$ 的乘积描述全部输入功．上述简单式不无条件适用于非线性、色散或变形耦合介质．
+
+## 铁电材料的极化回线
+
+若电源缓慢改变电压，让一块铁电材料沿同一方向反复极化，在相同电场处可以测到两个不同的 $P$ 值．从正向饱和状态逐渐撤去外场，材料在 $E=0$ 时还能保持正的剩余极化 $P_r$．继续施加反向电场，极化才在 $E=-E_c$ 附近变号，其中 $E_c$ 是这条回线对应的矫顽场大小．
+
+[![铁电极化示意回线，箭头从正饱和沿上支向左，从负饱和沿下支向右](./images/polarization-loop.svg)](./images/polarization-loop.svg)
+
+图中沿闭合路径走一周后，材料回到原状态．电源在单位体积上做的净功为 $\oint E\,\mathrm dD$．因为 $D=\varepsilon_0 E+P$，真空项在整周上的积分为零，留下 $\oint E\,\mathrm dP$．在图示的取向下，这个正值等于回线包围的面积，单位为 $\mathrm{J/m^3}$．若只有电滞损耗，这些能量在一周内转化成热．仅知道终点的场和极化无法算出这笔损耗．
 
 ## 完整例题：介质充满电容器的两种过程
 
@@ -61,7 +77,16 @@ $$
 两层介质串联填充电容器，已知自由电荷 $Q$，求各层能量并与等效电容核验．
 
 ??? note "参考解答"
-    两层 $D=Q/A$ 相同，$W_i=Q^2d_i/(2A\varepsilon_i)$．求和得 $W=Q^2(d_1/\varepsilon_1+d_2/\varepsilon_2)/(2A)=Q^2/(2C)$．不能把同一电压直接分别代到两层，因为串联时两层电压一般不同．读完本章可继续沿 [恒定电流与电路](../dc-circuit.md) 的建设路线学习电荷流动．
+    两层 $D=Q/A$ 相同，$W_i=Q^2d_i/(2A\varepsilon_i)$．求和得 $W=Q^2(d_1/\varepsilon_1+d_2/\varepsilon_2)/(2A)=Q^2/(2C)$．不能把同一电压直接分别代到两层，因为串联时两层电压一般不同．
+
+## 迁移练习：极板之间的液面会上升多高
+
+两块竖直平行板下端浸在一大槽绝缘液体中，板宽 $b$，间距 $d$，恒定电压为 $U$．液体的质量密度为 $\rho_m$，相对介电常数为 $\varepsilon_r>1$．槽外液面高度近似不变，忽略边缘和毛细作用，液面位于极板中段．求板内液面高出槽外的高度 $h$，并预测交换电源两极会怎样．
+
+??? note "先画出增高的一小层，再核对"
+    液面上升 $\mathrm dh$ 后，一条面积 $b\,\mathrm dh$ 的空气间隙被液体替代．这条窄带与其余区域共用同一电压，所以 $\mathrm dC=(\varepsilon_r-1)\varepsilon_0b\,\mathrm dh/d$．电场向上的合力为 $U^2(\mathrm dC/\mathrm dh)/2$．
+    
+    板间多出的液柱体积为 $bdh$，重力为 $\rho_m gbdh$．两力平衡给出 $h=\varepsilon_0(\varepsilon_r-1)U^2/(2\rho_mgd^2)$．反接电源不改变高度，因为电压以平方进入．当 $U$ 趋于零，或介质的介电常数趋于空气值，液面高度差也趋于零．
 
 ## 学习衔接
 

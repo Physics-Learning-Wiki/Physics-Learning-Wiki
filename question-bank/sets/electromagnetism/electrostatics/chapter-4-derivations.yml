@@ -1,7 +1,7 @@
 schema_version: 1
 id: electromagnetism.electrostatics.chapter-4.derivations
 title: 静电学第 4 章综合推导自评
-description: 与五章静电学正文配套；新增内容待人工审核．
+description: 写出模型、推导与检验步骤后，对照参考解答逐项自评．
 status: published
 tags:
 - 电磁学

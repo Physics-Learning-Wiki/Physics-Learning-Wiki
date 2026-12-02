@@ -1,7 +1,7 @@
 schema_version: 1
 id: electromagnetism.electrostatics.chapter-3.selftest
 title: 静电学第 3 章概念与方法自测
-description: 与五章静电学正文配套；新增内容待人工审核．
+description: 每题选答后可核对理由，并在对应章末页按错题回看推导．
 status: published
 tags:
 - 电磁学

@@ -1,7 +1,7 @@
 schema_version: 1
 id: electromagnetism.electrostatics.field-derivation
 title: 常见场景的电场推导自测
-description: 基于高斯定理与空间对称性，系统自测均匀带电球壳、实心球、偏心空腔、无限长直线、共轴圆筒、无限大平面、厚平板及PN结空间电荷区的电场推导与物理机制。
+description: 用对称性与高斯定理计算带电球、圆柱和平板的场，并练习割补法．正方形通量题取正点电荷；带符号的外向通量为总通量的六分之一，负电荷的通量大小应取绝对值．
 status: published
 tags:
 - 电磁学

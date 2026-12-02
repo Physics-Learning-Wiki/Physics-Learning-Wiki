@@ -30,6 +30,7 @@ const REPRESENTATIVE_PAGES = [
 ];
 const FEATURE_RESOURCE_PATTERNS = {
   besselCurves: /(?:^|\/)features\/bessel-curves\.(?:js|css)/i,
+  sphereFields: /(?:^|\/)features\/sphere-fields\.(?:js|css)/i,
   conceptReference: /(?:^|\/)features\/concept-reference\.(?:js|css)/i,
   math: /mathjax\.css/i,
   mermaid: /(?:mermaid(?:-responsive)?\.js|mermaid(?:\.min)?\.js|mermaid@)/i,
@@ -44,6 +45,7 @@ const FEATURE_RESOURCE_PATTERNS = {
 };
 const FEATURE_SELECTORS = {
   "bessel-curves": "[data-plw-bessel-curves]",
+  "sphere-fields": "[data-plw-sphere-fields]",
   "concept-reference": "a[data-plw-concept]",
   math: "mjx-container, .arithmatex",
   mermaid: "[data-plw-mermaid-source], .mermaid",
