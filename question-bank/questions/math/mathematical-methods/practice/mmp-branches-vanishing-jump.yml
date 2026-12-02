@@ -1,0 +1,57 @@
+schema_version: 3
+id: mmp-branches-vanishing-jump
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.multivalued
+- complex.contour-evaluation
+objectives:
+- math.complex-analysis.analytic-continuation-and-branches.branch-cut-integral
+type: free_response
+choice_order: fixed
+stem: |
+  令 $I_\alpha=\int_0^\infty \frac{x^\alpha}{(x+3)^2}\,\mathrm{d}x$，其中 $\alpha$ 是实数．先判断积分在什么范围内收敛．如果用 $0<\arg z<2\pi$ 的锁孔围道，$\alpha=0$ 时两岸贡献的和是多少？说明围道等式在这个指数下为什么退化，再用别的方法求 $I_0$．
+response:
+  format: plain_text
+  required: true
+  rows: 6
+  placeholder: 检查两个端点，再写出指数变为零时的围道等式……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未给出有效的收敛判断或围道关系
+    points: 0
+  - id: partial
+    label: 正确判断收敛范围或解释指数变为零时的围道等式
+    points: 0.5
+  - id: complete
+    label: 检查两个端点，解释两岸相消和留数为零，并给出积分值
+    points: 1
+reference_answer: 积分在 $-1<\alpha<1$ 时收敛．$\alpha=0$ 时两岸贡献相消，留数也为零，围道等式成为 $0=0$．直接积分得到 $I_0=1/3$．
+feedback:
+  correct: $\alpha=0$ 时积分依然收敛，两岸的相位却相同，所以围道等式中的积分系数为零．
+  incorrect: 在原点附近用 $x^\alpha$ 判断收敛，在无穷远处用 $x^{\alpha-2}$．再代入 $\alpha=0$ 检查两岸系数 $1-e^{2\pi\mathrm{i}\alpha}$．
+solution: |
+  当 $x\to0^+$ 时，被积函数与 $x^\alpha/9$ 的比趋于 $1$，所以原点一端要求 $\alpha>-1$．无穷远处的被积函数与 $x^{\alpha-2}$ 同阶，要求 $\alpha-2<-1$．两项条件合起来是 $-1<\alpha<1$，等号处对应对数发散．
+
+  锁孔围道的两岸方向相反，下岸边值比上岸多了因子 $e^{2\pi\mathrm{i}\alpha}$．$\alpha=0$ 时两岸的和因此为零．此时大、小圆弧的积分也趋于零，围道内的 $(z+3)^{-2}$ 在 $z=-3$ 处又没有 $(z+3)^{-1}$ 项，留数为零．围道等式就成了 $0=0$，其中已经没有 $I_0$．直接积分可得
+
+  $$
+  I_0=\left[-\frac{1}{x+3}\right]_{0}^{\infty}=\frac13.
+  $$
+difficulty: 2
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 330
+provenance:
+  type: original
+  note: 数学物理方法专题原创题．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0

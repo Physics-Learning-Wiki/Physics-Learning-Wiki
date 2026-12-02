@@ -1,108 +1,115 @@
 ---
+title: 球谐函数与中心势场
 status: review
 author: Physics Learning Wiki Team
-description: 探讨球谐函数定义、单位球面正交归一完备性、加法定理、空间旋转对称性以及在量子力学轨道角动量算符与原子轨道波函数中的核心地位．
+description: 用球谐函数投影一般球面边界，说明极点正则性、负次数相位和加法定理，并联系轨道角动量本征态．
 ---
 
-## 球谐函数与中心势场
+<span id="球谐函数与中心势场"></span><span id="物理问题引入如何描述球面上任意起伏的物理场"></span><span id="1-球谐函数的数学定义"></span>
 
-## 物理问题引入：如何描述球面上任意起伏的物理场？
+## 球面的角向模态
 
-我们在地球表面测量的重力场异常、地球物理地磁场模型、宇宙学中普朗克卫星绘制的 **宇宙微波背景辐射（CMB） 各向异性天图**，以及化学物理中原子外层电子云的角向分布，都是定义在二维球面 $S^2$ 上的函数 $f(\theta, \phi)$．
-在平面上，我们可以用二维傅里叶级数 $\sum c_{nm} e^{i(k_x x + k_y y)}$ 将任意波形分解为平面波；**但在一个处处弯曲、闭合且具有三维空间旋转不变性（$SO(3)$ 对称性）的球面上，正交完备的「球面傅里叶基底」是什么？**答案就是**球谐函数（Spherical Harmonics,$Y_l^m(\theta, \phi)$）**．
+如果球面的电势沿同一纬圈也有变化，就需要把方位角 $\phi$ 纳入展开．以北极为极角 $\theta=0$，沿纬圈的角函数在 $\phi$ 增加 $2\pi$ 后须回到原值，所以分离变量时该因子可取 $\mathrm{e}^{\mathrm{i}m\phi}$，其中 $m\in\mathbb{Z}$．
 
-***
-
-## 1. 球谐函数的数学定义
-
-球谐函数是拉普拉斯算符在球坐标系下 **纯角向部分** 的共同本征函数：
+对给定的 $m$，极角部分满足[连带勒让德方程](./legendre.md#连带勒让德函数)．一个光滑的角向模态必须在两个极点都有确定值．从极角方程看，靠近北极时 $\sin\theta\sim\theta$，试探幂函数 $\theta^s$ 会得到 $s^2=m^2$．当 $m\ne0$ 时，有界的一支按 $\theta^{|m|}$ 消失，所以极点处的极限与方位角无关．靠近南极时，用 $\pi-\theta$ 代替 $\theta$ 就得到同样的条件．满足两极正则条件的特征值为 $\ell(\ell+1)$，其中 $\ell=|m|,|m|+1,\ldots$．球面拉普拉斯算子 $\Delta_\Omega$ 在相应模态上的作用为
 
 $$
-Y_l^m(\theta, \phi) = \sqrt{ \dfrac{2l + 1}{4\pi} \dfrac{(l - m)!}{(l + m)!} } P_l^m(\cos\theta) e^{im\phi}
+\begin{aligned}
+\Delta_\Omega &=
+\dfrac{1}{\sin\theta}\dfrac{\partial}{\partial\theta}
+\left(\sin\theta\dfrac{\partial}{\partial\theta}\right)
++\dfrac{1}{\sin^2\theta}\dfrac{\partial^2}{\partial\phi^2},\\
+\Delta_\Omega Y_\ell^m &=-\ell(\ell+1)Y_\ell^m.
+\end{aligned}
 $$
 
--   **角量子数（阶数）$l$**：非负整数 $l = 0, 1, 2, 3, \dots$（对应原子物理中的 $s, p, d, f$ 轨道）；
--   **磁量子数（次数）$m$**：整数，受限于 $-l \le m \le l$（每个 $l$ 对应 $2l + 1$ 个独立模态）；
--   $P_l^m(\cos\theta)$ 为连带勒让德多项式；
--   前面根号因子为使单位球面模长为 1 的归一化常数（相角遵循 Condon–Shortley 相位约定）．
-
-共轭对称性：$Y_l^{-m}(\theta, \phi) = (-1)^m [Y_l^m(\theta, \phi)]^*$．
-
-***
-
-## 2. 正交归一性与球面完备性
-
-球谐函数在整个单位立体角 $\mathrm{d}\Omega = \sin\theta\,\mathrm{d}\theta\,\mathrm{d}\phi$ 上构成严格正交归一完备基：
+对 $0\le m\le\ell$，用连带勒让德函数构成的归一化**球谐函数**为
 
 $$
-\int_0^{2\pi} \mathrm{d}\phi \int_0^\pi \sin\theta \, \mathrm{d}\theta \, [Y_l^m(\theta, \phi)]^* Y_{l'}^{m'}(\theta, \phi) = \delta_{ll'} \, \delta_{mm'}
+Y_\ell^m(\theta,\phi)=
+\sqrt{\dfrac{2\ell+1}{4\pi}\dfrac{(\ell-m)!}{(\ell+m)!}}\,
+P_\ell^m(\cos\theta)\mathrm{e}^{\mathrm{i}m\phi}.
 $$
 
-### 球面广义傅里叶展开
+<span id="negative-m-phase"></span>
 
-定义在球面上的任意物理场 $f(\theta, \phi)$，均可唯一展开为球谐级数：
+### 负次数与相位
 
-$$
-f(\theta, \phi) = \sum_{l=0}^\infty \sum_{m=-l}^l a_{lm} Y_l^m(\theta, \phi)
-$$
-
-展开系数（球面多极矩振幅）通过内积投影直接提取：
+当 $1\le m\le\ell$ 时，负次数的连带勒让德函数按 Condon–Shortley 约定定义为
 
 $$
-a_{lm} = \int_{S^2} f(\theta, \phi) [Y_l^m(\theta, \phi)]^* \mathrm{d}\Omega
+P_\ell^{-m}(x)=(-1)^m\dfrac{(\ell-m)!}{(\ell+m)!}P_\ell^m(x).
 $$
 
-在现代宇宙学中，CMB 温度起伏的 **角功率谱**  $C_l = \dfrac{1}{2l+1}\sum_{m=-l}^l |a_{lm}|^2$ 正是这一展开的直接实验测量！
-
-***
-
-<a id="3-球谐函数加法定理-addition-theorem"></a>
-
-## 3. 球谐函数加法定理（Addition Theorem）
-
-设空间中有两个方向矢量 $\hat{n}_1 = (\theta_1, \phi_1)$ 与 $\hat{n}_2 = (\theta_2, \phi_2)$，两者夹角为 $\gamma$（满足 $\cos\gamma = \hat{n}_1 \cdot \hat{n}_2$）．**加法定理** 指出：夹角 $\gamma$ 的普通勒让德多项式可以被神奇地双线性展开为两个方向各自球谐函数的标量积：
+把 $P_\ell^{-m}$ 代入球谐函数，根号内的两个阶乘会交换，合并后就得到
 
 $$
-P_l(\cos\gamma) = \dfrac{4\pi}{2l + 1} \sum_{m=-l}^l Y_l^m(\theta_1, \phi_1) [Y_l^m(\theta_2, \phi_2)]^*
+Y_\ell^{-m}(\theta,\phi)=(-1)^m[Y_\ell^m(\theta,\phi)]^*.
 $$
 
-这一公式使得在计算三维任意空间电荷分布产生的相互作用库仑势或多极辐射时，观测点坐标与源点坐标被彻底解耦，是格林函数谱展开与多极展开的杀手级公式．
+例如 $Y_1^1=-\sqrt{3/(8\pi)}\sin\theta\,\mathrm{e}^{\mathrm{i}\phi}$，所以 $Y_1^{-1}=\sqrt{3/(8\pi)}\sin\theta\,\mathrm{e}^{-\mathrm{i}\phi}$．当 $m=0$ 时，球谐函数退化为 $\sqrt{(2\ell+1)/(4\pi)}\,P_\ell(\cos\theta)$，对应轴对称部分．
 
-***
+<span id="2-正交归一性与球面完备性"></span>
 
-## 4. 量子力学轨道角动量算符的本征态
+## 球面正交投影
 
-在量子力学中，轨道角动量算符 $\hat{\boldsymbol{L}} = \boldsymbol{r} \times \hat{\boldsymbol{p}} = -i\hbar (\boldsymbol{r} \times \nabla)$．
-其模长平方算符 $\hat{\boldsymbol{L}}^2$ 和 $z$ 方向投影算符 $\hat{L}_z$ 在球坐标下写为纯角向微分算子：
-
-$$
-\hat{\boldsymbol{L}}^2 = -\hbar^2 \left[ \dfrac{1}{\sin\theta}\dfrac{\partial}{\partial\theta}\left(\sin\theta\dfrac{\partial}{\partial\theta}\right) + \dfrac{1}{\sin^2\theta}\dfrac{\partial^2}{\partial\phi^2} \right]
-$$
+球面上每一个小区域按立体角 $\mathrm{d}\Omega=\sin\theta\,\mathrm{d}\theta\,\mathrm{d}\phi$ 积分．不同的 $m$ 在方位角方向正交．固定 $m$ 以后，各阶函数在 $x=\cos\theta$ 上正交，根号中的归一化因子使每个球谐函数的平方积分等于 $1$．
 
 $$
-\hat{L}_z = -i\hbar \dfrac{\partial}{\partial\phi}
+\int_{S^2}[Y_\ell^m]^*Y_{\ell'}^{m'}\,\mathrm{d}\Omega
+=\delta_{\ell\ell'}\delta_{mm'}.
 $$
 
-直接作用于球谐函数，惊人地发现：
+<span id="球面广义傅里叶展开"></span>
+
+### 球面上的展开系数
+
+平方可积的球面函数可以在平方积分意义下展开成球谐级数．把 $f$ 与某一个球谐函数做内积时，其余项都因正交而消失，所以
 
 $$
-\hat{\boldsymbol{L}}^2 Y_l^m(\theta, \phi) = \hbar^2 l(l+1) Y_l^m(\theta, \phi)
+f(\theta,\phi)=\sum_{\ell=0}^\infty\sum_{m=-\ell}^{\ell}a_{\ell m}Y_\ell^m(\theta,\phi),
+\qquad
+a_{\ell m}=\int_{S^2} f(\theta,\phi)[Y_\ell^m(\theta,\phi)]^*\,\mathrm{d}\Omega.
 $$
 
+如果 $f$ 是实值函数，正负次数的系数成对满足 $a_{\ell,-m}=(-1)^m a_{\ell m}^*$，由这两个次数合成的函数也就是实值的．
+
+例如，设半径为 $a$ 的球内没有电荷，球面电势为 $V_*\sin\theta\cos\phi$．由 $Y_1^{\pm 1}$ 的显式形式可以直接认出，边界等于 $V_*\sqrt{2\pi/3}(Y_1^{-1}-Y_1^{1})$．这两项的阶数都是 $\ell=1$，所以在球内都乘上正则的径向因子 $\rho/a$．球内电势为
+
 $$
-\hat{L}_z Y_l^m(\theta, \phi) = \hbar m Y_l^m(\theta, \phi)
+V(\rho,\theta,\phi)=V_*\dfrac{\rho}{a}\sin\theta\cos\phi=V_*\dfrac{x_{\mathrm{cart}}}{a},
 $$
 
-???+ tip "球谐函数就是轨道角动量的本征态矢量"
-    球谐函数不仅是一套正交函数，它就是量子态空间中角动量大小为 $\hbar\sqrt{l(l+1)}$、且 $z$ 轴投影为 $m\hbar$ 的 **量子本征波函数态矢 $|l, m\rangle$**！
-    
-    -   $l=0$（$s$ 轨道）：球对称球形分布，无角动量；
-    -   $l=1$（$p$ 轨道）：哑铃形三个方向波瓣（$p_x, p_y, p_z$ 对应 $m = 0, \pm 1$ 的线性组合）；
-    -   $l=2$（$d$ 轨道）：四叶草形空间轨道．
+其中 $x_{\mathrm{cart}}$ 是直角坐标的 $x$ 分量．电势沿 $x$ 线性变化，因此这个球面边界在球内产生均匀电场 $\boldsymbol{E}=-(V_*/a)\hat{\boldsymbol{x}}$．
 
-***
+<span id="3-球谐函数加法定理-addition-theorem"></span><span id="3-球谐函数加法定理addition-theorem"></span>
 
-## 5. 学习衔接
+## 加法定理
 
--   **下一节**：柱对称几何中的波动与振动，进入 [贝塞尔函数](./bessel.md)；
--   **量子径向衔接**：氢原子波函数的径向方程解，参见 [连带拉盖尔多项式](./laguerre.md)．
+设 $\hat{\boldsymbol n}_1$ 与 $\hat{\boldsymbol n}_2$ 是两个单位方向矢量，夹角为 $\gamma$．**加法定理**把两者夹角的勒让德多项式写成各自方向上的球谐函数
+
+$$
+P_\ell(\cos\gamma)=\dfrac{4\pi}{2\ell+1}
+\sum_{m=-\ell}^{\ell}
+Y_\ell^m(\theta_1,\phi_1)[Y_\ell^m(\theta_2,\phi_2)]^*.
+$$
+
+固定 $\ell$ 的球谐函数在转动坐标系时只在这一阶内重新组合，且转动保持球面内积．因此，右端对所有 $m$ 求和所得的量在同时转动两个方向时保持不变．将第二个方向转到北极，就只剩 $m=0$ 项，于是得到上式中的 $P_\ell(\cos\gamma)$．利用该式可以把库仑势展开中依赖源点和场点夹角的因子拆为两组分别依赖源点、场点的函数．
+
+<span id="4-量子力学轨道角动量算符的本征态"></span>
+
+## 轨道角动量本征态
+
+在中心势场中，势能只依赖到原点的距离，定态波函数的角向部分可以选为 $Y_\ell^m$．轨道角动量平方算符是 $-\hbar^2\Delta_\Omega$，$z$ 分量算符是 $-\mathrm{i}\hbar\partial/\partial\phi$．它们作用在同一个球谐函数上，给出
+
+$$
+\hat{\boldsymbol L}^{\,2}Y_\ell^m=\hbar^2\ell(\ell+1)Y_\ell^m,
+\qquad
+\hat L_zY_\ell^m=\hbar mY_\ell^m.
+$$
+
+因此 $\ell=0$ 的角向部分为常数，波函数的概率密度没有角向变化．对于 $\ell=1$，上一个例题中的实值组合正比于 $x_{\mathrm{cart}}/\rho$，所以概率密度在垂直于 $x$ 轴的平面上为零．
+
+<span id="5-学习衔接"></span>
+
+氢原子的角向部分就由这些函数描述．[连带拉盖尔多项式与氢原子束缚态](./laguerre.md)用同一组 $\ell,m$ 求其径向波函数．

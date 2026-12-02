@@ -1,0 +1,74 @@
+schema_version: 3
+id: mmp-cylinder-disk-patch-projection
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.special-functions
+- math.eigenfunction-greens
+concepts:
+- math.bessel-function
+- math.eigenfunction-expansion
+objectives:
+- math.special-functions.bessel.fourier-bessel-projection
+type: free_response
+choice_order: fixed
+stem: |
+  在半径为 $a$ 的圆盘上，半径为 $b$ 的中心圆斑内有恒定亮度 $F_0>0$，圆斑外亮度为零，其中 $0<b<a$．记 $f(r)$ 为这个亮度分布，$j_n$ 为 $J_0$ 的第 $n$ 个正零点．用 $J_0(j_n r/a)$ 按带权均方意义展开 $f(r)$．求各模态系数 $c_n$，并判断应怎样选择 $b$ 才能使 $c_2=0$．
+
+  令 $\rho=r/a$．可用归一化积分 $\int_0^1 \rho J_0(j_n\rho)^2\,\mathrm{d}\rho=J_1(j_n)^2/2$ 和导数公式
+
+  $$
+  \frac{\mathrm{d}}{\mathrm{d}\rho}\big[\rho J_1(j_n\rho)\big]
+  =j_n\rho J_0(j_n\rho).
+  $$
+
+  记 $\beta_1,\beta_2$ 为 $J_1$ 的前两个正零点，可用 $\beta_1<j_2<\beta_2$．
+response:
+  format: plain_text
+  required: true
+  rows: 8
+  placeholder: 写出带权积分、模态系数和使第二模态消失的半径……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的带权投影公式
+    points: 0
+  - id: partial
+    label: 写出正确的带权投影公式或模态系数，但缺少使第二模态消失的半径
+    points: 0.5
+  - id: complete
+    label: 按径向权重投影，算出系数并用贝塞尔函数的零点确定圆斑半径
+    points: 1
+reference_answer: $c_n=\dfrac{2F_0(b/a)J_1(j_n b/a)}{j_n J_1(j_n)^2}$．取 $b=a\beta_1/j_2$ 可使 $c_2=0$．
+feedback:
+  correct: 圆斑半径改变的是投影分子的上限．当 $j_2b/a$ 到达 $J_1$ 的第一个正零点时，第二个系数就抵消为零．
+  incorrect: 圆斑外亮度为零，所以只需把分子积到 $b/a$．用所给导数公式得到分子后，就能检查第二个系数在哪个半径取零．
+solution: |
+  圆盘的面积元含 $r\,\mathrm{d}r\,\mathrm{d}\phi$，所以轴对称投影的径向权重是 $r$．分子与分母都含同一个方位角积分，换到 $\rho=r/a$ 后也都含 $a^2$．在分子中，亮度在圆斑外为零．记 $q=b/a$，便有
+
+  $$
+  c_n=\frac{F_0\int_0^q \rho J_0(j_n\rho)\,\mathrm{d}\rho}
+            {\int_0^1\rho J_0(j_n\rho)^2\,\mathrm{d}\rho}.
+  $$
+
+  由导数公式，分子里的积分等于 $qJ_1(j_nq)/j_n$，因为 $\rho J_1(j_n\rho)$ 在 $\rho=0$ 处为零．再除以归一化积分，得到
+
+  $$
+  c_n=\frac{2F_0q\,J_1(j_nq)}{j_n J_1(j_n)^2}.
+  $$
+
+  要使 $c_2=0$，须让 $J_1(j_2q)=0$．由于 $0<j_2q<j_2$，只有题给的第一个正零点 $\beta_1$ 落在这个范围内，所以 $b=a\beta_1/j_2$．
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 610
+provenance:
+  type: original
+  note: 数学物理方法专题原创题．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0

@@ -1,0 +1,49 @@
+schema_version: 3
+id: mmp-sphere-azimuthal-mode-selection
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.special-functions
+- math.eigenfunction-greens
+concepts:
+- math.eigenfunction-expansion
+type: single_choice
+choice_order: shuffle
+stem: |
+  半径为 $a$ 的球面上给定电势 $\Phi(a,\theta,\phi)=V_0(\cos\theta+\sin^2\theta\cos 2\phi)$，其中 $V_0\ne 0$，$\theta$ 是从固定极轴量起的极角，$\phi$ 是方位角．用相对于该极轴的复球谐函数 $Y_\ell^m(\theta,\phi)$ 展开边界电势．恰好哪些方位指标 $m$ 会出现？
+choices:
+- id: A
+  content: $m=0$．
+- id: B
+  content: $m=0,2$．
+- id: C
+  content: $m=-2,2$．
+- id: D
+  content: $m=-2,0,2$．
+answer:
+  choice: D
+feedback:
+  choices:
+    A: $m=0$ 的角函数与方位角无关，无法重建 $\cos 2\phi$ 造成的变化．
+    B: $\cos 2\phi$ 是 $e^{2\mathrm{i}\phi}$ 与 $e^{-2\mathrm{i}\phi}$ 各取一半后相加的结果，所以 $m=-2$ 也有贡献．
+    C: 对方位角取平均后，边界电势仍有 $V_0\cos\theta$，这一项须用 $m=0$ 展开．
+    D: 除 $m=0$ 的方位平均外，要保留 $e^{\pm2\mathrm{i}\phi}$ 两项才能重建 $\cos 2\phi$．
+  correct: 把方位角依赖拆成 $e^{\mathrm{i}m\phi}$ 后，就能先确定要保留哪些球谐模态．
+  incorrect: 分别求方位角的平均值，并把 $\cos 2\phi$ 写成复指数之和．
+solution: |
+  复球谐函数对方位角的依赖是 $e^{\mathrm{i}m\phi}$．不同 $m$ 的因子在 $0\le\phi<2\pi$ 上正交，所以可以先按 $\phi$ 提取各个方位分量．
+
+  边界的方位平均为 $V_0\cos\theta$，所以 $m=0$ 有贡献．剩下的 $V_0\sin^2\theta\cos 2\phi$ 中，$\cos 2\phi=(e^{2\mathrm{i}\phi}+e^{-2\mathrm{i}\phi})/2$，因此只增加 $m=-2,2$ 两种分量．
+difficulty: 2
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 150
+provenance:
+  type: original
+  note: 数学物理方法专题原创题．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0

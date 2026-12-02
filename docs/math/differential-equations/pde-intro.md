@@ -1,129 +1,102 @@
 ---
 status: review
 author: Physics Learning Wiki Team
-description: 探讨经典物理中的三类典型二阶偏微分方程（双曲型波动方程、抛物型热传导方程、椭圆型泊松/拉普拉斯方程）、物理建模推导与三大定解边界条件．
+description: 从弦的受力、热量平衡和静电场方程建立三类偏微分方程，再按物理模型选初始条件、边界条件并检查相容性．
 ---
 
 ## 经典物理偏微分方程
 
-## 物理问题引入：当物理量在三维空间中弥散时
+<a id="物理问题引入当物理量在三维空间中弥散时"></a>
 
-常微分方程研究的是孤立质点随时间演化的轨迹 $x(t)$．
-然而，真实物理世界充满了 **连续场（Continuous Fields）**：
-
--   传播在空间中的光与声波 $u(x, y, z, t)$；
--   传导在金属块各处的温度场 $T(x, y, z, t)$；
--   充满全宇宙的静电势与引力势 $\phi(x, y, z)$．
-
-这些物理量同时依赖于时间 $t$ 与空间坐标 $(x, y, z)$．描述连续介质动力学与场论的数学工具，就是包含了多元偏导数的 **偏微分方程（Partial Differential Equations, PDE）**．
-
-***
+记录一根弦的振动需要知道每个位置在每个时刻的位移 $u(x,t)$．对 $t$ 求偏导时，观察的是同一点随时间的变化．对 $x$ 求偏导时，则比较同一时刻不同位置的位移．当方程包含一个多元未知函数的偏导数时，它就是偏微分方程．沿一根弦变化的位移、金属杆中的温度以及静电势都可以这样描述．
 
 ## 1. 三类经典物理偏微分方程的物理推导与分类
 
-大学物理主干理论几乎全部围绕以下三类二阶线性偏微分方程展开：
+<a id="11-波动方程-wave-equation双曲型"></a>
 
-```mermaid
-flowchart LR
-    A["二阶线性偏微分方程"] --> B["双曲型 (Hyperbolic)<br/>波动方程"]
-    A --> C["抛物型 (Parabolic)<br/>热传导 / 扩散方程"]
-    A --> D["椭圆型 (Elliptic)<br/>拉普拉斯 / 泊松方程"]
-    
-    B --- B1["时间二阶导数 ∂²/∂t²<br/>有限波速传播、因果延迟、振荡"]
-    C --- C1["时间一阶导数 ∂/∂t<br/>时间不可逆、能量耗散、光滑平滑"]
-    D --- D1["无时间导数 (稳恒平衡态)<br/>全空间相互约束、调和势场"]
-```
+### 1.1 波动方程
 
-### 1.1 波动方程 (Wave Equation，双曲型）
-
-考虑线密度为 $\rho$、张力为 $T$ 的一维绷紧弹性弦，取一小微元 $\Delta x$．
-微元两侧的垂直合力为 $T \sin\theta_2 - T \sin\theta_1 \approx T\left(\left.\frac{\partial u}{\partial x}\right|_{x+\Delta x} - \left.\frac{\partial u}{\partial x}\right|_x\right) \approx T \dfrac{\partial^2 u}{\partial x^2}\Delta x$．
-根据牛顿第二定律 $(\rho\Delta x)\dfrac{\partial^2 u}{\partial t^2} = T \dfrac{\partial^2 u}{\partial x^2}\Delta x$，令波速 $v = \sqrt{T/\rho}$：
+设一根受拉的弦具有均匀线密度 $\mu$，平衡张力为 $\mathcal T$．记横向位移为 $u(x,t)$．在小斜率近似下，张力大小可取为常量，端点张力的竖直分量可用弦的斜率计算．从 $x$ 到 $x+\Delta x$ 的弦段所受竖直合力为
 
 $$
-\nabla^2 u = \dfrac{1}{v^2}\dfrac{\partial^2 u}{\partial t^2}
+\mathcal T\big[u_x(x+\Delta x,t)-u_x(x,t)\big].
 $$
 
-**物理特性**：以确定速度 $v$ 向外传播，波形在无耗散介质中保持不变，服从有限波速的因果约束．
-
-### 1.2 热传导与扩散方程 (Heat Equation，抛物型）
-
-考虑各向同性介质中的热流动：
-
-1.  **傅里叶定律**：热流密度与温度负梯度成正比：$\boldsymbol{q} = -\kappa \nabla T$；
-2.  **能量守恒连续性**：微元净吸收热量等于内能增加率：$-\nabla\cdot\boldsymbol{q} = c\rho \dfrac{\partial T}{\partial t}$．
-
-将两式联立，令热扩散率 $a^2 = \dfrac{\kappa}{c\rho}$：
+左端的张力朝左，所以左端的斜率项带负号．弦段质量为 $\mu\,\Delta x$，用牛顿第二定律并令 $\Delta x$ 趋于零，得到无外力的弦振动方程
 
 $$
-\nabla^2 T = \dfrac{1}{a^2}\dfrac{\partial T}{\partial t}
+u_{tt}=v^2u_{xx},\qquad v=\sqrt{\dfrac{\mathcal T}{\mu}}.
 $$
 
-**物理特性**：时间具有单向不可逆性（热力学第二定律熵增方向）；初始尖锐分布会被迅速平滑耗散．
+这是波动方程的一个一维例子，属于双曲型．在无界的均匀弦上，局部扰动以有限速度 $v$ 传播．三维标量波动方程用[拉普拉斯算子](../vector-analysis/operators.md) $\nabla^2$ 替换一维的二阶空间导数．
 
-### 1.3 泊松方程与拉普拉斯方程 (Poisson & Laplace Equation，椭圆型）
+<a id="12-热传导与扩散方程-heat-equation抛物型"></a>
 
-在静电场中，根据麦克斯韦高斯通量定理 $\nabla\cdot\boldsymbol{E} = \dfrac{\rho}{\varepsilon_0}$，电场由标量电势负梯度给出 $\boldsymbol{E} = -\nabla\phi$：
+### 1.2 热传导与扩散方程
 
-$$
-\nabla^2 \phi = -\dfrac{\rho(\boldsymbol{r})}{\varepsilon_0} \quad (\text{泊松方程})
-$$
-
-在无电荷的真空区域（$\rho = 0$），退化为著名的 **拉普拉斯方程**：
+取均匀、各向同性的静止介质，记温度为 $T$，热流密度为 $\boldsymbol q$．傅里叶定律给出 $\boldsymbol q=-\kappa\nabla T$，其中 $\kappa>0$ 是导热系数，负号表示热量流向低温处．若体积产热率为 $s$，单位体积的内能变化率为 $\rho cT_t$，其中 $\rho$ 是质量密度，$c$ 是比热容．单位体积内由热流带来的净输入功率为 $-\nabla\cdot\boldsymbol q$，所以能量平衡给出
 
 $$
-\nabla^2 \phi = 0
+\rho c T_t=-\nabla\cdot\boldsymbol q+s,\qquad
+T_t=D\nabla^2T+\dfrac{s}{\rho c},\qquad
+D=\dfrac{\kappa}{\rho c}.
 $$
 
-**物理特性**：描述稳恒终态与平衡场，区域内任意一点的势等于其周围球面上势的平均值（平均值定理），不存在孤立极大/极小值．
+第二式使用了恒定的 $\kappa$、$\rho$ 与 $c$．$D$ 称为**热扩散率**，量纲为长度平方除以时间．热传导方程属于抛物型，在均匀介质中，温度中变化急剧的空间分量会随扩散减弱．若细杆侧面绝热，且每个横截面上的温度近似一致，可将 $\nabla^2T$ 换成 $T_{xx}$．
 
-***
+<a id="13-泊松方程与拉普拉斯方程-poisson--laplace-equation椭圆型"></a>
+
+### 1.3 泊松方程与拉普拉斯方程
+
+在真空静电问题中，高斯定律给出 $\nabla\cdot\boldsymbol E=\rho_{\mathrm e}/\varepsilon_0$，其中 $\rho_{\mathrm e}$ 为电荷密度．代入 $\boldsymbol E=-\nabla\phi$，便得到[泊松方程](concept:poisson-equation)．
+
+$$
+\nabla^2\phi=-\dfrac{\rho_{\mathrm e}}{\varepsilon_0}.
+$$
+
+无电荷处满足 $\nabla^2\phi=0$，这就是拉普拉斯方程．泊松方程和拉普拉斯方程都属于椭圆型．若一个球及其球面都位于无电荷区域，球心的电势就等于球面上的平均电势．稳恒的温度问题也会出现泊松方程，例如均匀介质在恒定产热下达到稳态时，温度满足 $-\kappa\nabla^2T=s$．
 
 ## 2. 定解问题的完整构成
 
-偏微分方程的通解通常包含任意未知函数，无法单独确定物理系统的具体行为．一个良定的 **定解问题（Well-posed Problem）** 必须包含三要素：
+同一个方程可以描述多种实验安排．例如，仅写 $T_t=DT_{xx}$ 既未给出热杆刚开始时的温度，也未说明两端接着恒温装置还是包了绝热层．要确定随时间演化的温度，必须给出空间区域、边界条件以及初始温度．静态问题要给定空间区域和边界条件．
 
-$$
-\boxed{\text{定解问题} = \text{偏微分方程} + \text{空间边界条件} + \text{初始条件}}
-$$
+一个问题称为**良定**，是指在所选的函数空间中解存在、唯一，且数据的微小改变只会造成解的微小改变．空间边界数据能否任意给定，可以用稳态热杆检验．如果杆内一直产热，却把所有边界都绝热处理，能量只能在杆内增加，这组条件就没有稳态温度解．
 
-<a id="21-初始条件-initial-conditions-ic"></a>
+<a id="21-初始条件-initial-conditions-ic"></a><a id="21-初始条件initial-conditions-ic"></a>
 
-### 2.1 初始条件（Initial Conditions, IC）
+### 2.1 初始条件
 
-给出时间起算时刻（$t=0$）全空间的物理状态：
+初始条件给出起始时刻整个空间区域内的状态．有几项要给，通常可从时间导数的阶数判断．
 
--   波动方程（时间二阶）：需要初始位移 $u(x,0) = \phi(x)$ 和初始速度 $\left.\frac{\partial u}{\partial t}\right|_{t=0} = \psi(x)$；
--   热传导方程（时间一阶）：只需初始温度分布 $T(x,0) = f(x)$；
--   泊松方程（静态平衡）：无需初始条件．
+-   弦振动方程含二阶时间导数，需要给出初始位移 $u(x,0)$ 和初始速度 $u_t(x,0)$．
+-   热传导方程含一阶时间导数，需要给出初始温度 $T(x,0)$．
+-   静电泊松方程没有时间导数，定解时用给定的电荷分布与空间边界条件．
 
-<a id="22-三类典型边界条件-boundary-conditions-bc"></a>
+<a id="22-三类典型边界条件-boundary-conditions-bc"></a><a id="22-三类典型边界条件boundary-conditions-bc"></a>
 
-### 2.2 三类典型边界条件（Boundary Conditions, BC）
+### 2.2 三类典型边界条件
 
-在空间区域边界 $\partial\Omega$ 上施加的物理约束：
+下表中的 $\partial_n u$ 表示沿区域边界的**外法向**求导．例如，在一维区间 $[0,L]$ 上，左端的 $\partial_n$ 是 $-\partial_x$，因为离开热杆的方向是 $x$ 减小的方向．
 
-| 边界类型                  | 数学表述                                                                                                 | 典型物理场景            |
-| --------------------- | ---------------------------------------------------------------------------------------------------- | ----------------- |
-| 第一类边界（狄利克雷 Dirichlet） | $\left.u\right\rvert_{\partial\Omega}=f(\boldsymbol r)$                                              | 固定弦端位移为零；接地导体电势为零 |
-| 第二类边界（诺伊曼 Neumann）    | $\left.\dfrac{\partial u}{\partial n}\right\rvert_{\partial\Omega}=g(\boldsymbol r)$                 | 绝热边界的法向温度梯度为零     |
-| 第三类边界（罗宾 Robin）       | $\left.(\alpha u+\beta\dfrac{\partial u}{\partial n})\right\rvert_{\partial\Omega}=h(\boldsymbol r)$ | 牛顿冷却对流换热边界        |
+| 类型 | 在边界上的给定量 | 物理例子 |
+| --- | --- | --- |
+| 第一类（狄利克雷，Dirichlet） | $u=h$ | 固定弦端的位移为零，或恒温装置给出杆端温度 |
+| 第二类（诺伊曼，Neumann） | $\partial_n u=g$ | 绝热端的向外热流为零，所以 $\partial_n T=0$ |
+| 第三类（罗宾，Robin） | $\alpha u+\beta\partial_n u=b$ | 对流换热同时涉及表面温度与向外热流 |
 
-***
+外法向的符号会在给定热流时用到．按傅里叶定律，向外热流密度为 $q_n=-\kappa\partial_nT$．若表面与定温为 $T_\infty$ 的环境对流换热，并且换热系数 $H>0$，可令 $q_n=H(T-T_\infty)$，因此边界条件写成 $\kappa\partial_nT+HT=HT_\infty$．同一空间区域的不同边界可以使用不同类型的条件．
+
+边界条件右端为零时称为**齐次边界条件**．给出随时间变化的端温 $T(0,t)=h(t)$ 时，若解要连续到起始时刻的左端，就必须令 $T(0,0)=h(0)$．如果初温在那里与 $h(0)$ 不同，连续解在这个点便会接到两个不同的温度．
+
+**练习**　热杆沿 $x$ 从 0 延伸到 $L$．左端的热流密度大小恒为 $Q>0$，方向为进入热杆，右端绝热．写出两端的温度梯度．如果杆内没有热源，这组条件能否给出稳态？
+
+??? note "核对解答"
+    左端外法向为 $-\hat{\boldsymbol x}$，故 $-Q=q_n(0)=+\kappa T_x(0)$，得到 $T_x(0)=-Q/\kappa$．右端绝热给出 $T_x(L)=0$．若达到无热源稳态，杆内应满足 $T_{xx}=0$，因此梯度必须处处相同．给定的两个梯度不同，左端流入的热量会在杆内累积．
 
 ## 3. 线性偏微分方程的叠加原理
 
-若 $u_1(\boldsymbol{r}, t)$ 与 $u_2(\boldsymbol{r}, t)$ 是齐次偏微分方程及齐次边界条件的两个特解，则它们的线性组合：
-
-$$
-u(\boldsymbol{r}, t) = C_1 u_1(\boldsymbol{r}, t) + C_2 u_2(\boldsymbol{r}, t)
-$$
-
-依然满足方程与齐次边界条件．**求解偏微分方程的通用纲领**：通过某种结构化方法寻找一组正交完备的「简单特解基底」，再通过积分或级数无限叠加，去逐一满足给定的复杂初始条件或非齐次边界！
-
-***
+若两个函数都满足同一个齐次线性方程以及同一组齐次线性边界条件，它们的任意常系数线性组合也满足这些条件．固定弦的每一个驻波都在两端取零，因此在叠加它们以拟合复杂初值时，两端仍能保持固定．如果每个解的左端温度都是同一个非零值，将两个解相加会让左端温度加倍．要用叠加处理这种边界，可以先减去一个满足端温的已知函数，使剩余部分在两端都为零．
 
 ## 4. 学习衔接
 
--   **下一节**：学习将偏微分降维求解的最强方法，进入 [偏微分方程分离变量法](./separation-of-variables.md)；
--   **物理应用**：在 [电磁学：静电场](../../electromagnetism/electrostatics.md) 中掌握拉普拉斯方程边值求解．
+[分离变量法](./separation-of-variables.md)以固定弦示范怎样求空间模态和匹配初值，并在热杆上继续处理非齐次边界．[格林函数方法](../eigenfunction-methods/greens-function.md)使用点源的响应构造给定源分布的稳态解．静电模型及边界的物理含义见[静电学导读](../../electromagnetism/electrostatics.md)．

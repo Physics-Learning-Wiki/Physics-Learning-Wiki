@@ -1,0 +1,74 @@
+schema_version: 3
+id: mmp-transforms-repeated-pole-inversion
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.transforms
+- math.differential-equations
+concepts:
+- math.laplace-method
+- math.linear-ode
+objectives:
+- math.transforms.laplace-transform.laplace-inversion
+type: free_response
+choice_order: fixed
+stem: |
+  在 $t\ge 0$ 上求解初值问题
+
+  $$
+  y''+6y'+9y=e^{-3t},\qquad y(0)=0,\qquad y'(0)=2.
+  $$
+
+  请先用单边拉普拉斯变换求出 $Y(s)$，再用留数计算反演积分．写出一条可用的反演直线，以及闭合方向的理由．
+response:
+  format: plain_text
+  required: true
+  rows: 7
+  placeholder: 写出变换后的方程、反演直线、闭合方向和留数……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的变换式或反演步骤
+    points: 0
+  - id: partial
+    label: 得到正确的变换式或时域解，但缺少反演直线、圆弧估计或留数的依据
+    points: 0.5
+  - id: complete
+    label: 保留初值项，说明反演直线和圆弧估计，并从三阶极点的留数得到时域解
+    points: 1
+reference_answer: $Y(s)=2/(s+3)^2+1/(s+3)^3$．可取 $\operatorname{Re}s=0$ 并向左闭合，得到 $y(t)=e^{-3t}(2t+t^2/2)$．
+feedback:
+  correct: $e^{st}$ 在 $s=-3$ 附近的展开含有一次项和二次项，所以二阶项与三阶项都贡献留数．
+  incorrect: 二阶导数变换会带出 $-y'(0)$．求留数时，可把 $e^{st}$ 在 $s=-3$ 展开到二次项，再找 $(s+3)^{-1}$ 的系数．
+solution: |
+  对方程作单边拉普拉斯变换时，$y(0)=0$ 使零阶初值项消失，$y'(0)=2$ 使二阶导数变成 $s^2Y-2$．于是
+
+  $$
+  (s+3)^2Y(s)-2=\frac{1}{s+3},
+  \qquad
+  Y(s)=\frac{2}{(s+3)^2}+\frac{1}{(s+3)^3}.
+  $$
+
+  先在实部 $\gamma$ 足够大的竖直线上从下向上积分，并向左加半圆闭合．对 $t>0$，半圆上有 $|e^{st}|\le e^{\gamma t}$，而且 $Y(s)$ 按 $R^{-2}$ 衰减，所以弧长为 $\pi R$ 的半圆积分趋于零．闭合后只有 $s=-3$ 一个极点．令 $w=s+3$，在极点附近展开可得
+
+  $$
+  e^{st}Y(s)
+  =e^{-3t}\bigl(1+tw+\tfrac12t^2w^2+\cdots\bigr)
+  \bigl(2w^{-2}+w^{-3}\bigr).
+  $$
+
+  $w^{-1}$ 的系数就是反演所得的 $e^{-3t}(2t+t^2/2)$，代入 $t=0$ 可核对 $y(0)=0$、$y'(0)=2$．这个解的拉普拉斯变换在 $\operatorname{Re}s>-3$ 收敛，所以可以取 $\gamma=0$．对指数因子后的多项式求二阶导数得到 $1$，这也核对了 $(\mathrm{d}/\mathrm{d}t+3)^2y=e^{-3t}$．
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 650
+provenance:
+  type: original
+  note: 数学物理方法专题原创题．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0

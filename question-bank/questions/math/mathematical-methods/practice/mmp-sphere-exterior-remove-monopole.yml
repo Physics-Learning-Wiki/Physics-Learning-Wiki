@@ -1,0 +1,65 @@
+schema_version: 3
+id: mmp-sphere-exterior-remove-monopole
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.special-functions
+- math.eigenfunction-greens
+concepts:
+- math.eigenfunction-expansion
+objectives:
+- math.special-functions.legendre.sphere-boundary-expansion
+type: free_response
+choice_order: fixed
+stem: |
+  半径为 $a$ 的球外是无电荷的真空，球面电势为 $\Phi(a,\theta)=V_0(2+\cos^2\theta)$，其中 $V_0>0$，$\theta$ 是极角．可以选择电势在无穷远处的极限 $V_\infty$，使每个方向上 $r[\Phi(r,\theta)-V_\infty]\to 0$．求这个 $V_\infty$ 和相应的球外电势，并说明选取了哪一种径向解．
+response:
+  format: plain_text
+  required: true
+  rows: 7
+  placeholder: 分解球面电势，求出能消去远场一次反幂项的常数……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的边界展开或远处条件
+    points: 0
+  - id: partial
+    label: 写出正确的衰减径向因子或球面系数，但缺少常数选择或完整电势
+    points: 0.5
+  - id: complete
+    label: 用远处条件选取径向解，以零阶系数求出极限电势，并给出球外电势
+    points: 1
+reference_answer: $V_\infty=7V_0/3$，$\Phi=7V_0/3+(2V_0/3)(a/r)^3P_2(\cos\theta)$．电势差 $\Phi-V_\infty$ 用衰减的径向解表示，且零阶系数为零．
+feedback:
+  correct: $V_\infty$ 与球面平均电势相同，所以相对电势的零阶系数为零，远处剩下按 $r^{-3}$ 衰减的角向分量．
+  incorrect: 先将 $\Phi-V_\infty$ 用衰减径向解展开．球面展开中的 $P_0$ 项会乘上 $a/r$，可以用题设的极限检查它的系数．
+solution: |
+  令 $v=\Phi-V_\infty$．$v$ 在无穷远处趋于零，所以对每个 $\ell$ 都只保留衰减解 $r^{-\ell-1}$，并把径向因子归一化为 $(a/r)^{\ell+1}$．写 $\mu=\cos\theta$，由 $\mu^2=(1+2P_2(\mu))/3$ 得
+
+  $$
+  v(a,\theta)=\left(\frac{7V_0}{3}-V_\infty\right)P_0(\mu)
+       +\frac{2V_0}{3}P_2(\mu).
+  $$
+
+  乘上各自的径向因子后，$P_0$ 项含有 $a/r$，所以 $rv$ 在无穷远处趋于 $a(7V_0/3-V_\infty)$．题设要求这个数等于零，因而 $V_\infty=7V_0/3$．再把这个常数加回 $v$，得到
+
+  $$
+  \Phi(r,\theta)=\frac{7V_0}{3}
+              +\frac{2V_0}{3}\left(\frac{a}{r}\right)^3P_2(\cos\theta).
+  $$
+
+  这两项在 $r=a$ 处恢复给定的球面电势，且 $r(\Phi-V_\infty)$ 按 $r^{-2}$ 趋于零．
+difficulty: 3
+cognitive_level: analyze
+style: computational
+estimated_seconds: 510
+provenance:
+  type: original
+  note: 数学物理方法专题原创题．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0

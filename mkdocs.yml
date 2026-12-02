@@ -87,6 +87,7 @@ nav:
       - 级数展开与奇点: math/complex-analysis/series-expansion.md
       - 留数定理与实积分计算: math/complex-analysis/residue-calculus.md
       - 求留数：方法选择与计算: math/complex-analysis/residue-methods.md
+      - 解析延拓、分支与割线: math/complex-analysis/analytic-continuation-and-branches.md
       - 留数习题集:
         - 题集导读: math/complex-analysis/residue-exercises/index.md
         - 洛朗展开法: math/complex-analysis/residue-exercises/laurent.md

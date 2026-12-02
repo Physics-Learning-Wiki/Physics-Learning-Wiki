@@ -1,159 +1,139 @@
 ---
 status: review
 author: Physics Learning Wiki Team
-description: 探讨 Sturm-Liouville 自共轭微分算子理论、拉格朗日恒等式、实特征值定理、带权函数正交完备性以及作为所有特殊函数与量子力学本征态共同数学母体的核心地位．
+description: 用实系数的自伴边值问题推导特征值的实数性与带权正交性，区分有限区间的正则离散谱与实轴上的连续谱．
 ---
 
 <a id="sturmliouville-本征值理论"></a>
 
 ## Sturm–Liouville 特征值理论
 
-本页数学主线使用「特征值、特征函数、微分算子」；量子力学应用段使用「本征值、本征态、算符」．两套叫法对应不同语境，不改变特征方程本身．
+<a id="物理问题引入为什么所有特殊函数都具有正交完备性"></a>
 
-## 物理问题引入：为什么所有特殊函数都具有正交完备性？
-
-在学习数理方法时，学生通常会被迫背诵一大批看似孤立的函数正交公式：
-
--   傅里叶三角函数的正交性：$\int_0^L \sin\left(\frac{n\pi x}{L}\right)\sin\left(\frac{m\pi x}{L}\right)\mathrm{d}x \propto \delta_{nm}$；
--   勒让德多项式的正交性：$\int_{-1}^1 P_n(x) P_m(x)\mathrm{d}x \propto \delta_{nm}$；
--   贝塞尔函数的带权正交性：$\int_0^a J_\nu(k_n r) J_\nu(k_m r) \, r \, \mathrm{d}r \propto \delta_{nm}$；
--   厄米多项式与拉盖尔多项式的加权正交性……
-
-\*\* 为什么大自然在不同坐标系下分离变量得到的每一个方程，其解都奇迹般地能够作为「基底」展开任意物理场？\*\* 夏尔·施图姆（Charles Sturm） 与约瑟夫·刘维尔（Joseph Liouville） 在 19 世纪给出了终极答案：**它们全都是同一种具备「自共轭性」的微分算子的特征函数！**
-
-***
+在[固定弦](../differential-equations/separation-of-variables.md)上，两个不同的正弦模态相乘后积分为零，所以可以从初始位移中单独取出任意一个模态的系数．如果把弦的线密度改成随位置变化，位移仍可用空间模态展开，但每个位置在积分中所占的权重随线密度改变．Sturm–Liouville 理论说明了权函数怎样进入这种正交关系，以及端点条件在证明中起什么作用．
 
 ## 1. Sturm–Liouville 算子与标准方程
 
-定义在有限或无穷区间 $[a, b]$ 上的标准 **Sturm–Liouville (S-L) 特征值方程** 为：
+在有限区间 $[a,b]$ 上，设 $p$ 连续可微，$q,w$ 连续，三个系数都是实函数，且 $p>0$、$w>0$ 在整个闭区间成立．这是一组常用的**正则**系数条件．空间方程写成
 
 $$
-\mathcal{L} y(x) = \lambda w(x) y(x)
+\mathcal{L}y=\lambda w y,\qquad
+\mathcal{L}y=-\dfrac{\mathrm{d}}{\mathrm{d}x}\big(p y'\big)+q y.
 $$
 
-其中微分算子 $\mathcal{L}$ 定义为：
+使方程和指定端点条件具有非零解的 $\lambda$ 是**特征值**，对应的 $y$ 是**特征函数**．$w$ 称作权函数．例如，对张力为常量、线密度为 $\mu(x)$ 的小振幅弦，空间方程可以写成 $-X''=\lambda[\mu(x)/\mu_0]X$，其中 $\mu_0$ 是选定的参考线密度．这样线密度越大的位置在内积中占的权重越大．
+
+函数的内积可以用积分表示，类似于把[向量内积](../linear-algebra/inner-product.md)中的分量乘积加起来．本页约定第一项取复共轭，记共轭为上标 $*$．
 
 $$
-\mathcal{L} = -\dfrac{\mathrm{d}}{\mathrm{d}x}\left[ p(x) \dfrac{\mathrm{d}}{\mathrm{d}x} \right] + q(x)
+\langle u,v\rangle_w=\int_a^b u^*(x)v(x)w(x)\,\mathrm{d}x.
 $$
 
--   $p(x) > 0, w(x) > 0$：实值连续函数；$w(x)$ 称为 **权函数（Weight Function）**；
--   $q(x)$：实值连续位势项；
--   $\lambda$：待确定的 **特征值**；$y(x)$：对应的非零 **特征函数**．
+在这个内积下，令 $A=w^{-1}\mathcal{L}$，则特征方程就成了 $Ay=\lambda y$．引入 $A$ 后，内积里的 $w$ 正好与算子里的 $w^{-1}$ 抵消，这一点会简化分部积分．
 
-***
+<a id="2-拉格朗日恒等式与自共轭性-self-adjointness"></a><a id="2-拉格朗日恒等式与自共轭性self-adjointness"></a>
 
-<a id="2-拉格朗日恒等式与自共轭性-self-adjointness"></a>
+## 2. 拉格朗日恒等式与自伴边界
 
-## 2. 拉格朗日恒等式与自共轭性（Self-Adjointness）
-
-考虑两个任意光滑函数 $u(x)$ 与 $v(x)$，直接计算双线性差式：
+对满足所需光滑条件的函数 $u,v$ 分部积分．由于 $p,q,w$ 都是实数值，$q$ 项在差式中抵消，只剩两端的贡献．
 
 $$
-u \mathcal{L}v - v \mathcal{L}u = -\dfrac{\mathrm{d}}{\mathrm{d}x}\left[ p(x)\left( u \dfrac{\mathrm{d}v}{\mathrm{d}x} - v \dfrac{\mathrm{d}u}{\mathrm{d}x} \right) \right]
+\langle u,Av\rangle_w-\langle Au,v\rangle_w
+=\left[p\big((u')^*v-u^*v'\big)\right]_a^b.
 $$
 
-在区间 $[a, b]$ 上积分，得到著名的 **格林公式/拉格朗日恒等式**：
+这就是一维的**拉格朗日恒等式**．方括号表示右端点的值减去左端点的值．
+
+<a id="自共轭边界条件"></a>
+
+### 自伴端点条件
+
+在正则问题中，可以在每个端点 $s\in\{a,b\}$ 独立给出一个实系数条件
 
 $$
-\int_a^b \left( u \mathcal{L}v - v \mathcal{L}u \right) \mathrm{d}x = -\left. p(x) \left( u v' - v u' \right) \right|_a^b
+\alpha_s y(s)+\beta_s p(s)y'(s)=0,\qquad
+(\alpha_s,\beta_s)\ne(0,0).
 $$
 
-### 自共轭边界条件
+如果 $\beta_s=0$，$u$ 和 $v$ 在这个端点都为零，边界项就消失．当 $\beta_s\ne0$ 时，把 $py'=-\alpha_s y/\beta_s$ 代入该端点的边界项，两个乘积恰好抵消，因为比例是实数．这包括齐次的定值、定导数和罗宾边界．周期条件 $y(a)=y(b)$、$p(a)y'(a)=p(b)y'(b)$ 也使边界项为零，因为整个方括号在两端取相同的值．
 
-若施加的边界条件使得上式右端的边界项为零，即：
+微分算子的**定义域**包括端点条件．对上述正则条件，可以用下列条件指定一个自伴算子．要求 $y$ 和 $py'$ 绝对连续，即都能由各自的可积导数积分恢复．再要求 $Ay$ 带权平方可积，且 $y$ 满足所选端点条件．以分离的端点条件为例，边界项为零先说明算子对称．若一个函数属于伴随算子的定义域，它与每个定义域中的函数也必须有零边界项．在一端选任意满足该端条件的值与通量，同时令另一端的两项为零，就会迫使伴随定义域中的函数遵守同一个端点条件．
 
-$$
-\left. p(x) W(u, v)(x) \right|_a^b = 0
-$$
+<a id="3-sturmliouville-定理的三大皇冠推论"></a>
 
-则算子 $\mathcal{L}$ 称为在给定位形空间中是 **自共轭（自伴/Hermitian）** 的！满足此条件的常见物理边界包括：
-
-1.  **齐次边界条件**（Dirichlet、Neumann 或 Robin）：$\alpha_1 y(a) + \beta_1 y'(a) = 0$ 且 $\alpha_2 y(b) + \beta_2 y'(b) = 0$；
-2.  **周期性边界条件**：$y(a) = y(b)$ 且 $y'(a) = y'(b)$，且 $p(a) = p(b)$；
-3.  **自然奇点边界**：在端点处 $p(a) = 0$ 或 $p(b) = 0$（如勒让德方程在 $x = \pm 1$ 处 $p(x) = 1-x^2 = 0$），只要解在该点保持有界，边界项自动消失！
-
-***
-
-## 3. Sturm–Liouville 定理的三大皇冠推论
-
-当 $\mathcal{L}$ 自共轭时，数学分析定理给出了物理学家最梦寐以求的三大结论：
+## 3. 特征值、正交性与展开
 
 <a id="31-本征值必为纯实数"></a>
+<a id="31-特征值必为纯实数"></a>
 
-### 3.1 特征值必为纯实数
+### 3.1 特征值为实数
 
-设特征函数为复函数 $y(x)$，对应的特征值为 $\lambda$：$\mathcal{L}y = \lambda w y$．取共轭 $\mathcal{L}y^* = \lambda^* w y^*$．
-代入自共轭拉格朗日恒等式：
-
-$$
-(\lambda - \lambda^*) \int_a^b |y(x)|^2 w(x) \mathrm{d}x = 0
-$$
-
-因为 $w(x) > 0$ 且 $y(x) \not\equiv 0$，积分严格为正实数，故强制要求：
+令 $u=v=y$，并用 $Ay=\lambda y$．由于自伴边界使差式为零，第一项从内积的第二个位置提出 $\lambda$，第二项从第一个位置提出 $\lambda^*$，因此
 
 $$
-\lambda = \lambda^* \implies \lambda \in \mathbb{R}
+(\lambda-\lambda^*)\langle y,y\rangle_w=0.
 $$
+
+非零特征函数的平方范数严格为正，所以 $\lambda=\lambda^*$．特征值的实数性本身不保证正值，例如两端绝热热杆的常数模态就有 $\lambda=0$．
 
 <a id="32-不同本征值对应的本征函数严格带权正交"></a>
+<a id="32-不同特征值对应的特征函数严格带权正交"></a>
 
-### 3.2 不同特征值对应的特征函数严格带权正交
+### 3.2 不同特征值的带权正交
 
-设 $\mathcal{L}y_n = \lambda_n w y_n$，$\mathcal{L}y_m = \lambda_m w y_m$（$\lambda_n \neq \lambda_m$）：
-
-$$
-(\lambda_n - \lambda_m) \int_a^b y_n(x) y_m(x) w(x) \mathrm{d}x = 0
-$$
-
-因为 $\lambda_n \neq \lambda_m$，必须满足：
+对 $Ay_n=\lambda_ny_n$、$Ay_m=\lambda_my_m$，应用同一恒等式得到
 
 $$
-\int_a^b y_n(x) y_m(x) w(x) \mathrm{d}x = N_n \, \delta_{nm}
+(\lambda_n-\lambda_m)\langle y_m,y_n\rangle_w=0.
 $$
 
-其中归一化模长平方 $N_n = \int_a^b [y_n(x)]^2 w(x)\mathrm{d}x$．
+因此，只要 $\lambda_n\ne\lambda_m$，带权内积就为零．如果同一个特征值有多个线性无关的特征函数，可以在它们张成的空间里做正交化，然后再用于展开．
 
 <a id="33-本征函数系的完备性-completeness"></a>
+<a id="33-特征函数系的完备性completeness"></a>
 
-### 3.3 特征函数系的完备性（Completeness）
+### 3.3 正则离散谱与投影
 
-所有的特征函数 $\{y_n(x)\}_{n=1}^\infty$ 构成了函数空间 $L_w^2[a, b]$ 的一组 **完备正交基**！
-区间内任意满足狄利克雷条件的物理态 $f(x)$，都可以唯一展开为广义傅里叶级数：
+在上述正则条件下，Sturm–Liouville 定理给出一列离散的实特征值．从小到大计入重数后，这列特征值趋于 $+\infty$，各特征值的重数有限．取正交的特征函数后，它们在带权平方可积空间 $L_w^2[a,b]$ 中构成完备系．这里的平方可积是指 $\int_a^b |f|^2 w\,\mathrm{d}x$ 有限，完备性则保证级数在这个范数下可逼近任意这样的 $f$．
 
 $$
-f(x) = \sum_{n=1}^\infty c_n y_n(x), \quad c_n = \dfrac{1}{N_n} \int_a^b f(x) y_n(x) w(x) \mathrm{d}x
+f=\sum_n c_n y_n,\qquad
+c_n=\dfrac{\langle y_n,f\rangle_w}{\langle y_n,y_n\rangle_w}
+=\dfrac{\int_a^b y_n^*(x) f(x)w(x)\,\mathrm{d}x}
+       {\int_a^b |y_n(x)|^2w(x)\,\mathrm{d}x}.
 $$
 
-***
+求和式允许用均方极限理解．例如，$f$ 如果在某一点有跳跃，只靠上述完备性无法确定级数在该点的取值．若要将级数逐项求导来验证原方程，也要另查所需的收敛性．
 
-## 4. 全系特殊函数在 S-L 框架下的统一大对照
+有限区间和正则端点是上述离散谱定理的条件．例如在整条实轴上，$-y''$ 在傅里叶表示中相当于把每个波数分量乘以 $k^2$．$k$ 连续取实数，平面波 $\mathrm{e}^{\mathrm{i}kx}$ 也无法在实轴上平方积分，所以求解时用[傅里叶积分](../transforms/fourier-transform.md)叠加波数分量，得到连续谱 $[0,\infty)$．
 
-| 经典方程             | 区间 $[a, b]$         | 算子参数 $p(x)$    | 位势项 $q(x)$           | 权函数 $w(x)$                | 特征函数系 $y_n(x)$                           |
-| :--------------- | :------------------ | :------------- | :------------------- | :------------------------ | :--------------------------------------- |
-| **傅里叶级数**        | $[0, L]$            | $1$            | $0$                  | $1$                       | 三角函数 $\sin\left(\frac{n\pi x}{L}\right)$ |
-| **勒让德多项式**       | $[-1, 1]$           | $1 - x^2$      | $0$                  | $1$                       | 勒让德多项式 $P_l(x)$                          |
-| **连带勒让德**        | $[-1, 1]$           | $1 - x^2$      | $\dfrac{m^2}{1-x^2}$ | $1$                       | 连带勒让德函数 $P_l^m(x)$                       |
-| **贝塞尔方程**        | $[0, R]$            | $x$            | $\dfrac{\nu^2}{x}$   | $x$                       | 贝塞尔函数 $J_\nu(k_n x)$                     |
-| **切比雪夫多项式**      | $[-1, 1]$           | $\sqrt{1-x^2}$ | $0$                  | $\dfrac{1}{\sqrt{1-x^2}}$ | 切比雪夫多项式 $T_n(x)$                         |
-| **厄米多项式（量子谐振子）** | $(-\infty, \infty)$ | $e^{-x^2}$     | $0$                  | $e^{-x^2}$                | 厄米多项式 $H_n(x)$                           |
-| **拉盖尔多项式（氢原子）**  | $[0, \infty)$       | $x e^{-x}$     | $0$                  | $e^{-x}$                  | 连带拉盖尔多项式 $L_n^k(x)$                      |
+**练习**　把固定弦的空间条件改成区间 $[0,L]$ 上的周期条件，仍取 $p=w=1$、$q=0$．对 $k=2\pi/L$，检验 $y_\pm(x)=\mathrm{e}^{\pm\mathrm{i}kx}$ 是否带权正交，并计算省略复共轭时的乘积积分．
 
-***
+??? note "核对解答"
+    两个模态具有同一个特征值 $k^2$．从定义计算 $\langle y_+,y_-\rangle_w$ 时，被积函数是 $\mathrm{e}^{-2\mathrm{i}kx}$，区间长度恰好是它的两个周期，所以积分为零．省略复共轭会把被积函数换成常数 1，积分变成 $L$，给出错误的投影．
 
-## 5. 跨入现代量子力学的数学接口
+<a id="4-全系特殊函数在-s-l-框架下的统一大对照"></a>
 
-在有限维线性代数中，实对称矩阵 $A = A^T$ 的特征值为实数，且不同特征值的特征向量正交；
-在无限维希尔伯特空间中，自共轭 Sturm–Liouville 微分算子 $\mathcal{L}$ 正是实对称矩阵向 **连续函数空间的无限维自然推广**！
-量子力学中：
+## 4. 特殊函数的权函数与端点
 
--   哈密顿算符 $\hat{H} = -\dfrac{\hbar^2}{2m}\nabla^2 + V(\boldsymbol{r})$ 是自共轭（Hermitian）的；
--   定态薛定谔方程 $\hat{H}\psi_n = E_n\psi_n$ 正是 S-L 本征值问题；
--   能量本征值 $E_n$ 为可观测的实数，波函数正交归一化 $\int \psi_n^* \psi_m \mathrm{d}V = \delta_{nm}$，任意量子态叠加 $|\Psi\rangle = \sum c_n |\psi_n\rangle$——**这一切全部直接继承自 Sturm–Liouville 理论！**
+圆鼓膜的径向方程可写成 $\mathcal L R=\lambda rR$，所以径向投影的积分带有因子 $r$．下表给出几个常用的方程．区间端点上如果 $p$ 退化、权函数发散或区间延伸到无穷远，就需要单独检查端点行为．例如勒让德方程在 $x=1$ 处有 $p=0$，但边界项里的导数可能发散．对于有界的解，$(py')'=-\lambda y$ 使 $py'$ 有极限．如果极限非零，$y'$ 就会以 $1/(1-x)$ 的量级发散，积分后会使 $y$ 对数发散．因此有界的解满足 $py'\to 0$．
 
-***
+| 特征函数 | 区间 | $p$ | $q$ | 权函数 $w$ | 端点要求 |
+| --- | --- | --- | --- | --- | --- |
+| 正弦模态 | $(0,L)$ | $1$ | $0$ | $1$ | 两端函数值为零 |
+| [勒让德多项式](../special-functions/legendre.md) $P_l(x)$ | $(-1,1)$ | $1-x^2$ | $0$ | $1$ | 两端有界 |
+| 连带勒让德函数 $P_l^m(x)$ | $(-1,1)$ | $1-x^2$ | $m^2/(1-x^2)$ | $1$ | 球面两极正则 |
+| [贝塞尔函数](../special-functions/bessel.md) $J_\nu(k_n r)$，$\nu\ge0$ | $(0,R)$ | $r$ | $\nu^2/r$ | $r$ | 轴上有限，外缘为零 |
+| 切比雪夫多项式 $T_n(x)$ | $(-1,1)$ | $\sqrt{1-x^2}$ | $0$ | $1/\sqrt{1-x^2}$ | 两端 $py'$ 趋于零 |
+| [厄米多项式](../special-functions/hermite.md) $H_n(x)$ | $(-\infty,\infty)$ | $\mathrm{e}^{-x^2}$ | $0$ | $\mathrm{e}^{-x^2}$ | 带权平方可积 |
+| [连带拉盖尔多项式](../special-functions/laguerre.md) $L_n^{(\alpha)}(x)$，$\alpha>-1$ | $(0,\infty)$ | $x^{\alpha+1}\mathrm{e}^{-x}$ | $0$ | $x^\alpha\mathrm{e}^{-x}$ | 原点处 $py'$ 趋于零，无穷远处带权平方可积 |
+
+<a id="5-跨入现代量子力学的数学接口"></a>
+
+## 5. 定态量子问题
+
+一维定态薛定谔方程 $\hat H\psi=E\psi$ 也可以写成上述形式．例如无穷深势阱的内部取 $p=\hbar^2/(2m)$、$q=0$、$w=1$，两端要求 $\psi=0$．哈密顿算符的本征函数是正弦模态，能量只能取满足这两个边界条件的本征值．
 
 ## 6. 学习衔接
 
--   **下一节**：利用特征函数展开法求解任意非齐次点源方程，进入 [格林函数方法](./greens-function.md)；
--   **特殊函数各论**：在 [特殊函数族导学](../special-functions/gamma-beta.md) 中细化各方程的具体解法与几何性质．
+[格林函数方法](./greens-function.md)利用同一组特征函数求解非齐次方程．在[特殊函数导读](../special-functions.md)中可以按坐标与端点条件选择所需的方程．

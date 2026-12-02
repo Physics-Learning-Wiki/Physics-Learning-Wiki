@@ -1,26 +1,19 @@
 ---
+title: 复变积分与柯西定理
 assessments:
   - placement: footer
     set: math.complex-analysis.integrals-series
 status: review
 author: Physics Learning Wiki Team
-description: 探讨复平面路径积分、闭路变形原理、柯西积分定理（格林公式证明）、柯西积分公式与高阶导数推广公式、解析函数的全息特性、菲涅尔积分扇形围道严格求解与威克旋转（Wick Rotation）．
+description: 学习定向路径上的复变积分，说明围道何时可以变形，并用柯西公式和扇形围道计算导数与菲涅尔积分．
 page_id: math.complex-analysis.contour-integrals
 ---
 
-# 复变积分与柯西定理
+<a id="复变积分与柯西定理"></a>
 
-## 物理问题引入：解析函数的「全息摄影」特性
+## 闭曲线上的积分 {#物理问题引入解析函数的全息摄影特性}
 
-在实数多元微积分中，如果你仅仅知道一个二元函数 $u(x, y)$ 在某个区域边界曲线 $\partial D$ 上的取值，你通常根本无法断言它在区域内部的数值——除非你事先完全知晓其内部的泊松方程源项分布．此外，一个实函数即使一阶可导，它的二阶导数也可能处处不存在．
-
-然而，在复分析中，解析函数展现出了近乎「全息摄影（Holography）」的惊人特质：
-
-1.  **闭合环路积分为零**：只要区域内部处处全纯解析无奇点，沿该区域内任意闭合回路的复线积分 **恒等于零**；
-2.  **边界决定内部一切**：只要知道解析函数在边界封闭围道上的值，内部任意一点的值与各阶导数都可以通过一个边界围道积分被 **毫厘不差地完全重构出来**（柯西积分公式）；
-3.  **一阶解析即无限阶可微**：只要复一阶导数存在，各阶高阶导数自动存在且全部全纯！
-
-这种「边界完全编码内部自由度」的特性，不仅在宏观上是真空静电学拉普拉斯方程解的唯一性体现，更在现代高能理论中深刻启发了引力与量子场论的 **AdS/CFT 全息对应** 思想．
+在复平面上，同一个起点和终点之间可以取不同的积分路径．当函数在这些路径围成的区域内解析时，就可以把其中一条路径改成另一条而保持积分不变．柯西积分公式利用这个性质，把围道内部的函数值写成边界上的积分．
 
 ***
 
@@ -64,17 +57,17 @@ $$
 \oint_C (z - z_0)^n \mathrm{d}z = \begin{cases} 2\pi i, & n = -1 \\ 0, & n \in \mathbb{Z},\ n \neq -1 \end{cases}
 $$
 
-围绕奇点的幂函数闭回路积分中，所有其他整幂次全部积分归零，**唯独负一次幂项 $\frac{1}{z-z_0}$ 贡献了非零的拓扑荷 $2\pi i$**！
+因此，若被积函数在圆周上可以逐项积分，负一次幂的系数就是计算圆周积分所需的系数．
 
-???+ example "例题：非解析函数的闭回路积分"
-    计算共轭函数 $f(z) = z^*$ 沿单位圆周 $|z| = 1$ 的积分：  
-    参数化：$z = e^{i\theta}, z^* = e^{-i\theta}, \mathrm{d}z = i e^{i\theta}\mathrm{d}\theta$：
+???+ note "例题　共轭函数的圆周积分"
+    沿逆时针的圆周 $z=z_0+re^{i\theta}$ 计算 $\oint_C\bar z\,\mathrm dz$．因为 $\bar z=\bar z_0+re^{-i\theta}$，常数项的闭路积分为零，剩下的积分是
     
     $$
-    \oint_{|z|=1} z^*\,\mathrm{d}z = \int_0^{2\pi} e^{-i\theta}(i e^{i\theta})\mathrm{d}\theta = i \int_0^{2\pi} \mathrm{d}\theta = 2\pi i \neq 0
+    \oint_C\bar z\,\mathrm dz
+    =\int_0^{2\pi}re^{-i\theta}ire^{i\theta}\,\mathrm d\theta=2\pi i r^2
     $$
     
-    闭路积分不为零直接从积分判据上证明了 $f(z) = z^*$ 在全复平面上处处不解析．
+    这个值对任意圆心 $z_0$ 和半径 $r>0$ 都非零．因此，没有哪个点具有使 $\bar z$ 处处解析的开邻域．
 
 ***
 
@@ -84,14 +77,13 @@ $$
 
 ### 2.1 定理陈述与格林公式证明
 
-**定理（Cauchy-Goursat 定理）**：若函数 $f(z)$ 在单连通区域 $D$ 内全纯解析，且在闭区域 $\bar{D} = D \cup \partial D$ 上连续，则沿 $D$ 内任意一条简单闭合曲线 $C$ 的线积分恒等于零：
+设 $C$ 是分段光滑的简单闭曲线，且 $f$ 在 $C$ 与其内部组成的闭区域的某个开邻域中解析．柯西–古尔萨定理（Cauchy–Goursat theorem）给出
 
 $$
 \oint_C f(z) \mathrm{d}z = 0
 $$
 
-**严密证明（基于二维格林公式）**：  
-将复积分拆解为实部与虚部：
+如果 $f=u+iv$ 的一阶偏导数连续，可以用二维格林公式证明这个结论．先把积分拆成实部和虚部．
 
 $$
 \oint_C f(z)\mathrm{d}z = \oint_C (u\,\mathrm{d}x - v\,\mathrm{d}y) + i \oint_C (v\,\mathrm{d}x + u\,\mathrm{d}y)
@@ -117,23 +109,23 @@ $$
 \oint_C f(z)\mathrm{d}z = 0 + i0 = 0
 $$
 
-证毕．
+上述证明使用了偏导数连续这一条件．柯西–古尔萨定理的完整证明可将围道内部逐步划分为小区域，只使用复可导性．
 
 ### 2.2 闭路变形原理与多连通区域柯西定理
 
-**闭路变形原理（Contour Deformation）**：  
-若函数 $f(z)$ 在两条闭合曲线 $C_1$ 与 $C_2$ 所夹的区域内处处全纯解析，则将外围道 $C_1$ 连续形变为内围道 $C_2$ 并不改变回路积分的数值：
+设 $C_1$ 与 $C_2$ 是套在一起的两条逆时针简单闭曲线．如果 $f$ 在两曲线之间以及曲线上解析，可沿一条连接内外边界的小切口应用柯西定理．切口两侧走向相反，积分抵消．环形区域的正向边界是 $C_1-C_2$，所以
 
 $$
-\oint_{C_1} f(z)\mathrm{d}z = \oint_{C_2} f(z)\mathrm{d}z
+\oint_{C_1}f(z)\,\mathrm dz=\oint_{C_2}f(z)\,\mathrm dz
 $$
 
-**多连通区域柯西定理（复合闭路定理）**：  
-若 $f(z)$ 在多连通区域 $\bar{D}$ 内全纯解析，外边界为 $L_0$（逆时针正向），内部包含有限个洞，内边界依次为 $L_1, L_2, \dots, L_k$（顺时针）：
+如果区域内有 $m$ 个洞，可以用同样的方法处理．按区域在行进方向左侧的约定，外边界 $C_0$ 逆时针，内边界 $C_1,\dots,C_m$ 顺时针，于是
 
 $$
-\oint_{L_0} f(z)\mathrm{d}z = \sum_{k=1}^m \oint_{L_k} f(z)\mathrm{d}z
+\oint_{C_0}f(z)\,\mathrm dz+\sum_{k=1}^m\oint_{C_k}f(z)\,\mathrm dz=0
 $$
+
+若把各条内边界也统一记成逆时针路径，外边界的积分就等于这些内边界积分之和．
 
 ***
 
@@ -143,7 +135,7 @@ $$
 
 ### 3.1 柯西积分公式（Cauchy's Integral Formula）
 
-**定理**：设区域 $G$ 的边界为简单闭曲线 $C$．若 $f(z)$ 在闭区域 $\bar{G}$ 上全纯解析，则对于 $G$ 内部的任意点 $z_0$：
+设 $C$ 是逆时针的分段光滑简单闭曲线，$f$ 在 $C$ 与其内部组成的闭区域的某个开邻域中解析．对 $C$ 内的任意点 $z_0$，柯西积分公式给出
 
 $$
 f(z_0) = \dfrac{1}{2\pi i} \oint_C \dfrac{f(z)}{z - z_0}\mathrm{d}z
@@ -170,7 +162,7 @@ $$
 
 ### 3.2 柯西积分高阶导数推广公式
 
-利用差商极限并令 $\xi \to 0$：
+令 $\xi\to0$．因为 $z_0$ 与围道有正距离，积分核的差商在 $C$ 上一致收敛，可以将极限移入积分．
 
 $$
 f'(z_0) = \lim_{\xi \to 0} \dfrac{f(z_0 + \xi) - f(z_0)}{\xi} = \dfrac{1}{2\pi i} \oint_C \lim_{\xi \to 0} \dfrac{1}{\xi}\left[\dfrac{1}{z - z_0 - \xi} - \dfrac{1}{z - z_0}\right] f(z)\mathrm{d}z = \dfrac{1}{2\pi i} \oint_C \dfrac{f(z)}{(z - z_0)^2}\mathrm{d}z
@@ -182,12 +174,11 @@ $$
 f^{(n)}(z_0) = \dfrac{n!}{2\pi i} \oint_C \dfrac{f(z)}{(z - z_0)^{n+1}}\mathrm{d}z
 $$
 
-**物理与数学深刻推论**：
+公式对围道内的每个 $z_0$ 都成立．在开集上处处复可导的函数可以在每点周围取这样一个围道，因此它的各阶复导数都存在，也都是解析函数．柯西公式还有以下推论．
 
-1.  **可导即无穷次可微**：若 $f(z)$ 一阶复可导，则它的各阶导数全部存在且依然是解析函数；
-2.  **莫雷拉定理（Morera's Theorem）**：柯西积分定理的逆定理——若连续函数在区域内沿任意闭回路积分为零，则它必为全纯解析函数；
-3.  **刘维尔定理与代数基本定理**：全复平面上有界整函数必为常数；由此可直接证明一元 $n$ 次代数方程必有 $n$ 个复根；
-4.  **极大模原理与恩绍定理（Earnshaw's Theorem）**：解析函数的模 $|f(z)|$ 不可能在区域内部取得极大值（只能在边界取得）．在物理上，静电势 $\phi$ 满足拉普拉斯方程，因此在无电荷空间中 **不存在任何静止电荷的稳定平衡悬浮点**．
+1.  **莫雷拉定理**给出了反向的判据．连续函数若沿区域内每条三角形边界的积分都为零，就在该区域解析．
+2.  **刘维尔定理**断言，有界整函数必为常数．柯西估计给出 $|f'(z_0)|\le M/R$，可令 $R$ 任意大．由此可证明代数基本定理，即 $n$ 次复多项式按重数计有 $n$ 个复根．
+3.  **极大模原理**指出，连通开集上的非恒定解析函数的模不能在内部取得局部极大值．相应地，非恒定调和函数的平均值性质排除了无电荷处的严格电势极值．若只有静电力作用，这样的位置无法形成稳定的静电势阱．
 
 ***
 
@@ -222,7 +213,7 @@ $$
     计算积分：
     
     $$
-    I = \oint_{|z-1|=1} \dfrac{\sin\left(\frac{\pi z}{4}\right)}{(z^2 - 1)^2}\mathrm{d}z
+    I = \oint_{|z-1|=1} \dfrac{\sin\left(\dfrac{\pi z}{4}\right)}{(z^2 - 1)^2}\mathrm{d}z
     $$
     
     **解**：分母因式分解为 $(z - 1)^2 (z + 1)^2$．积分圆周是以 $1$ 为圆心、半径为 $1$ 的圆 $|z - 1| = 1$．
@@ -232,7 +223,7 @@ $$
         将围道内全纯的部分归入分子函数：
     
     $$
-    f(z) = \dfrac{\sin\left(\frac{\pi z}{4}\right)}{(z + 1)^2}
+    f(z) = \dfrac{\sin\left(\dfrac{\pi z}{4}\right)}{(z + 1)^2}
     $$
     
     由高阶柯西公式（$n = 1$）：
@@ -244,13 +235,13 @@ $$
     计算导数：
     
     $$
-    f'(z) = \dfrac{\frac{\pi}{4}\cos\left(\frac{\pi z}{4}\right)(z + 1)^2 - 2(z + 1)\sin\left(\frac{\pi z}{4}\right)}{(z + 1)^4}
+    f'(z) = \dfrac{\dfrac{\pi}{4}\cos\left(\dfrac{\pi z}{4}\right)(z + 1)^2 - 2(z + 1)\sin\left(\dfrac{\pi z}{4}\right)}{(z + 1)^4}
     $$
     
     代入 $z = 1$：
     
     $$
-    f'(1) = \dfrac{\frac{\pi}{4}\left(\frac{\sqrt{2}}{2}\right)(4) - 2(2)\left(\frac{\sqrt{2}}{2}\right)}{16} = \dfrac{\sqrt{2}\pi - 4\sqrt{2}}{32} = \dfrac{\sqrt{2}}{8}\left(\dfrac{\pi}{4} - 1\right)
+    f'(1) = \dfrac{\dfrac{\pi}{4}\left(\dfrac{\sqrt{2}}{2}\right)(4) - 2(2)\left(\dfrac{\sqrt{2}}{2}\right)}{16} = \dfrac{\sqrt{2}\pi - 4\sqrt{2}}{32} = \dfrac{\sqrt{2}}{8}\left(\dfrac{\pi}{4} - 1\right)
     $$
     
     最终得到：
@@ -333,15 +324,14 @@ $$
 由柯西积分定理：
 
 $$
-\oint_\Gamma e^{iz^2}\mathrm{d}z = \int_{C_1} + \int_{C_2} + \int_{C_3} = 0
+\oint_\Gamma e^{iz^2}\,\mathrm dz=\sum_{j=1}^3\int_{C_j}e^{iz^2}\,\mathrm dz=0
 $$
 
 #### 各段计算
 
--   **在 $C_1$ 上**：$\int_{C_1} e^{iz^2}\mathrm{d}z = \int_0^R e^{ix^2}\mathrm{d}x \xrightarrow{R \to \infty} C + iS$；
+-   实轴段 $C_1$ 的积分为 $\int_0^R e^{ix^2}\mathrm dx$．它的极限是否存在，可由另外两段的积分确定．
 
--   **在 $C_3$ 上**：$z = r e^{i\pi/4} \implies z^2 = r^2 e^{i\pi/2} = i r^2 \implies e^{iz^2} = e^{i(ir^2)} = e^{-r^2}$！  
-    **神奇的几何效果**：复平面的 $\pi/4$ 旋转把高度振荡的因子 $e^{ix^2}$ 奇迹般地化成了 **极速高斯指数衰减因子**  $e^{-r^2}$！
+-   在返回原点的射线 $C_3$ 上，有 $z=re^{i\pi/4}$，所以 $z^2=ir^2$．振荡因子 $e^{iz^2}$ 在这条射线上变为高斯函数 $e^{-r^2}$，可以用高斯积分求极限．
 
     $$
     \int_{C_3} e^{iz^2}\mathrm{d}z = \int_R^0 e^{-r^2} e^{i\pi/4}\mathrm{d}r = -e^{i\pi/4}\int_0^R e^{-r^2}\mathrm{d}r \xrightarrow{R \to \infty} -e^{i\pi/4}\dfrac{\sqrt{\pi}}{2}
@@ -357,12 +347,18 @@ $$
     由约当不等式：在 $\alpha \in [0, \pi/2]$ 上 $\sin\alpha \ge \frac{2}{\pi}\alpha$（正弦弧位于弦上方）．令 $\alpha = 2\theta$：
 
     $$
-    \left|\int_{C_2} e^{iz^2}\mathrm{d}z\right| \le \int_0^{\pi/4} e^{-R^2\sin 2\theta} R\,\mathrm{d}\theta = \dfrac{R}{2}\int_0^{\pi/2} e^{-R^2\sin\alpha}\mathrm{d}\alpha \le \dfrac{R}{2}\int_0^{\pi/2} e^{-R^2\frac{2\alpha}{\pi}}\mathrm{d}\alpha = \dfrac{\pi}{4R}(1 - e^{-R^2}) \xrightarrow{R \to \infty} 0
+    \begin{aligned}
+    \left|\int_{C_2} e^{iz^2}\,\mathrm dz\right|
+    &\le R\int_0^{\pi/4}e^{-R^2\sin(2\theta)}\,\mathrm d\theta
+    =\dfrac{R}{2}\int_0^{\pi/2}e^{-R^2\sin\alpha}\,\mathrm d\alpha \\
+    &\le\dfrac{R}{2}\int_0^{\pi/2}e^{-2R^2\alpha/\pi}\,\mathrm d\alpha
+    =\dfrac{\pi}{4R}(1-e^{-R^2})\xrightarrow{R\to\infty}0
+    \end{aligned}
     $$
 
 #### 联立求解
 
-代入柯西方程：
+由于射线积分趋于有限值，且圆弧积分趋于零，实轴积分的极限由柯西定理给出．
 
 $$
 (C + iS) + 0 - e^{i\pi/4}\dfrac{\sqrt{\pi}}{2} = 0 \implies \int_0^\infty e^{ix^2}\mathrm{d}x = e^{i\pi/4}\dfrac{\sqrt{\pi}}{2} = \left(\dfrac{\sqrt{2}}{2} + i\dfrac{\sqrt{2}}{2}\right)\dfrac{\sqrt{\pi}}{2} = \dfrac{\sqrt{2\pi}}{4}(1 + i)
@@ -378,16 +374,13 @@ $$
 
 ### 5.2 威克旋转（Wick Rotation） 与物理高斯积分
 
-上述扇形围道中 $z = r e^{i\pi/4}$ 的变量代换，在量子力学与量子统计场论中有着极其宏大的推广——**威克旋转（Wick Rotation）**．
-
-在闵可夫斯基时空中，振荡的跃迁概率幅包含动力学相位 $e^{i S/\hbar} \sim e^{-i H t / \hbar}$；  
-物理学家作解析延拓，将实时间轴转动到虚时间轴：
+菲涅尔积分的证明把积分路径旋转到了指数衰减的方向．在量子力学中，也可以把时间参数作类似的代换 $t=-i\tau$，这称为威克旋转（Wick rotation）．例如对于能量有下界的自伴哈密顿算符 $H$，把 $\tau>0$ 代入演化算符，就得到
 
 $$
-t \to -i \tau
+e^{-iHt/\hbar}\big|_{t=-i\tau}=e^{-H\tau/\hbar}
 $$
 
-振荡的量子振幅瞬间变成统计力学中的玻尔兹曼热衰减权重 $e^{-\beta H}$（其中 $\tau \sim \hbar\beta = \frac{\hbar}{k_B T}$），建立了量子力学路径积分与统计物理配分函数的精确对偶映射．
+当 $\tau=\hbar\beta$ 时，右侧是温度对应的玻尔兹曼权重．若把旋转用于积分路径，就要像上面的扇形例子那样，先检查函数在两条路径之间的解析性和连接路径上的积分．
 
 含源多维高斯积分（实对称正定矩阵 $\mathbf{A}$）：
 
@@ -400,7 +393,8 @@ $$
 ## 6. 学习衔接
 
 -   **上一节**：柯西 - 黎曼条件与复势，参见 [解析函数与柯西 - 黎曼条件](./analytic-functions.md)；
--   **下一节**：将解析函数在奇点附近展开为级数，进入 [级数展开与奇点](./series-expansion.md)．
+-   [级数展开与奇点](series-expansion.md)用柯西公式计算泰勒与洛朗系数．
+-   [解析延拓与分支](analytic-continuation-and-branches.md#branch-cut-integral)的锁孔围道展示了如何给割线两侧及两个圆弧定向．
 
 ***
 

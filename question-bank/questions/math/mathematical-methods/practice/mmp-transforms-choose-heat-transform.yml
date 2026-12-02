@@ -1,0 +1,55 @@
+schema_version: 3
+id: mmp-transforms-choose-heat-transform
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.transforms
+concepts:
+- math.fourier-method
+- math.laplace-method
+related_pages:
+- math.transforms.laplace-transform
+type: single_choice
+choice_order: shuffle
+stem: |
+  在整条实轴上考虑热方程 $u_t=D u_{xx}$，其中 $D>0$ 是热扩散率，$t\ge 0$．初始温度 $u(x,0)=f(x)$ 是非零的光滑函数，且在有限区间以外为零．取随 $|x|\to\infty$ 衰减的解．记 $\widehat f(k)$ 为 $f$ 的空间傅里叶变换，$U$ 为对两个变量都作变换后的未知函数．哪种做法保留了全实轴的空间范围，并得到正确的代数方程？
+choices:
+- id: A
+  content: 对 $x$ 作傅里叶变换，对 $t$ 作单边拉普拉斯变换，得到 $(s-Dk^2)U=\widehat f(k)$．
+- id: B
+  content: 对 $x$ 作傅里叶变换，对 $t$ 作单边拉普拉斯变换，得到 $(s+Dk^2)U=0$．
+- id: C
+  content: 对 $x$ 作傅里叶变换，对 $t$ 作单边拉普拉斯变换，得到 $(s+Dk^2)U=\widehat f(k)$．
+- id: D
+  content: 把空间限制到 $x>0$，对 $x$ 作正弦变换，再对 $t$ 作单边拉普拉斯变换．
+answer:
+  choice: C
+feedback:
+  choices:
+    A: 空间二阶导数的乘子是 $(\mathrm{i}k)^2=-k^2$，移到等号左侧后得到 $+Dk^2$．
+    B: 单边拉普拉斯变换会从时间导数带出 $-\widehat f(k)$，移到等号右侧后就是题给的初始数据．
+    C: 实轴上的空间变换保留所有位置，单边时间变换则把初值带入了代数方程．
+    D: 正弦变换中的每个模在 $x=0$ 取零，但题设中的热可以穿过 $x=0$．限制到半轴会去掉另一半实轴上的初始数据与传热过程．
+  correct: 空间二阶导数给出 $-k^2$，时间一阶导数给出初值项．
+  incorrect: 可以分开写出两个导数的变换，从空间二阶导数的符号和时间一阶导数的初值项检查选项．
+solution: |
+  对整条实轴作空间傅里叶变换后，空间二阶导数变成 $-k^2\widehat u(k,t)$，初值成为 $\widehat u(k,0)=\widehat f(k)$．再对 $t\ge 0$ 作单边拉普拉斯变换，时间导数变成 $sU-\widehat f(k)$，因此
+
+  $$
+  sU-\widehat f(k)=-Dk^2 U.
+  $$
+
+  整理可得 $U=\widehat f(k)/(s+Dk^2)$，反演的时间因子是 $e^{-Dk^2t}$，与热扩散会衰减非零波数的模态一致．
+difficulty: 2
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 180
+provenance:
+  type: original
+  note: 数学物理方法专题原创题．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0

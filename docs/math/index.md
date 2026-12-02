@@ -6,13 +6,9 @@ description: 数学工具知识模块导学看板与知识骨架，系统梳理�
 
 ## 数学工具概览
 
-**数学是物理学的通用语言**．物理学的每一次重大飞跃，都伴随着数学描述工具的深刻革新：微积分催生了牛顿经典力学，矢量分析与偏微分方程孕育了麦克斯韦电动力学，非欧几何奠定了爱因斯坦广义相对论，而复线性空间与自共轭算符谱理论则赋予了量子力学严格的形式体系．
+第一次系统学习复积分、积分变换和边值问题，可以从[数学物理方法课程路线](../courses/mathematical-methods-for-physics.md)进入．路线从复平面上的围道走到热杆、球面和圆膜的定解问题，每个入口都说明了读完后可以独立做什么．
 
-在 Physics Learning Wiki 中，数学模块不是纯数学家式的「公理体系复刻」，而是坚持 **「物理问题驱动（Why-first）」**：从真实的物理现象与理论困境切入，说明为什么旧工具不再够用、新的数学工具如何应运而生，并最终回到物理问题的求解中．
-
-??? note "补充说明"
-    大学《数学物理方法》跟课导引
-    如果你正在学习大学本科阶段的核心课程《数学物理方法》，强烈建议优先查阅 **[数学物理方法课程路线](../courses/mathematical-methods-for-physics.md)**．该路线按高校标准大纲梳理了从复变积分、傅里叶变换到偏微分方程分离变量、Sturm–Liouville 本征理论与格林函数的学习链条，并系统标注了各工具在理论力学、电磁学与量子力学中的直接接口．
+如果只想查当前物理问题需要的一种工具，可直接使用下方的专题目录．
 
 ***
 
@@ -61,7 +57,7 @@ flowchart TD
 | **微分几何**      | [流形、张量、联络与曲率](./differential-geometry.md)：流形与坐标、切空间与张量、度规、微分形式、协变导数、测地线、黎曼/Ricci 曲率、Killing 矢量与积分                                                                                                                                                                                                                                                                           | **`status: review`** | 广义相对论、黎曼几何、场论与引力理论                 |
 | **常微分与偏微分方程** | [常微分方程基础](./differential-equations/ode-intro.md)、[二阶线性微分方程](./differential-equations/second-order-ode.md)、[幂级数解法](./differential-equations/series-solution.md)、[三类物理偏微分方程](./differential-equations/pde-intro.md)、[分离变量法定解](./differential-equations/separation-of-variables.md)                                                                                            | **`status: review`** | 质点动力学、阻尼受迫振子、弦振动、静电边值问题            |
 | **积分变换与广义函数** | [狄拉克 Delta 函数](./transforms/delta-function.md)、[傅里叶级数](./transforms/fourier-series.md)、[傅里叶变换](./transforms/fourier-transform.md)、[拉普拉斯变换](./transforms/laplace-transform.md)                                                                                                                                                                                               | **`status: review`** | 交流电分析、光学干涉与衍射、不确定性原理               |
-| **复分析体系**     | [复数与几何表示](./complex-analysis/complex-numbers.md)、[解析函数](./complex-analysis/analytic-functions.md)、[复积分与柯西定理](./complex-analysis/contour-integrals.md)、[洛朗级数展开](./complex-analysis/series-expansion.md)、[留数定理与实积分计算](./complex-analysis/residue-calculus.md)                                                                                                                 | **`status: review`** | 简谐振动相量法、二维静电复势、因果响应与色散关系           |
+| **复分析体系**     | [复数与几何表示](./complex-analysis/complex-numbers.md)、[解析函数](./complex-analysis/analytic-functions.md)、[复积分与柯西定理](./complex-analysis/contour-integrals.md)、[洛朗级数展开](./complex-analysis/series-expansion.md)、[留数定理与实积分计算](./complex-analysis/residue-calculus.md)、[解析延拓与分支](./complex-analysis/analytic-continuation-and-branches.md)                                                                                                                 | **`status: review`** | 简谐振动相量法、二维静电复势、因果响应与色散关系           |
 | **本征函数与格林函数** | [Sturm–Liouville 本征值理论](./eigenfunction-methods/sturm-liouville.md)、[格林函数方法](./eigenfunction-methods/greens-function.md)                                                                                                                                                                                                                                                    | **`status: review`** | 数理方法核心枢纽、点源激发电磁势、量子态展开与微扰论         |
 | **特殊函数族**     | [伽马与贝塔函数](./special-functions/gamma-beta.md)、[勒让德多项式](./special-functions/legendre.md)、[球谐函数](./special-functions/spherical-harmonics.md)、[贝塞尔函数](./special-functions/bessel.md)、[厄米多项式](./special-functions/hermite.md)、[拉盖尔多项式](./special-functions/laguerre.md)                                                                                                          | **`status: review`** | 球对称/轴对称静电场、圆膜与波导、量子谐振子、氢原子轨道       |
 | **变分法与极值原理**  | [变分法基础与欧拉 - 拉格朗日方程](./variational-methods/calculus-of-variations.md)                                                                                                                                                                                                                                                                                                        | **`status: review`** | 理论力学哈密顿原理、几何光学费马原理、量子微扰与变分法        |

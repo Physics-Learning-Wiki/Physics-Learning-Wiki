@@ -1,0 +1,23 @@
+schema_version: 1
+id: math.mathematical-methods.practice-transforms
+title: 积分变换与反演
+description: 选择空间和时间的变换，计算重极点的拉普拉斯反演，并求延迟输入下的响应．
+status: draft
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  order: fixed
+  questions:
+  - mmp-transforms-choose-heat-transform
+  - mmp-transforms-repeated-pole-inversion
+  - mmp-transforms-delayed-driving
+version: 1
+provenance:
+  type: original
+  note: 数学物理方法专题原创题集．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0

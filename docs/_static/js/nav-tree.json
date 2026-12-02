@@ -367,7 +367,7 @@ const NAV_TREE = [
         "label": "probability"
       },
       {
-        "label": "special-functions"
+        "label": "常用特殊函数"
       },
       {
         "label": "calculus",
@@ -396,7 +396,10 @@ const NAV_TREE = [
         "label": "complex-analysis",
         "children": [
           {
-            "label": "解析函数与柯西 - 黎曼条件"
+            "label": "解析延拓与分支"
+          },
+          {
+            "label": "解析函数与柯西–黎曼条件"
           },
           {
             "label": "复数与几何表示"
@@ -429,7 +432,7 @@ const NAV_TREE = [
                 "label": "求留数专项：洛朗展开法"
               },
               {
-                "label": "求留数专项：商式法 $P/Q^{\\prime}$"
+                "label": "求留数专项：商式法"
               },
               {
                 "label": "求留数专项：单极点极限法"
@@ -534,22 +537,22 @@ const NAV_TREE = [
         "label": "special-functions",
         "children": [
           {
-            "label": "bessel"
+            "label": "贝塞尔函数与柱坐标波动"
           },
           {
-            "label": "gamma-beta"
+            "label": "伽马与贝塔函数"
           },
           {
-            "label": "hermite"
+            "label": "厄米多项式与量子谐振子"
           },
           {
-            "label": "laguerre"
+            "label": "连带拉盖尔多项式与氢原子束缚态"
           },
           {
-            "label": "legendre"
+            "label": "勒让德多项式与轴对称边值"
           },
           {
-            "label": "spherical-harmonics"
+            "label": "球谐函数与中心势场"
           }
         ]
       },
@@ -557,16 +560,16 @@ const NAV_TREE = [
         "label": "transforms",
         "children": [
           {
-            "label": "delta-function"
+            "label": "狄拉克 Delta 函数"
           },
           {
-            "label": "fourier-series"
+            "label": "傅里叶级数"
           },
           {
-            "label": "fourier-transform"
+            "label": "傅里叶变换"
           },
           {
-            "label": "laplace-transform"
+            "label": "拉普拉斯变换"
           }
         ]
       },

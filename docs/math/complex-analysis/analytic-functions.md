@@ -1,62 +1,41 @@
 ---
+title: 解析函数与柯西–黎曼条件
 assessments:
   - placement: footer
     set: math.complex-analysis.foundations
 status: review
 author: Physics Learning Wiki Team
-description: 讨论复变函数的复可微性、柯西-黎曼（C-R）条件（直角与极坐标）、单点可导与区域解析的四类经典反例体系、Wirtinger 微积分、共轭调和函数与实轴代换反求技巧及其在二维静电场与流体复势中的物理图像．
+description: 区分单点复可导与解析，用柯西–黎曼条件判定复导数，重构共轭调和函数，并解释二维复势的等值线．
 page_id: math.complex-analysis.analytic-functions
 ---
 
 <a id="解析函数与柯西-黎曼条件"></a>
 
-# 解析函数与柯西 - 黎曼条件
+<a id="解析函数与柯西---黎曼条件"></a>
 
-## 物理问题引入：为什么复可微会自动导出拉普拉斯方程？
+## 二维静电势与解析函数 {#物理问题引入为什么复可微会自动导出拉普拉斯方程}
 
-在多元实数微积分中，即使一个二元实函数 $u(x, y)$ 在某点的所有偏导数均存在，甚至方向导数均存在，它也可能在临近区域表现出不连续等极度病态的行为．
-然而，在复变函数中，只要我们对复变函数：
-
-$$
-f(z) = u(x, y) + i v(x, y)
-$$
-
-提出看似平淡无奇的要求——**复可微（Complex Differentiable）**，一系列震撼的分析学奇迹就会随之发生：
-
-1.  **实部与虚部自动满足二维拉普拉斯方程**：
-
-    $$
-    \nabla^2 u = \dfrac{\partial^2 u}{\partial x^2} + \dfrac{\partial^2 u}{\partial y^2} = 0, \quad \nabla^2 v = \dfrac{\partial^2 v}{\partial x^2} + \dfrac{\partial^2 v}{\partial y^2} = 0
-    $$
-
-2.  **等值线簇处处正交**：曲线族 $u(x, y) = C_1$ 与 $v(x, y) = C_2$ 在复平面上凡相交处切线必定互相垂直；
-
-3.  **一阶可微自动保证无穷阶光滑**：不存在「一阶可导但二阶导数不存在」的实分析尴尬局面．
-
-这正是为什么复分析天然就是二维静电场（等势线与电力线正交且空间无源电势满足 $\nabla^2 \phi = 0$）与二维无旋不可压缩流体（速度势与流函数正交）最完美的数学模型．
+在二维无源区域内，静电势满足拉普拉斯方程．如果在这片区域里把电势写成解析函数的实部，就可以用同一个函数的虚部标记电力线．下面从复导数的定义出发，解释为何这种方法能同时给出拉普拉斯方程和等势线的方向．
 
 ***
 
-## 1. 复导数严格定义与严苛性
+## 1. 复导数 {#1-复导数严格定义与严苛性}
 
-设区域 $D \subset \mathbb{C}$ 为复平面的开集，$f(z)$ 是定义在 $D$ 上的单值复变函数．若对于 $z_0 \in D$，差商极限：
+设 $f$ 定义在复平面的开集 $D$ 上．对 $z_0\in D$，如果差商有极限
 
 $$
-f'(z_0) = \lim_{\Delta z \to 0} \dfrac{f(z_0 + \Delta z) - f(z_0)}{\Delta z}
+f'(z_0)=\lim_{\Delta z\to0}\dfrac{f(z_0+\Delta z)-f(z_0)}{\Delta z}
 $$
 
-存在且唯一，则称 $f(z)$ 在点 $z_0$  **可导（Differentiable）**（或可微）．
-
-???+ warning "注意：极限方向的任意性与路径独立性"
-    在实数轴上一元极限只有从左侧（$\Delta x \to 0^-$）和从右侧（$\Delta x \to 0^+$）两个逼近方向；  
-    而在复平面上，增量 $\Delta z = \Delta x + i\Delta y = |\Delta z|e^{i\alpha}$ 能够以 **任意辐角、沿任意连续曲线** 从四面八方向原点逼近！  
-    要求极限值对所有可能的趋近路径、所有方向完全无关且严格相等，构成了对函数实部与虚部的一组极强约束——**柯西 - 黎曼条件（Cauchy-Riemann Conditions）**．
+就称 $f$ 在 $z_0$ **复可导**，或称复可微．因为 $\Delta z$ 可以从复平面上的任意方向趋于零，所以沿实轴和虚轴算出的差商极限必须相等．这两条路径足以导出必要条件，但确立复导数还需要控制所有趋近方式．
 
 ***
 
 <a id="2-柯西-黎曼条件-cauchy-riemann-conditions"></a>
 
-## 2. 柯西 - 黎曼条件（Cauchy-Riemann Conditions）
+<a id="2-柯西---黎曼条件&#99;auchy-riemann-conditions"></a>
+
+## 2. 柯西–黎曼条件
 
 ### 2.1 直角坐标下的推导
 
@@ -74,7 +53,7 @@ $$
     f'(z) = \lim_{\Delta y \to 0} \dfrac{[u(x, y+\Delta y) - u(x, y)] + i[v(x, y+\Delta y) - v(x, y)]}{i\Delta y} = \dfrac{1}{i}\left(\dfrac{\partial u}{\partial y} + i\dfrac{\partial v}{\partial y}\right) = \dfrac{\partial v}{\partial y} - i\dfrac{\partial u}{\partial y}
     $$
 
-两式必须恒等，实部与虚部分别对应相等，即得到著名的 **柯西 - 黎曼方程（C-R 条件）**：
+如果复导数存在，上面两式的实部和虚部就要分别相等．这给出**柯西–黎曼条件**（Cauchy–Riemann conditions，记作 C–R 条件）．
 
 $$
 \begin{cases}
@@ -83,28 +62,25 @@ $$
 \end{cases}
 $$
 
-**复导数的多种等价表达形式**：
+在复导数存在的点，可以用任意一组相应的偏导数计算它．
 
 $$
 f'(z) = \dfrac{\partial u}{\partial x} + i\dfrac{\partial v}{\partial x} = \dfrac{\partial v}{\partial y} - i\dfrac{\partial u}{\partial y} = \dfrac{\partial u}{\partial x} - i\dfrac{\partial u}{\partial y} = \dfrac{\partial v}{\partial y} + i\dfrac{\partial v}{\partial x}
 $$
 
-**导数模长平方的物理对称性**：
+代入柯西–黎曼条件后，映射 $(x,y)\mapsto(u,v)$ 的雅可比行列式等于复导数模长的平方．
 
 $$
 |f'(z)|^2 = \left(\dfrac{\partial u}{\partial x}\right)^2 + \left(\dfrac{\partial v}{\partial x}\right)^2 = \left(\dfrac{\partial u}{\partial y}\right)^2 + \left(\dfrac{\partial v}{\partial y}\right)^2 = \left(\dfrac{\partial u}{\partial x}\right)^2 + \left(\dfrac{\partial u}{\partial y}\right)^2 = \det \mathbf{J}_f
 $$
 
-其中 $\det \mathbf{J}_f = u_x v_y - u_y v_x$ 是由 $(x, y) \to (u, v)$ 坐标映射的雅可比行列式．在保角映射中，它直接代表了局部面积的几何放大系数．
+当 $f'(z)\ne0$ 时，一阶近似相当于乘以复数 $f'(z)$．长度放大 $|f'(z)|$ 倍，面积放大 $|f'(z)|^2$ 倍．
 
 ***
 
 ### 2.2 极坐标下的推导
 
-在具有轴对称或柱对称的物理系统（如点电荷、线电流、圆柱波导）中，极坐标 $(r, \theta)$ 远比直角坐标自然．
-
-设 $z = r e^{i\theta} = r\cos\theta + i r\sin\theta$，函数写为 $f(z) = u(r, \theta) + i v(r, \theta)$．  
-由多元微积分多元链式法则：
+如果问题具有圆形边界，例如圆柱截面的静电场，就可以用极坐标求偏导．设 $z=re^{i\theta}$ 且 $r>0$，把 $u,v$ 写成 $r,\theta$ 的函数．由 $x=r\cos\theta$ 与 $y=r\sin\theta$，链式法则给出
 
 $$
 \dfrac{\partial u}{\partial r} = \cos\theta \dfrac{\partial u}{\partial x} + \sin\theta \dfrac{\partial u}{\partial y}, \quad \dfrac{\partial u}{\partial \theta} = -r\sin\theta \dfrac{\partial u}{\partial x} + r\cos\theta \dfrac{\partial u}{\partial y}
@@ -131,135 +107,69 @@ $$
 
 ***
 
-## 3. 算子视角：Wirtinger 微积分与 $\partial f/\partial z^* = 0$
+<a id="3-算子视角&#119;irtinger-微积分与-partial-fpartial-z--0"></a>
 
-将 $z = x+iy$ 与 $z^* = x-iy$ 视为两个互相独立的复变量：
+## 3. Wirtinger 算子
 
-$$
-x = \dfrac{z + z^*}{2}, \quad y = \dfrac{z - z^*}{2i}
-$$
-
-定义复偏导数算子（Wirtinger 算子）：
+写成 $z=x+iy$ 和 $\bar z=x-iy$ 后，可以把两个实偏导数组合成 Wirtinger 算子．
 
 $$
-\dfrac{\partial}{\partial z} \equiv \dfrac{1}{2}\left(\dfrac{\partial}{\partial x} - i\dfrac{\partial}{\partial y}\right), \quad \dfrac{\partial}{\partial z^*} \equiv \dfrac{1}{2}\left(\dfrac{\partial}{\partial x} + i\dfrac{\partial}{\partial y}\right)
+\dfrac{\partial}{\partial z}=\dfrac{1}{2}\left(\dfrac{\partial}{\partial x}-i\dfrac{\partial}{\partial y}\right),\qquad
+\dfrac{\partial}{\partial\bar z}=\dfrac{1}{2}\left(\dfrac{\partial}{\partial x}+i\dfrac{\partial}{\partial y}\right)
 $$
 
-作用于复变函数 $f(z) = u + iv$：
+用于 $f=u+iv$ 时，第二个算子把柯西–黎曼条件的两组偏导之差合在一个式子里．
 
 $$
-\dfrac{\partial f}{\partial z^*} = \dfrac{1}{2}\left[\left(\dfrac{\partial u}{\partial x} + i\dfrac{\partial v}{\partial x}\right) + i\left(\dfrac{\partial u}{\partial y} + i\dfrac{\partial v}{\partial y}\right)\right] = \dfrac{1}{2}\left[\left(\dfrac{\partial u}{\partial x} - \dfrac{\partial v}{\partial y}\right) + i\left(\dfrac{\partial v}{\partial x} + \dfrac{\partial u}{\partial y}\right)\right]
+\dfrac{\partial f}{\partial\bar z}
+=\dfrac{1}{2}\big[(u_x-v_y)+i(v_x+u_y)\big]
 $$
 
-**核心定理**：柯西 - 黎曼条件严格等价于：
-
-$$
-\dfrac{\partial f}{\partial z^*} = 0
-$$
-
-??? note "补充说明"
-    **现代物理视点**：解析函数（全纯函数）的深刻本质就是：**它纯粹只是复变量 $z$ 的函数，在形式上完全不显含其共轭变量 $z^*$！**   
-    凡是显式出现 $z^*$、实部 $x = \frac{z+z^*}{2}$ 或模长 $|z|^2 = z z^*$ 的函数，通常都破坏了解析性．
+因此 $\partial f/\partial\bar z=0$ 等价于柯西–黎曼条件．如果 $f$ 作为 $(x,y)$ 的函数在该点全可微，这个等式也等价于复可导．
 
 ### 共轭函数的解析性辨析
 
--   **函数 $f^*(z)$**：若 $f(z)$ 解析，由于 $f^*(z) = u(x, y) - iv(x, y)$，其虚部取负号导致 C-R 条件变为 $u_x = -v_y, u_y = v_x$．与原 C-R 条件联立可知 $u_x = u_y = v_x = v_y = 0$．因此 **$f^*(z)$ 一般处处不解析（除非其为常数）**；
--   **函数 $f^*(z^*)$**：由于 $f^*(z^*) = u(x, -y) - iv(x, -y)$，自变量与函数值虚部同时取负号，负负得正，代入验证知其严格满足 C-R 条件．因此 **$f^*(z^*)$ 依然是全纯解析函数**．这一性质正是后续量子力学与经典电磁学中 **施瓦茨反射原理（Schwarz Reflection Principle）** 的基石．
+设 $f$ 在连通开集 $D$ 上解析．对函数值取共轭得到 $\overline{f(z)}=u-iv$．代入柯西–黎曼条件，可见它只在 $f'(z)=0$ 的点复可导．如果它在某个开圆盘内处处复可导，$f'$ 就在该圆盘内恒为零，由[恒等定理](analytic-continuation-and-branches.md#identity-theorem)可知 $f$ 在 $D$ 上为常数．
+
+把自变量也取共轭后，可以在共轭区域 $\{\bar z:z\in D\}$ 上定义 $g(z)=\overline{f(\bar z)}$．它的差商是 $f$ 在 $\bar z$ 处相应差商的共轭，所以极限存在，并且 $g'(z)=\overline{f'(\bar z)}$．这是施瓦茨反射原理（Schwarz reflection principle）中构造镜像函数的步骤．
 
 ***
 
-## 4. 可导、可微与解析的深度辨析与经典反例体系
+## 4. 单点复可导与解析 {#4-可导可微与解析的深度辨析与经典反例体系}
 
-初学者极易混淆「单点可导」、「单点可微」与「区域解析」的概念层次．以下总结三者的严格充要逻辑：
+如果 $f$ 在 $z_0$ 的某个开邻域内处处复可导，就称 $f$ 在 $z_0$ **解析**．函数在开集上处处解析也称为**全纯**．一个点上的差商极限只给出这个点的复导数．例如 $f(z)=|z|^2$ 的差商在原点趋于零，但无论把邻域取得多小，其中都有不可导的点．
 
-```mermaid
-flowchart TD
-    A["偏导数 u_x, u_y, v_x, v_y 在某点连续 + 满足 C-R 方程"] -->|充分条件| B["f(z) 在单点可导（可微）"]
-    B -->|充要条件| C["u, v 作为二元实函数全可微 + 满足 C-R 方程"]
-    C -->|必要条件| D["满足 C-R 条件"]
-    
-    B -.->|不等于! 邻域内处处可导才成立| E["f(z) 在单点解析"]
-    F["u, v 在区域 \Omega 内一阶偏导数连续 + 处处满足 C-R 方程"] <==>|充要条件| G["f(z) 在区域 \Omega 内全纯解析"]
-```
-
-### 经典反例 1：满足 C-R 方程但在该点不可导
-
-考虑如下经典构造函数：
+把 $f=u+iv$ 当作平面上的二元函数时，可以用全可微性检查差商．如果 $u,v$ 在该点全可微，则有线性近似
 
 $$
-f(z) = \begin{cases} \dfrac{\bar{z}^2}{z}, & z \neq 0 \\ 0, & z = 0 \end{cases}
+\Delta f=(u_x+iv_x)\Delta x+(u_y+iv_y)\Delta y+o(|\Delta z|)
 $$
 
-1.  **验证在 $z = 0$ 处满足 C-R 方程**：  
-    展开实部与虚部：$u = \frac{x^3 - 3xy^2}{x^2+y^2}, v = \frac{y^3 - 3x^2 y}{x^2+y^2}$．由偏导数定义计算原点处的导数：
+代入柯西–黎曼条件 $u_y+iv_y=i(u_x+iv_x)$，这两个线性项就能合为 $(u_x+iv_x)\Delta z$．除以 $\Delta z$ 后，误差趋于零，复导数就是 $u_x+iv_x$．反之，如果复导数存在，由差商极限可直接写出 $\Delta f=f'(z_0)\Delta z+o(|\Delta z|)$，所以 $u,v$ 都全可微且满足柯西–黎曼条件．一阶偏导数在邻域内存在并在该点连续，是全可微的一种充分条件．
 
-    $$
-    u_x(0, 0) = \lim_{x \to 0} \frac{u(x, 0) - 0}{x} = 1, \quad u_y(0, 0) = 0
-    $$
+<a id="经典反例-&#49;满足-c-r-方程但在该点不可导"></a>
 
-    $$
-    v_x(0, 0) = 0, \quad v_y(0, 0) = \lim_{y \to 0} \frac{v(0, y) - 0}{y} = 1
-    $$
+### 经典反例 1：只在原点检查两条轴线
 
-    显然 $u_x(0,0) = v_y(0,0) = 1$ 且 $u_y(0,0) = -v_x(0,0) = 0$，**在原点形式上严格满足 C-R 方程**；
-2.  **但在原点不可导**：  
-    按复导数定义考察差商，令 $z$ 沿不同斜率的射线 $x = my$ 逼近原点：
+令 $f(0)=0$，对 $z\ne0$ 令 $f(z)=\bar z^2/z$．沿实轴有 $f(x)=x$，沿虚轴有 $f(iy)=iy$．这给出 $u_x=v_y=1$ 和 $u_y=v_x=0$，所以函数在原点满足柯西–黎曼条件．但差商为 $(\bar z/z)^2$，沿实轴等于 $1$，沿直线 $y=x$ 等于 $-1$．因此原点的差商没有极限．
 
-    $$
-    \lim_{z \to 0} \dfrac{f(z) - f(0)}{z} = \lim_{z \to 0}\dfrac{\bar{z}^2}{z^2} = \dfrac{(my - iy)^2}{(my + iy)^2} = \dfrac{(m - i)^2}{(m + i)^2}
-    $$
+<a id="经典反例-&#50;在单点严格可导但在该点不解析"></a>
 
-    极限值强烈依赖于路径斜率 $m$（例如沿实轴 $m \to \infty$ 极限为 $1$，沿对角线 $m = 1$ 极限为 $-1$），极限不存在！**故该函数在原点不可导**．
+### 经典反例 2：仅在原点复可导
 
-### 经典反例 2：在单点严格可导，但在该点不解析
+对 $f(z)=|z|^2$，原点的差商为 $\bar z$，所以 $f'(0)=0$．但 $u=x^2+y^2$ 的梯度 $(2x,2y)$ 在原点以外不为零，无法与恒为零的 $v$ 满足柯西–黎曼条件．这个函数在原点的任意开邻域内都含有不可导的点，所以它在原点也不解析．
 
-考虑函数：
+<a id="经典反例-&#51;在一条直线上可导但在全复平面处处不解析"></a>
 
-$$
-f(z) = |z|^2 = x^2 + y^2
-$$
+### 经典反例 3：可导点构成一条直线
 
-其实部 $u = x^2 + y^2$，虚部 $v = 0$．偏导数为 $u_x = 2x, u_y = 2y, v_x = 0, v_y = 0$．
+对 $f(z)=x^2+y+i(y^2-x)$，一阶偏导数连续，且 $u_y=-v_x=1$．剩下的条件 $u_x=v_y$ 化为 $2x=2y$，所以复可导点恰好构成直线 $y=x$．这条直线容不下任何开圆盘，因此函数在任何点都不解析．
 
-1.  **在原点 $z = 0$ 处**：$u, v$ 的一阶偏导数连续且满足 $u_x = v_y = 0, u_y = -v_x = 0$．根据充分条件，**$f(z)$ 在 $z = 0$ 点严格复可导**，且 $f'(0) = 0$；
-2.  **但在原点不解析**：在原点的任意去心邻域内（只要 $(x, y) \neq (0, 0)$），$u_x = 2x \neq 0$ 或 $u_y = 2y \neq 0$，C-R 条件被彻底破坏，邻域内处处不可导．由于解析性要求在某开邻域内处处可导，**故 $f(z)$ 在原点单点不解析**．
+<a id="经典反例-&#52;全平面满足-c-r-方程但在原点甚至不连续"></a>
 
-### 经典反例 3：在一条直线上可导，但在全复平面处处不解析
+### 经典反例 4：满足条件却在原点不连续
 
-考察函数：
-
-$$
-f(z) = x^2 + y + i(y^2 - x)
-$$
-
-计算偏导数：$u_x = 2x, u_y = 1, v_x = -1, v_y = 2y$．
-
--   检验 C-R 条件：
-
-    $$
-    \begin{cases} u_x = v_y \iff 2x = 2y \iff y = x \\ u_y = -v_x \iff 1 = -(-1) = 1 \quad (\text{恒成立}) \end{cases}
-    $$
-
-因为偏导数处处连续，该函数 **在直线 $y = x$ 上的每一个点都复可导**；  
-但在该直线上任意一点的任意开邻域内，总包含不属于该直线的点（在这些点上不满足 C-R），因此 **没有任何一个邻域是处处可导的**．结论：该函数在全复平面上 **处处不解析**！
-
-### 经典反例 4：全平面满足 C-R 方程，但在原点甚至不连续
-
-考察函数：
-
-$$
-f(z) = \begin{cases} \exp\left(-\dfrac{1}{z^4}\right), & z \neq 0 \\ 0, & z = 0 \end{cases}
-$$
-
-1.  在 $z \neq 0$ 处，$f(z)$ 为初等全纯函数的复合，自然满足 C-R 方程；
-2.  在原点 $z = 0$ 处，沿实轴有 $f(x) = e^{-1/x^4}$，沿虚轴有 $f(iy) = e^{-1/y^4}$，其偏导数均为 0，所以在原点也形式上满足 C-R 条件；
-3.  **然而检验沿射线 $z = r e^{i\pi/4}$（$r \to 0^+$）逼近原点的极限**：
-
-    $$
-    z^4 = r^4 e^{i\pi} = -r^4 \implies \lim_{r \to 0^+} f\left(r e^{i\pi/4}\right) = \lim_{r \to 0^+} \exp\left(\dfrac{1}{r^4}\right) = +\infty
-    $$
-
-    函数在原点不仅不等于定义值 $0$，而且严重发散！它在原点甚至不连续，根本不可能在包含原点的邻域内解析．
+令 $f(0)=0$，对 $z\ne0$ 令 $f(z)=\exp(-1/z^4)$．原点以外，$f$ 是解析函数的复合．沿实轴或虚轴趋于原点时，$f$ 的值为 $e^{-1/|z|^4}$，它比 $|z|$ 更快趋于零，因此原点的四个一阶偏导都为零，柯西–黎曼条件也成立．但沿 $z=re^{i\pi/4}$ 趋于原点时，$z^4=-r^4$，于是 $f(z)=e^{1/r^4}$，随 $r\to0^+$ 发散．
 
 ***
 
@@ -267,9 +177,9 @@ $$
 
 ### 5.1 调和性与拉普拉斯方程
 
-若实二元函数 $\Phi(x, y)$ 具有二阶连续偏导数且满足二维 Laplace 方程 $\nabla^2 \Phi = \Phi_{xx} + \Phi_{yy} = 0$，则称其为实调和函数．
+如果实函数 $\Phi(x,y)$ 有连续二阶偏导数，并且满足拉普拉斯方程 $\nabla^2\Phi=\Phi_{xx}+\Phi_{yy}=0$，就称它为**调和函数**．
 
-若 $f(z) = u + iv$ 解析，对 C-R 条件分别求导：
+设 $f=u+iv$ 在开集上解析．[柯西积分公式](contour-integrals.md#32-柯西积分高阶导数推广公式)会给出各阶导数的存在性，因此这里可以对柯西–黎曼条件再求偏导．
 
 $$
 u_{xx} = (v_y)_x = v_{xy}, \quad u_{yy} = (-v_x)_y = -v_{yx}
@@ -283,33 +193,36 @@ $$
 
 若调和函数 $u$ 与 $v$ 满足 C-R 条件，则称 $v$ 是 $u$ 的 **共轭调和函数（Harmonic Conjugate）**．
 
-### 5.2 反求解析函数的三大实用法宝
+### 5.2 共轭调和函数的重构 {#52-反求解析函数的三大实用法宝}
 
-已知解析函数的实部 $u(x, y)$（或虚部 $v(x, y)$），如何重构完整的 $f(z)$？
+知道实部 $u$ 后，可以用柯西–黎曼条件求虚部 $v$ 的偏导数．在连通区域上，如果这样的 $v$ 存在，就只差一个实常数，因为它的两个偏导数都已确定．
 
-#### 法宝 1：全微分积分法
+<a id="法宝-&#49;全微分积分法"></a>
 
-利用 C-R 条件构造全微分：
+#### 全微分积分法
 
-$$
-\mathrm{d}v = \dfrac{\partial v}{\partial x}\mathrm{d}x + \dfrac{\partial v}{\partial y}\mathrm{d}y = \left(-\dfrac{\partial u}{\partial y}\right)\mathrm{d}x + \left(\dfrac{\partial u}{\partial x}\right)\mathrm{d}y
-$$
-
-通过曲线积分或不定积分求出 $v(x, y)$，再合成 $f(z) = u + iv$．
-
-#### 法宝 2：实轴代换技巧（全纯延拓法，极速技巧）
-
-根据解析函数的唯一性定理，若我们在实轴 $y = 0$ 上有 $f(x) = u(x, 0) + i v(x, 0)$，那么将实变量 $x$ 解析延拓至复变量 $z$，全复平面上的表达式即可直接写为：
+先把 $v$ 的偏导数写进它的全微分．
 
 $$
-f(z) = u(z, 0) + i v(z, 0) + C
+\mathrm dv=-u_y\,\mathrm dx+u_x\,\mathrm dy
 $$
 
-或者先求导：$f'(z) = u_x(z, 0) - i u_y(z, 0)$，再对 $z$ 积分一次！这在高校竞赛与考试中能节省 80% 的繁琐多元积分时间．
+若 $u$ 调和，则 $(-u_y)_y=(u_x)_x$．在单连通区域上，这保证了右侧从固定点到 $(x,y)$ 的曲线积分与路径无关，你可以用方便的路径计算 $v$．区域有洞时，沿包围洞的闭路积分若不为零，积分所得的 $v$ 就会随所选路径改变．
+
+<a id="法宝-&#50;实轴代换技巧全纯延拓法极速技巧"></a>
+
+#### 实轴代换法
+
+设 $f$ 在连通开集 $D$ 上解析，且 $D$ 包含一段实区间 $I$．如果已经知道整个复值 $f(x)=u(x,0)+iv(x,0)$，可以把右侧写成只含 $x$ 的表达式，再尝试以 $z$ 代入．只要得到的候选函数在 $D$ 上解析，并且在 $I$ 上与 $f$ 相等，[恒等定理](analytic-continuation-and-branches.md#identity-theorem)就保证它等于 $f$．如果代换引入了极点或分支，等式只能先在包含 $I$ 的共同解析区域内使用．
+
+如果只知道实部在整个 $D$ 上的表达式，可以先用柯西–黎曼条件计算 $f'(x)=u_x(x,0)-iu_y(x,0)$．接着代换得到 $f'$ 的候选解析式，确认它与 $f'$ 在同一个连通域内解析后，再求原函数．用已知的 $u$ 来固定积分常数的实部，虚部则可由额外给出的一个函数值确定．
+
+例如，已知 $u(x,y)=e^x(x\cos y-y\sin y)$，在 $y=0$ 时有 $u_x=e^x(x+1)$ 和 $u_y=0$．由此得到 $f'(z)=e^z(z+1)$，积分得 $f(z)=ze^z+iC$，其中 $C$ 为实数．展开 $ze^z$ 的实部，确实得到给定的 $u$．
+
+如果 $D$ 不与实轴相交，也可选取域内的一段水平线 $y=y_0$，把沿该线算出的表达式中的 $x$ 换成 $z-iy_0$．
 
 ???+ example "例题 1：已知虚部求解析函数"
-    已知解析函数虚部 $v(x, y) = \dfrac{y}{x^2 + y^2}$，求其解析表达式．  
-    **解法（全微分法）**：
+    已知 $f$ 在 $\mathbb C\setminus\{0\}$ 上解析，其虚部为 $v(x,y)=y/(x^2+y^2)$．由柯西–黎曼条件可以求出实部的偏导数．
     
     $$
     u_x = v_y = \dfrac{x^2 - y^2}{(x^2 + y^2)^2}, \quad u_y = -v_x = \dfrac{2xy}{(x^2 + y^2)^2}
@@ -342,72 +255,54 @@ $$
     虚部为 $v = (u+v) - u = -x^3 + 3xy^2 - C_1$．组合得：
     
     $$
-    f(z) = (3x^2 y - y^3) + i(-x^3 + 3xy^2) + C = -i(x + iy)^3 + C = -i z^3 + C
+    f(z) = -i z^3 + (1-i)C_1,qquad C_1inmathbb R
     $$
 
-???+ example "例题 3：非初等根号虚部的解析函数重构"
-    已知解析函数虚部为 $v(x, y) = \sqrt{-x + \sqrt{x^2 + y^2}}$，求 $f(z)$．  
-    **极坐标巧妙解法**：令 $x = r\cos\theta, y = r\sin\theta$（取 $r > 0, 0 < \theta \le \pi$）：
+???+ note "例题 3　含根式的虚部"
+    设 $D=\mathbb C\setminus[0,\infty)$，已知 $f$ 的虚部为 $v(x,y)=\sqrt{-x+\sqrt{x^2+y^2}}$，求 $D$ 上的解析函数 $f$．
+    
+    在 $D$ 上取 $0<\theta<2\pi$．因为 $\sin(\theta/2)>0$，有 $v=\sqrt{2r}\sin(\theta/2)$．用极坐标下的柯西–黎曼条件计算 $u_r$，再对 $r$ 积分．
     
     $$
-    v = \sqrt{-r\cos\theta + r} = \sqrt{2r\sin^2\frac{\theta}{2}} = \sqrt{2r}\sin\frac{\theta}{2}
+    u_r=\dfrac{1}{r}v_\theta=\dfrac{\cos(\theta/2)}{\sqrt{2r}},
+    \qquad u=\sqrt{2r}\cos(\theta/2)+C(\theta)
     $$
     
-    由极坐标 C-R 条件：
-    
-    $$
-    \dfrac{\partial u}{\partial r} = \dfrac{1}{r}\dfrac{\partial v}{\partial \theta} = \dfrac{1}{\sqrt{2r}}\cos\frac{\theta}{2} \implies u(r, \theta) = \sqrt{2r}\cos\frac{\theta}{2} + C
-    $$
-    
-    合成解析函数：
-    
-    $$
-    f(z) = u + iv = \sqrt{2r}\left(\cos\frac{\theta}{2} + i\sin\frac{\theta}{2}\right) + C = \sqrt{2z} + C \quad (C \in \mathbb{R})
-    $$
+    将这个表达式代入 $u_\theta=-rv_r$，得到 $C'(\theta)=0$．因此 $f(z)=\sqrt{2r}\,e^{i\theta/2}+C$，其中 $C$ 为实数．这个平方根使用了正实轴作为割线．例如在负实轴上有 $\theta=\pi$，所以虚部等于 $\sqrt{2r}$，与题设相符．
 
 ***
 
-## 6. 物理模型：静电复势与流体正交网格
+## 6. 静电场与流体中的复势 {#6-物理模型静电复势与流体正交网格}
 
-在二维无源静电场中，电势 $\phi(x, y)$ 满足二维拉普拉斯方程 $\nabla^2 \phi = 0$．令其为一个解析函数的实部：
+在二维无源静电区域内，电势 $\phi(x,y)$ 满足 $\nabla^2\phi=0$．求得共轭调和函数 $\psi$ 后，就可以写成**复势** $W(z)=\phi+i\psi$．例如，在单连通的无源区域内，可用上面的全微分积分法构造 $\psi$．
 
-$$
-W(z) = \phi(x, y) + i \psi(x, y)
-$$
+由柯西–黎曼条件，$\nabla\psi=(-\phi_y,\phi_x)$，所以 $\nabla\phi\cdot\nabla\psi=0$．电场 $\mathbf E=-\nabla\phi$ 垂直于 $\nabla\psi$，因此在电场非零的地方，$\psi$ 的等值线沿电场方向，正好是电力线．
 
-称 $W(z)$ 为 **复势（Complex Potential）**．
+在 $W'(z)\ne0$ 的正则点，$\nabla\phi$ 和 $\nabla\psi$ 都非零，两条等值线有确定的切线，并且相互垂直．在 $W'(z)=0$ 的点，等值线可能没有唯一切向．例如 $W(z)=z^2$ 时，$\phi=0$ 由两条对角线组成，它们在原点相交．
 
--   实部曲线族 $\phi(x, y) = C_1$ 是 **等势线**；
--   虚部曲线族 $\psi(x, y) = C_2$ 是 **电力线**；
--   梯度点积计算表明：
-
-    $$
-    \nabla\phi \cdot \nabla\psi = \dfrac{\partial\phi}{\partial x}\dfrac{\partial\psi}{\partial x} + \dfrac{\partial\phi}{\partial y}\dfrac{\partial\psi}{\partial y} = \left(\dfrac{\partial\psi}{\partial y}\right)\left(\dfrac{\partial\psi}{\partial x}\right) + \left(-\dfrac{\partial\psi}{\partial x}\right)\left(\dfrac{\partial\psi}{\partial y}\right) \equiv 0
-    $$
-
-等势线与电力线在任意点严格正交！
-此外，复电场强度矢量可直接通过对复势求导给出：
+对复势求导即可得到电场分量．同样的计算也适用于二维无旋、不可压缩流体．用 $\phi$ 表示速度势、$\psi$ 表示流函数，流速 $\mathbf V=\nabla\phi$，因此
 
 $$
-E_x - i E_y = -\dfrac{\mathrm{d}W}{\mathrm{d}z}
+E_x-iE_y=-W'(z),\qquad V_x-iV_y=W'(z)
 $$
 
-将实矢量分析的求梯度运算直接升华为简单的单变量一阶复求导．在二维理想无旋不可压缩流体中，$\phi$ 为速度势，$\psi$ 为流函数，复速度为 $v_x - iv_y = \frac{\mathrm{d}W}{\mathrm{d}z}$，构成了机翼升力计算（茹科夫斯基变换）的理论基石．
+两式各自使用相应的静电复势或流体复势．
 
 ***
 
 ## 7. 学习衔接
 
--   **上一节**：复数代数与几何表示，参见 [复数与几何表示](./complex-numbers.md)；
--   **下一节**：研究解析函数在闭合路径上的积分性质，进入 [复变积分与柯西定理](./contour-integrals.md)．
+-   [复数与几何表示](complex-numbers.md)介绍复平面的坐标、复指数和辐角．
+-   [复变积分与柯西定理](contour-integrals.md)从解析函数在闭合路径上的积分出发，给出函数值和导数的计算公式．
+-   [解析延拓与分支](analytic-continuation-and-branches.md)证明了实轴代换所用的恒等定理，并计算了不同割线上的对数和平方根．
 
 ***
 
 ## 知识小测与巩固练习 {#practice}
 
-??? note "补充说明"
-    课后核心技能自测点
-    
-    1.  能否在 1 分钟内证明：若解析函数 $|f(z)|$ 为常数，则 $f(z)$ 必为常数？
-    2.  函数 $f(z) = \bar{z}^2$ 在哪些点满足 C-R 条件？在哪些点可导？在哪些点解析？
-    3.  已知实部 $u = e^x(x\cos y - y\sin y)$，能否用「实轴代换法」在 20 秒内写出 $f(z)$？
+1.  设 $f$ 在连通开集上解析，并且 $|f(z)|$ 为常数．证明 $f$ 为常函数．
+2.  函数 $f(z)=\bar z^2$ 在哪些点满足柯西–黎曼条件？这些点是否都存在复导数？
+3.  已知解析函数的实部 $u(x,y)=e^x\cos y+2xy$，在包含原点的连通开集上，求满足 $f(0)=1$ 的 $f$．
+
+??? note "第 3 题核对"
+    沿实轴有 $u_x=e^x$ 与 $u_y=2x$，所以 $f'(z)=e^z-2iz$．由 $f(0)=1$ 得 $f(z)=e^z-iz^2$．

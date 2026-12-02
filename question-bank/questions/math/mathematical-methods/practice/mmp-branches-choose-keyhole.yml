@@ -1,0 +1,51 @@
+schema_version: 3
+id: mmp-branches-choose-keyhole
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.multivalued
+- complex.contour-evaluation
+objectives:
+- math.complex-analysis.analytic-continuation-and-branches.branch-cut-integral
+type: single_choice
+choice_order: shuffle
+stem: |
+  设 $I=\int_0^\infty x^{-1/3}/(x+2)\,\mathrm{d}x$．用 $F(z)=z^{-1/3}/(2-z)$ 构造围道积分，取 $-\pi<\arg z<\pi$．要用 $z=2$ 处的留数求 $I$，应怎样选择围道并合并割线两岸的积分？
+choices:
+- id: A
+  content: 用绕负实轴的锁孔围道，令上岸从大圆指向小圆．两岸合计为 $(e^{-\pi\mathrm{i}/3}+e^{\pi\mathrm{i}/3})I$．
+- id: B
+  content: 用绕负实轴的锁孔围道，令上岸从大圆指向小圆．两岸合计为 $(e^{-\pi\mathrm{i}/3}-e^{\pi\mathrm{i}/3})I$．
+- id: C
+  content: 用绕正实轴的锁孔围道，保持题设分支，并把 $z=2$ 处的留数计入围道积分．
+- id: D
+  content: 用绕原点的小圆闭合，并以原点处的留数求 $I$．
+answer:
+  choice: B
+feedback:
+  choices:
+    A: 写成 $z=-x$ 后，下岸的 $x$ 从小半径增至大半径．这时 $\mathrm{d}z=-\mathrm{d}x$，所以应当减去带相位的下岸积分．
+    B: 负实轴下岸的辐角趋于 $-\pi$，相位因子为 $e^{\pi\mathrm{i}/3}$．换元 $z=-x$ 为下岸贡献带来一个负号．
+    C: 题设分支的割线在负实轴．沿正实轴开缝会让 $z=2$ 处的极点落在缝内，无法把它的留数计入．
+    D: 沿原点转一圈会改变 $z^{-1/3}$ 的相位．留数定理要求函数在奇点周围有单值的解析穿孔邻域，所以这里要把原点和割线一起留在围道外．
+  correct: 两岸的相位差和相反的积分方向给出了 $I$ 的非零系数．
+  incorrect: 把两岸都写成 $z=-x$．依次检查各岸的辐角、$x$ 的积分上下限和 $\mathrm{d}z$ 的符号．
+solution: |
+  沿负实轴开缝，使外圆弧逆时针、内圆弧顺时针．令 $z=-x$，则上岸从 $x=R$ 积到 $x=\varepsilon$，而 $\mathrm{d}z=-\mathrm{d}x$，调换积分上下限后便得到 $e^{-\pi\mathrm{i}/3}\int_\varepsilon^R x^{-1/3}/(x+2)\,\mathrm{d}x$．下岸从 $x=\varepsilon$ 积到 $x=R$，因此保留 $\mathrm{d}z=-\mathrm{d}x$ 的负号，并取下岸相位 $e^{\pi\mathrm{i}/3}$．两岸极限的和为 $(e^{-\pi\mathrm{i}/3}-e^{\pi\mathrm{i}/3})I$．
+
+  小圆弧上 $F(z)=O(\varepsilon^{-1/3})$，乘上弧长后积分为 $O(\varepsilon^{2/3})$．大圆弧上 $F(z)=O(R^{-4/3})$，弧积分是 $O(R^{-1/3})$．两段弧积分都趋于零，围道内的极点 $z=2$ 就给出剩下的积分．
+difficulty: 2
+cognitive_level: analyze
+style: conceptual
+estimated_seconds: 150
+provenance:
+  type: original
+  note: 数学物理方法专题原创题．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0

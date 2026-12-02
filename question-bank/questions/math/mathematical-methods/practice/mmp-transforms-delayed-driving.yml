@@ -1,0 +1,72 @@
+schema_version: 3
+id: mmp-transforms-delayed-driving
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.transforms
+- math.differential-equations
+concepts:
+- math.laplace-method
+- math.linear-ode
+related_pages:
+- math.transforms.laplace-transform
+type: free_response
+choice_order: fixed
+stem: |
+  设 $H(t-2)$ 在 $t<2$ 时为 $0$，在 $t\ge 2$ 时为 $1$．在 $t\ge 0$ 上求连续解 $y(t)$，它满足
+
+  $$
+  y'+2y=H(t-2)e^{-2(t-2)},\qquad y(0)=1.
+  $$
+
+  微分方程在开关时刻 $t=2$ 的两侧分别成立．请用单边拉普拉斯变换求解，并求 $y(2)$ 和导数的跳跃量 $y'(2^+)-y'(2^-)$．
+response:
+  format: plain_text
+  required: true
+  rows: 7
+  placeholder: 写出延迟输入的变换、反演结果和开关时刻的检查……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的变换式或分段结果
+    points: 0
+  - id: partial
+    label: 正确求出初值贡献或延迟输入贡献，但开关时刻的检查不完整
+    points: 0.5
+  - id: complete
+    label: 分开反演初值与延迟输入两项，并求出开关时刻的函数值和导数跳跃量
+    points: 1
+reference_answer: $y(t)=e^{-2t}+H(t-2)(t-2)e^{-2(t-2)}$，$y(2)=e^{-4}$，$y'(2^+)-y'(2^-)=1$．
+feedback:
+  correct: 延迟输入的贡献在开关时刻从零开始，所以 $y$ 连续．方程右端此时升高 $1$，导数也就跳升 $1$．
+  incorrect: 用 $v=t-2$ 计算输入的变换．只有来自输入的那一项带有时移因子 $e^{-2s}$，初值项从 $t=0$ 开始计算．
+solution: |
+  输入从 $t=2$ 开始．在变换积分中令 $v=t-2$，就得到输入的变换 $e^{-2s}\int_0^\infty e^{-(s+2)v}\,\mathrm{d}v=e^{-2s}/(s+2)$，其中 $\operatorname{Re}s>-2$．代入初值后得到
+
+  $$
+  (s+2)Y(s)-1=\frac{e^{-2s}}{s+2},
+  \qquad
+  Y(s)=\frac{1}{s+2}+\frac{e^{-2s}}{(s+2)^2}.
+  $$
+
+  第一项反演为 $e^{-2t}$．由于 $1/(s+2)^2$ 对应 $t e^{-2t}$，第二项的 $e^{-2s}$ 把这段函数推迟到 $t=2$，所以
+
+  $$
+  y(t)=e^{-2t}+H(t-2)(t-2)e^{-2(t-2)}.
+  $$
+
+  延迟项在开关时刻从零开始，所以 $y(2)=e^{-4}$．把两侧的极限分别代入 $y'=-2y+H(t-2)e^{-2(t-2)}$，连续的 $-2y$ 在求差时相消，因此 $y'(2^+)-y'(2^-)=1$．
+difficulty: 2
+cognitive_level: analyze
+style: computational
+estimated_seconds: 480
+provenance:
+  type: original
+  note: 数学物理方法专题原创题．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0

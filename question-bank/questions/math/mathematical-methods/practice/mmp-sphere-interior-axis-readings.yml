@@ -1,0 +1,66 @@
+schema_version: 3
+id: mmp-sphere-interior-axis-readings
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.special-functions
+- math.eigenfunction-greens
+concepts:
+- math.eigenfunction-expansion
+objectives:
+- math.special-functions.legendre.sphere-boundary-expansion
+type: free_response
+choice_order: fixed
+stem: |
+  半径为 $a$ 的球内是无电荷的真空，要求电势在球心有限．球面电势为 $\Phi(a,\theta)=V_0(1+2\cos^3\theta-\cos\theta)$，其中 $\theta$ 是极角．两支探针分别位于 $r=a/2$、$\theta=0$ 和 $r=a/2$、$\theta=\pi$．用勒让德展开求北侧探针的电势减去南侧探针的电势，再求球心电势．请展示求 $P_1$ 项系数的投影积分．
+response:
+  format: plain_text
+  required: true
+  rows: 7
+  placeholder: 写出投影积分、球内径向因子和探针读数……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的角向展开或径向解
+    points: 0
+  - id: partial
+    label: 得到部分展开系数或正确的径向因子，但缺少投影积分或电势结果
+    points: 0.5
+  - id: complete
+    label: 用球面积分得到一次项系数，选取球心有限的径向解，并求出探针电势差和球心电势
+    points: 1
+reference_answer: 北侧减去南侧得到 $2V_0/5$，球心电势为 $V_0$．球面上的 $P_1$ 和 $P_3$ 项的系数分别为 $V_0/5$ 和 $4V_0/5$．
+feedback:
+  correct: 探针处的两个奇数阶分量在求差时都加倍，球心则只保留常数项．
+  incorrect: 用 $\mu=\cos\theta$ 改写角向积分，并检查一次项和三次项分别乘了几次 $r/a$．
+solution: |
+  令 $\mu=\cos\theta$，把球面电势写成 $V_0g(\mu)$，其中 $g(\mu)=1+2\mu^3-\mu$．沿方位角积分后，极角积分的权重是 $\sin\theta$．用 $\mu$ 替换并调换上下限后，要在 $[-1,1]$ 上用 $\mathrm{d}\mu$ 作投影．因为 $P_1(\mu)=\mu$ 且 $\int_{-1}^1P_1(\mu)^2\,\mathrm{d}\mu=2/3$，$g$ 的 $P_1$ 系数为
+
+  $$
+  c_1=\frac32\int_{-1}^1(\mu+2\mu^4-\mu^2)\,\mathrm{d}\mu
+  =\frac32\left(\frac45-\frac23\right)=\frac15.
+  $$
+
+  由 $P_3(\mu)=(5\mu^3-3\mu)/2$ 得 $g=P_0+\tfrac15P_1+\tfrac45P_3$．第 $\ell$ 阶的径向解由 $r^\ell$ 与 $r^{-\ell-1}$ 组成，球心有限的条件只允许保留 $r^\ell$．把保留的径向因子归一化到 $r=a$ 处等于 $1$，就得到
+
+  $$
+  \Phi(r,\theta)
+  =V_0\left[1+\frac15\frac{r}{a}P_1(\cos\theta)
+              +\frac45\left(\frac{r}{a}\right)^3P_3(\cos\theta)\right].
+  $$
+
+  在 $r=a/2$ 处，一次项和三次项的系数都是 $V_0/10$．由于 $\ell=1,3$ 时有 $P_\ell(1)-P_\ell(-1)=2$，两探针的电势差为 $4(V_0/10)=2V_0/5$．在球心，含正次幂 $r$ 的两项都消失，留下 $V_0$．
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 620
+provenance:
+  type: original
+  note: 数学物理方法专题原创题．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0

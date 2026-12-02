@@ -1,142 +1,115 @@
 ---
+title: 连带拉盖尔多项式与氢原子束缚态
 status: review
 author: Physics Learning Wiki Team
-description: 探讨连带拉盖尔微分方程、罗德里格斯公式、带权正交性，以及在氢原子薛定谔方程径向波函数、玻尔能级量子化与电子轨道概率云中的物理应用．
+description: 用原点和无穷远的条件筛选库仑径向方程的解，推导氢原子的束缚态能级并区分多项式权函数与波函数归一化测度．
 ---
 
-## 连带拉盖尔多项式与氢原子束缚态
+<span id="连带拉盖尔多项式与氢原子束缚态"></span><span id="物理问题引入为什么氢原子的能级严格正比于--1n2"></span>
 
-## 物理问题引入：为什么氢原子的能级严格正比于 $-1/n^2$？
+## 库仑势中的径向方程
 
-1913 年尼尔斯·玻尔（Niels Bohr） 提出原子行星轨道模型，手工假设了角动量量子化条件 $L = n\hbar$，猜出了氢原子的里德伯能级公式：$E_n \propto -1/n^2$．
-然而，在严格的三维量子波动力学中，电子是一个遵从三维薛定谔方程演化的空间概率云：
+设氢原子的电子和质子只通过库仑势相互作用，并采用非相对论薛定谔方程．在质心系中，相对运动的质量为约化质量 $\mu$，势能为 $-g/r$，其中 $g=\mathrm{e}^2/(4\pi\varepsilon_0)$，$r$ 是电子到质子的距离．将定态波函数写成 $R(r)Y_\ell^m(\theta,\phi)$，角向部分由[球谐函数](./spherical-harmonics.md)给出．
 
-$$
--\dfrac{\hbar^2}{2\mu}\nabla^2\psi(\boldsymbol{r}) - \dfrac{e^2}{4\pi\varepsilon_0 r}\psi(\boldsymbol{r}) = E\psi(\boldsymbol{r})
-$$
+<span id="1-径向薛定谔方程与物理渐近剥离"></span>
 
-在球坐标系下分离变量后：
-
--   角向部分的解正是前文探讨过的 **球谐函数 $Y_l^m(\theta, \phi)$**；
--   剩下的最硬核部分是 **径向波函数 $R(r)$**：它决定了电子在距离原子核不同半径处的发现概率；
--   **玻尔能级公式中的整数 $n$（主量子数），到底是从什么样的数学边界中自然生长出来的？**答案就是**连带拉盖尔多项式（Associated Laguerre Polynomials）**．
-
-***
-
-## 1. 径向薛定谔方程与物理渐近剥离
-
-对于束缚态（总能量 $E < 0$），引入无量纲径向距离 $\rho = 2\kappa r$（其中 $\kappa = \frac{\sqrt{-2\mu E}}{\hbar}$），径向方程写为：
+束缚态的能量 $E<0$．令 $\kappa=\sqrt{-2\mu E}/\hbar$、$\rho=2\kappa r$ 和 $\lambda=\mu g/(\hbar^2\kappa)$，径向方程化为
 
 $$
-\dfrac{\mathrm{d}^2 R}{\mathrm{d}\rho^2} + \dfrac{2}{\rho}\dfrac{\mathrm{d}R}{\mathrm{d}\rho} + \left[ \dfrac{\lambda}{\rho} - \dfrac{1}{4} - \dfrac{l(l+1)}{\rho^2} \right] R = 0
+R''+\dfrac{2}{\rho}R'
++\left[\dfrac{\lambda}{\rho}-\dfrac14-\dfrac{\ell(\ell+1)}{\rho^2}\right]R=0,
 $$
 
-为了使解在全实空间保持良定，必须进行 **两端渐近物理分析**：
+其中撇号对 $\rho$ 求导．在原点附近，代入 $R\sim \rho^s$ 可得到 $s(s+1)=\ell(\ell+1)$．通常的三维库仑哈密顿算符要求原点处 $rR(r)\to0$，因此选取 $s=\ell$．
 
-1.  **无穷远处渐近 ($\rho \to \infty$)**：方程退化为 $R'' - \frac{1}{4}R \approx 0$，为保证波函数平方可积，必须保留指数衰减项 $R(\rho) \propto e^{-\rho/2}$；
-2.  **原子核中心渐近 ($\rho \to 0$)**：离心势能垒项 $-\frac{l(l+1)}{\rho^2}$ 占主导，代入试探解可得 $R(\rho) \propto \rho^l$．
+当 $\ell=0$ 时，$R\sim1/r$ 的解在原点附近也能平方积分，但对 $1/r$ 取拉普拉斯会在原点产生点源．方程中的库仑势项无法抵消这个点源，所以平方可积的条件要和原点的边界条件同时使用．
 
-因此，将波函数两端的渐近行为完全「剥离」出来，设全解形式为：
-
-$$
-R(\rho) = \rho^l e^{-\rho/2} v(\rho)
-$$
-
-代入原方程，未知函数 $v(\rho)$ 所满足的微分方程化为标准的 **连带拉盖尔方程**．
-
-***
-
-## 2. 连带拉盖尔微分方程与级数截断
-
-标准连带拉盖尔方程定义为：
+在 $\rho$ 很大时，常数项 $-1/4$ 给出指数因子 $\mathrm{e}^{\pm \rho/2}$．束缚态需要在无穷远衰减，因此可以先提出 $\mathrm{e}^{-\rho/2}$ 以及原点行为的因子 $\rho^\ell$．令 $R=\rho^\ell \mathrm{e}^{-\rho/2}v(\rho)$ 并精确代入径向方程，得到
 
 $$
-x \dfrac{\mathrm{d}^2 y}{\mathrm{d}x^2} + (k + 1 - x)\dfrac{\mathrm{d}y}{\mathrm{d}x} + p \, y = 0
+\rho v''+(\alpha+1-\rho)v'+pv=0,\qquad
+\alpha=2\ell+1,\quad p=\lambda-\ell-1.
 $$
 
-若使用幂级数法求解 $v(\rho) = \sum a_m \rho^m$，递推关系分析表明：若级数不截断，其远处发散行为如同 $e^\rho$，与前面的因子 $e^{-\rho/2}$ 相乘后将变成净增长的 $e^{+\rho/2}$，彻底破坏无穷远归一化！**波函数物理归一化再次强制发出指令：级数必须在有限项截断！** 截断条件要求参数 $p$ 必须是非负整数：
+<span id="2-连带拉盖尔微分方程与级数截断"></span>
+
+## 连带拉盖尔方程与级数截断
+
+上式称为连带拉盖尔方程．原点正则支可以取 $v(\rho)=\sum_{j=0}^\infty a_j\rho^j$，代回得到
 
 $$
-p = \lambda - l - 1 = n_r \in \{0, 1, 2, \dots\}
+a_{j+1}=\dfrac{j-p}{(j+1)(j+\alpha+1)}\,a_j.
 $$
 
-定义 **主量子数（Principal Quantum Number）** 为：
+递推式只有在 $p=0,1,2,\ldots$ 时才会截断．如果级数不截断，$(j-p)/(j+\alpha+1)$ 趋于 $1$ 会使足够大的 $j$ 满足 $a_{j+1}/a_j>3/[4(j+1)]$．此时尾部各系数同号，且它们的绝对值有下界，此下界正比于 $\mathrm{e}^{3\rho/4}$ 的展开系数．有限个低次项无法抵消这个指数增长，乘回 $\mathrm{e}^{-\rho/2}$ 后也无法归一化．因此 $p$ 必须取非负整数，正则支随之成为多项式．
+
+在标准归一化下，这个多项式写成 $L_p^{(\alpha)}$．它有 $p$ 个正零点，因此 $p$ 也等于径向节点数 $n_r$．令主量子数 $n=p+\ell+1$，则 $n=1,2,\ldots$ 且 $\ell=0,1,\ldots,n-1$．给定 $n$ 后，每取高一阶的 $\ell$，径向节点就少一个．
+
+<span id="3-罗德里格斯公式与正交性质"></span><span id="31-罗德里格斯表示式"></span>
+
+## 罗德里格斯公式
+
+将连带拉盖尔方程的正自变量记为 $x$．对 $\alpha>-1$ 和非负整数 $p$，标准的**连带拉盖尔多项式**定义为
 
 $$
-n = n_r + l + 1
+L_p^{(\alpha)}(x)=\dfrac{x^{-\alpha}\mathrm{e}^x}{p!}
+\dfrac{\mathrm{d}^p}{\mathrm{d}x^p}\left(x^{p+\alpha}\mathrm{e}^{-x}\right).
 $$
 
-由于径向节点数 $n_r \ge 0$，因此主量子数与轨道角动量量子数必须严格满足量子力学约束：
+普通拉盖尔多项式 $L_p(x)$ 对应 $\alpha=0$．当 $\alpha=k$ 是非负整数时，可由更高阶的普通拉盖尔多项式求导，得到 $L_p^{(k)}=(-1)^k\mathrm{d}^kL_{p+k}/\mathrm{d}x^k$．
+
+<span id="32-带权正交性"></span>
+
+## 多项式的带权正交性
+
+将连带拉盖尔方程乘以 $x^\alpha \mathrm{e}^{-x}$ 后，导数项可合成 $(x^{\alpha+1}\mathrm{e}^{-x}v')'$．因此固定 $\alpha$ 时，多项式在 $[0,\infty)$ 上的正交权函数是 $x^\alpha \mathrm{e}^{-x}$．分部积分时，边界项在零点由 $\alpha+1>0$ 保证消失，在无穷远则由指数因子消去．平方范数为
 
 $$
-n \ge l + 1 \quad \iff \quad l = 0, 1, 2, \dots, n-1
+\int_0^\infty L_p^{(\alpha)}(x)L_q^{(\alpha)}(x)
+\,x^\alpha \mathrm{e}^{-x}\,\mathrm{d}x
+=\dfrac{\Gamma(p+\alpha+1)}{p!}\,\delta_{pq}.
 $$
 
-由此解出的有限项多项式就是 **连带拉盖尔多项式 $L_p^k(x)$**（其中 $k = 2l+1, p = n - l - 1$）．
+这个积分将用于波函数归一化．由于三维体积微元中另有径向因子 $r^2$，归一化会在多项式的权函数之外多乘一个无量纲半径．
 
-***
+<span id="4-物理皇冠玻尔能级与电子轨道云"></span>
 
-## 3. 罗德里格斯公式与正交性质
+## 能级与径向节点
 
-### 3.1 罗德里格斯表示式
-
-普通拉盖尔多项式由下式定义：
+级数截断要求 $\lambda=p+\ell+1=n$．定义约化质量所对应的长度 $a_\mu=\hbar^2/(\mu g)$，便有 $\kappa=1/(na_\mu)$，因此
 
 $$
-L_p(x) = \dfrac{e^x}{p!} \dfrac{\mathrm{d}^p}{\mathrm{d}x^p}\left( x^p e^{-x} \right)
+E_n=-\dfrac{\hbar^2\kappa^2}{2\mu}
+=-\dfrac{\mu g^2}{2\hbar^2 n^2}.
 $$
 
-连带拉盖尔多项式为普通拉盖尔多项式的 $k$ 阶微商：
+当 $n$ 增大时，能量从下方趋近于电离阈值 $E=0$．在这个库仑模型中，$E_n$ 只含 $n$，因此同一个 $n$ 下具有不同 $\ell,m$ 的态有相同的能量．
+
+<span id="氢原子的完整三维归一化定态波函数"></span>
+
+### 归一化径向波函数
+
+设 $\rho=2r/(na_\mu)$．三维归一化要求 $\int_0^\infty |R_{n\ell}(r)|^2 r^2\,\mathrm{d}r=1$，因为球谐函数的平方积分已经等于 $1$．把 $R_{n\ell}\propto\rho^\ell \mathrm{e}^{-\rho/2}L_p^{(\alpha)}(\rho)$ 代入后，积分中的权函数是 $\rho^{2\ell+2}\mathrm{e}^{-\rho}=\rho\cdot \rho^\alpha \mathrm{e}^{-\rho}$．利用递推式
 
 $$
-L_p^k(x) = (-1)^k \dfrac{\mathrm{d}^k}{\mathrm{d}x^k} L_{p+k}(x) = \dfrac{x^{-k}e^x}{p!} \dfrac{\mathrm{d}^p}{\mathrm{d}x^p}\left( x^{p+k} e^{-x} \right)
+xL_p^{(\alpha)}=(2p+\alpha+1)L_p^{(\alpha)}
+-(p+1)L_{p+1}^{(\alpha)}-(p+\alpha)L_{p-1}^{(\alpha)}
 $$
 
-### 3.2 带权正交性
-
-在半无穷区间 $[0, \infty)$ 上，以 $w(x) = x^k e^{-x}$ 为权函数：
+可把多出的 $\rho$ 乘入其中一个多项式，其中 $L_{-1}^{(\alpha)}=0$．正交性使不同阶的两项消失，积分因此为 $(2p+\alpha+1)\Gamma(p+\alpha+1)/p!=2n(n+\ell)!/(n-\ell-1)!$．再加上变换 $r^2\,\mathrm{d}r=(na_\mu/2)^3\rho^2\,\mathrm{d}\rho$ 的比例，取正的实归一化因子后，得到
 
 $$
-\int_0^\infty L_p^k(x) L_q^k(x) \, x^k e^{-x} \, \mathrm{d}x = \dfrac{(p + k)!}{p!} \, \delta_{pq}
+R_{n\ell}(r)=
+\left(\dfrac{2}{na_\mu}\right)^{3/2}
+\sqrt{\dfrac{(n-\ell-1)!}{2n(n+\ell)!}}
+\,\rho^\ell \mathrm{e}^{-\rho/2}L_{n-\ell-1}^{(2\ell+1)}(\rho).
 $$
 
-***
+完整空间波函数是 $\psi_{n\ell m}=R_{n\ell}Y_\ell^m$．在 $r$ 到 $r+\mathrm{d}r$ 的球壳内找到电子的概率为 $r^2|R_{n\ell}(r)|^2\,\mathrm{d}r$．$R_{n\ell}$ 在正半径上的 $n-\ell-1$ 个零点对应概率为零的节点球面．
 
-## 4. 物理皇冠：玻尔能级与电子轨道云
+<span id="5-学习衔接"></span>
 
-将无量纲截断参数 $\lambda = n$ 还原回物理常数定义：
+对基态 $n=1,\ell=0$，$L_0^{(1)}=1$．核对归一化常数后，求哪个半径对应最大的径向概率密度．
 
-$$
-n = \dfrac{\mu e^2}{4\pi\varepsilon_0 \hbar^2 \kappa} \implies \kappa = \dfrac{\mu e^2}{4\pi\varepsilon_0 \hbar^2} \dfrac{1}{n} = \dfrac{1}{n a_0}
-$$
-
-其中 $a_0 = \dfrac{4\pi\varepsilon_0 \hbar^2}{\mu e^2} \approx 0.529 \text{ \AA}$ 即为著名的 **玻尔半径**！
-代入能量公式 $E = -\dfrac{\hbar^2 \kappa^2}{2\mu}$，纯数学截断条件精准导出了宏伟的 **里德伯 - 玻尔能级公式**：
-
-$$
-E_n = -\dfrac{\mu e^4}{32\pi^2 \varepsilon_0^2 \hbar^2} \dfrac{1}{n^2} = -\dfrac{13.6 \text{ eV}}{n^2} \quad (n = 1, 2, 3, \dots)
-$$
-
-### 氢原子的完整三维归一化定态波函数
-
-$$
-\psi_{nlm}(r, \theta, \phi) = R_{nl}(r) Y_l^m(\theta, \phi)
-$$
-
-其中径向波函数完全由连带拉盖尔多项式支配：
-
-$$
-R_{nl}(r) = -\sqrt{ \left(\dfrac{2}{n a_0}\right)^3 \dfrac{(n - l - 1)!}{2n [(n + l)!]^3} } \exp\left(-\dfrac{r}{n a_0}\right) \left(\dfrac{2r}{n a_0}\right)^l L_{n-l-1}^{2l+1}\left(\dfrac{2r}{n a_0}\right)
-$$
-
--   电子在距核 $r$ 到 $r+\mathrm{d}r$ 球壳内的发现概率为 $P(r)\mathrm{d}r = r^2 |R_{nl}(r)|^2 \mathrm{d}r$；
--   径向多项式的节点数 $n_r = n - l - 1$ 精确决定了电子云同心球壳节面的数目！
-
-至此，大一化学中背诵的电子轨道能量与其三维空间分布，在数学物理方法中完全显露出了优雅而必然的本原逻辑．
-
-***
-
-## 5. 学习衔接
-
--   **前驱复习**：全系特殊函数本征正交性的统一母体，参见 [Sturm–Liouville 理论](../eigenfunction-methods/sturm-liouville.md)；
--   **课程路线**：至此，数理方法核心工具链（复分析 $\to$ 傅里叶变换 $\to$ PDE 分离变量 $\to$ Sturm-Liouville $\to$ 特殊函数）已全部闭环！
+??? note "核对基态的径向概率"
+    代入公式得到 $R_{10}(r)=2a_\mu^{-3/2}\mathrm{e}^{-r/a_\mu}$．径向概率密度为 $4r^2a_\mu^{-3}\mathrm{e}^{-2r/a_\mu}$，在 $r=a_\mu$ 处最大．靠近原点时，球壳的面积随 $r^2$ 趋于零，所以径向概率密度也趋于零．

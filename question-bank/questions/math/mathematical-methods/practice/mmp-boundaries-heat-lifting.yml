@@ -1,0 +1,56 @@
+schema_version: 3
+id: mmp-boundaries-heat-lifting
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.differential-equations
+concepts:
+- math.boundary-data
+objectives:
+- math.differential-equations.separation-of-variables.heat-boundary-lifting
+type: single_choice
+choice_order: shuffle
+stem: |
+  均匀细杆的温差 $u(x,t)$ 满足 $u_t=D u_{xx}$，其中 $0<x<L$，$t>0$，$D>0$ 是热扩散率．左端温差为 $g(t)=T_0[1+(t/\tau)^2]$，右端温差为 $0$，其中 $T_0>0$、$\tau>0$．初始温差是 $T_0(1-x/L)$．要用两端为零的正弦模态展开一个新未知量，应怎样作代换？
+choices:
+- id: A
+  content: 令 $v=u-g(t)(1-x/L)$，则 $v_t=Dv_{xx}$．
+- id: B
+  content: 令 $v=u-g(t)(1-x/L)$，则 $v_t=Dv_{xx}+g'(t)(1-x/L)$．
+- id: C
+  content: 令 $v=u-g(t)x/L$，再对 $v$ 作正弦模态展开．
+- id: D
+  content: 令 $v=u-g(t)(1-x/L)$，则 $v_t=Dv_{xx}-g'(t)(1-x/L)$．
+answer:
+  choice: D
+feedback:
+  choices:
+    A: 减去的函数对 $x$ 是线性的，所以二阶空间导数为零．它随时间变化，时间导数会留在新方程中．
+    B: 由于 $u=v+g(t)(1-x/L)$，代回热方程时 $g'(t)(1-x/L)$ 先出现在左边．移到右边时应变号．
+    C: 减去 $g(t)x/L$ 后得到 $v(0,t)=g(t)$ 和 $v(L,t)=-g(t)$，这组端点值无法由正弦模态叠加得到．
+    D: 减去的函数在两端匹配给定值，且它的时间导数在新方程右边带负号．
+  correct: 辅助函数随时间变化，所以它的时间导数移到等号右边后，会成为新方程的源项．
+  incorrect: 先在 $x=0$、$x=L$ 代入新未知量，再用 $u=v+w$ 计算 $w_t$ 和 $w_{xx}$．
+solution: |
+  取辅助函数 $w(x,t)=g(t)(1-x/L)$，它在左端取 $g(t)$，在右端取 $0$．令 $u=v+w$ 后，$v$ 的两端都是零，而且 $v(x,0)=0$．
+
+  把 $u=v+w$ 代入原方程，可以得到 $v_t=Dv_{xx}+Dw_{xx}-w_t$．因为 $w$ 关于 $x$ 是线性的，$w_{xx}=0$，所以
+
+  $$
+  v_t=Dv_{xx}-g'(t)(1-x/L).
+  $$
+
+  此时可用 $\sin(n\pi x/L)$ 展开 $v$ 及右边的源项．每个正弦模态都满足 $v$ 的两端零值条件．
+difficulty: 2
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 180
+provenance:
+  type: original
+  note: 数学物理方法专题原创题．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0

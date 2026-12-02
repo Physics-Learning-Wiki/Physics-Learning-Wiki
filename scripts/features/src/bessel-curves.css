@@ -1,0 +1,58 @@
+[data-plw-bessel-curves] {
+  max-width: 36rem;
+  margin-block: 1.2em;
+}
+
+[data-plw-bessel-curves] fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4em 1em;
+  margin: 0 0 .5em;
+  padding: .45em .7em .65em;
+  border: 1px solid var(--md-default-fg-color--lighter);
+}
+
+[data-plw-bessel-curves] legend {
+  padding-inline: .25em;
+  font-weight: 600;
+}
+
+[data-plw-bessel-curves] label {
+  display: inline-flex;
+  align-items: center;
+  gap: .3em;
+  cursor: pointer;
+}
+
+[data-plw-bessel-curves] input {
+  appearance: auto;
+  width: 1em;
+  height: 1em;
+  accent-color: var(--md-accent-fg-color);
+}
+
+[data-plw-bessel-curves] select {
+  appearance: auto;
+  padding: .2em;
+  border: 1px solid currentColor;
+  color: var(--md-default-fg-color);
+  background: var(--md-default-bg-color);
+  font: inherit;
+}
+
+[data-plw-bessel-curves] :focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 2px;
+}
+
+[data-plw-bessel-curves] svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+[data-plw-bessel-curves] [role="status"] {
+  margin-top: .3em;
+  font-size: .9em;
+}

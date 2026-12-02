@@ -1,29 +1,23 @@
 ---
+title: 复数与几何表示
 assessments:
   - placement: footer
     set: math.complex-analysis.foundations
 status: review
 author: Physics Learning Wiki Team
-description: 探讨复数的代数结构、阿根图几何表示、欧拉公式、多值方根与辐角主值、棣莫弗公式、复指数求和技巧以及在交流电路、波动与量子力学中的物理应用．
+description: 用复平面和极坐标表示复数，求方根和复对数的全部取值，并用复指数计算三角和及振动叠加．
 page_id: math.complex-analysis.complex-numbers
 ---
 
-# 复数与几何表示
+<a id="复数与几何表示"></a>
 
-## 物理问题引入：为什么实数物理世界需要虚数 $i$？
+<a id="物理问题引入为什么实数物理世界需要虚数-i"></a>
 
-在日常经验中，长度、速度、温度、电荷、质量等所有可以直接测量的宏观物理量都是实数．既然如此，为什么理论物理学家在经典力学振动、电磁波动理论、流体力学以及量子力学中无处不在地使用虚数单位 $i = \sqrt{-1}$？
+## 简谐振动的复数表示
 
-??? note "补充说明"
-    「The shortest path between two truths in the real domain passes through the complex domain.」——Jacques Hadamard  
-    （联系两个实数领域中真理的最短路径往往穿过复数领域．）
+一个简谐振动可以写成 $x(t)=A\cos(\omega t+\phi)$．我们也可以取 $Ae^{i\phi}e^{i\omega t}$ 的实部来表示同一个位移．其中 $Ae^{i\phi}$ 同时记录振幅 $A$ 和初相位 $\phi$．叠加同频振动时，可以先把这些复数系数相加，最后再取实部．对时间求导时，因子 $e^{i\omega t}$ 只会多乘一个 $i\omega$，所以这套表示也便于求速度和加速度．
 
-两个决定性的原因回答了这个问题：
-
-1.  **将多变量初等三角振动降维为单变量代数运算**：  
-    一个简谐振动的质点同时具有振幅 $A$ 和初始相位 $\phi$．在实数三角函数框架下，两个不同相位简谐振动的合成与叠加需要调用繁杂的和差化积公式；而一旦引入复指数 $e^{i\omega t}$，时间和相位的演化直接转化为复数的乘除代数，微分方程被彻底化为代数方程；
-2.  **量子力学的本质内在要求**：  
-    正如诺贝尔物理学奖得主杨振宁先生在《虚数与量子力学》中所指出的，量子力学中的状态函数 $\psi(\boldsymbol{r}, t)$ 是本质性的复数场，单粒子薛定谔方程显式包含虚数单位 $i\hbar \frac{\partial\psi}{\partial t} = \hat{H}\psi$．复概率幅的干涉使得微观粒子的空间概率密度必须通过双线性的模长平方 $\rho = |\psi|^2 = \psi^* \psi$ 来描述．
+量子力学也用复数表示概率幅．例如两条路径通向同一位置时，要先将概率幅 $\psi_1$ 和 $\psi_2$ 相加，再用 $|\psi_1+\psi_2|^2$ 求概率密度．其中的交叉项会随两者的相位差变化，这就是干涉的来源．
 
 ***
 
@@ -31,9 +25,9 @@ page_id: math.complex-analysis.complex-numbers
 
 ### 1.1 从一元三次方程到阿根图复平面
 
-历史上，虚数并不是为了解一元二次方程 $x^2 + 1 = 0$ 凭空发明的，而是在 16 世纪意大利数学家卡尔达诺（Cardano）与塔尔塔利亚（Tartaglia）求解一元三次方程 $x^3 = px + q$ 的争论中不得不正视的存在．即使一个三次方程的三个根全部是实数，使用卡尔达诺公式时依然必须通过中间含有负数平方根的表达式（称为「不可约情形」）．1572 年，邦贝利（Bombelli）在其著作《代数学》中首次系统制定了虚数单位的运算法则．
+三次方程 $x^3=15x+4$ 给出了一个会在中间步骤遇到复数的例子．卡尔达诺公式要求计算 $\sqrt{4-125}$，其中一个平方根是 $11i$．由于 $(2+i)^3=2+11i$，又有 $(2+i)(2-i)=5$，可以在公式中选取配对的立方根 $2+i$ 与 $2-i$，相加得到实根 $x=4$．
 
-随后，欧拉（Euler）引入了符号 $i = \sqrt{-1}$，高斯（Gauss）与阿根（Argand）正式建立了复平面（Complex Plane/阿根图），彻底赋予了虚数严谨的直角坐标几何含义．
+复数也可以用平面上的点表示．例如 $2+i$ 对应坐标 $(2,1)$，它的共轭 $2-i$ 对应 $(2,-1)$．这种表示也称为阿根图（Argand diagram）．
 
 ### 1.2 复数定义与基本四则运算
 
@@ -48,7 +42,7 @@ $$
 -   $x = \operatorname{Re}(z)$ 称为复数 $z$ 的 **实部（Real Part）**；
 -   $y = \operatorname{Im}(z)$ 称为复数 $z$ 的 **虚部（Imaginary Part）**．注意虚部本身是实数．
 
-实数的所有运算法则在复数域中保持完全有效，唯一的新增公理是虚数单位满足：
+复数的加法和乘法仍满足交换律、结合律和分配律．乘法中用 $i^2=-1$ 化简，因此 $i$ 的整数次幂每四次重复．
 
 $$
 i^2 = -1, \quad i^3 = -i, \quad i^4 = 1, \quad i^{4k+n} = i^n \quad (k \in \mathbb{Z})
@@ -120,9 +114,15 @@ $$
 
 ??? note "补充说明"
     **几何与代数证明**：  
-    在复平面阿根图上，矢量 $z_1, z_2$ 与其和 $z_1 + z_2$ 构成平面三角形．几何上三角形任意两边之和大于第三边，两边之差小于第三边．  
-    代数推导：$|z_1 + z_2|^2 = (z_1 + z_2)(z_1^* + z_2^*) = |z_1|^2 + |z_2|^2 + (z_1 z_2^* + z_1^* z_2) = |z_1|^2 + |z_2|^2 + 2\operatorname{Re}(z_1 z_2^*)$．  
-    因为 $\operatorname{Re}(w) \le |w|$，所以 $2\operatorname{Re}(z_1 z_2^*) \le 2|z_1 z_2^*| = 2|z_1||z_2|$，从而 $|z_1 + z_2|^2 \le (|z_1| + |z_2|)^2$，开方即证．
+    在复平面阿根图上，矢量 $z_1, z_2$ 与其和 $z_1 + z_2$ 构成平面三角形．几何上，任意两边之和至少等于第三边，两边长度差的绝对值至多等于第三边．等号对应退化为一条线段的情形．
+    
+    也可以直接展开模长平方．
+    
+    $$
+    |z_1+z_2|^2=|z_1|^2+|z_2|^2+2\operatorname{Re}(z_1z_2^*)
+    $$
+    
+    因为 $\operatorname{Re}(z_1z_2^*)\le |z_1||z_2|$，开方可得 $|z_1+z_2|\le |z_1|+|z_2|$．将 $z_1$ 写成 $(z_1+z_2)-z_2$ 并应用这个上界，可得 $|z_1+z_2|\ge |z_1|-|z_2|$．交换 $z_1,z_2$ 后得到另一个下界，合起来即为左侧不等式．
 
 ### 2.3 复平面常见轨迹曲线
 
@@ -140,27 +140,19 @@ $$
 
 ### 3.1 欧拉公式（Euler's Formula）
 
-数学上最深刻的桥梁——**欧拉公式** 给出了复指数函数与三角函数的统一：
+用**欧拉公式**可以从复指数读出余弦和正弦．
 
 $$
 e^{i\theta} = \cos\theta + i\sin\theta \quad (\theta \in \mathbb{R})
 $$
 
-当取 $\theta = \pi$ 时，得到被誉为「最卓越的数学公式」的 **欧拉恒等式**：
+取 $\theta=\pi$，就得到欧拉恒等式．
 
 $$
-e^{i\pi} + 1 = 0
+e^{i\pi}+1=0
 $$
 
-它在极简的代数形式中凝聚了数学分析的五大基石常数：
-
--   $0$：加法单位元与一切测度的基准；
--   $1$：乘法单位元与丈量的尺度；
--   $\pi$：空间几何对称与周期振动的周期常数；
--   $e$：连续增长与自然演化的特征尺度；
--   $i$：将实数维度拓宽至复平面的转动因子．
-
-反之，正弦与余弦函数可用复指数线性表示：
+由 $	heta$ 和 $-	heta$ 对应的两个指数式相加或相减，就能分别写出余弦和正弦．
 
 $$
 \cos\theta = \dfrac{e^{i\theta} + e^{-i\theta}}{2}, \quad \sin\theta = \dfrac{e^{i\theta} - e^{-i\theta}}{2i}
@@ -176,7 +168,7 @@ $$
 
 其中：
 
--   **模长**：$r = |z| = \sqrt{x^2 + y^2} \ge 0$；
+-   **模长**：$r = |z| = \sqrt{x^2 + y^2} > 0$；
 -   **辐角（Argument）**：$\theta = \arg(z)$．
 
 由于三角函数具有 $2\pi$ 周期性，$e^{i(\theta + 2k\pi)} = e^{i\theta}$，复数的辐角具有天然的 **多值性**．为了避免歧义，引入 **辐角主值（Principal Value of Argument）**：
@@ -208,13 +200,13 @@ $$
 
 ### 4.1 棣莫弗公式（de Moivre's Formula）
 
-对于任意实数（特别是整数）$n$：
+棣莫弗公式对任意整数 $n$ 成立．负整数次幂按倒数计算．
 
 $$
 (\cos\theta + i\sin\theta)^n = \left(e^{i\theta}\right)^n = e^{i n\theta} = \cos(n\theta) + i\sin(n\theta)
 $$
 
-棣莫弗公式是三角恒等式极其高效的「代数生成器」．
+这个公式可以用乘法展开计算倍角公式．如果指数不是整数，定义复幂时要选定对数的分支，详见[解析延拓与分支](analytic-continuation-and-branches.md#logarithm-branches)．
 
 ???+ example "例题：推导三倍角公式"
     令 $n = 3$：
@@ -230,25 +222,25 @@ $$
 
 ### 4.2 复数方根的多值性
 
-对于正整数 $n$，求解方程 $w^n = z = r e^{i(\operatorname{Arg}z + 2k\pi)}$：
+设 $n$ 为正整数．非零复数 $z$ 的每个辐角都可用于解方程 $w^n=z$，但相差 $2n\pi$ 的两个辐角对应同一个根．因此只需取下面的 $n$ 个值．
 
 $$
 w = z^{1/n} = r^{1/n} \exp\left[i\left(\dfrac{\operatorname{Arg}z + 2k\pi}{n}\right)\right] \quad (k = 0, 1, 2, \dots, n-1)
 $$
 
-一个非零复数的 $n$ 次方根在复平面上恰好均匀分布在以原点为中心、半径为 $r^{1/n}$ 的圆周上，构成一个正 $n$ 边形的各个顶点．
+这 $n$ 个根在半径为 $r^{1/n}$ 的圆周上等角分布．当 $n\ge3$ 时，它们是正 $n$ 边形的顶点．对于 $z=0$，唯一的根是 $w=0$．
 
 ???+ example "例题：计算 $(1 + i\sqrt{3})^{1/2}$ 的全部值"
     将 $1 + i\sqrt{3}$ 化为极坐标：$r = \sqrt{1^2 + 3} = 2$，主值 $\operatorname{Arg} = \arctan\sqrt{3} = \frac{\pi}{3}$．
     
     $$
-    1 + i\sqrt{3} = 2 e^{i\left(\frac{\pi}{3} + 2k\pi\right)}
+    1 + i\sqrt{3} = 2 e^{i\left(\dfrac{\pi}{3} + 2k\pi\right)}
     $$
     
     取二次方根：
     
     $$
-    (1 + i\sqrt{3})^{1/2} = \sqrt{2} e^{i\left(\frac{\pi}{6} + k\pi\right)} = (-1)^k \sqrt{2} e^{i\frac{\pi}{6}} \quad (k = 0, 1)
+    (1 + i\sqrt{3})^{1/2} = \sqrt{2} e^{i\left(\dfrac{\pi}{6} + k\pi\right)} = (-1)^k \sqrt{2} e^{i\dfrac{\pi}{6}} \quad (k = 0, 1)
     $$
     
     -   当 $k = 0$ 时，主根为 $\sqrt{2}\left(\frac{\sqrt{3}}{2} + \frac{1}{2}i\right) = \frac{\sqrt{6} + \sqrt{2}i}{2}$；
@@ -262,42 +254,26 @@ $$
 x^n - 1 = (x - 1)(x^{n-1} + x^{n-2} + \dots + x + 1) = 0
 $$
 
-去除显然实根 $x = 1$ 后，留下的多项式称为 **割圆多项式（Cyclotomic Polynomial）**：
+去掉根 $x=1$ 后，剩下的 $n-1$ 个根满足
 
 $$
-x^{n-1} + x^{n-2} + \dots + x + 1 = 0
+x^{n-1}+x^{n-2}+\cdots+x+1=0
 $$
 
-其 $n-1$ 个根为 $x_k = e^{i\frac{2k\pi}{n}}$（$k = 1, 2, \dots, n-1$）．
+当 $n$ 为素数时，剩下的根都是本原 $n$ 次单位根，即没有小于 $n$ 的正整数次幂等于 $1$．这时上式左侧就是第 $n$ 个分圆多项式．
 
-???+ example "例题：利用割圆方程求 $\cos\frac{2\pi}{5}$ 与分圆乘积"
-    **问题 1**：求 $\cos\frac{2\pi}{5}$ 的精确根式解．  
-    由五倍角展开：
+???+ note "例题　五等分角的余弦"
+    设 $\zeta=e^{2\pi i/5}$．因为 $\zeta^4+\zeta^3+\zeta^2+\zeta+1=0$，除以 $\zeta^2$ 就可以把正、负次幂配成共轭对．令 $t=\zeta+\zeta^{-1}=2\cos(2\pi/5)$，则 $\zeta^2+\zeta^{-2}=t^2-2$，所以 $t^2+t-1=0$．由于 $2\pi/5$ 在第一象限，取 $t$ 的正根，得到 $\cos(2\pi/5)=(\sqrt 5-1)/4$．
+
+???+ note "例题　七等分角的余弦乘积"
+    求 $\cos(2\pi/7)\cos(4\pi/7)\cos(6\pi/7)$．令 $\theta=2\pi/7$．因为 $4\theta$ 与 $3\theta$ 之和为 $2\pi$，它们的余弦相等．于是三个因子的角度等效于 $\theta,2\theta,4\theta$，恰好可以连续用三次正弦二倍角公式．
     
     $$
-    \sin 5x = 16\sin^5 x - 20\sin^3 x + 5\sin x
+    \sin(8\theta)=2\sin(4\theta)\cos(4\theta)
+    =8\sin\theta\cos\theta\cos(2\theta)\cos(4\theta)
     $$
     
-    取 $x = \frac{2\pi}{5}$ 时，$\sin 5x = \sin 2\pi = 0$．由于 $\sin\frac{2\pi}{5} \neq 0$，除以 $\sin x$ 得到关于 $\sin^2 x$ 的二次方程：
-    
-    $$
-    16(\sin^2 x)^2 - 20\sin^2 x + 5 = 0 \implies \sin^2\frac{2\pi}{5} = \frac{20 + \sqrt{400 - 320}}{32} = \frac{5 + \sqrt{5}}{8}
-    $$
-    
-    进而：
-    
-    $$
-    \cos^2\frac{2\pi}{5} = 1 - \frac{5+\sqrt{5}}{8} = \frac{3-\sqrt{5}}{8} = \frac{6-2\sqrt{5}}{16} = \left(\frac{\sqrt{5}-1}{4}\right)^2
-    $$
-    
-    由于 $\frac{2\pi}{5}$ 位于第一象限，$\cos\frac{2\pi}{5} > 0$，故得：
-    
-    $$
-    \cos\frac{2\pi}{5} = \frac{\sqrt{5}-1}{4}
-    $$
-    
-    **问题 2**：求乘积 $\cos\frac{2\pi}{7}\cos\frac{4\pi}{7}\cos\frac{6\pi}{7} = -\frac{1}{8}$．  
-    利用半角技巧，分子分母同乘 $8\sin\frac{2\pi}{7}$，连续应用二倍角公式即可直接验证．
+    由于 $8\theta=\theta+2\pi$，左式等于 $\sin\theta$．约去非零的 $\sin\theta$，可知所求乘积为 $1/8$．其中 $\cos(4\pi/7)$ 和 $\cos(6\pi/7)$ 都为负，乘积的正号也可由象限核对．
 
 ***
 
@@ -317,7 +293,7 @@ $$
 P = \sum_{n=1}^M e^{in\theta} = e^{i\theta} + e^{i2\theta} + \dots + e^{iM\theta}
 $$
 
-由等比级数求和公式（公比 $q = e^{i\theta}$）：
+当 $e^{i\theta}\ne1$ 时，可用公比 $q=e^{i\theta}$ 的等比数列求和公式．
 
 $$
 P = e^{i\theta} \dfrac{e^{iM\theta} - 1}{e^{i\theta} - 1}
@@ -326,49 +302,49 @@ $$
 **核心提因子技巧（半角提取）**：分子分母同除以或提出半角因子 $e^{i\theta/2}$：
 
 $$
-P = \dfrac{e^{i\theta/2}(e^{iM\theta} - 1)}{e^{i\theta/2} - e^{-i\theta/2}} = \dfrac{e^{i\frac{2M+1}{2}\theta} - e^{i\frac{\theta}{2}}}{2i\sin\frac{\theta}{2}} = -i\dfrac{\left[\cos\left(\frac{2M+1}{2}\theta\right) + i\sin\left(\frac{2M+1}{2}\theta\right)\right] - \left[\cos\frac{\theta}{2} + i\sin\frac{\theta}{2}\right]}{2\sin\frac{\theta}{2}}
+P = \dfrac{e^{i\theta/2}(e^{iM\theta} - 1)}{e^{i\theta/2} - e^{-i\theta/2}} = \dfrac{e^{i\dfrac{2M+1}{2}\theta} - e^{i\dfrac{\theta}{2}}}{2i\sin\dfrac{\theta}{2}} = -i\dfrac{\left[\cos\left(\dfrac{2M+1}{2}\theta\right) + i\sin\left(\dfrac{2M+1}{2}\theta\right)\right] - \left[\cos\dfrac{\theta}{2} + i\sin\dfrac{\theta}{2}\right]}{2\sin\dfrac{\theta}{2}}
 $$
 
 分别提取虚部与实部，得到通用物理结论：
 
 $$
-\sum_{n=1}^M \sin n\theta = \operatorname{Im}(P) = \dfrac{\cos\frac{\theta}{2} - \cos\left(\frac{2M+1}{2}\theta\right)}{2\sin\frac{\theta}{2}}
+\sum_{n=1}^M \sin n\theta = \operatorname{Im}(P) = \dfrac{\cos\dfrac{\theta}{2} - \cos\left(\dfrac{2M+1}{2}\theta\right)}{2\sin\dfrac{\theta}{2}}
 $$
 
 $$
-\sum_{n=1}^M \cos n\theta = \operatorname{Re}(P) = \dfrac{-\sin\frac{\theta}{2} + \sin\left(\frac{2M+1}{2}\theta\right)}{2\sin\frac{\theta}{2}}
+\sum_{n=1}^M \cos n\theta = \operatorname{Re}(P) = \dfrac{-\sin\dfrac{\theta}{2} + \sin\left(\dfrac{2M+1}{2}\theta\right)}{2\sin\dfrac{\theta}{2}}
 $$
+
+若 $\theta\in2\pi\mathbb Z$，每个指数项都等于 $1$，故 $S=0$ 且 $C=M$．
 
 ### 5.2 多值初等函数：复对数与复幂
 
-复对数函数定义为指数映射的反函数：若 $e^w = z$，则 $w = \ln z$．
-设 $z = |z|e^{i(\operatorname{Arg}z + 2k\pi)}$：
+对 $z\ne0$，复对数是满足 $e^w=z$ 的所有 $w$．用模长和辐角可以写出这些解．
 
 $$
 \ln z = \ln|z| + i\arg(z) = \ln|z| + i(\operatorname{Arg}z + 2k\pi) \quad (k \in \mathbb{Z})
 $$
 
-其主值为 $\operatorname{Ln} z = \ln|z| + i\operatorname{Arg}z$．
+按 $-\pi<\operatorname{Arg}z\le\pi$ 选出的点值是对数的主值．负实轴两侧的辐角极限相差 $2\pi$，因此要把主值用作解析函数，就要从定义域中删去负实轴及原点．有关分支和割线的计算见[复对数的分支](analytic-continuation-and-branches.md#logarithm-branches)．
 
 ???+ example "典型例题：$\ln i$ 与纯虚数幂 $i^i$"
     1.  **计算 $\ln i$**：$|i| = 1, \operatorname{Arg}(i) = \frac{\pi}{2}$：
     
         $$
-        \ln i = \ln 1 + i\left(\frac{\pi}{2} + 2k\pi\right) = i\left(\frac{\pi}{2} + 2k\pi\right) \quad (k \in \mathbb{Z})
+        \ln i = \ln 1 + i\left(\dfrac{\pi}{2} + 2k\pi\right) = i\left(\dfrac{\pi}{2} + 2k\pi\right) \quad (k \in \mathbb{Z})
         $$
     
         其主值为 $i\frac{\pi}{2}$．
     2.  **计算 $i^i$ 的所有可能值**：利用一般复数幂定义 $a^b = \exp(b\ln a)$：
     
         $$
-        i^i = \exp(i\ln i) = \exp\left[i \cdot i\left(\frac{\pi}{2} + 2k\pi\right)\right] = e^{-\frac{\pi}{2} - 2k\pi} \quad (k \in \mathbb{Z})
+        i^i = \exp(i\ln i) = \exp\left[i \cdot i\left(\dfrac{\pi}{2} + 2k\pi\right)\right] = e^{-\dfrac{\pi}{2} - 2k\pi} \quad (k \in \mathbb{Z})
         $$
     
-        **重要发现**：虚数的虚数次方 **所有取值全部为纯实数**！其中主值（$k = 0$）为 $e^{-\pi/2} \approx 0.20788$．
+        这些值都是正实数，因为指数中的两个 $i$ 相乘给出 $-1$．取 $k=0$ 时得到主值 $e^{-\pi/2}\approx0.20788$．
 
 ???+ example "例题：在复平面上解方程 $\sin z = 2$"
-    在实数范围内正弦函数的值域严格限制在 $[-1, 1]$ 内，但在复平面上正弦可取任意复数值！  
-    由欧拉公式：
+    由欧拉公式可以把这个方程化为关于 $e^{iz}$ 的二次方程．
     
     $$
     \sin z = \dfrac{e^{iz} - e^{-iz}}{2i} = 2 \implies e^{2iz} - 4i e^{iz} - 1 = 0
@@ -383,19 +359,19 @@ $$
     两边取复对数（注意 $(2 \pm \sqrt{3})i$ 的模为 $2 \pm \sqrt{3}$，辐角为 $\frac{\pi}{2} + 2k\pi$）：
     
     $$
-    iz = \ln(2 \pm \sqrt{3}) + i\left(\frac{\pi}{2} + 2k\pi\right)
+    iz = \ln(2 \pm \sqrt{3}) + i\left(\dfrac{\pi}{2} + 2k\pi\right)
     $$
     
     由于 $\ln(2 - \sqrt{3}) = \ln\left(\frac{1}{2+\sqrt{3}}\right) = -\ln(2+\sqrt{3})$，除以 $i$ 整理得：
     
     $$
-    z = \frac{\pi}{2} + 2k\pi \pm i\ln(2 + \sqrt{3}) \quad (k \in \mathbb{Z})
+    z = \dfrac{\pi}{2} + 2k\pi \pm i\ln(2 + \sqrt{3}) \quad (k \in \mathbb{Z})
     $$
 
 ### 5.3 利用复指数求实数定积分
 
 ???+ example "例题：计算定积分 $\int_0^\pi \cos^n\theta\cos n\theta\,\mathrm{d}\theta$"
-    将实三角函数化为复指数：
+    设 $n$ 是非负整数．将两个余弦写成复指数，展开后就可识别哪些项的积分不为零．
     
     $$
     \cos\theta = \dfrac{e^{i\theta} + e^{-i\theta}}{2}, \quad \cos n\theta = \dfrac{e^{in\theta} + e^{-in\theta}}{2}
@@ -427,29 +403,24 @@ $$
 
 ***
 
-## 6. 物理前沿与后续课程出口
+## 6. 复数在振动与波动中的应用 {#6-物理前沿与后续课程出口}
 
-1.  **交流电路复阻抗相量法**：  
-    在 [电磁学：交流电路](../../electromagnetism/ac-circuit.md) 中，利用微分算子向复代数的映射 $\frac{\mathrm{d}}{\mathrm{d}t} \to i\omega$，将电感 $Z_L = i\omega L$ 与电容 $Z_C = \frac{1}{i\omega C}$ 与电阻 $R$ 统一为复数阻抗，通过基尔霍夫定律直接代数求解；
-2.  **电动力学与光学复振幅**：  
-    在 [电磁学：麦克斯韦方程组与电磁波](../../electromagnetism/maxwell.md) 中，三维单色平面波写为 $\boldsymbol{E}(\boldsymbol{r}, t) = \operatorname{Re}[\boldsymbol{E}_0 e^{i(\boldsymbol{k}\cdot\boldsymbol{r}-\omega t)}]$，空间散度旋度算子自然转化为代数交叉乘积 $\nabla \to i\boldsymbol{k}$；
-3.  **量子力学规范变换与概率守恒**：  
-    在 [近代物理：量子力学基础](../../modern/quantum/wave-particle.md) 中，波函数局域相位的规范变换 $\psi \to \psi e^{i\alpha(x)}$ 直接催生了 $U(1)$ 电磁规范相互作用．
+1.  对固定角频率 $\omega>0$ 的[交流稳态电路](../../electromagnetism/ac-circuit.md)，电压和电流都可写成复振幅与 $e^{i\omega t}$ 相乘后取实部．求时间导数时只须乘以 $i\omega$，因此可以像求电阻电路一样，用复阻抗 $i\omega L$、$1/(i\omega C)$ 和 $R$ 列出代数方程．
+2.  对[单色电磁平面波](../../electromagnetism/maxwell.md)，可用常复振幅 $\mathbf E_0$ 写出 $\mathbf E(\mathbf r,t)=\operatorname{Re}[\mathbf E_0 e^{i(\mathbf k\cdot\mathbf r-\omega t)}]$．因为对每个空间坐标求导都会乘上对应的 $ik_j$，散度与旋度可以分别用 $i\mathbf k$ 和振幅做点乘与叉乘计算．
+3.  在[量子力学](../../modern/quantum/wave-particle.md)中，给 $\psi$ 乘上相位因子 $e^{i\alpha}$ 会保持概率密度 $|\psi|^2$．如果 $\alpha$ 随位置变化，空间导数中会多出与 $\nabla\alpha$ 成正比的一项．在含电磁势的方程中，同时改变电磁势可以抵消这项变化，这就是电磁规范变换中的相位变换．
 
 ***
 
 ## 7. 学习衔接
 
--   **下一节**：将复微积分进一步深化，进入复可微与全纯解析理论：[解析函数与柯西 - 黎曼条件](./analytic-functions.md)；
+-   [解析函数与柯西–黎曼条件](analytic-functions.md)从复导数的定义开始．
+-   [解析延拓与分支](analytic-continuation-and-branches.md)从平方根绕原点一周开始，解释怎样选定对数和分数幂的解析分支．
 -   **总览回顾**：参考 [复数与复变函数模块导览](../complex.md) 与 [数学物理方法课程路线](../../courses/mathematical-methods-for-physics.md)．
 
 ***
 
 ## 知识小测与巩固练习 {#practice}
 
-??? note "补充说明"
-    课后核心技能自测点
-    
-    1.  能否在 30 秒内通过极坐标快速计算类似 $((1+i)/\sqrt{2})^{100}$ 的高次复幂？
-    2.  是否能熟练利用欧拉公式展开 $\cos 4\theta$ 与 $\sin 4\theta$？
-    3.  能否独立写出 $\ln(-1)$ 与 $i^{-2i}$ 的全部多值解？
+1.  用极坐标计算 $\big[(1+i)/\sqrt 2\big]^{100}$．
+2.  利用欧拉公式展开 $\cos(4\theta)$ 与 $\sin(4\theta)$．
+3.  写出 $\ln(-1)$ 与 $i^{-2i}$ 的全部值．

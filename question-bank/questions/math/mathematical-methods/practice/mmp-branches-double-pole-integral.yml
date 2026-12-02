@@ -1,0 +1,69 @@
+schema_version: 3
+id: mmp-branches-double-pole-integral
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.complex-analysis
+concepts:
+- complex.multivalued
+- complex.residue-theorem
+- complex.contour-evaluation
+objectives:
+- math.complex-analysis.analytic-continuation-and-branches.branch-cut-integral
+type: free_response
+choice_order: fixed
+stem: |
+  用留数法计算 $I=\int_0^\infty \frac{x^{1/4}}{(x+4)^2}\,\mathrm{d}x$．取 $z^{1/4}$ 的分支 $0<\arg z<2\pi$，写出割线两岸的贡献、两个圆弧积分趋于零的理由，以及所需的留数．
+response:
+  format: plain_text
+  required: true
+  rows: 7
+  placeholder: 写出两岸贡献、圆弧估计和留数……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的围道关系或留数
+    points: 0
+  - id: partial
+    label: 正确得到两岸系数、圆弧估计或留数中的一部分
+    points: 0.5
+  - id: complete
+    label: 合并两岸，估计两段圆弧，并用二阶极点的留数求得积分
+    points: 1
+reference_answer: $I=\pi/8$．两岸贡献之和是 $(1-\mathrm{i})I$，所需留数为 $\tfrac14\,4^{-3/4}e^{-3\pi\mathrm{i}/4}$．
+feedback:
+  correct: 下岸的边值多了因子 $\mathrm{i}$，方向给出负号．两岸系数与留数的相位约消后，积分是正实数．
+  incorrect: 复查下岸的积分方向．求二阶极点的留数时，可以先乘去 $(z+4)^2$，再求导并用 $\arg(-4)=\pi$ 代入．
+solution: |
+  取以正实轴为割线的锁孔围道．上岸从 $\varepsilon$ 积到 $R$，边值为 $x^{1/4}$．下岸从 $R$ 走回 $\varepsilon$，辐角趋于 $2\pi$，所以边值是 $\mathrm{i}x^{1/4}$．两岸的和在取极限后等于 $(1-\mathrm{i})I$．
+
+  小圆弧上的分母远离零点，被积函数为 $O(\varepsilon^{1/4})$，所以弧积分为 $O(\varepsilon^{5/4})$．在大圆弧上可以用 $|z+4|\ge R-4$ 估计分母，弧积分为 $O(R^{-3/4})$．两段弧积分都趋于零．
+
+  围道内只有二阶极点 $z=-4$．把分母中的 $(z+4)^2$ 乘去后对 $z^{1/4}$ 求导，就得到留数．选定的分支在 $-4$ 处满足 $\arg(-4)=\pi$，于是
+
+  $$
+  \operatorname{Res}_{z=-4}\frac{z^{1/4}}{(z+4)^2}
+  =\frac14\,4^{-3/4}e^{-3\pi\mathrm{i}/4}.
+  $$
+
+  由留数定理及 $1-\mathrm{i}=\sqrt{2}\,e^{-\pi\mathrm{i}/4}$ 得
+
+  $$
+  I=\frac{2\pi\mathrm{i}}{1-\mathrm{i}}
+  \frac14\,4^{-3/4}e^{-3\pi\mathrm{i}/4}
+  =\frac{\pi}{8}.
+  $$
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 540
+provenance:
+  type: original
+  note: 数学物理方法专题原创题．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0

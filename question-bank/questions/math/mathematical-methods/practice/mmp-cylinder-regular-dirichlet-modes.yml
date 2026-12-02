@@ -1,0 +1,54 @@
+schema_version: 3
+id: mmp-cylinder-regular-dirichlet-modes
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.special-functions
+concepts:
+- math.bessel-function
+related_pages:
+- math.special-functions.bessel
+type: single_choice
+choice_order: shuffle
+stem: |
+  半径为 $a$ 的圆形薄膜周边固定，位移与方位角无关．对于正波数 $k>0$，径向方程为
+
+  $$
+  R''+\frac{1}{r}R'+k^2R=0.
+  $$
+
+  要求位移在中心有限且边缘位移为零．哪组径向函数和波数可以给出满足这两个条件的非零模态？
+choices:
+- id: A
+  content: $R(r)\propto J_0(kr)$，$ka$ 取 $J_0$ 的正零点．
+- id: B
+  content: $R(r)\propto J_0(kr)$，$ka$ 取 $J_1$ 的正零点．
+- id: C
+  content: $R(r)\propto Y_0(kr)$，$ka$ 取 $Y_0$ 的正零点．
+- id: D
+  content: $R(r)\propto J_1(kr)$，$ka$ 取 $J_1$ 的正零点．
+answer:
+  choice: A
+feedback:
+  choices:
+    A: 第一类零阶贝塞尔函数在中心有限，取它的正零点就能使边缘位移为零．
+    B: $J_0'(z)=-J_1(z)$．取 $J_1$ 的正零点适用于规定 $R'(a)=0$ 的边界条件．
+    C: $Y_0(kr)$ 包含在 $r=0$ 发散的对数项，因此无法给出中心有限的模态．
+    D: $J_1(kr)$ 满足一阶贝塞尔方程，方程里会多出 $-R/r^2$ 项．题设的轴对称径向方程是零阶的．
+  correct: 中心条件选出第一类零阶贝塞尔函数，边界条件再选出它的正零点．
+  incorrect: 先从径向方程读出贝塞尔函数的阶数，再检查中心和边缘各允许什么．
+solution: |
+  以 $kr$ 为变量，题设方程是零阶贝塞尔方程，所以解可写成 $AJ_0(kr)+BY_0(kr)$．因为 $Y_0(kr)$ 在中心有对数发散，中心有限就要求 $B=0$．固定边缘处的条件是 $R(a)=0$，非零模态因此要求 $J_0(ka)=0$．
+difficulty: 2
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 145
+provenance:
+  type: original
+  note: 数学物理方法专题原创题．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0

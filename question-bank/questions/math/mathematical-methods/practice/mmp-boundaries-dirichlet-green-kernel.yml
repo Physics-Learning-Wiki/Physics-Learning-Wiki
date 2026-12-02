@@ -1,0 +1,73 @@
+schema_version: 3
+id: mmp-boundaries-dirichlet-green-kernel
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.differential-equations
+- math.eigenfunction-greens
+concepts:
+- math.boundary-data
+- math.green-function
+type: free_response
+choice_order: fixed
+stem: |
+  在 $0<x<2$ 上求解 $-u''=1+x$，两端满足 $u(0)=u(2)=0$．请先构造单位点源在 $\xi\in(0,2)$ 时的格林函数 $G(x,\xi)$，并由方程 $-\partial_x^2G(x,\xi)=\delta(x-\xi)$ 说明在 $x=\xi$ 处如何接合．再用 $G$ 积分求出 $u(x)$．
+response:
+  format: plain_text
+  required: true
+  rows: 8
+  placeholder: 写出源点两侧的解、接合条件和源项积分……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未写出有效的点源方程或格林函数
+    points: 0
+  - id: partial
+    label: 写出部分有效的边界或接合条件，或得到正确的解但未经过点源积分
+    points: 0.5
+  - id: complete
+    label: 说明连续与导数跳跃条件，构造格林函数，并通过分段积分求得解
+    points: 1
+reference_answer: $G(x,\xi)=\min(x,\xi)[2-\max(x,\xi)]/2$，且 $G_x(\xi^+,\xi)-G_x(\xi^-,\xi)=-1$．积分得 $u(x)=5x/3-x^2/2-x^3/6$．
+feedback:
+  correct: 对 $x$ 在源点两侧积分给出斜率的跳跃，计算 $u$ 时则固定 $x$、对 $\xi$ 积分．
+  incorrect: 先固定 $\xi$，让左段在 $x=0$ 取零、右段在 $x=2$ 取零．跨过源点积分时，记入算子 $-{\mathrm{d}^2}/{\mathrm{d}x^2}$ 的负号．
+solution: |
+  固定源点 $\xi$．两侧都满足 $\partial_x^2G=0$，所以由端点零值条件可分别写成 $Ax$ 和 $B(2-x)$．如果 $G$ 在 $\xi$ 处发生跳跃，二阶导数就会含有 $\delta'(x-\xi)$，因此两段必须连续，即 $A\xi=B(2-\xi)$．把点源方程在 $\xi$ 两侧的窄区间上积分，得到 $G_x(\xi^+,\xi)-G_x(\xi^-,\xi)=-1$，也就是 $A+B=1$．
+
+  由这两个条件解得
+
+  $$
+  G(x,\xi)=
+  \begin{cases}
+  x(2-\xi)/2,& x\le \xi,\\
+  \xi(2-x)/2,& x\ge \xi.
+  \end{cases}
+  $$
+
+  用格林函数叠加各处的源项时，观测点 $x$ 固定，积分变量是 $\xi$．两段公式在 $\xi=x$ 处切换，因此
+
+  $$
+  \begin{aligned}
+  u(x)&=\int_0^2 G(x,\xi)(1+\xi)\,\mathrm{d}\xi\\
+      &=\frac{2-x}{2}\int_0^x\xi(1+\xi)\,\mathrm{d}\xi
+        +\frac{x}{2}\int_x^2(2-\xi)(1+\xi)\,\mathrm{d}\xi\\
+      &=\frac{5x}{3}-\frac{x^2}{2}-\frac{x^3}{6}.
+  \end{aligned}
+  $$
+
+  这个多项式在 $x=0,2$ 处取零，且 $-u''(x)=1+x$．
+difficulty: 3
+cognitive_level: apply
+style: computational
+estimated_seconds: 720
+provenance:
+  type: original
+  note: 数学物理方法专题原创题．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0

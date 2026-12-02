@@ -1,0 +1,73 @@
+schema_version: 3
+id: mmp-cylinder-insulated-zero-mode
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- math.special-functions
+- math.eigenfunction-greens
+concepts:
+- math.bessel-function
+- math.eigenfunction-expansion
+objectives:
+- math.special-functions.bessel.fourier-bessel-projection
+type: free_response
+choice_order: fixed
+stem: |
+  半径为 $a$ 的均匀圆柱中，温差 $u(r,t)$ 与方位角和轴向坐标无关．柱面绝热，轴线处温差有限且光滑，内部没有热源．温差满足
+
+  $$
+  u_t=D\,\frac{1}{r}\partial_r(ru_r),\qquad
+  u_r(a,t)=0,\qquad
+  u(r,0)=\Delta T\bigl(1-(r/a)^2\bigr)^2,
+  $$
+
+  其中 $D>0$ 是热扩散率，$\Delta T>0$ 是初始轴线温差．写出绝热边界下正波数 $k$ 满足的方程，说明是否存在 $k=0$ 的模态，并求长时间后的温差．
+response:
+  format: plain_text
+  required: true
+  rows: 8
+  placeholder: 写出波数方程、零波数解和长期温差的计算……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 尚未得到有效的径向方程或长期温差
+    points: 0
+  - id: partial
+    label: 正确判断正波数或零波数中的一类模态，但长期温差缺少依据
+    points: 0.5
+  - id: complete
+    label: 求出正波数条件和零波数模态，并由带权投影或总热量守恒求极限
+    points: 1
+reference_answer: 正波数满足 $J_1(ka)=0$．$k=0$ 的正则模态为常数，长时间后的温差为 $\Delta T/3$．
+feedback:
+  correct: 绝热条件允许常数模态保留下来，其系数就是初始温差按截面积取的平均值．
+  incorrect: 绝热条件固定的是 $R'(a)$．把 $k=0$ 直接代回径向方程，并用 $r\,\mathrm{d}r$ 求初始温差在常数模态上的投影．
+solution: |
+  设径向模态为 $R$，分离变量得到 $(rR')'+k^2rR=0$．对 $k>0$，去掉在轴线上对数发散的 $Y_0(kr)$ 后，径向解只保留 $J_0(kr)$．因为 $\partial_r J_0(kr)=-kJ_1(kr)$，柱面绝热要求 $J_1(ka)=0$．
+
+  当 $k=0$ 时，径向方程变成 $(rR')'=0$，其解可写成常数加上 $\ln r$ 的倍数．轴线有限要求对数项为零，剩下的常数恰好满足绝热边界．正波数模态按 $e^{-Dk^2t}$ 衰减，所以长时间后只剩这个常数模态．
+
+  把初始温差投影到常数函数 $1$ 上．在柱截面中，相同宽度的外侧圆环面积更大，所以投影按 $r\,\mathrm{d}r$ 加权．令 $q=(r/a)^2$，得到
+
+  $$
+  u_\infty
+  =\frac{\int_0^a \Delta T(1-(r/a)^2)^2r\,\mathrm{d}r}{\int_0^a r\,\mathrm{d}r}
+  =\Delta T\int_0^1 (1-q)^2\,\mathrm{d}q
+  =\frac{\Delta T}{3}.
+  $$
+
+  把热方程乘上 $r$ 并对半径积分，可得 $\partial_t\int_0^a u\,r\,\mathrm{d}r=D[ru_r]_0^a=0$．因此得到的常数温差也满足截面总热量守恒．
+difficulty: 3
+cognitive_level: analyze
+style: modeling
+estimated_seconds: 610
+provenance:
+  type: original
+  note: 数学物理方法专题原创题．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
