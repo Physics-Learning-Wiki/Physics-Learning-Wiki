@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-e-em-2025-midterm-q3
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.dielectric-energy
+- electrostatics.capacitance
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 3 题（15 分）**
+
+  平行板面积 $S$、间距 $d$，沿法向分为真空层 $2d/3$、均匀介质层 $d/3$，相对介电常数为 $\varepsilon_r$．保持两板电压大小为 $U$，求两层场强大小及静电能．
+solution: 两层有同一法向 $D$；由两层压降之和为 $U$ 解得各场，极板自由电荷量为 $DS$．用 $W=DSU/2$ 或各层积分 $DE/2$ 核验．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2025 年期中，第 3 题（15 分）．转写依据为《2025年期中 +答案.pptx》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2025-midterm
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $E_0=3\varepsilon_r U/[d(1+2\varepsilon_r)]$，$E_{\rm d}=3U/[d(1+2\varepsilon_r)]$，$W=3\varepsilon_0\varepsilon_r SU^2/[2d(1+2\varepsilon_r)]$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 按两层厚度算压降并正确处理固定电压的储能
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

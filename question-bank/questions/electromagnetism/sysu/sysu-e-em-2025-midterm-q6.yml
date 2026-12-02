@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-e-em-2025-midterm-q6
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.floating-conductor
+- electrostatics.shielding
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 6 题（15 分）**
+
+  三根半径 $b\ll a$ 的平行无限长导线的轴线在横截面上构成边长 $a$ 的等边三角形．两根在横轴下方，坐标为 $(\pm a/2,-c)$，第三根在它们的中垂线上方．三根相连，总电荷为零，外加均匀场 $E_0\hat{\boldsymbol x}$．用细线单极近似求三根导线的感应线电荷和横轴 $y=0$ 上的总电场．取 $0<c<\sqrt3a/2$，且横轴在导线之外．
+solution: 反射 $x\to-x$ 时外加势换号，三线共势可选为零．右线表面保留自身的截面半径 $b$ 与到左线距离 $a$ 的对数势，令 $-E_0a/2+[\lambda/(2\pi\varepsilon_0)]\ln(a/b)\simeq0$．最后叠加线场．零线电荷不表示顶导线表面处处无极化，近似忽略了高阶截面多极矩．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2025 年期中，第 6 题（15 分）．转写依据为《2025年期中 +答案.pptx》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2025-midterm
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 右、左导线分别为 $\lambda,-\lambda$，顶导线的线电荷为零，$\lambda\simeq\pi\varepsilon_0E_0a/\ln(a/b)$．令 $\boldsymbol s_\pm=(x\mp a/2)\hat{\boldsymbol x}+c\hat{\boldsymbol y}$，则总场 $\boldsymbol E=E_0\hat{\boldsymbol x}+[\lambda/(2\pi\varepsilon_0)](\boldsymbol s_+/|\boldsymbol s_+|^2-\boldsymbol s_-/|\boldsymbol s_-|^2)$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 说明反对称性、共电势约束与细线近似，并给出总场两个分量的信息
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-e-em-2021-term2-final-b-q1
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.capacitance
+- electrostatics.source-work
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 1 题（15 分）**
+
+  平行板面积 $S$、间距 $d$，电源维持电压 $U$．先缓慢插入恰好填满间隙、相对介电常数为 $k$ 的介质，求外电路充电电量．再保持电源接通把间距拉到 $2d$，介质仍厚 $d$，求电源所做的功．最后断电再缓慢抽走介质，求外力做功．
+solution: 三种主要电容依次为 $C_0,kC_0,kC_0/(k+1)$，第三项来自介质和真空串联．接电源时 $W_{\rm src}=U\Delta Q$，拉开极板电荷减少．断电抽介质时 $Q$ 固定，电容降至 $C_0/2$，准静态外功等于 $Q^2/(2C)$ 的增量．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2021 学年第 2 学期期末 B 卷，第 1 题（15 分）．转写依据为《期末题目/2022期末2解答.docx》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2021-term2-final-b
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 令 $C_0=\varepsilon_0S/d$，则 $\Delta Q=(k-1)C_0U$，$W_{\rm src}=-k^2C_0U^2/(k+1)$，$W_{\rm ext}=k(k-1)C_0U^2/[2(k+1)^2]$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 分别按固定电压与固定电荷核算三个阶段
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

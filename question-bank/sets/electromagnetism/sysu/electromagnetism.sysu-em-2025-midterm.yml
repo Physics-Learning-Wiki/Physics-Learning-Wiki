@@ -1,0 +1,35 @@
+schema_version: 1
+id: electromagnetism.sysu-em-2025-midterm
+title: 中山大学电磁学 2025 年期中
+description: 年份采用文件标注．原 6 道题，标分合计 100 分．共收录 6 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 电磁学
+  paper: 期中
+  year: 2025
+tags:
+- 课程真题
+- 中山大学
+- 电磁学
+- 期中
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-e-em-2025-midterm-q1
+  - sysu-e-em-2025-midterm-q2
+  - sysu-e-em-2025-midterm-q3
+  - sysu-e-em-2025-midterm-q4
+  - sysu-e-em-2025-midterm-q5
+  - sysu-e-em-2025-midterm-q6
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2025-midterm
+  note: 资料为《2025年期中 +答案.pptx》．年份采用文件标注．原 6 道题，标分合计 100 分．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

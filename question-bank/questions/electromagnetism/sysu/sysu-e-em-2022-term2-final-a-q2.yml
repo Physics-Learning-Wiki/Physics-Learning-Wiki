@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-2022-term2-final-a-q2
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.induction
+concepts:
+- induction.faraday-law
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 2 题（18 分）**
+
+  开路法拉第圆盘半径 $R$，角速度 $\boldsymbol\omega$ 与均匀轴向磁场 $\boldsymbol B$ 同向．求边沿相对盘心的电势差；代入 $R=15\,\mathrm{cm}$、$B=0.60\,\mathrm T$ 和每秒 $30$ 圈；判断原转向及反转时的高电势位置．
+solution: 半径 $r$ 处的正试探电荷磁力项 $\boldsymbol v\times\boldsymbol B$ 指向径向外．开路平衡时静电场抵消该项，沿半径积分其相反数即为电势上升．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2022 学年第 2 学期期末 A 卷（照片资料），第 2 题（18 分）．转写依据为《期末题目/23年1.jpg》、《期末题目/23年2.jpg》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2022-term2-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $V_{\rm 边}-V_{\rm 心}=B\omega R^2/2\simeq1.3\,\mathrm V$．原转向盘边较高，反转后盘心较高．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 用运动电荷平衡推导半径积分并判断正反转
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

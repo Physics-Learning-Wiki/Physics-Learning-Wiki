@@ -1,0 +1,59 @@
+schema_version: 3
+id: sysu-e-em-2019-term2-final-a-19w060-q20
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.maxwell-waves
+concepts:
+- waves.displacement-current
+- waves.poynting-vector
+- electrostatics.capacitance
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 20 题（填空）**
+
+  两平板电容器 $A,B$ 的圆极板半径为 $0.5\,\mathrm m$、间距 $1.1\,\mathrm{mm}$，间隙分别为空气和相对介电常数 $6.2$ 的介质．各自充至每板电荷大小 $0.5\,\mathrm{\mu C}$ 后断开电源．求并联前 $A$ 的储能、同名极板并联后的总储能．若以 $0.2\,\mathrm A$ 恒流单独给 $A$ 充到同一电荷，在板间从内侧趋近边缘时，求磁感应强度及能流密度大小．
+solution: 空气电容 $C=\varepsilon_0\pi a^2/d$．并联两电容总电容为 $7.2C$、同名极板总电荷 $2Q$．单独充电时位移电流穿过板间的安培圆面，在边缘达到 $I$，故 $B=\mu_0I/(2\pi a)$，而 $S=EB/\mu_0$，其中 $E=Q/(\varepsilon_0\pi a^2)$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2019 学年第 2 学期期末 A 卷（19W060），第 20 题（填空）．转写依据为《期末题目/试卷19341166.pdf》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2019-term2-final-a-19w060
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 约 $1.98\times10^{-5}\,\mathrm J$、$1.10\times10^{-5}\,\mathrm J$、$8.0\times10^{-8}\,\mathrm T$、$4.58\times10^3\,\mathrm{W/m^2}$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 分别使用并联电荷守恒、位移电流和坡印廷矢量
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

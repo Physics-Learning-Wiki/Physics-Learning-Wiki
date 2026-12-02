@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-e-em-2019-term2-final-a-19w060-q4
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.field
+- electrostatics.charge
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 4 题（填空）**
+
+  经典氢原子中质子固定，$m_p=1.67\times10^{-27}\,\mathrm{kg}$、$m_e=9.11\times10^{-31}\,\mathrm{kg}$、电子轨道半径 $5.29\times10^{-11}\,\mathrm m$．求万有引力、静电力、它们的大小比（静电力除以万有引力）、轨道上质子产生的场强大小及电子速率．取 $G=6.67\times10^{-11}\,\mathrm{N\,m^2/kg^2}$．
+solution: 分别用 $Gm_pm_e/r^2$ 与 $e^2/(4\pi\varepsilon_0r^2)$，场强为库仑力大小除以 $e$．引力远小于库仑力，后者近似为全部向心力，得到 $v=\sqrt{F_er/m_e}$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2019 学年第 2 学期期末 A 卷（19W060），第 4 题（填空）．转写依据为《期末题目/试卷19341166.pdf》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2019-term2-final-a-19w060
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 约 $3.63\times10^{-47}\,\mathrm N$、$8.25\times10^{-8}\,\mathrm N$、$2.27\times10^{39}$、$5.15\times10^{11}\,\mathrm{V/m}$、$2.19\times10^6\,\mathrm{m/s}$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 正确算出两种力并从电场、向心力定义计算余下结果
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

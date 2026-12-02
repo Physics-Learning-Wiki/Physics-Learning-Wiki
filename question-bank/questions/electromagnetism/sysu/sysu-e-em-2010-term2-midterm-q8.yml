@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-2010-term2-midterm-q8
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.planar-symmetry
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 8 题（10 分）**
+
+  带净电荷 $q_A$ 的金属板 $A$ 正对面积同为 $S$ 的中性金属板 $B$，间距 $d$ 可用无限板近似，外部无额外场源．求 $\varphi_A-\varphi_B$．
+solution: 导体内零场以及两板净电荷条件给 $A$ 内表面的电荷面密度 $q_A/(2S)$．板间沿 $A$ 指向 $B$ 的场由该面密度除以 $\varepsilon_0$ 得到，对间距积分即为电势差．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学理工学院电磁学，2010 学年第 2 学期期中，第 8 题（10 分）．转写依据为《期中题目/《电磁学》期中考试题.doc》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2010-term2-midterm
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学理工学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $\varphi_A-\varphi_B=q_Ad/(2\varepsilon_0 S)$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 用四表面约束得到带符号电场与电势差
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

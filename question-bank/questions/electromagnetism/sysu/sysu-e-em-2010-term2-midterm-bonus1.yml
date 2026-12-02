@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-e-em-2010-term2-midterm-bonus1
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.images
+- electrostatics.floating-conductor
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **附加题 A1（8 分）**
+
+  半径 $R$ 的球原接地，外部点电荷 $q$ 距心 $r>R$．达到平衡后断地，再把点电荷沿原轴移到距心 $2r$ 处．取无穷远势零，求电势分布．
+solution: 原来接地时球的电荷为 $-qR/r$，断开后保持不变．新位置的偏心像独自使表面势为零，再加中心像改变常势并补足净电荷．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学理工学院电磁学，2010 学年第 2 学期期中，附加题 A1（8 分）．转写依据为《期中题目/《电磁学》期中考试题.doc》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2010-term2-midterm
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学理工学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 球外由真实电荷、距心 $R^2/(2r)$ 的像电荷 $-qR/(2r)$、球心的像电荷 $-qR/(2r)$ 叠加．导体内为常势 $-q/(8\pi\varepsilon_0r)$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 同时满足球表面等势与固定净电荷
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

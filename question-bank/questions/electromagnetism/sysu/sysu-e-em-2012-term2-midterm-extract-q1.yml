@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-e-em-2012-term2-midterm-extract-q1
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.polarization
+- electrostatics.planar-symmetry
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 1 题（10 分）**
+
+  无限平行极板间距 $l$，两内表面的自由电荷面密度为 $\pm\sigma_f$．在间隙放入厚 $d<l$ 的无限大均匀极化板．取从正极板朝负极板为 $\hat{\boldsymbol n}$，极化沿法向，$\boldsymbol P=P_n\hat{\boldsymbol n}$．求介质板内与两侧真空间隙的有符号场分量．
+solution: 介质表面无自由电荷，且对金属正极板用高斯盒得到法向电位移在间隙中恒为 $\sigma_f$．用 $\boldsymbol D=\varepsilon_0\boldsymbol E+\boldsymbol P$ 得两区域场；不预设 $P_n$ 的大小或符号．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学理工学院电磁学，2012 学年第 2 学期期中（公开预览选录），第 1 题（10 分）．转写依据为《期中题目/2010年+2012年期中卷的网址.txt》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2012-term2-midterm-extract
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学理工学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 真空中 $E_n=\sigma_f/\varepsilon_0$；介质中 $E_n=(\sigma_f-P_n)/\varepsilon_0$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 在两区域使用相同的法向电位移，并保留极化符号
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

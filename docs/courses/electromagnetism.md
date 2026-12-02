@@ -43,5 +43,5 @@ description: 面向本科初学者的十章电磁学路线，从静电场、稳�
 
 [光学](../optics/index.md)接着讨论波的叠加、偏振和传播．
 
-中山大学物理学院的 3 套期中和期末试卷见[中山大学电磁学历年真题集](sysu-electromagnetism-exams.md)．
+中山大学物理学院的堂测、期中和期末试卷见[中山大学电磁学历年真题集](sysu-electromagnetism-exams.md)．
 

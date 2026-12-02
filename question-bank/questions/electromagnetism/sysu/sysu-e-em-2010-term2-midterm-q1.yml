@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-2010-term2-midterm-q1
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.potential-gradient
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 1 题（10 分）**
+
+  在给定的单位制下，电势为 $\varphi(x,y,z)=1/(3x^2+2y^2+z^2)$．求点 $(1,2,3)$ 的电场．
+solution: 以 $D=3x^2+2y^2+z^2$，有 $-\nabla\varphi=\nabla D/D^2$．在给定点 $D=20$，三个偏导分别为 $6,8,6$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学理工学院电磁学，2010 学年第 2 学期期中，第 1 题（10 分）．转写依据为《期中题目/《电磁学》期中考试题.doc》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2010-term2-midterm
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学理工学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $\boldsymbol E=(6\hat{\boldsymbol x}+8\hat{\boldsymbol y}+6\hat{\boldsymbol z})/400$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 对三个坐标分别求偏导并保留梯度负号
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

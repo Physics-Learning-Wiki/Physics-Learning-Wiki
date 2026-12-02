@@ -1,0 +1,33 @@
+schema_version: 1
+id: electromagnetism.sysu-em-2024-quiz1
+title: 中山大学电磁学 2024 年第一次堂测
+description: 年份采用文件标注；共 4 个原题号，标分合计 70 分．共收录 4 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 电磁学
+  paper: 堂测一
+  year: 2024
+tags:
+- 课程真题
+- 中山大学
+- 电磁学
+- 堂测一
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-e-em-2024-quiz1-q1
+  - sysu-e-em-2024-quiz1-q2
+  - sysu-e-em-2024-quiz1-q3
+  - sysu-e-em-2024-quiz1-q4
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2024-quiz1
+  note: 资料为《2024年堂测1+答案.pptx》．年份采用文件标注；共 4 个原题号，标分合计 70 分．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

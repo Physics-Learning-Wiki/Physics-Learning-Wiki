@@ -1,0 +1,33 @@
+schema_version: 1
+id: electromagnetism.sysu-em-2012-term2-midterm-extract
+title: 中山大学电磁学 2012 学年第 2 学期期中（公开预览选录）
+description: 压缩包仅有原转载网址，未能打开．在同名文档的公开预览中核对卷头及第 1–3 题，完整试卷待补．公开预览见 https://max.book118.com/html/2017/0129/87440090.shtm ．共收录 3 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 电磁学
+  paper: 期中选录
+  year: 2012
+  term: 2
+tags:
+- 课程真题
+- 中山大学
+- 电磁学
+- 期中选录
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-e-em-2012-term2-midterm-extract-q1
+  - sysu-e-em-2012-term2-midterm-extract-q2
+  - sysu-e-em-2012-term2-midterm-extract-q3
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2012-term2-midterm-extract
+  note: 资料为《期中题目/2010年+2012年期中卷的网址.txt》．压缩包仅有原转载网址，未能打开．在同名文档的公开预览中核对卷头及第 1–3 题，完整试卷待补．公开预览见 https://max.book118.com/html/2017/0129/87440090.shtm ．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

@@ -1,0 +1,63 @@
+schema_version: 3
+id: sysu-e-em-2019-term2-final-a-19w060-q7
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.potential-superposition
+- electrostatics.electric-dipole
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 7 题（填空）**
+
+  上下两个边长 $0.9\,\mathrm m$ 的正三角形共用一边形成菱形．中心分别放置 $+0.6\,\mathrm{\mu C},-0.6\,\mathrm{\mu C}$．$O$ 是共边中点，$B$ 是共边的顶点，$A$ 是下三角形的外顶点．求三点电势、点电荷系统的远场名称和试探电荷环绕菱形一周所受静电力的功，取无穷远势零．
+
+  ![上、下三角形中心分别有正负电荷．共边的中点为 O，右端为 B，下方外顶点为 A．](asset:rhombus-potentials)
+solution: 两等距点的两项势抵消．$A$ 到负、正电荷的距离分别为 $s/\sqrt3$ 和 $2s/\sqrt3$．总电荷零而偶极矩非零；静电势是单值的，闭路无净功．
+difficulty: 2
+cognitive_level: apply
+style: graphical
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2019 学年第 2 学期期末 A 卷（19W060），第 7 题（填空）．转写依据为《期末题目/试卷19341166.pdf》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2019-term2-final-a-19w060
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $V_O=V_B=0$，$V_A\simeq-5.19\times10^3\,\mathrm V$；电偶极子；闭路功为零．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 按几何判定三点电势并说明静电力保守性
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．
+assets:
+- id: rhombus-potentials
+  path: electromagnetism/sysu/rhombus-potentials.svg

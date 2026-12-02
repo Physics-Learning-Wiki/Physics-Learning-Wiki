@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-2021-term2-final-b-q7
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.magnetic-force
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 7 题（10 分）**
+
+  质量 $m$、电荷 $q$ 的非相对论粒子在匀强磁场 $B$ 中沿半径 $r$、螺距大小 $h$ 的螺旋线运动．求动能．
+solution: 垂直分量满足 $v_\perp=|q|Br/m$．回旋周期为 $2\pi m/(|q|B)$，所以平行分量大小为 $h|q|B/(2\pi m)$；分别求平方再相加．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2021 学年第 2 学期期末 B 卷，第 7 题（10 分）．转写依据为《期末题目/2022期末2解答.docx》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2021-term2-final-b
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $K=q^2B^2[r^2+h^2/(4\pi^2)]/(2m)$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 用半径确定横向速度，用螺距确定轴向速度
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

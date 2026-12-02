@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-e-em-2010-term2-midterm-q3
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.dielectric-energy
+- electrostatics.energy-force
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 3 题（20 分）**
+
+  孤立平行板电容器两板带 $\pm Q$，面积 $S$、板距 $d$．让介电常数 $\varepsilon$ 的刚性介质准静态插入并填满整个间隙．忽略边缘场对初末电容的影响，求场能变化及电场力对介质所作的功．
+solution: 电荷固定，场能 $Q^2/(2C)$，由初末 $C=\varepsilon_0S/d$、$\varepsilon S/d$ 得差值．无电源且忽略耗散，场能的减少等于场对介质的机械功．即便初末电容忽略边缘修正，实际插入的局部力可来自边缘场．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学理工学院电磁学，2010 学年第 2 学期期中，第 3 题（20 分）．转写依据为《期中题目/《电磁学》期中考试题.doc》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2010-term2-midterm
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学理工学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $\Delta W=Q^2d(1/\varepsilon-1/\varepsilon_0)/(2S)$，电场力功为 $-\Delta W$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 用固定电荷求场能变化并判断力做功的符号
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-2019-term2-final-a-19w060-q1
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.induction
+concepts:
+- induction.mutual-inductance
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 1 题（填空）**
+
+  空气芯细螺绕环截面半径 $0.2\,\mathrm{cm}$、中心线半径 $0.6\,\mathrm m$，均匀密绕两线圈 $A,B$，匝数为 4951 和 2642．$A$ 中电流每秒下降 $0.9\,\mathrm A$．求互感及 $B$ 中感应电动势的大小．
+solution: 细环内每匝通量约为 $BA$，用中心处 $B=\mu_0N_A I/(2\pi R)$ 与截面积 $A=\pi r^2$，得 $M=N_BBA/I$，再乘电流变化率．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2019 学年第 2 学期期末 A 卷（19W060），第 1 题（填空）．转写依据为《期末题目/试卷19341166.pdf》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2019-term2-final-a-19w060
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $5.48\times10^{-5}\,\mathrm H$，$4.93\times10^{-5}\,\mathrm V$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 以中心场近似求互感，再用磁链时间导数
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

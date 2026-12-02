@@ -1,0 +1,61 @@
+schema_version: 1
+id: electromagnetism.sysu-em-2019-term2-final-a-19w060
+title: 中山大学电磁学 2019 学年第 2 学期期末 A 卷（19W060）
+description: 卷号 19W060，31 道填空题、总分 100 分，题序和参数与 19W089 不同．共收录 31 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 电磁学
+  paper: 期末 A 卷 19W060
+  year: 2019
+  term: 2
+tags:
+- 课程真题
+- 中山大学
+- 电磁学
+- 期末 A 卷 19W060
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-e-em-2019-term2-final-a-19w060-q1
+  - sysu-e-em-2019-term2-final-a-19w060-q2
+  - sysu-e-em-2019-term2-final-a-19w060-q3
+  - sysu-e-em-2019-term2-final-a-19w060-q4
+  - sysu-e-em-2019-term2-final-a-19w060-q5
+  - sysu-e-em-2019-term2-final-a-19w060-q6
+  - sysu-e-em-2019-term2-final-a-19w060-q7
+  - sysu-e-em-2019-term2-final-a-19w060-q8
+  - sysu-e-em-2019-term2-final-a-19w060-q9
+  - sysu-e-em-2019-term2-final-a-19w060-q10
+  - sysu-e-em-2019-term2-final-a-19w060-q11
+  - sysu-e-em-2019-term2-final-a-19w060-q12
+  - sysu-e-em-2019-term2-final-a-19w060-q13
+  - sysu-e-em-2019-term2-final-a-19w060-q14
+  - sysu-e-em-2019-term2-final-a-19w060-q15
+  - sysu-e-em-2019-term2-final-a-19w060-q16
+  - sysu-e-em-2019-term2-final-a-19w060-q17
+  - sysu-e-em-2019-term2-final-a-19w060-q18
+  - sysu-e-em-2019-term2-final-a-19w060-q19
+  - sysu-e-em-2019-term2-final-a-19w060-q20
+  - sysu-e-em-2019-term2-final-a-19w060-q21
+  - sysu-e-em-2019-term2-final-a-19w060-q22
+  - sysu-e-em-2019-term2-final-a-19w060-q23
+  - sysu-e-em-2019-term2-final-a-19w060-q24
+  - sysu-e-em-2019-term2-final-a-19w060-q25
+  - sysu-e-em-2019-term2-final-a-19w060-q26
+  - sysu-e-em-2019-term2-final-a-19w060-q27
+  - sysu-e-em-2019-term2-final-a-19w060-q28
+  - sysu-e-em-2019-term2-final-a-19w060-q29
+  - sysu-e-em-2019-term2-final-a-19w060-q30
+  - sysu-e-em-2019-term2-final-a-19w060-q31
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2019-term2-final-a-19w060
+  note: 资料为《期末题目/试卷19341166.pdf》．卷号 19W060，31 道填空题、总分 100 分，题序和参数与 19W089 不同．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-2024-quiz2-q5
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.induction
+concepts:
+- induction.faraday-law
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 5 题（20 分）**
+
+  正方形磁场域为 $-a/2<x<a/2,0<y<a$，垂直纸面向内的磁感应强度大小变化率为 $k$，域外为零．求底边中点的感生电场．采用沿纸面法向平移不变的模型，无叠加静电场，场在横向无穷远消失．
+solution: 把每一面积元的磁通变化看作细柱通量元．由法拉第定律，$k>0$ 时产生逆时针电场，在原点贡献为 $k(y\hat{\boldsymbol x}-x\hat{\boldsymbol y})\,\mathrm dx\,\mathrm dy/[2\pi(x^2+y^2)]$．奇对称的 $y$ 向分量抵消．先积 $y$ 得 $\ln[(x^2+a^2)/x^2]/2$，再积 $x$；原点对数奇异可积．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2024 年第二次堂测，第 5 题（20 分）．转写依据为《2024年堂测2+答案.pptx》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2024-quiz2
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $\boldsymbol E(0)=\dfrac{ka}{4\pi}[4\arctan(1/2)+\ln5]\,\hat{\boldsymbol x}$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 写通量面积元贡献并用对称性和两次积分得到有向电场
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

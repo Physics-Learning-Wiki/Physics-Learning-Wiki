@@ -1,0 +1,36 @@
+schema_version: 1
+id: electromagnetism.sysu-em-2023-term2-midterm-a
+title: 中山大学电磁学 2023 学年第 2 学期期中 A 卷（文件日期 2024）
+description: 卷头标 2023 学年第 2 学期，文件日期为 2024 年 5 月 8 日；6 题共 100 分．共收录 6 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 电磁学
+  paper: 期中 A 卷
+  year: 2023
+  term: 2
+tags:
+- 课程真题
+- 中山大学
+- 电磁学
+- 期中 A 卷
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-e-em-2023-term2-midterm-a-q1
+  - sysu-e-em-2023-term2-midterm-a-q2
+  - sysu-e-em-2023-term2-midterm-a-q3
+  - sysu-e-em-2023-term2-midterm-a-q4
+  - sysu-e-em-2023-term2-midterm-a-q5
+  - sysu-e-em-2023-term2-midterm-a-q6
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2023-term2-midterm-a
+  note: 资料为《期中A+答案-20240508.docx》．卷头标 2023 学年第 2 学期，文件日期为 2024 年 5 月 8 日；6 题共 100 分．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

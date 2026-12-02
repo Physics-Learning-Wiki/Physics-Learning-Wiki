@@ -1,0 +1,63 @@
+schema_version: 3
+id: sysu-e-em-2019-term2-final-a-19w060-q24
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.induction
+concepts:
+- induction.faraday-law
+- induction.lenz-law
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 24 题（填空）**
+
+  长直导线竖直放置，向上为正，电流 $i(t)=(0.3\,\mathrm A)\sin[(58\,\mathrm{s^{-1}})t]$．它右边的共面单匝矩形高 $l=0.6\,\mathrm m$，近远边距导线分别 $a=0.5\,\mathrm m,b=0.7\,\mathrm m$．顺时针取正．求 $t=81\,\mathrm s$ 时磁通、静止时感应电动势、回路电阻 $85\,\Omega$ 且忽略自感时的合力大小和方向，以及此刻改作 $8.8\,\mathrm{m/s}$ 向右平移时的感应电动势．
+
+  ![长直线在左．矩形回路在右，四角从左上起顺时针为 A、B、C、D．近边距线 a，远边距线 b，竖边长 l．](asset:wire-rectangle)
+solution: 令 $K=\mu_0l\ln(b/a)/(2\pi)$，磁通为 $Ki$．静止时负的 $\dot i$ 给正电动势，近边电流向上，而长导线电流实际向下，近侧排斥占优；两横边力相消．$F=\mu_0l|i\mathcal E|(1/a-1/b)/(2\pi R)$．移动时 $\dot K=\mu_0 l v(1/b-1/a)/(2\pi)$，用 $\mathcal E=-K\dot i-i\dot K$．两项接近抵消，计算时应保留中间有效数字．
+difficulty: 2
+cognitive_level: apply
+style: graphical
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2019 学年第 2 学期期末 A 卷（19W060），第 24 题（填空）．转写依据为《期末题目/试卷19341166.pdf》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2019-term2-final-a-19w060
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 约 $-1.17\times10^{-8}\,\mathrm{Wb}$、$+1.75\times10^{-7}\,\mathrm V$、$4.10\times10^{-17}\,\mathrm N$、向右远离导线；移动后的电动势约 $-2.71\times10^{-10}\,\mathrm V$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 统一使用顺时针正向，算出两种电动势并正确判断排斥
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．
+assets:
+- id: wire-rectangle
+  path: electromagnetism/sysu/wire-rectangle.svg

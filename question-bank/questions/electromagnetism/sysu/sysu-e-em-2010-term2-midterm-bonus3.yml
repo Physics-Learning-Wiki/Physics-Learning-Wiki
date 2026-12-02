@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-2010-term2-midterm-bonus3
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.capacitance
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **附加题 A3（12 分）**
+
+  估算真空中孤立、半径为 $R$ 的薄金属圆盘的电容．写出所用近似和它可能忽略的效应．
+solution: 圆盘中心到半径 $s$ 的面积元距离为 $s$，均匀面密度近似给 $\varphi(0)=\int_0^R[Q/(\pi R^2)]2\pi s\,\mathrm ds/(4\pi\varepsilon_0 s)=Q/(2\pi\varepsilon_0R)$．实际等势圆盘的边缘电荷聚集，均匀分布只给估算；原题允许其他自洽估法．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学理工学院电磁学，2010 学年第 2 学期期中，附加题 A3（12 分）．转写依据为《期中题目/《电磁学》期中考试题.doc》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2010-term2-midterm
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学理工学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 例如将电荷近似均匀铺在圆盘上，以中心处电势代表整盘，可估 $C\sim2\pi\varepsilon_0R$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 给出随半径线性缩放的定量估计并说明近似
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

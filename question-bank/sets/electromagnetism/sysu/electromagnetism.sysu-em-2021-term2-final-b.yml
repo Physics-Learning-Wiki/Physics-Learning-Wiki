@@ -1,0 +1,39 @@
+schema_version: 1
+id: electromagnetism.sysu-em-2021-term2-final-b
+title: 中山大学电磁学 2021 学年第 2 学期期末 B 卷
+description: 文件名中的 2022 为资料标签，卷头为 2021 学年第 2 学期．九题原卷合计 100 分．共收录 9 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 电磁学
+  paper: 期末 B 卷
+  year: 2021
+  term: 2
+tags:
+- 课程真题
+- 中山大学
+- 电磁学
+- 期末 B 卷
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-e-em-2021-term2-final-b-q1
+  - sysu-e-em-2021-term2-final-b-q2
+  - sysu-e-em-2021-term2-final-b-q3
+  - sysu-e-em-2021-term2-final-b-q4
+  - sysu-e-em-2021-term2-final-b-q5
+  - sysu-e-em-2021-term2-final-b-q6
+  - sysu-e-em-2021-term2-final-b-q7
+  - sysu-e-em-2021-term2-final-b-q8
+  - sysu-e-em-2021-term2-final-b-q9
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2021-term2-final-b
+  note: 资料为《期末题目/2022期末2解答.docx》．文件名中的 2022 为资料标签，卷头为 2021 学年第 2 学期．九题原卷合计 100 分．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

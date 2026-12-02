@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-undated-inclass-q2
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.potential-superposition
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 2 题（10 分）**
+
+  两根平行无限直线分别带电荷线密度 $+\lambda,-\lambda$，相距 $d$．以两线中面为零势，求场点到两线距离分别为 $r_+,r_-$ 时的电势．
+solution: 单根线电荷由高斯定律给 $E_r=\lambda/(2\pi\varepsilon_0r)$，积分为对数势．将两根的有符号势叠加，等距中面处两项恰好相消．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，学年待核堂测（资料选录），第 2 题（10 分）．转写依据为《小测题目/堂测+答案.pdf》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-undated-inclass
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $\varphi=(\lambda/2\pi\varepsilon_0)\ln(r_-/r_+)$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 保留对数的方向并用中面条件核对
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

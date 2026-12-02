@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-2022-term2-midterm-a-q2
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.circuits
+concepts:
+- circuits.ohmic-conduction
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 2 题（12 分）**
+
+  电阻率 $\rho$ 的圆筒内外半径 $R_1,R_2$，长 $l\gg R_2$．内缘比外缘高电势 $U$，求径向稳恒电流．
+solution: 薄柱壳串联，积分 $\mathrm dR=\rho\,\mathrm dr/(2\pi rl)$．总电导乘 $U$ 得电流；附解一处漏写电压因子．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2022 学年第 2 学期期中 A 卷，第 2 题（12 分）．转写依据为《期中题目/期中A+答案.docx》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2022-term2-midterm-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $I=2\pi lU/[\rho\ln(R_2/R_1)]$，向外．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 正确计算柱形导体的通流面积和电流方向
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

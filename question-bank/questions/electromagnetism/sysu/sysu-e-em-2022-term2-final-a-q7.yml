@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-2022-term2-final-a-q7
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.induction
+concepts:
+- induction.faraday-law
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 7 题（14 分）**
+
+  取边长 $a$ 的正方形区域为 $-a/2<x<a/2,0<y<a$．内向匀强磁场的大小以速率 $k$ 改变，域外磁场为零．使用法向平移不变、横向远场消失且无叠加静电场的模型，求底边中点的感生电场．
+solution: 把面内磁通变化分为细通量柱叠加．$k>0$ 时在每柱外产生逆时针环场；在原点积分 $k(y\hat{\boldsymbol x}-x\hat{\boldsymbol y})/[2\pi(x^2+y^2)]$．横向垂直于底边的项奇对称相消，剩余项先做高度积分得到对数，再做宽度积分．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2022 学年第 2 学期期末 A 卷（照片资料），第 7 题（14 分）．转写依据为《期末题目/23年1.jpg》、《期末题目/23年2.jpg》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2022-term2-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $\boldsymbol E=\dfrac{ka}{4\pi}[4\arctan(1/2)+\ln5]\hat{\boldsymbol x}$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 从小通量柱的环场正确叠加到整块方区
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

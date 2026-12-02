@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-2022-term2-midterm-a-q1
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.dipole-field
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 1 题（15 分）**
+
+  在经典假设下，把半径 $R$、总电荷 $Q$ 的电子看成均匀带电刚体球，由自转产生磁矩大小 $\mu$．求赤道速度并讨论适用性．若 $R=10^{-15}\,\mathrm m$、$|Q|=1.6\times10^{-19}\,\mathrm C$、$\mu=9\times10^{-24}\,\mathrm{A\,m^2}$，给出数值．
+solution: 电荷元绕轴运动，贡献磁矩 $\mathrm d\mu=\omega s^2\mathrm dq/2$，其中 $s$ 为轴距．在均匀球内 $\langle s^2\rangle=2R^2/5$，故 $\mu=|Q|\omega R^2/5$．数值按同一卷的 Word 公式核对．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2022 学年第 2 学期期中 A 卷，第 1 题（15 分）．转写依据为《期中题目/期中A+答案.docx》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2022-term2-midterm-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $v=5\mu/(|Q|R)\simeq2.8\times10^{11}\,\mathrm{m/s}$．超光速结果说明此模型不能解释电子的自旋磁矩．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 积分得到均匀球的磁矩，区别形式结果与物理速度
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

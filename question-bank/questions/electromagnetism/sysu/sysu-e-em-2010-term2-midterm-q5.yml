@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-2010-term2-midterm-q5
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.images
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 5 题（10 分）**
+
+  均匀带电细导线距接地无限导体平面高 $H$，线密度 $\lambda$，沿 $z$ 方向放置且半径远小于 $H$．取平面为 $y=0$，导线位置为 $(x,y)=(0,H)$，求上方外部势．
+solution: 在 $y=-H$ 处放置反号像线．势由两线势的对数项相减给出；平面上距两线相同，电势为零．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学理工学院电磁学，2010 学年第 2 学期期中，第 5 题（10 分）．转写依据为《期中题目/《电磁学》期中考试题.doc》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2010-term2-midterm
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学理工学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $\varphi=\dfrac{\lambda}{2\pi\varepsilon_0}\ln\!\dfrac{\sqrt{x^2+(y+H)^2}}{\sqrt{x^2+(y-H)^2}}$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 写出像线并检验接地边界
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

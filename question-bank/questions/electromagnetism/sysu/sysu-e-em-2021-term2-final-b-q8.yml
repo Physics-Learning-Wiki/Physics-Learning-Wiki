@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-2021-term2-final-b-q8
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.dipole-field
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 8 题（10 分）**
+
+  半径 $R$ 的实心球均匀带电，体电荷密度 $\rho$，以角速度矢量 $\boldsymbol\omega$ 刚性自转．求磁偶极矩．
+solution: 把球分成绕自转轴的细环．轴距 $s$ 的电荷元环流贡献 $\mathrm d\boldsymbol\mu=s^2\mathrm dq\,\boldsymbol\omega/2$；均匀球的体积平均 $\langle s^2\rangle=2R^2/5$，总电量 $4\pi\rho R^3/3$．负电荷给反向磁矩．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2021 学年第 2 学期期末 B 卷，第 8 题（10 分）．转写依据为《期末题目/2022期末2解答.docx》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2021-term2-final-b
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $\boldsymbol\mu=(4\pi/15)\rho R^5\boldsymbol\omega$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 以环流磁矩积分并保留电荷符号
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

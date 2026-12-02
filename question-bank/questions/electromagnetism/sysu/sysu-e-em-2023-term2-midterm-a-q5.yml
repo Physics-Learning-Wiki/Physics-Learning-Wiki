@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-e-em-2023-term2-midterm-a-q5
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.capacitance
+- electrostatics.bound-charge
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 5 题（20 分）**
+
+  同轴圆柱电容器半径 $R_1<R_2$，中间两层介质在 $r=r_0$ 相接，介电常数为 $\varepsilon_1,\varepsilon_2$．求单位长度电容．内外导体分别有自由线电荷 $\lambda_1,\lambda_2$ 时，求介质各表面和界面的极化面电荷．
+solution: 用柱面对称和自由电荷高斯定律得到间隙 $D_r=\lambda_1/(2\pi r)$．两段压降相加给电容．界面是两侧介质面的重合，二者的外法向相反，故净极化电荷取差；外导体净电荷不进入间隙的高斯面．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2023 学年第 2 学期期中 A 卷（文件日期 2024），第 5 题（20 分）．转写依据为《期中A+答案-20240508.docx》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2023-term2-midterm-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $(C')^{-1}=\ln(r_0/R_1)/(2\pi\varepsilon_1)+\ln(R_2/r_0)/(2\pi\varepsilon_2)$．令 $P_i(r)=[1-\varepsilon_0/\varepsilon_i]\lambda_1/(2\pi r)$．在 $R_1,r_0,R_2$ 的净面密度依次为 $-P_1(R_1),P_1(r_0)-P_2(r_0),P_2(R_2)$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 对数积分求电容并按各介质外法向求净极化电荷
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

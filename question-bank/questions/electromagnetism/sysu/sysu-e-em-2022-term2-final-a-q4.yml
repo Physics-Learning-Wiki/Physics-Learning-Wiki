@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-2022-term2-final-a-q4
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.induction
+concepts:
+- induction.faraday-law
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 4 题（14 分）**
+
+  均匀圆形细导线环半径 $R$，单位长度电阻常量，绕竖直直径轴以恒定角速度旋转．均匀恒定磁场水平．在线圈平面与磁场平行的瞬间，$A$ 是轴上顶点，$M$ 是右侧赤道点，沿环相距四分之一周．假设回路自感可忽略，求两点的静电势差．
+solution: 沿任一固定环向，瞬时动生电动势的线密度可写成带整体符号的 $B\omega R\sin^2\theta$，$\theta$ 从顶点计．弧 $AM$ 覆盖 $0$ 至 $\pi/2$，其积分为总动生电动势的 $1/4$；电阻也恰为全环的 $1/4$．在弧上积分局域欧姆定律 $I\,\mathrm dR=\boldsymbol E\cdot\mathrm d\boldsymbol\ell+(\boldsymbol v\times\boldsymbol B)\cdot\mathrm d\boldsymbol\ell$，两项相抵，故静电势差为零．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2022 学年第 2 学期期末 A 卷（照片资料），第 4 题（14 分）．转写依据为《期末题目/23年1.jpg》、《期末题目/23年2.jpg》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2022-term2-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $V_M-V_A=0$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 分别计算局部电动势和电阻压降，说明二者为何相消
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

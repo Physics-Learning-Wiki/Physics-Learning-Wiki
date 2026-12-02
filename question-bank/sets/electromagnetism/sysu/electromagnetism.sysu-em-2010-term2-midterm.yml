@@ -1,0 +1,41 @@
+schema_version: 1
+id: electromagnetism.sysu-em-2010-term2-midterm
+title: 中山大学电磁学 2010 学年第 2 学期期中
+description: 压缩包内 Word 卷头确认 2010 学年；正式部分 8 题共 100 分，另有 3 道附加题．共收录 11 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 电磁学
+  paper: 期中
+  year: 2010
+  term: 2
+tags:
+- 课程真题
+- 中山大学
+- 电磁学
+- 期中
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-e-em-2010-term2-midterm-q1
+  - sysu-e-em-2010-term2-midterm-q2
+  - sysu-e-em-2010-term2-midterm-q3
+  - sysu-e-em-2010-term2-midterm-q4
+  - sysu-e-em-2010-term2-midterm-q5
+  - sysu-e-em-2010-term2-midterm-q6
+  - sysu-e-em-2010-term2-midterm-q7
+  - sysu-e-em-2010-term2-midterm-q8
+  - sysu-e-em-2010-term2-midterm-bonus1
+  - sysu-e-em-2010-term2-midterm-bonus2
+  - sysu-e-em-2010-term2-midterm-bonus3
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2010-term2-midterm
+  note: 资料为《期中题目/《电磁学》期中考试题.doc》．压缩包内 Word 卷头确认 2010 学年；正式部分 8 题共 100 分，另有 3 道附加题．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

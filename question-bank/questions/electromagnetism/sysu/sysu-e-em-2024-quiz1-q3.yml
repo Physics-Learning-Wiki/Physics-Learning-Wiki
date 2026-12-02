@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-e-em-2024-quiz1-q3
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.gauss-law
+- electrostatics.spherical-symmetry
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 3 题（20 分）**
+
+  半径 $R$ 的球中体电荷密度为 $\rho(r)=\alpha r$．求球内外电场．
+solution: 对半径 $r$ 的球面，包围电量为 $4\pi\alpha\int_0^{\min(r,R)}s^3\,\mathrm ds=\pi\alpha\min(r,R)^4$．分段代入高斯定律，$E_r$ 的符号决定方向．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2024 年第一次堂测，第 3 题（20 分）．转写依据为《2024年堂测1+答案.pptx》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2024-quiz1
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $E_r=\alpha r^2/(4\varepsilon_0)$（$r\le R$），$E_r=\alpha R^4/(4\varepsilon_0r^2)$（$r\ge R$）．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 正确用球壳体积元积分并区分内外区间
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

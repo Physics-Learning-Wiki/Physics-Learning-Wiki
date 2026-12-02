@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-2022-term2-final-a-q5
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.ampere-law
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 5 题（13 分）**
+
+  半径 $R$ 的无限长薄壁圆筒载总轴向电流 $I$，电流均匀分布在筒壁．求内外磁感应强度，并说明表面处的取值．
+solution: 同轴圆形安培环路的场在圆上切向且等模．筒内包围零电流，筒外包围全部电流．零厚度模型中切向场可以跃变．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2022 学年第 2 学期期末 A 卷（照片资料），第 5 题（13 分）．转写依据为《期末题目/23年1.jpg》、《期末题目/23年2.jpg》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2022-term2-final-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $r<R$ 时为零，$r>R$ 时为沿右手定则的周向场 $\mu_0I/(2\pi r)$．理想表面取内外单侧值，其差由面电流决定．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 区分内外包围的电流和表面跳变
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

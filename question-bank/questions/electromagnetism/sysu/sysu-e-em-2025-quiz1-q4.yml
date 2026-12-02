@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-2025-quiz1-q4
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.equipotential
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 4 题**
+
+  半径 $R_1,R_2$ 的两个远距导体球球心距 $d$，总电荷 $Q$，经细导线连接．忽略导线电荷，保留相互的单极电势，求平衡分配．
+solution: 由等势得 $a_1Q_1=a_2Q_2$，再用 $Q_1+Q_2=Q$．当 $d$ 特别大时回到 $Q_1:Q_2\simeq R_1:R_2$；不能交换分子中的指标．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2025 年第一次堂测，第 4 题．转写依据为《2025年堂测1+答案.pptx》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2025-quiz1
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 设 $a_i=1/R_i-1/d$，则 $Q_1=Qa_2/(a_1+a_2)$，$Q_2=Qa_1/(a_1+a_2)$（单极近似）．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 由等势解出分配并检查远距极限
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

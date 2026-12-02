@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-e-em-2019-term2-final-a-19w060-q21
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.equipotential
+- electrostatics.charge-conservation
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 21 题（填空）**
+
+  半径 $10\,\mathrm{cm}$、$3\,\mathrm{cm}$ 的金属球相距 $15\,\mathrm m$．第一球带 $0.3\,\mathrm{\mu C}$，第二球不带电．接细导线后求远距主导近似下的平衡电荷．
+solution: 忽略细导线电荷和相互作用的远距修正后，等势给电荷比 $10:3$．按此比例分配总电荷．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2019 学年第 2 学期期末 A 卷（19W060），第 21 题（填空）．转写依据为《期末题目/试卷19341166.pdf》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2019-term2-final-a-19w060
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 约 $0.231\,\mathrm{\mu C}$ 与 $0.0692\,\mathrm{\mu C}$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 同时使用等势和总电荷守恒
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

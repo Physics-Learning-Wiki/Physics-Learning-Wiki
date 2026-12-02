@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-e-em-2019-term2-final-a-19w060-q23
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.circuits
+concepts:
+- circuits.ohmic-conduction
+- electrostatics.interfaces
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 23 题（填空）**
+
+  两层相对介电常数均为 1 的导电介质串联，电导率分别 $20,18\,\mathrm{S/m}$，厚度分别 $6.5,4.8\,\mathrm m$，通流截面 $7.4\,\mathrm{cm^2}$．从高电导率左电极至右电极依次为界面 $A,B,C$，给定 $U_{AC}=7.2\,\mathrm V$，忽略边缘和电极压降．求朝右场分量 $E_1,E_2$、$U_{BC}$ 及 $A,B$ 的带符号自由面电荷密度．
+solution: 两层 $J$ 相同，由 $U_{AC}=J(d_1/\sigma_1+d_2/\sigma_2)$ 得 $E_i=J/\sigma_i$，$U_{BC}=E_2d_2$．沿向右的法向，界面自由电荷是电位移右减左，分别为 $\varepsilon_0 E_1,\varepsilon_0(E_2-E_1)$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2019 学年第 2 学期期末 A 卷（19W060），第 23 题（填空）．转写依据为《期末题目/试卷19341166.pdf》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2019-term2-final-a-19w060
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 约 $0.608\,\mathrm{V/m}$、$0.676\,\mathrm{V/m}$、$3.25\,\mathrm V$、$5.38\times10^{-12}\,\mathrm{C/m^2}$、$5.98\times10^{-13}\,\mathrm{C/m^2}$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 计算各层电压并由电位移跳跃判断电荷符号
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-e-em-2010-term2-midterm-q2
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.displacement
+- electrostatics.gauss-law
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 2 题（20 分）**
+
+  同心球导体半径 $R_1<R_2$，中间介质的绝对介电常数由 $R_1$ 处 $\varepsilon_1$ 线性变化到 $R_2$ 处 $\varepsilon_2$．内球带自由电荷 $Q$．求介质内的场强，并求半径 $r_m=(R_1+R_2)/2$ 内的总电荷．
+solution: 球对称的电位移通量计自由电荷．由本构得到 $E_r$ 后，使用真空形式 $\varepsilon_0\oint\boldsymbol E\cdot\mathrm d\boldsymbol S$ 计算自由与束缚电荷总和．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学理工学院电磁学，2010 学年第 2 学期期中，第 2 题（20 分）．转写依据为《期中题目/《电磁学》期中考试题.doc》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2010-term2-midterm
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学理工学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $E_r=Q/[4\pi r^2\varepsilon(r)]$，其中 $\varepsilon(r)=\varepsilon_1+(\varepsilon_2-\varepsilon_1)(r-R_1)/(R_2-R_1)$；总电荷为 $2\varepsilon_0Q/(\varepsilon_1+\varepsilon_2)$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 正确区分两种高斯通量所包围的电荷
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

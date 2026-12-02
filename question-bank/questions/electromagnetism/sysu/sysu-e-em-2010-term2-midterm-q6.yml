@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-2010-term2-midterm-q6
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.capacitance
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 6 题（10 分）**
+
+  证明真空同心球电容器内外两极半径 $R_A,R_B$ 的差 $d=R_B-R_A$ 远小于 $R_A$ 时，电容趋近于平行板公式．
+solution: 由球形高斯面得 $E_r=Q/(4\pi\varepsilon_0r^2)$，从 $R_A$ 积到 $R_B$ 得压差．近极板极限 $R_B/R_A\to1$，于是几何因子正是内球表面积．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学理工学院电磁学，2010 学年第 2 学期期中，第 6 题（10 分）．转写依据为《期中题目/《电磁学》期中考试题.doc》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2010-term2-midterm
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学理工学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $C=4\pi\varepsilon_0R_AR_B/d\simeq\varepsilon_0 S/d$，其中 $S=4\pi R_A^2$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 从积分得到球电容，再取薄隙极限
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

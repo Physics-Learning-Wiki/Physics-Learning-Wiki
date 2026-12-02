@@ -1,0 +1,33 @@
+schema_version: 1
+id: electromagnetism.sysu-em-2023-quiz-photos
+title: 中山大学电磁学 2023 年堂测资料（照片选录）
+description: 两张照片题号连续为 1–4，按资料合收；具体堂次与分值未见卷头．共收录 4 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 电磁学
+  paper: 堂测照片选录
+  year: 2023
+tags:
+- 课程真题
+- 中山大学
+- 电磁学
+- 堂测照片选录
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-e-em-2023-quiz-photos-q1
+  - sysu-e-em-2023-quiz-photos-q2
+  - sysu-e-em-2023-quiz-photos-q3
+  - sysu-e-em-2023-quiz-photos-q4
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2023-quiz-photos
+  note: 资料为《小测题目/23年小测1.jpg》、《小测题目/23年小测2.jpg》．两张照片题号连续为 1–4，按资料合收；具体堂次与分值未见卷头．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

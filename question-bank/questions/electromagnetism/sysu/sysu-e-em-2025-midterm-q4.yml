@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-e-em-2025-midterm-q4
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.images
+- electrostatics.floating-conductor
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 4 题（15 分）**
+
+  半径 $R$ 的接地球，其外轴线上距球心 $r>R$ 处有点电荷 $Q$．求平衡时球的总电荷．断地后将 $Q$ 移到同一轴上距球心 $2r$ 处，求内外电势（无穷远为零）．
+solution: 接地球使用一个偏心电像，使球面电势为零．断地后球的总电荷固定，先按新位置构造偏心像，再加中心像补足净电荷．中心像给全表面同一个常势偏移，满足孤立球约束．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2025 年期中，第 4 题（15 分）．转写依据为《2025年期中 +答案.pptx》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2025-midterm
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 原总电荷是 $-QR/r$．移动后，外部势可由真电荷 $Q$、位于同方向距心 $R^2/(2r)$ 的像电荷 $-QR/(2r)$、以及球心的像电荷 $-QR/(2r)$ 叠加．球内为常势 $-Q/(8\pi\varepsilon_0 r)$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 同时满足球面等势和断地后净电荷不变
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

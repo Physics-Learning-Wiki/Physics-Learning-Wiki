@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-e-em-2022-term2-midterm-a-q5
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.capacitance
+- electrostatics.bound-charge
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 5 题（20 分）**
+
+  同心球电容器的内球半径为 $R_1$，外壳的内外半径为 $R_2,R_3$，间隙由半径 $r_0$ 分成两均匀介质层，介电常数为 $\varepsilon_1,\varepsilon_2$．求电容．内球和壳的自由电荷为 $Q_1,Q_2$ 时再求极化电荷分布．
+solution: 用 $D_r=Q_1/(4\pi r^2)$ 代入介质本构，分层积分电压得到 $C$．$r^2P_i$ 在各层为常数，散度为零；两层共用的界面极化电荷按相反外法向求和．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2022 学年第 2 学期期中 A 卷，第 5 题（20 分）．转写依据为《期中题目/期中A+答案.docx》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2022-term2-midterm-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $C^{-1}=(1/R_1-1/r_0)/(4\pi\varepsilon_1)+(1/r_0-1/R_2)/(4\pi\varepsilon_2)$．定义 $P_i=(1-\varepsilon_0/\varepsilon_i)Q_1/(4\pi r^2)$；三处面密度依次是 $-P_1(R_1)$、$P_1(r_0)-P_2(r_0)$、$P_2(R_2)$，各层内部极化体电荷为零．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 写出串联压降、体极化电荷和三个面电荷
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

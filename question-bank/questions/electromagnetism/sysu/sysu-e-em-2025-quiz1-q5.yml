@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-2025-quiz1-q5
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.planar-symmetry
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 5 题**
+
+  两块真空平行导体板各面积 $S$，相距 $d$，净电荷分别为 $Q_1,Q_2$，外部无额外场源．用无限平板近似求 $\varphi_1-\varphi_2$．
+solution: 四个表面应用导体内部场为零，板内两面相邻的电荷密度互为相反数，分别为 $\pm(Q_1-Q_2)/(2S)$．故板间沿板 1 指向板 2 的电场分量为 $(Q_1-Q_2)/(2\varepsilon_0 S)$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2025 年第一次堂测，第 5 题．转写依据为《2025年堂测1+答案.pptx》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2025-quiz1
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $\varphi_1-\varphi_2=(Q_1-Q_2)d/(2\varepsilon_0 S)$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 保留电荷差、电势差符号和因子 2
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

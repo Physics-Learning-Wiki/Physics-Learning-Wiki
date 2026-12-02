@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-e-em-2023-quiz-photos-q2
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.cylindrical-symmetry
+- electrostatics.potential-reference
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 2 题**
+
+  无限长圆柱的半径为 $R$，其内均匀分布体电荷 $\rho$，以轴线为电势零点．求柱内电势．
+solution: 柱形高斯面给 $E_r=\rho r/(2\varepsilon_0)$，由 $\varphi(r)-\varphi(0)=-\int_0^r E_r(s)\,\mathrm ds$ 得结论．无限长带电柱通常不能取无穷远作有限零势点．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2023 年堂测资料（照片选录），第 2 题．转写依据为《小测题目/23年小测1.jpg》、《小测题目/23年小测2.jpg》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2023-quiz-photos
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $\varphi(r)=-\rho r^2/(4\varepsilon_0)$，其中 $0\le r\le R$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 求对柱内场，并从轴线作势差积分
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

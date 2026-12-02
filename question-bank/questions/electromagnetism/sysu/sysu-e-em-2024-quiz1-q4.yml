@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-2024-quiz1-q4
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.images
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 4 题（20 分）**
+
+  接地无限导体平面 $y=0$ 上方有沿 $z$ 方向的无限直线电荷 $\lambda$，位置为 $x=0,y=H$．这是题给细导线半径远小于 $H$ 的近似．求平面上方线外电势及感应面电荷密度．
+solution: 以镜像负线电荷使平面上电势为零．单根线电荷的势含对数，求和后任意参考半径抵消．平面的外法向为 $+\hat{\boldsymbol y}$，用 $\sigma=-\varepsilon_0(\partial_y\varphi)_{0^+}$ 求感应电荷．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2024 年第一次堂测，第 4 题（20 分）．转写依据为《2024年堂测1+答案.pptx》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2024-quiz1
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $\varphi=(\lambda/2\pi\varepsilon_0)\ln(d_-/d_+)$，$d_\pm=\sqrt{x^2+(y\mp H)^2}$；$\sigma(x)=-\lambda H/[\pi(x^2+H^2)]$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 验证等势边界并正确求法向导数
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

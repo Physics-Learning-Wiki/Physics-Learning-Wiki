@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-e-em-2019-term2-final-a-19w060-q9
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.maxwell-waves
+concepts:
+- waves.displacement-current
+- electrostatics.displacement
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 9 题（填空）**
+
+  同心球形电容器内球半径 $20\,\mathrm{cm}$，球壳内外半径 $44\,\mathrm{cm},50\,\mathrm{cm}$．夹层相对介电常数 $1.6$，电导率 $5.0\times10^{-4}\,\mathrm{S/m}$．断电后某时刻（原卷写 $5.6\,\mathrm s$）向外漏电流给定为 $2.9\,\mathrm A$．按瞬时关系求内球电荷，以及离心 $42\,\mathrm{cm}$ 处位移与传导电流密度的大小和方向．
+solution: 由 $D_r=Q/(4\pi r^2)$ 与 $J_{\mathrm c}=\sigma D_r/\varepsilon$ 得 $Q=\varepsilon I/\sigma$．断电后 $\dot Q=-I$，故 $J_{\mathrm d}=-I/(4\pi r^2)$．真实弛豫时间约 $2.83\times10^{-8}\,\mathrm s$，把题给的秒数当放电历时与「缓慢漏电」不相容，只用瞬时数据作答．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2019 学年第 2 学期期末 A 卷（19W060），第 9 题（填空）．转写依据为《期末题目/试卷19341166.pdf》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2019-term2-final-a-19w060
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $Q\simeq8.21\times10^{-8}\,\mathrm C$，两种电流密度大小均约 $1.31\,\mathrm{A/m^2}$，位移向内，传导向外．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 从电荷守恒与本构求两种电流密度并比较方向
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

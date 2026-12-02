@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-e-em-2019-term2-final-a-19w060-q5
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.magnetic-media
+- magnetostatics.ampere-law
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 5 题（填空）**
+
+  一窄环形铁芯截面 $0.8\,\mathrm{cm^2}$，中心半径 $2.0\,\mathrm m$，线圈 1991 匝，铁芯相对磁导率固定为 105．电流 $2.9\,\mathrm{mA}$ 时求 $M,B,\chi_m$．若锯开 $0.3\,\mathrm{mm}$ 空气隙，求使隙内 $B$ 达 $0.8\,\mathrm T$ 的电流，忽略漏磁和边缘效应．
+solution: 完整环上 $H=NI/(2\pi R)$，$M=(\mu_r-1)H$，$B=\mu_0\mu_r H$．开隙后两段 $B$ 相同，沿中心线用 $NI=(B/\mu_0)[(2\pi R-d)/\mu_r+d]$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2019 学年第 2 学期期末 A 卷（19W060），第 5 题（填空）．转写依据为《期末题目/试卷19341166.pdf》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2019-term2-final-a-19w060
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 约 $47.8\,\mathrm{A/m}$、$6.06\times10^{-5}\,\mathrm T$、$104$、$38.4\,\mathrm A$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 分别建立完整环和含气隙的安培环路
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-2025-quiz1-q2
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.cylindrical-symmetry
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 2 题**
+
+  无限长圆柱半径 $R$，体电荷密度 $\rho(r)=\alpha r$，求柱内外径向场．
+solution: 长度 $l$ 的同轴高斯柱面包围的电荷为 $2\pi l\alpha\int_0^{\min(r,R)}s^2\,\mathrm ds$．除以 $2\pi rl\varepsilon_0$，即可得场并根据 $\alpha$ 确定方向．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2025 年第一次堂测，第 2 题．转写依据为《2025年堂测1+答案.pptx》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2025-quiz1
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $E_r=\alpha r^2/(3\varepsilon_0)$（$r\le R$），$E_r=\alpha R^3/(3\varepsilon_0r)$（$r\ge R$）．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 用柱壳体积元并写出场的两段式
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

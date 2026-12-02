@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-e-em-2021-term2-final-b-q5
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.induction
+concepts:
+- induction.lenz-law
+- induction.faraday-law
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 5 题（15 分）**
+
+  长度 $L$、质量 $m$ 的导体棒无摩擦地横跨平行导轨并滑动，回路总电阻 $R$，忽略自感．匀强磁场 $B$ 垂直回路平面，棒初速沿轨为 $v_0$．求 $v(t)$、极限位移、磁制动力对棒的机械功率，并解释它与磁洛伦兹力不做功的相容性．
+solution: 运动电动势 $BLv$ 驱动 $I=BLv/R$，楞次定律给制动力 $-BIL$．安培力在机械自由度上的负功率等于焦耳热功率的相反数．对单个电荷，三维总速度包括平动与漂移，磁力仍垂直于其总速度；能量收支还包括电场、约束与回路耗散．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2021 学年第 2 学期期末 B 卷，第 5 题（15 分）．转写依据为《期末题目/2022期末2解答.docx》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2021-term2-final-b
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 令 $\gamma=B^2L^2/(mR)$．$v=v_0e^{-\gamma t}$，$x_\infty=v_0/\gamma$，棒的平动功率 $P=-B^2L^2v^2/R$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 给出负制动力和指数解，并区分棒的机械能和单电荷的总功
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

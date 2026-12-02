@@ -1,0 +1,34 @@
+schema_version: 1
+id: electromagnetism.sysu-em-2024-quiz2
+title: 中山大学电磁学 2024 年第二次堂测
+description: 按原题序收录 5 题，每题 20 分．共收录 5 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 电磁学
+  paper: 堂测二
+  year: 2024
+tags:
+- 课程真题
+- 中山大学
+- 电磁学
+- 堂测二
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-e-em-2024-quiz2-q1
+  - sysu-e-em-2024-quiz2-q2
+  - sysu-e-em-2024-quiz2-q3
+  - sysu-e-em-2024-quiz2-q4
+  - sysu-e-em-2024-quiz2-q5
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2024-quiz2
+  note: 资料为《2024年堂测2+答案.pptx》．按原题序收录 5 题，每题 20 分．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

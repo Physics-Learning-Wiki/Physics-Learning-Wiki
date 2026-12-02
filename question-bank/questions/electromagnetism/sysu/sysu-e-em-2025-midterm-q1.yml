@@ -1,0 +1,59 @@
+schema_version: 3
+id: sysu-e-em-2025-midterm-q1
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.capacitance
+- electrostatics.displacement
+- electrostatics.bound-charge
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 1 题（21 分）**
+
+  同心导体球与薄球壳半径分别为 $R_1,R_2$．两者间一个半球区域为绝对介电常数 $\varepsilon$ 的线性介质，另一半为真空．先求电容；再对内外导体分别带 $Q_1,Q_2$，求各区电场、极化强度、介质各面的极化面电荷与总静电能．
+solution: 分界面沿径向，径向电场是切向分量，必须连续．两半球的 $D_r$ 按各自介电常数乘以同一 $E_r$，合通量为 $Q_1$．介质外法向在两个球面相反．外部由净电荷决定．附解有一处把电容分母写成半径之和，电压积分对应的是 $R_2-R_1$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2025 年期中，第 1 题（21 分）．转写依据为《2025年期中 +答案.pptx》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2025-midterm
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 令 $d=1/R_1-1/R_2$，$C=2\pi(\varepsilon_0+\varepsilon)/d$．夹层 $E_r=Q_1/[2\pi(\varepsilon_0+\varepsilon)r^2]$；介质中 $P_r=(\varepsilon-\varepsilon_0)E_r$，其他区域无极化．介质内、外球面分别为 $-P_r(R_1),P_r(R_2)$，平分面为零．外场为 $(Q_1+Q_2)/(4\pi\varepsilon_0r^2)$，导体内为零．$W=Q_1^2/(2C)+(Q_1+Q_2)^2/(8\pi\varepsilon_0 R_2)$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 正确处理半球并联、各界面法向及夹层与外部储能
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

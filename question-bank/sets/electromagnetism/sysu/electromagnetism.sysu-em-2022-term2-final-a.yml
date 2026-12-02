@@ -1,0 +1,37 @@
+schema_version: 1
+id: electromagnetism.sysu-em-2022-term2-final-a
+title: 中山大学电磁学 2022 学年第 2 学期期末 A 卷（照片资料）
+description: 文件名标 23 年，卷头为 2022 学年第 2 学期；期末属性据资料目录，7 题共 100 分．共收录 7 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 电磁学
+  paper: 期末 A 卷
+  year: 2022
+  term: 2
+tags:
+- 课程真题
+- 中山大学
+- 电磁学
+- 期末 A 卷
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-e-em-2022-term2-final-a-q1
+  - sysu-e-em-2022-term2-final-a-q2
+  - sysu-e-em-2022-term2-final-a-q3
+  - sysu-e-em-2022-term2-final-a-q4
+  - sysu-e-em-2022-term2-final-a-q5
+  - sysu-e-em-2022-term2-final-a-q6
+  - sysu-e-em-2022-term2-final-a-q7
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2022-term2-final-a
+  note: 资料为《期末题目/23年1.jpg》、《期末题目/23年2.jpg》．文件名标 23 年，卷头为 2022 学年第 2 学期；期末属性据资料目录，7 题共 100 分．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending

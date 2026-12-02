@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-2022-term2-midterm-a-q4
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.magnetostatics
+concepts:
+- magnetostatics.biot-savart
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 4 题（13 分）**
+
+  两个电流元的位置和电流方向互为关于平面 $P$ 的镜像，证明它们在 $P$ 上的合磁场垂直于 $P$，或为零．
+solution: 设镜像变换为 $S$，$\det S=-1$．对平面上的场点，源到场点的距离保持相同，电流元和相对位置是极矢量，叉乘满足 $(S\boldsymbol a)\times(S\boldsymbol b)=-S(\boldsymbol a\times\boldsymbol b)$．代入毕奥–萨伐尔定律，法向分量不变，切向分量反号．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2022 学年第 2 学期期中 A 卷，第 4 题（13 分）．转写依据为《期中题目/期中A+答案.docx》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2022-term2-midterm-a
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 磁场的两个面内分量相消，法向分量相加．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 从磁场的叉乘变换或分量展开说明相消方向
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

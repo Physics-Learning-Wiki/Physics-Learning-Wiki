@@ -1,0 +1,57 @@
+schema_version: 3
+id: sysu-e-em-undated-inclass-q3
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.planar-symmetry
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 3 题（10 分）**
+
+  厚度 $d$ 的无限平板均匀带体电荷 $\rho$．以中面为 $x=0$，求板内外的电场．
+solution: 用相对中面对称的柱形高斯盒，两底面通量相等，侧面通量零．包含的带电厚度为 $2|x|$ 或 $d$，由此得到分段场强．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，学年待核堂测（资料选录），第 3 题（10 分）．转写依据为《小测题目/堂测+答案.pdf》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-undated-inclass
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $|x|\le d/2$ 时 $E_x=\rho x/\varepsilon_0$；$|x|\ge d/2$ 时 $E_x=\rho d\,\operatorname{sgn}(x)/(2\varepsilon_0)$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 区分板内外包围电荷，并以有向坐标写明方向
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

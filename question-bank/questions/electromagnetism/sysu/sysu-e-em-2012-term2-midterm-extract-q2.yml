@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-e-em-2012-term2-midterm-extract-q2
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.energy
+- electrostatics.spherical-symmetry
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 2 题（15 分）**
+
+  一个半径 $R$ 的球在真空中均匀带体电荷 $\rho$，各处介电常数按真空取值．求其总静电能．
+solution: 球内 $E_r=\rho r/(3\varepsilon_0)$，球外 $E_r=\rho R^3/(3\varepsilon_0r^2)$．积分 $\varepsilon_0 E^2\,4\pi r^2\mathrm dr/2$，两段的贡献比为 $1:5$．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学理工学院电磁学，2012 学年第 2 学期期中（公开预览选录），第 2 题（15 分）．转写依据为《期中题目/2010年+2012年期中卷的网址.txt》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2012-term2-midterm-extract
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学理工学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: $W=4\pi\rho^2 R^5/(15\varepsilon_0)$，等价于 $3Q^2/(20\pi\varepsilon_0R)$，其中 $Q=4\pi R^3\rho/3$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 将球内外场能分别积分到正确的径向边界
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

@@ -1,0 +1,58 @@
+schema_version: 3
+id: sysu-e-em-2019-term2-final-a-19w060-q25
+version: 1
+status: draft
+locale: zh-CN
+topics:
+- electromagnetism.electrostatics
+concepts:
+- electrostatics.displacement
+- electrostatics.polarization
+related_pages:
+- courses.sysu-electromagnetism-exams
+type: free_response
+choice_order: fixed
+stem: |-
+  **第 25 题（填空）**
+
+  平行板面积 $8.5\,\mathrm{m^2}$、真空间隙 $0.5\,\mathrm{mm}$，充到 $31\,\mathrm V$ 后断开．沿法向插入厚 $0.2\,\mathrm{mm}$、相对介电常数 $9.8$ 的第一层和填满剩余间隙、相对介电常数 $2.5$ 的第二层．求第一层极化强度和场强的大小及最终板间电压．
+solution: 两层电位移由未变的极板自由电荷决定，仍为 $\varepsilon_0U_0/d$．以各自介电常数得到场强和 $P_1=D-\varepsilon_0E_1$，电压为两层压降之和．
+difficulty: 2
+cognitive_level: apply
+style: computational
+estimated_seconds: 180
+provenance:
+  type: adapted
+  note: 中山大学物理学院电磁学，2019 学年第 2 学期期末 A 卷（19W060），第 25 题（填空）．转写依据为《期末题目/试卷19341166.pdf》．
+  source: urn:plw:exam-source:sysu-electromagnetism:em-2019-term2-final-a-19w060
+  permission: 题面、卷面编排及附解（如有）的授权条件待核实．
+  ai_assisted: true
+authors:
+- name: 中山大学物理学院（原卷）
+  kind: human
+- name: Codex（转写与解析）
+  kind: ai
+license: LicenseRef-Pending
+reference_answer: 约 $4.93\times10^{-7}\,\mathrm{C/m^2}$、$6.33\times10^3\,\mathrm{V/m}$、$8.71\,\mathrm V$．
+response:
+  format: plain_text
+  required: true
+  min_chars: 1
+  max_chars: 4000
+  rows: 6
+  placeholder: 写下结果、主要步骤和适用条件……
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 关键方法或结论尚未建立
+    points: 0
+  - id: partial
+    label: 部分方法或结论正确
+    points: 0.5
+  - id: complete
+    label: 用固定电荷而非固定电压作为插入后的约束
+    points: 1
+feedback:
+  correct: 对照参考答案核对步骤、条件和结论．
+  incorrect: 先核对自评要点，再用解析检查遗漏．

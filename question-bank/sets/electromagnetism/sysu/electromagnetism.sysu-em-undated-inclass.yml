@@ -1,0 +1,31 @@
+schema_version: 1
+id: electromagnetism.sysu-em-undated-inclass
+title: 中山大学电磁学 学年待核堂测（资料选录）
+description: 原文件头注明满分 50 分，现有 3 题标分相加为 32 分，未见其余题目．共收录 3 题，按资料题序编排．
+status: draft
+exam:
+  kind: course
+  school: 中山大学
+  course: 电磁学
+  paper: 堂测选录
+tags:
+- 课程真题
+- 中山大学
+- 电磁学
+- 堂测选录
+feedback_mode: deferred
+self_assessment_timing: after_submit
+selection:
+  type: fixed
+  questions:
+  - sysu-e-em-undated-inclass-q1
+  - sysu-e-em-undated-inclass-q2
+  - sysu-e-em-undated-inclass-q3
+  order: fixed
+provenance:
+  type: adapted
+  source: urn:plw:exam-source:sysu-electromagnetism:em-undated-inclass
+  note: 资料为《小测题目/堂测+答案.pdf》．原文件头注明满分 50 分，现有 3 题标分相加为 32 分，未见其余题目．
+  permission: 原卷及附解（如有）的授权条件待核实．
+  ai_assisted: true
+license: LicenseRef-Pending
