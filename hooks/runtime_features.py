@@ -15,6 +15,7 @@ FEATURE_SELECTORS = (
     ("mermaid", (".mermaid",)),
     ("bessel-curves", ("[data-plw-bessel-curves]",)),
     ("sphere-fields", ("[data-plw-sphere-fields]",)),
+    ("interactive-lab", ("[data-plw-interactive]",)),
     (
         "quiz",
         (
@@ -63,6 +64,7 @@ QUIZ_STYLESHEET = "_static/css/quiz.css?v=5"
 FEATURE_STYLESHEETS = {
     "bessel-curves": "_static/css/features/bessel-curves.css",
     "sphere-fields": "_static/css/features/sphere-fields.css",
+    "interactive-lab": "_static/css/features/interactive-lab.css?v=1",
     "submit": "_static/css/features/submit.css?v=3",
     "question-contribute": "_static/css/features/question-contribute.css?v=3",
     "quiz-set-contribute": "_static/css/features/quiz-set-contribute.css?v=1",
