@@ -217,7 +217,7 @@ $$
 
 ## 例题
 
-### 例题 1:
+### 例题 1
 
 一颗炮弹以 $v_0 = 50 \mathrm{m/s}$ 的初速度从地面以 $\theta = 60^\circ$ 的仰角发射，忽略空气阻力，求：
 
@@ -231,7 +231,7 @@ $$
 
 $T = \frac{2v_0 \sin\theta}{g} = \frac{2 \cdot 50 \cdot \sin 60^\circ}{9.8} \approx 8.84 \mathrm{s}.$
 
-2.  **最大高度：**
+2.  **最大高度：** 竖直方向速度为零时达到最高点．
 
     $h = \frac{(v_0 \sin\theta)^2}{2g} = \frac{(50 \cdot \sin 60^\circ)^2}{2 \cdot 9.8} \approx 95.92 \mathrm{m}.$
 
