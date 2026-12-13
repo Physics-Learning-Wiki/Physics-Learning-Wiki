@@ -1,7 +1,47 @@
+import { readFile } from "node:fs/promises";
+import path from "node:path";
 import { expect, test, type Locator, type Page } from "@playwright/test";
 
 const base = "/Physics-Learning-Wiki/";
 const labPage = base + "mechanics/kinematics/projectile-motion/";
+const mathJaxCdn = "https://cdn.jsdelivr.net/npm/mathjax@4.0.0/";
+const mathJaxRoots = [
+  path.resolve("mkdocs-material/material/templates/assets/vendor/mathjax"),
+  path.resolve("node_modules/@mathjax/src/bundle")
+];
+
+function mathJaxContentType(file: string): string {
+  if (file.endsWith(".js")) return "text/javascript";
+  if (file.endsWith(".css")) return "text/css";
+  if (file.endsWith(".woff2")) return "font/woff2";
+  if (file.endsWith(".woff")) return "font/woff";
+  return "application/octet-stream";
+}
+
+/**
+ * The production build removes the client MathJax runtime, so the lab loads it
+ * from the CDN on demand. Serve that request from the local vendor copy to keep
+ * the browser test offline and deterministic.
+ */
+async function serveMathJaxLocally(page: Page): Promise<void> {
+  await page.route(`${mathJaxCdn}**`, async route => {
+    const relative = decodeURIComponent(new URL(route.request().url()).pathname).replace("/npm/mathjax@4.0.0/", "");
+    for (const root of mathJaxRoots) {
+      try {
+        const body = await readFile(path.join(root, relative));
+        await route.fulfill({ body, contentType: mathJaxContentType(relative) });
+        return;
+      } catch {
+        // Try the next local copy.
+      }
+    }
+    await route.abort();
+  });
+}
+
+test.beforeEach(async ({ page }) => {
+  await serveMathJaxLocally(page);
+});
 
 async function expectContrast(locator: Locator): Promise<void> {
   await expect
@@ -98,7 +138,9 @@ test("projectile lab recalculates, records, persists and exports experimental da
 
   await lab.getByRole("button", { name: "删除第 1 条实验记录" }).click();
   await expect(lab.locator(".plw-lab__table tbody tr")).toHaveCount(1);
-  await expect(lab.locator(".plw-lab__table tbody tr td").first()).toHaveText("还没有记录。调好参数后点击“记录本次数据”。");
+  await expect(lab.locator(".plw-lab__table tbody tr td").first()).toHaveText(
+    "还没有记录。调好参数后点击“记录本次数据”。"
+  );
   await expect(lab.locator(".plw-lab__count")).toHaveText("0 条");
   expect(await page.evaluate(() => window.localStorage.getItem("plw:interactive-lab:projectile-motion:v1"))).toBeNull();
 });

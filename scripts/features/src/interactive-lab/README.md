@@ -98,15 +98,21 @@ scrollable overlay so charts can use the full viewport; `Escape` closes it.
 
 ## MathJax / LaTeX
 
-The site loads MathJax globally. For dynamic labs:
+Production builds server-render the page's static formulas and remove the
+client-side MathJax runtime. For dynamic labs:
 
 1. Build formulas with `createMathBlock(doc, tex)` or
    `createMathInline(doc, tex)`.
 2. After inserting/replacing the subtree, call `typesetMath(shell.derivation)`
-   and `typesetMath(shell.insights)`. Calls before MathJax is ready are retried
-   on `window.load`.
+   and `typesetMath(shell.insights)`. If the page already has MathJax (the
+   development build), it is reused; otherwise the helper loads MathJax 4 from
+   the CDN once and typesets the subtree when it is ready.
 3. Debounce typesetting while sliders move, as `projectile.ts` does with its
    `scheduleMath()` helper.
+
+Pages that declare `interactive-lab` also receive `data-plw-math-css` from the
+post-build math task, so the runtime containers pick up the shared MathJax
+stylesheet.
 
 ## Data-derivation pattern
 
