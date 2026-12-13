@@ -68,6 +68,7 @@ jobs:
           corepack yarn forms:build:check
           corepack yarn features:build:check
           corepack yarn features:typecheck
+          corepack yarn features:test
           corepack yarn media:test
           corepack yarn post-build:test
 
