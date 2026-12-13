@@ -1,0 +1,1102 @@
+// 由 scripts/generate-nav.py 自动生成，勿手动编辑。
+// Last generated: auto
+const NAV_TREE = [
+  {
+    "label": "submit"
+  },
+  {
+    "label": "index",
+    "children": [
+      {
+        "label": "apho"
+      },
+      {
+        "label": "CMC (全国大学生数学竞赛)"
+      },
+      {
+        "label": "common-mistakes"
+      },
+      {
+        "label": "cpho"
+      },
+      {
+        "label": "cupt"
+      },
+      {
+        "label": "ipho"
+      },
+      {
+        "label": "resources"
+      },
+      {
+        "label": "roadmap"
+      },
+      {
+        "label": "strategy"
+      }
+    ]
+  },
+  {
+    "label": "课程路线总览",
+    "children": [
+      {
+        "label": "电磁学课程路线"
+      },
+      {
+        "label": "数学物理方法课程路线"
+      },
+      {
+        "label": "中山大学数学分析历年试卷"
+      },
+      {
+        "label": "中山大学电磁学历年真题集"
+      },
+      {
+        "label": "中山大学线性代数历年试卷"
+      },
+      {
+        "label": "中山大学数学物理方法期末真题集"
+      },
+      {
+        "label": "中山大学力学与理论力学历年真题集"
+      },
+      {
+        "label": "中山大学概率与数理统计历年试卷"
+      },
+      {
+        "label": "中山大学热学历年真题集"
+      },
+      {
+        "label": "theoretical-mechanics"
+      }
+    ]
+  },
+  {
+    "label": "电磁学导读",
+    "children": [
+      {
+        "label": "第 9 章 暂态与交流电路"
+      },
+      {
+        "label": "第 6 章 稳恒电流与直流电路"
+      },
+      {
+        "label": "电磁学章节编写说明"
+      },
+      {
+        "label": "静电学专题导读"
+      },
+      {
+        "label": "第 8 章 电磁感应与电感"
+      },
+      {
+        "label": "第 7 章 恒定磁场与磁介质"
+      },
+      {
+        "label": "物质中的电磁场导读"
+      },
+      {
+        "label": "第 10 章 麦克斯韦方程组与电磁波"
+      },
+      {
+        "label": "第 1 章 电荷与静电场",
+        "children": [
+          {
+            "label": "电荷与库仑定律"
+          },
+          {
+            "label": "连续电荷分布与积分建模"
+          },
+          {
+            "label": "电场、叠加与电场线"
+          },
+          {
+            "label": "第 1 章综合练习与自测"
+          },
+          {
+            "label": "直线、圆环与圆盘的电场"
+          },
+          {
+            "label": "电通量与高斯定理"
+          },
+          {
+            "label": "叠加、割补与分段电荷模型"
+          },
+          {
+            "label": "高斯定理与三类对称性"
+          }
+        ]
+      },
+      {
+        "label": "chapter-10",
+        "children": [
+          {
+            "label": "位移电流"
+          },
+          {
+            "label": "电磁场的能量与能流"
+          },
+          {
+            "label": "第 10 章综合练习与自测"
+          },
+          {
+            "label": "麦克斯韦方程组"
+          },
+          {
+            "label": "平面电磁波与偏振"
+          },
+          {
+            "label": "真空电磁波的辐射压"
+          },
+          {
+            "label": "电磁场的波动方程"
+          }
+        ]
+      },
+      {
+        "label": "第 2 章 电势与静电场方程",
+        "children": [
+          {
+            "label": "电偶极子的完整远场"
+          },
+          {
+            "label": "第 2 章综合练习与自测"
+          },
+          {
+            "label": "静电场的局域方程"
+          },
+          {
+            "label": "调和电势与静电平衡稳定性"
+          },
+          {
+            "label": "电四极子与多极展开"
+          },
+          {
+            "label": "电势的计算"
+          },
+          {
+            "label": "等势面与电势梯度"
+          },
+          {
+            "label": "电势、电势差与参考零点"
+          },
+          {
+            "label": "静电场的功与环路定理"
+          }
+        ]
+      },
+      {
+        "label": "第 3 章 静电场中的导体与边值问题",
+        "children": [
+          {
+            "label": "导体静电平衡与表面边界条件"
+          },
+          {
+            "label": "第 3 章综合练习与自测"
+          },
+          {
+            "label": "接地平面的镜像法"
+          },
+          {
+            "label": "导体球的镜像法"
+          },
+          {
+            "label": "静电感应与多导体系统"
+          },
+          {
+            "label": "空腔导体与静电屏蔽"
+          },
+          {
+            "label": "边值问题与唯一性定理"
+          }
+        ]
+      },
+      {
+        "label": "第 4 章 电容与静电能",
+        "children": [
+          {
+            "label": "组装功与电荷系相互作用能"
+          },
+          {
+            "label": "电容的定义与几何计算"
+          },
+          {
+            "label": "组合电容与插入金属板"
+          },
+          {
+            "label": "电偶极子的能量、力矩与相互作用"
+          },
+          {
+            "label": "能量法与电容器受力"
+          },
+          {
+            "label": "第 4 章综合练习与自测"
+          },
+          {
+            "label": "连续分布的自能与场能"
+          }
+        ]
+      },
+      {
+        "label": "第 5 章 电介质",
+        "children": [
+          {
+            "label": "束缚面电荷与体电荷"
+          },
+          {
+            "label": "介质中的储能与受力"
+          },
+          {
+            "label": "电位移与本构关系"
+          },
+          {
+            "label": "第 5 章综合练习与自测"
+          },
+          {
+            "label": "介质界面与静电场求解"
+          },
+          {
+            "label": "极化电荷产生的附加场"
+          },
+          {
+            "label": "极化机制与极化强度"
+          }
+        ]
+      },
+      {
+        "label": "chapter-6",
+        "children": [
+          {
+            "label": "同轴电缆的漏电流"
+          },
+          {
+            "label": "电流密度与连续性方程"
+          },
+          {
+            "label": "电动势、内阻与端电压"
+          },
+          {
+            "label": "第 6 章综合练习与自测"
+          },
+          {
+            "label": "焦耳热与电功率"
+          },
+          {
+            "label": "基尔霍夫定律与电路求解"
+          },
+          {
+            "label": "局域欧姆定律与电阻"
+          },
+          {
+            "label": "稳恒传导与界面条件"
+          }
+        ]
+      },
+      {
+        "label": "chapter-7",
+        "children": [
+          {
+            "label": "第 7 章综合练习与自测"
+          },
+          {
+            "label": "稳恒电流的磁场"
+          },
+          {
+            "label": "磁通与安培环路定理"
+          },
+          {
+            "label": "磁力与带电粒子运动"
+          },
+          {
+            "label": "磁化、磁介质与气隙"
+          },
+          {
+            "label": "磁矢势、磁标势与磁偶极远场"
+          }
+        ]
+      },
+      {
+        "label": "chapter-8",
+        "children": [
+          {
+            "label": "第 8 章练习与自测"
+          },
+          {
+            "label": "磁通量与电磁感应定律"
+          },
+          {
+            "label": "感生电场与固定回路"
+          },
+          {
+            "label": "自感与互感"
+          },
+          {
+            "label": "磁场能与机械功"
+          },
+          {
+            "label": "动生电动势与滑动杆"
+          }
+        ]
+      },
+      {
+        "label": "chapter-9",
+        "children": [
+          {
+            "label": "第 9 章综合练习与自测"
+          },
+          {
+            "label": "集总电路与元件方程"
+          },
+          {
+            "label": "正弦稳态、相量与复阻抗"
+          },
+          {
+            "label": "RC 与 RL 电路的暂态"
+          },
+          {
+            "label": "交流功率与串联谐振"
+          },
+          {
+            "label": "串联 RLC 电路的暂态"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "index",
+    "children": [
+      {
+        "label": "basic-experiments"
+      },
+      {
+        "label": "误差分析与数据处理"
+      },
+      {
+        "label": "instruments"
+      },
+      {
+        "label": "error-analysis",
+        "children": [
+          {
+            "label": "测量、误差与不确定度"
+          },
+          {
+            "label": "测量仪器与计量溯源"
+          },
+          {
+            "label": "数据记录与有效数字"
+          },
+          {
+            "label": "重复测量与统计描述"
+          },
+          {
+            "label": "不等精度测量与结果合并"
+          },
+          {
+            "label": "系统效应与异常数据"
+          },
+          {
+            "label": "异常值检验与处理"
+          },
+          {
+            "label": "标准不确定度的评定"
+          },
+          {
+            "label": "不确定度传播与合成"
+          },
+          {
+            "label": "误差分配与测量方案优化"
+          },
+          {
+            "label": "直线拟合与结果检验"
+          },
+          {
+            "label": "一般线性参数估计"
+          },
+          {
+            "label": "非线性拟合与线性化"
+          },
+          {
+            "label": "组合测量的数据处理"
+          },
+          {
+            "label": "综合数据处理与实验报告"
+          },
+          {
+            "label": "examples",
+            "children": [
+              {
+                "label": "误差分析 Python 示例说明"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "glossary",
+    "children": [
+      {
+        "label": "glossary"
+      }
+    ]
+  },
+  {
+    "label": "intro",
+    "children": [
+      {
+        "label": "about"
+      },
+      {
+        "label": "admonitions"
+      },
+      {
+        "label": "贡献者墙"
+      },
+      {
+        "label": "编辑审校与 AI 辅助"
+      },
+      {
+        "label": "faq"
+      },
+      {
+        "label": "format"
+      },
+      {
+        "label": "友情链接"
+      },
+      {
+        "label": "htc"
+      },
+      {
+        "label": "mirrors"
+      },
+      {
+        "label": "roadmap"
+      },
+      {
+        "label": "symbol"
+      },
+      {
+        "label": "教学编辑示例"
+      },
+      {
+        "label": "thanks"
+      },
+      {
+        "label": "what-pl-wiki-is-not"
+      },
+      {
+        "label": "writing"
+      }
+    ]
+  },
+  {
+    "label": "index",
+    "children": [
+      {
+        "label": "复数与复变函数"
+      },
+      {
+        "label": "differential-geometry"
+      },
+      {
+        "label": "probability"
+      },
+      {
+        "label": "常用特殊函数"
+      },
+      {
+        "label": "calculus",
+        "children": [
+          {
+            "label": "derivative"
+          },
+          {
+            "label": "integral"
+          },
+          {
+            "label": "limit"
+          },
+          {
+            "label": "ode"
+          },
+          {
+            "label": "中山大学高等数学期末真题练习"
+          },
+          {
+            "label": "variational"
+          }
+        ]
+      },
+      {
+        "label": "complex-analysis",
+        "children": [
+          {
+            "label": "解析延拓与分支"
+          },
+          {
+            "label": "解析函数与柯西–黎曼条件"
+          },
+          {
+            "label": "复数与几何表示"
+          },
+          {
+            "label": "复变积分与柯西定理"
+          },
+          {
+            "label": "留数定理与实积分计算"
+          },
+          {
+            "label": "求留数：方法选择与计算"
+          },
+          {
+            "label": "级数展开与奇点"
+          },
+          {
+            "label": "留数习题集",
+            "children": [
+              {
+                "label": "留数综合题集（44 题）"
+              },
+              {
+                "label": "求留数专项：高阶极点公式"
+              },
+              {
+                "label": "求留数专项：无穷远点与留数总和"
+              },
+              {
+                "label": "求留数专项：洛朗展开法"
+              },
+              {
+                "label": "求留数专项：商式法"
+              },
+              {
+                "label": "求留数专项：单极点极限法"
+              },
+              {
+                "label": "求留数专项：泰勒系数法"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "differential-equations",
+        "children": [
+          {
+            "label": "ode-intro"
+          },
+          {
+            "label": "pde-intro"
+          },
+          {
+            "label": "second-order-ode"
+          },
+          {
+            "label": "separation-of-variables"
+          },
+          {
+            "label": "series-solution"
+          }
+        ]
+      },
+      {
+        "label": "eigenfunction-methods",
+        "children": [
+          {
+            "label": "greens-function"
+          },
+          {
+            "label": "sturm-liouville"
+          }
+        ]
+      },
+      {
+        "label": "linear-algebra",
+        "children": [
+          {
+            "label": "eigenvalues"
+          },
+          {
+            "label": "hermitian-unitary"
+          },
+          {
+            "label": "inner-product"
+          },
+          {
+            "label": "matrix"
+          },
+          {
+            "label": "operators"
+          },
+          {
+            "label": "space"
+          }
+        ]
+      },
+      {
+        "label": "probability-statistics",
+        "children": [
+          {
+            "label": "analysis-of-variance-and-regression-analysis"
+          },
+          {
+            "label": "统计分位数与复算附表"
+          },
+          {
+            "label": "basic-concepts"
+          },
+          {
+            "label": "characteristic-values-of-random-variables"
+          },
+          {
+            "label": "假设检验"
+          },
+          {
+            "label": "大数定律及中心极限定理"
+          },
+          {
+            "label": "multivariate-random-variables-and-distributions"
+          },
+          {
+            "label": "one-dimensional-random-variables-and-distributions"
+          },
+          {
+            "label": "参数估计"
+          },
+          {
+            "label": "样本及抽样分布"
+          }
+        ]
+      },
+      {
+        "label": "special-functions",
+        "children": [
+          {
+            "label": "贝塞尔函数与柱坐标波动"
+          },
+          {
+            "label": "伽马与贝塔函数"
+          },
+          {
+            "label": "厄米多项式与量子谐振子"
+          },
+          {
+            "label": "连带拉盖尔多项式与氢原子束缚态"
+          },
+          {
+            "label": "勒让德多项式与轴对称边值"
+          },
+          {
+            "label": "球谐函数与中心势场"
+          }
+        ]
+      },
+      {
+        "label": "transforms",
+        "children": [
+          {
+            "label": "狄拉克 Delta 函数"
+          },
+          {
+            "label": "傅里叶级数"
+          },
+          {
+            "label": "傅里叶变换"
+          },
+          {
+            "label": "拉普拉斯变换"
+          }
+        ]
+      },
+      {
+        "label": "variational-methods",
+        "children": [
+          {
+            "label": "calculus-of-variations"
+          }
+        ]
+      },
+      {
+        "label": "vector-analysis",
+        "children": [
+          {
+            "label": "curvilinear-coordinates"
+          },
+          {
+            "label": "integral-theorems"
+          },
+          {
+            "label": "operators"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "index",
+    "children": [
+      {
+        "label": "fluid"
+      },
+      {
+        "label": "gravitation"
+      },
+      {
+        "label": "mechanics-writing"
+      },
+      {
+        "label": "index",
+        "children": [
+          {
+            "label": "constraints-generalized-coordinates"
+          },
+          {
+            "label": "dalembert-principle"
+          },
+          {
+            "label": "双摆的小振动与模态"
+          },
+          {
+            "label": "hamiltonian"
+          },
+          {
+            "label": "lagrangian-modeling"
+          },
+          {
+            "label": "lagrangian"
+          },
+          {
+            "label": "nonconservative-forces"
+          },
+          {
+            "label": "简正模与简正坐标"
+          },
+          {
+            "label": "平衡附近的小振动"
+          },
+          {
+            "label": "virtual-work"
+          }
+        ]
+      },
+      {
+        "label": "dynamics",
+        "children": [
+          {
+            "label": "force-concepts"
+          },
+          {
+            "label": "inertial-force"
+          },
+          {
+            "label": "momentum-energy"
+          },
+          {
+            "label": "newton-laws"
+          },
+          {
+            "label": "system-of-particles"
+          }
+        ]
+      },
+      {
+        "label": "kinematics",
+        "children": [
+          {
+            "label": "basic-concepts"
+          },
+          {
+            "label": "linear-motion"
+          },
+          {
+            "label": "projectile-motion"
+          },
+          {
+            "label": "reference-frames"
+          },
+          {
+            "label": "uniformly-accelerated-motion"
+          }
+        ]
+      },
+      {
+        "label": "oscillation-wave",
+        "children": [
+          {
+            "label": "doppler-effect"
+          },
+          {
+            "label": "harmonic-wave"
+          },
+          {
+            "label": "linear-oscillation"
+          },
+          {
+            "label": "nonlinear"
+          },
+          {
+            "label": "振动与波导读"
+          },
+          {
+            "label": "superposition"
+          },
+          {
+            "label": "wave-in-continuous-medium"
+          }
+        ]
+      },
+      {
+        "label": "rigid-body",
+        "children": [
+          {
+            "label": "angular-momentum-conservation"
+          },
+          {
+            "label": "compound-pendulum"
+          },
+          {
+            "label": "moment-of-inertia"
+          },
+          {
+            "label": "rigid-body"
+          },
+          {
+            "label": "torque-angular-momentum"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "index",
+    "children": [
+      {
+        "label": "atomic"
+      },
+      {
+        "label": "general-relativity"
+      },
+      {
+        "label": "modern-writing"
+      },
+      {
+        "label": "nuclear-particle"
+      },
+      {
+        "label": "solid-state"
+      },
+      {
+        "label": "special-relativity"
+      },
+      {
+        "label": "quantum",
+        "children": [
+          {
+            "label": "operators"
+          },
+          {
+            "label": "schrodinger"
+          },
+          {
+            "label": "wave-particle"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "index",
+    "children": [
+      {
+        "label": "diffraction"
+      },
+      {
+        "label": "geometric"
+      },
+      {
+        "label": "interference"
+      },
+      {
+        "label": "modern"
+      },
+      {
+        "label": "optics-writing"
+      },
+      {
+        "label": "polarization"
+      }
+    ]
+  },
+  {
+    "label": "知识小测",
+    "children": [
+      {
+        "label": "竞赛题集"
+      },
+      {
+        "label": "贡献题集"
+      },
+      {
+        "label": "贡献题目"
+      },
+      {
+        "label": "课程真题"
+      },
+      {
+        "label": "选卷与复习指引"
+      },
+      {
+        "label": "我的题库"
+      },
+      {
+        "label": "知识小测"
+      },
+      {
+        "label": "题库浏览"
+      },
+      {
+        "label": "测试集合目录"
+      }
+    ]
+  },
+  {
+    "label": "submission",
+    "children": [
+      {
+        "label": "投稿进度与稿件管理"
+      }
+    ]
+  },
+  {
+    "label": "index",
+    "children": [
+      {
+        "label": "thermodynamics-writing"
+      },
+      {
+        "label": "index",
+        "children": [
+          {
+            "label": "chemical-bond"
+          },
+          {
+            "label": "gas"
+          },
+          {
+            "label": "heat-and-its-nature"
+          },
+          {
+            "label": "liquid"
+          },
+          {
+            "label": "phase-transitions-and-coexistence"
+          },
+          {
+            "label": "solid"
+          },
+          {
+            "label": "temperature"
+          }
+        ]
+      },
+      {
+        "label": "index",
+        "children": [
+          {
+            "label": "boltzmann-density-distribution"
+          },
+          {
+            "label": "bose-gas"
+          },
+          {
+            "label": "equipartition-theorem-and-heat-capacity"
+          },
+          {
+            "label": "fermi-gas"
+          },
+          {
+            "label": "macrostate-probability-and-entropy"
+          },
+          {
+            "label": "maxwell-velocity-distribution"
+          },
+          {
+            "label": "quantum-gas-energy-level-distribution"
+          }
+        ]
+      },
+      {
+        "label": "index",
+        "children": [
+          {
+            "label": "cycle-process-and-carnot-cycle"
+          },
+          {
+            "label": "energy-conservation-to-first-law"
+          },
+          {
+            "label": "first-law-ideal-gas"
+          },
+          {
+            "label": "gas-heat-capacity-internal-energy-enthalpy"
+          }
+        ]
+      },
+      {
+        "label": "index",
+        "children": [
+          {
+            "label": "carnot-theorem-applications"
+          },
+          {
+            "label": "clausius-inequality-and-entropy"
+          },
+          {
+            "label": "second-law-and-carnot-theorem"
+          },
+          {
+            "label": "thermal-equilibrium-and-free-energy"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "index",
+    "children": [
+      {
+        "label": "plotting"
+      },
+      {
+        "label": "python-scicomp"
+      },
+      {
+        "label": "simulation"
+      },
+      {
+        "label": "index",
+        "children": [
+          {
+            "label": "figures-tables-bib"
+          },
+          {
+            "label": "installation"
+          },
+          {
+            "label": "math-and-physics"
+          },
+          {
+            "label": "templates"
+          },
+          {
+            "label": "troubleshooting"
+          }
+        ]
+      }
+    ]
+  }
+];

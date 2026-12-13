@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="268" viewBox="0 0 640 268" role="img" aria-labelledby="title desc">
+  <title id="title">两端为零的一维格林函数</title>
+  <desc id="desc">在固定源点 ξ 时，响应从左端零点沿直线上升，在 ξ 处达到最大值，再沿直线下降到右端 L 的零点．源点左侧的斜率为 (L 减 ξ) 除以 L，右侧斜率为负 ξ 除以 L．</desc>
+  <style>
+    .axis, .guide { stroke: #60748b; }
+    .label { fill: #465d73; font-family: system-ui, sans-serif; font-size: 18px; }
+    .slope { font-size: 16px; }
+    @media (prefers-color-scheme: dark) {
+      .axis, .guide { stroke: #9fb4c9; }
+      .label { fill: #c1d2e6; }
+    }
+  </style>
+  <path class="axis" d="M 75,224 L 607,224 m -9,-5 l 9,5 l -9,5 M 75,224 L 75,54 m -5,9 l 5,-9 l 5,9" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="guide" d="M 275,104 V 224" stroke-width="1.5" stroke-dasharray="5 5" fill="none"/>
+  <path d="M 75,224 L 275,104 L 575,224" stroke="#3489b7" stroke-width="3.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="275" cy="104" r="4.3" fill="#3489b7"/>
+  <text class="label" x="37" y="36">G(x, ξ)</text>
+  <text class="label" x="614" y="230">x</text>
+  <text class="label" x="75" y="250" text-anchor="middle">0</text>
+  <text class="label" x="275" y="250" text-anchor="middle">ξ</text>
+  <text class="label" x="575" y="250" text-anchor="middle">L</text>
+  <text class="label slope" x="102" y="114">斜率 (L − ξ)/L</text>
+  <text class="label slope" x="396" y="145">斜率 −ξ/L</text>
+</svg>

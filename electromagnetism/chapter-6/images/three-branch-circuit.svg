@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="title desc"><title id="title">两个电源并接在负载两端</title><desc id="desc">A、B 两节点之间有三条支路。上下支路的电源正极在右，中间支路只有一个电阻。</desc>
+<rect width="720" height="380" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#475569"/></marker></defs>
+<g font-family="Arial, Microsoft YaHei, sans-serif" font-size="17" fill="#172033">
+<text x="24" y="30" fill="#172033" font-size="17">两个电源并接在负载两端</text>
+<path d="M88 105 L88 294" fill="none" stroke="#475569" stroke-width="2"/>
+<path d="M632 105 L632 294" fill="none" stroke="#475569" stroke-width="2"/>
+<path d="M88 105 L244 105" fill="none" stroke="#475569" stroke-width="2"/>
+<path d="M264 105 L370 105" fill="none" stroke="#475569" stroke-width="2"/>
+<path d="M244 95 L244 115" fill="none" stroke="#ba2636" stroke-width="2"/>
+<path d="M264 88 L264 122" fill="none" stroke="#ba2636" stroke-width="2"/>
+<text x="219" y="95" fill="#ba2636" font-size="17">−</text>
+<text x="279" y="95" fill="#ba2636" font-size="17">+</text>
+<text x="246" y="139" fill="#ba2636" font-size="17">ℰ₁</text>
+<rect x="370" y="94" width="88" height="22" fill="#edf2f8" stroke="#475569" stroke-width="2"/>
+<text x="405" y="139" fill="#172033" font-size="17">R₁</text>
+<path d="M458 105 L632 105" fill="none" stroke="#475569" stroke-width="2"/>
+<path d="M488 85 L571 85" fill="none" stroke="#155da0" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="515" y="77" fill="#155da0" font-size="17">I₁</text>
+<path d="M88 199 L370 199" fill="none" stroke="#475569" stroke-width="2"/>
+<rect x="370" y="188" width="88" height="22" fill="#edf2f8" stroke="#475569" stroke-width="2"/>
+<text x="405" y="233" fill="#172033" font-size="17">R₂</text>
+<path d="M458 199 L632 199" fill="none" stroke="#475569" stroke-width="2"/>
+<path d="M488 179 L571 179" fill="none" stroke="#155da0" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="515" y="171" fill="#155da0" font-size="17">I₂</text>
+<path d="M88 294 L244 294" fill="none" stroke="#475569" stroke-width="2"/>
+<path d="M264 294 L370 294" fill="none" stroke="#475569" stroke-width="2"/>
+<path d="M244 284 L244 304" fill="none" stroke="#ba2636" stroke-width="2"/>
+<path d="M264 277 L264 311" fill="none" stroke="#ba2636" stroke-width="2"/>
+<text x="219" y="284" fill="#ba2636" font-size="17">−</text>
+<text x="279" y="284" fill="#ba2636" font-size="17">+</text>
+<text x="246" y="328" fill="#ba2636" font-size="17">ℰ₃</text>
+<rect x="370" y="283" width="88" height="22" fill="#edf2f8" stroke="#475569" stroke-width="2"/>
+<text x="405" y="328" fill="#172033" font-size="17">R₃</text>
+<path d="M458 294 L632 294" fill="none" stroke="#475569" stroke-width="2"/>
+<path d="M488 274 L571 274" fill="none" stroke="#155da0" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="515" y="266" fill="#155da0" font-size="17">I₃</text>
+<circle cx="88" cy="199" r="5" fill="#475569" stroke="#475569" stroke-width="2"/>
+<circle cx="632" cy="199" r="5" fill="#475569" stroke="#475569" stroke-width="2"/>
+<text x="59" y="205" fill="#172033" font-size="17">A</text>
+<text x="649" y="205" fill="#172033" font-size="17">B</text>
+<text x="24" y="362" fill="#475569" font-size="15">蓝色箭头为支路电流的参考方向</text>
+</g></svg>

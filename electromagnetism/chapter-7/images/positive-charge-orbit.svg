@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="title desc"><title id="title">正电荷在匀强磁场中的回旋</title><desc id="desc">从正 z 方向观察，磁场出纸面。初速度向右，磁力向下，正电荷绕圆心顺时针运动。</desc>
+<rect width="720" height="380" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#475569"/></marker></defs>
+<g font-family="Arial, Microsoft YaHei, sans-serif" font-size="17" fill="#172033">
+<text x="24" y="30" fill="#172033" font-size="17">正电荷在匀强磁场中的回旋</text>
+<path d="M105 280 L250 280" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M105 280 L105 140" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="242" y="305" fill="#172033" font-size="22">+x</text>
+<text x="65" y="139" fill="#172033" font-size="22">+y</text>
+<circle cx="334" cy="211" r="86" fill="none" stroke="#155da0" stroke-width="2"/>
+<circle cx="334" cy="125" r="5" fill="#ba2636" stroke="#ba2636" stroke-width="2"/>
+<circle cx="334" cy="211" r="3" fill="#475569" stroke="#475569" stroke-width="2"/>
+<path d="M339 125 L442 125" fill="none" stroke="#ba2636" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="419" y="112" fill="#ba2636" font-size="22">v₀</text>
+<path d="M334 131 L334 188" fill="none" stroke="#ba2636" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="350" y="176" fill="#ba2636" font-size="22">F</text>
+<path d="M 413.4 178.1 A 86 86 0 0 1 417.1 233.3" fill="none" stroke="#155da0" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="431" y="275" fill="#172033" font-size="22">顺时针</text>
+<circle cx="500" cy="235" r="9" fill="#ffffff" stroke="#155da0" stroke-width="2"/>
+<circle cx="500" cy="235" r="2" fill="#155da0" stroke="#155da0" stroke-width="2"/>
+<text x="520" y="242" fill="#172033" font-size="22">B 沿 +z</text>
+</g></svg>
