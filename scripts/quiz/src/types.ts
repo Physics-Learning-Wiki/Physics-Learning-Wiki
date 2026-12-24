@@ -208,6 +208,7 @@ export interface Manifest {
   preview: boolean;
   catalogs: {
     questions: string;
+    questionIndex?: string;
     sets: string;
     taxonomy: string;
   };
@@ -378,4 +379,16 @@ export interface QuestionCollection {
   name: string;
   createdAt: string;
   updatedAt: string;
+}
+
+export type QuestionRow = Pick<
+  QuestionBase,
+  "id" | "version" | "type" | "status" | "topicIds" | "conceptIds" | "difficulty" | "cognitiveLevel" | "style"
+>;
+export interface QuestionIndex {
+  version: 1;
+  bankFingerprint: string;
+  rows: (QuestionRow & { part: number })[];
+  parts: string[];
+  search: string;
 }
