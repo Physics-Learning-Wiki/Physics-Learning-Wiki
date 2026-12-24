@@ -252,6 +252,9 @@ def on_post_build(config, **kwargs):
         soup = BeautifulSoup(output, "html.parser")
         changed = _replace_search_root(soup)
         if html_path.name == "404.html":
+            for progress in soup.select('.md-progress[role="progressbar"]:not([aria-label])'):
+                progress["aria-label"] = "页面加载进度"
+                changed = True
             for element in soup.select("[data-pagefind-body]"):
                 element.attrs.pop("data-pagefind-body", None)
                 changed = True

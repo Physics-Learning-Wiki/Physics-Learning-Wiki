@@ -79,20 +79,20 @@ blockquote.page-copyright i.md-icon {
 
 #myBtn {
     display: none;
-    position: fixed; 
-    bottom: 100px; 
-    right: 16px; 
-    z-index: 99; 
+    position: fixed;
+    bottom: 100px;
+    right: 16px;
+    z-index: 99;
     border: none;
-    outline: none; 
+    outline: none;
     color: #8590a6;
-    cursor: pointer; 
-    padding: .7rem; 
+    cursor: pointer;
+    padding: .7rem;
     border-radius: .4rem;
 }
- 
+
 #myBtn:hover {
-    background-color: #d3d3d3; 
+    background-color: #d3d3d3;
 }
 
 #color-button > button {
@@ -299,3 +299,6 @@ button.md-header__button, button.md-search__icon { background: none; border: 0; 
   }
   .no-js .plw-symbol-group { overflow-x: auto; }
 }
+
+.md-typeset .plw-prerequisites a, .md-typeset .page-copyright a,
+.md-copyright a { text-decoration: underline; text-underline-offset: .14em; }

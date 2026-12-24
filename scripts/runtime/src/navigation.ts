@@ -134,6 +134,10 @@ export function mountNavigation(document: Document): () => void {
             ? "图示"
             : "表格";
           target.setAttribute("data-plw-scrollable", "");
+          if (!target.hasAttribute("role")) {
+            target.setAttribute("role", "group");
+            target.setAttribute("data-plw-scroll-role", "");
+          }
           target.setAttribute("tabindex", "0");
           target.setAttribute("aria-description", name + "可用左右方向键滚动");
           if (!target.hasAttribute("aria-label")) {
@@ -144,6 +148,10 @@ export function mountNavigation(document: Document): () => void {
           target.removeAttribute("tabindex");
           target.removeAttribute("aria-description");
           target.removeAttribute("data-plw-scrollable");
+          if (target.hasAttribute("data-plw-scroll-role")) {
+            target.removeAttribute("role");
+            target.removeAttribute("data-plw-scroll-role");
+          }
           if (target.hasAttribute("data-plw-scroll-label")) {
             target.removeAttribute("aria-label");
             target.removeAttribute("data-plw-scroll-label");

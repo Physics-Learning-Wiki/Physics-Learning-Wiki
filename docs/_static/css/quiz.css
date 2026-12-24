@@ -2941,3 +2941,7 @@ legend.plw-quiz-choice-group__legend,
 .md-typeset .plw-quiz-license a { color: var(--md-typeset-a-color); text-decoration: underline; }
 .plw-quiz-save-error button, .plw-quiz-save-error a { margin: .25rem; padding: .35rem; }
 .plw-quiz-inline__q-header label { cursor: pointer; padding: .35rem; }
+
+[data-md-color-scheme="slate"] .plw-quiz-library__tabs .plw-quiz-tab-item.is-active {
+  --plw-quiz-primary: #b6c2ff;
+}
