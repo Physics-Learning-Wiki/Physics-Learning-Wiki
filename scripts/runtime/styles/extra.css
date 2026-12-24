@@ -272,3 +272,20 @@ button.md-header__button, button.md-search__icon { background: none; border: 0; 
   .plw-reading-map td:nth-child(3) { color: var(--md-default-fg-color--light); }
   .plw-reading-map a { display: inline-block; padding-block: .22rem; }
 }
+
+.md-typeset :is(p,li,blockquote) a:not([class]):not(:has(img)) {
+  text-decoration-line: underline;
+  text-underline-offset: .16em;
+  text-decoration-thickness: .06em;
+}
+.md-typeset .plw-subjects a, .md-typeset .plw-shortcuts a { text-decoration: none; }
+.md-copyright { color: #b3b3b3; }
+[data-plw-scrollable]:focus-visible, #myBtn:focus-visible {
+  outline: 2px solid var(--md-typeset-a-color);
+  outline-offset: 2px;
+}
+[data-plw-scrollable] { box-shadow: inset -3px 0 var(--md-default-fg-color--lighter); }
+@media (max-width: 599px) {
+  #myBtn { right: 0; bottom: .35rem; padding: .4rem; background: var(--md-default-bg-color); }
+  #myBtn:focus-visible { right: .25rem; }
+}

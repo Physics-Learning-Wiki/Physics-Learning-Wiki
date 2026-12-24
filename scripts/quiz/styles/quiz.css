@@ -2925,3 +2925,19 @@ legend.plw-quiz-choice-group__legend,
 .plw-quiz-landing__grid > * { min-width: 0; overflow-wrap: anywhere; }
 .plw-quiz-sets-more { display: block; margin: 1.2rem auto; }
 .plw-quiz-empty .md-button, .plw-quiz-question-browser > .md-button { margin: .25rem; }
+
+/* Contrast on card backgrounds, including muted metadata and primary controls. */
+:is(#plw-quiz-root, #plw-quiz-sets-root, #plw-quiz-library-root, #plw-quiz-questions-root,
+    #plw-quiz-home-root, .plw-quiz-inline-root, .plw-quiz-home-grid) {
+  --md-default-fg-color--light: #555861;
+  --md-accent-fg-color: #b11540;
+}
+[data-md-color-scheme="slate"] :is(#plw-quiz-root, #plw-quiz-sets-root, #plw-quiz-library-root,
+    #plw-quiz-questions-root, #plw-quiz-home-root, .plw-quiz-inline-root, .plw-quiz-home-grid) {
+  --md-default-fg-color--light: #c0c5d2;
+  --md-accent-fg-color: #5cdecd;
+}
+.md-typeset .plw-quiz-license, .md-typeset .plw-quiz-license small { opacity: 1; }
+.md-typeset .plw-quiz-license a { color: var(--md-typeset-a-color); text-decoration: underline; }
+.plw-quiz-save-error button, .plw-quiz-save-error a { margin: .25rem; padding: .35rem; }
+.plw-quiz-inline__q-header label { cursor: pointer; padding: .35rem; }

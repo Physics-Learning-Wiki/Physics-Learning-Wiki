@@ -98,3 +98,11 @@ test("dark article and footer links remain readable", async ({ page }) => {
   await page.goto(base);
   await expectReadableContrast(page.locator("main article").getByRole("link", { name: "数学工具", exact: true }));
 });
+
+test("progress and library expose their actual navigation roles", async ({ page }) => {
+  await page.goto(base + "quiz/library/");
+  await expect(page.locator(".md-progress")).toHaveAttribute("aria-label", "页面加载进度");
+  const views = page.getByRole("navigation", { name: "我的题库视图" });
+  await expect(views).toBeVisible();
+  await expect(views.locator('[aria-current="page"]')).toHaveCount(1);
+});

@@ -117,7 +117,6 @@ export class LibrarySurface {
     const tabs = document.createElement("nav");
     tabs.className = "plw-quiz-library__tabs";
     tabs.setAttribute("aria-label", "我的题库视图");
-    tabs.setAttribute("role", "tablist");
     const wrongCount = Object.values(snapshot.learning.questions).filter(r => !!r.wrongBook).length;
     const savedCount = Object.keys(snapshot.library.savedQuestions).length;
     const links: Array<[View, string, number | null]> = [

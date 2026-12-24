@@ -118,6 +118,47 @@ export function mountNavigation(document: Document): () => void {
     },
     { signal }
   );
+  // Only real overflow gets a tab stop. Ignore inline math and retain
+  // keyboard handling of the interactive figures themselves.
+  let resize: ResizeObserver | undefined;
+  const trackWideContent = () => {
+    resize?.disconnect();
+    if (typeof ResizeObserver === "undefined") return;
+    resize = new ResizeObserver(entries => {
+      for (const { target } of entries) {
+        const wide = target.scrollWidth > target.clientWidth + 1 && target.clientWidth > 0;
+        if (wide && !target.hasAttribute("tabindex")) {
+          const name = target.matches("mjx-container")
+            ? "公式"
+            : target.matches("[data-plw-mermaid-source]")
+            ? "图示"
+            : "表格";
+          target.setAttribute("data-plw-scrollable", "");
+          target.setAttribute("tabindex", "0");
+          target.setAttribute("aria-description", name + "可用左右方向键滚动");
+          if (!target.hasAttribute("aria-label")) {
+            target.setAttribute("aria-label", name + "，可横向滚动");
+            target.setAttribute("data-plw-scroll-label", "");
+          }
+        } else if (!wide && target.hasAttribute("data-plw-scrollable")) {
+          target.removeAttribute("tabindex");
+          target.removeAttribute("aria-description");
+          target.removeAttribute("data-plw-scrollable");
+          if (target.hasAttribute("data-plw-scroll-label")) {
+            target.removeAttribute("aria-label");
+            target.removeAttribute("data-plw-scroll-label");
+          }
+        }
+      }
+    });
+    for (const node of document.querySelectorAll(
+      "article .md-typeset__scrollwrap, article mjx-container[display], .footnote mjx-container, [data-plw-mermaid-source]"
+    ))
+      resize.observe(node);
+  };
+  document.addEventListener("plw:page-change", trackWideContent, { signal });
+  trackWideContent();
+  signal.addEventListener("abort", () => resize?.disconnect(), { once: true });
   mobile.addEventListener("change", sync, { signal });
   sync();
   return () => controller.abort();
