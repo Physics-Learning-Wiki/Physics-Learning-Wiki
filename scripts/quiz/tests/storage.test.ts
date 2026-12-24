@@ -254,3 +254,37 @@ test("submitted session freezes answers and allows only self-assessment rubric u
   if (!successRubric.ok) return;
   assert.deepEqual(successRubric.value.answers.q1, { text: "Initial solution text", levelId: "full" });
 });
+
+test("only untouched old inline visits make room and pending answers remain recoverable", async () => {
+  const storage = new MemoryStorage(),
+    lock = new Lock();
+  const store = new QuizStore(storage, false, lock);
+  await store.ready();
+  const inline = (id: string): Session => ({
+    ...session(id),
+    profileEpoch: store.read().profileEpoch,
+    context: { surface: "inline", pageId: "lecture" }
+  });
+  for (let i = 0; i < 5; i++) {
+    const old = inline("old" + i);
+    if (i === 1) old.uncertain.q1 = false;
+    if (i === 2) old.answers.q1 = null;
+    if (i === 3) old.locked.q1 = false;
+    assert.ok((await store.createSession(old, store.read().revision)).ok);
+  }
+  const pending = store.getActiveSessions(source).find(s => s.sessionId === "old0")!;
+  assert.equal(Object.values(store.getAllActiveSessions()).flat().length, 3);
+  const next = inline("new");
+  next.answers.q1 = false;
+  assert.ok((await store.createSession(next, store.read().revision)).ok);
+  assert.equal(store.read().emptyInlineArchive?.length, 2);
+  pending.answers.q1 = "B";
+  assert.ok((await store.updateSession(pending)).ok);
+  assert.equal(store.getActiveSessionById("old0")?.answers.q1, "B");
+  const current = store.read();
+  assert.deepEqual(await store.createSession(inline("extra"), current.revision), {
+    ok: false,
+    reason: "limit_exceeded"
+  });
+  assert.equal(store.read().emptyInlineArchive?.length, 1);
+});

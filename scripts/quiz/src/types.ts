@@ -324,6 +324,8 @@ export interface QuizStorageData {
   profileEpoch: string;
   revision: number;
   activeSessions: Record<string, Session[]>;
+  /** Reversible spillover of legacy read-only visits, never used as new session IDs. */
+  emptyInlineArchive?: Session[];
   attempts: Attempt[];
   learning: {
     historyCoverage: "since_profile_creation" | "partial_legacy";

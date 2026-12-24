@@ -650,7 +650,7 @@ export class LibrarySurface {
       { icon: "⭐", value: Object.keys(snapshot.library.savedQuestions).length, label: "收藏题目" },
       { icon: "📁", value: Object.keys(snapshot.library.collections).length, label: "收藏夹" },
       { icon: "⏱️", value: snapshot.attempts.length, label: "近期作答" },
-      { icon: "🔄", value: Object.values(snapshot.activeSessions).flat().length, label: "未完成练习" }
+      { icon: "🔄", value: Object.values(this.store.getAllActiveSessions()).flat().length, label: "未完成练习" }
     ];
     for (const item of statItems) {
       const statCard = document.createElement("div");

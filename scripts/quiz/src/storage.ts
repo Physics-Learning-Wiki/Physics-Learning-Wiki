@@ -194,6 +194,55 @@ function isSession(v: unknown, legacy = false): v is Session {
       ))
   );
 }
+export function untouchedInline(s: Session): boolean {
+  return (
+    s.source.type === "set" &&
+    s.context?.surface === "inline" &&
+    str(s.context.pageId) &&
+    s.state === "active" &&
+    s.startedAt === s.updatedAt &&
+    s.currentIndex === 0 &&
+    s.sessionRevision === 0 &&
+    s.submittedAt === undefined &&
+    [s.answers, s.locked, s.uncertain, s.committedResults].every(fields => Object.keys(fields).length === 0)
+  );
+}
+
+// Retain the original records in v3 backups. Keep their normal write paths
+// intact until a slot is actually needed, and recheck under the profile lock.
+function releaseEmptySlots(data: QuizStorageData, key: string): void {
+  if (data.learning.historyCoverage === "partial_legacy") return;
+  const globalFull = Object.values(data.activeSessions).flat().length >= 30;
+  for (const [source, list] of Object.entries(data.activeSessions)) {
+    if (!globalFull && (key !== source || list.length < 5)) continue;
+    const empty = list.filter(untouchedInline);
+    if (!empty.length) continue;
+    (data.emptyInlineArchive ??= []).push(...empty);
+    const remaining = list.filter(s => !untouchedInline(s));
+    if (remaining.length) data.activeSessions[source] = remaining;
+    else delete data.activeSessions[source];
+  }
+}
+
+function recoverPendingWrite(data: QuizStorageData, session: Session): void {
+  const archived = data.emptyInlineArchive;
+  if (!archived) return;
+  const index = archived.findIndex(item => item.sessionId === session.sessionId);
+  if (index < 0) return;
+  const original = archived[index];
+  if (
+    sourceKey(original.source) !== sourceKey(session.source) ||
+    original.seed !== session.seed ||
+    JSON.stringify(original.questionRefs) !== JSON.stringify(session.questionRefs)
+  )
+    return;
+  const key = sourceKey(original.source);
+  const list = (data.activeSessions[key] ??= []);
+  if (list.length >= 5 || Object.values(data.activeSessions).flat().length >= 30) return;
+  list.push(original);
+  archived.splice(index, 1);
+}
+
 function isLearning(v: unknown): v is QuestionLearningRecord {
   if (
     !obj(v) ||
@@ -315,6 +364,20 @@ export function isProfile(v: unknown, preview = false): v is QuizStorageData {
       for (const [id, result] of Object.entries(s.committedResults)) {
         if (result.result.version !== refs.get(id) || !s.locked[id]) return false;
       }
+    }
+  }
+  if (v.emptyInlineArchive !== undefined) {
+    if (!Array.isArray(v.emptyInlineArchive)) return false;
+    for (const archived of v.emptyInlineArchive) {
+      if (
+        !isSession(archived) ||
+        !untouchedInline(archived) ||
+        archived.preview !== preview ||
+        archived.profileEpoch !== v.profileEpoch ||
+        ids.has(archived.sessionId)
+      )
+        return false;
+      ids.add(archived.sessionId);
     }
   }
   for (const a of v.attempts) {
@@ -632,6 +695,8 @@ export class QuizStore {
       }
       if (draft.revision !== creationBaseRevision) return "conflict";
       const key = sourceKey(session.source);
+      if (draft.emptyInlineArchive?.some(s => s.sessionId === session.sessionId)) return "conflict";
+      releaseEmptySlots(draft, key);
       const list = draft.activeSessions[key] ?? [];
       if (list.length >= 5 || Object.values(draft.activeSessions).flat().length >= 30) return "limit_exceeded";
       const created = {
@@ -646,6 +711,7 @@ export class QuizStore {
   }
   async updateSession(session: Session): Promise<StorageWriteResult<Session>> {
     return this.transact(session.profileEpoch, draft => {
+      recoverPendingWrite(draft, session);
       const list = draft.activeSessions[sourceKey(session.source)] ?? [];
       const index = list.findIndex(s => s.sessionId === session.sessionId);
       if (index < 0) return "session_missing";
@@ -687,6 +753,7 @@ export class QuizStore {
   }
   async commitQuestion(session: Session, result: QuestionResult): Promise<StorageWriteResult<Session>> {
     return this.transact(session.profileEpoch, draft => {
+      recoverPendingWrite(draft, session);
       const list = draft.activeSessions[sourceKey(session.source)] ?? [];
       const index = list.findIndex(s => s.sessionId === session.sessionId);
       if (index < 0) return "session_missing";
@@ -712,6 +779,7 @@ export class QuizStore {
   }
   async completeSession(session: Session, attempt: Attempt): Promise<StorageWriteResult<Attempt>> {
     return this.transact(session.profileEpoch, draft => {
+      recoverPendingWrite(draft, session);
       const key = sourceKey(session.source);
       const list = draft.activeSessions[key] ?? [];
       const index = list.findIndex(s => s.sessionId === session.sessionId);
@@ -938,6 +1006,7 @@ export class QuizStore {
       restored.profileEpoch = epochId();
       restored.revision = this.memory.revision + 1;
       for (const session of Object.values(restored.activeSessions).flat()) session.profileEpoch = restored.profileEpoch;
+      for (const archived of restored.emptyInlineArchive ?? []) archived.profileEpoch = restored.profileEpoch;
       const raw = JSON.stringify(restored);
       if (new TextEncoder().encode(raw).length > MAX_BYTES) return { ok: false, reason: "limit_exceeded" };
       try {
@@ -984,7 +1053,11 @@ export class QuizStore {
     return this.read().activeSessions[sourceKey(source)] ?? [];
   }
   getAllActiveSessions(): Record<string, Session[]> {
-    return this.read().activeSessions;
+    const data = this.read();
+    if (data.learning.historyCoverage === "partial_legacy") return data.activeSessions;
+    return Object.fromEntries(
+      Object.entries(data.activeSessions).map(([key, list]) => [key, list.filter(s => !untouchedInline(s))])
+    );
   }
   getActiveSessionById(id: string): Session | undefined {
     return Object.values(this.memory.activeSessions)
