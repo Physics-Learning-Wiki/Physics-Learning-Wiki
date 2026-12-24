@@ -1,7 +1,7 @@
 import {
   loadManifest,
   offerRetry,
-  loadQuestionCatalog,
+  openQuestionDirectory,
   loadSetBundle,
   loadSetCatalog,
   loadTaxonomyCatalog,
@@ -173,7 +173,9 @@ class QuizApp {
     this.renderStatus("正在创建本地练习...");
     let catalog: Question[];
     try {
-      catalog = await loadQuestionCatalog(this.manifestUrl, this.manifest.catalogs.questions, signal);
+      catalog = await (
+        await openQuestionDirectory(this.manifestUrl, this.manifest, signal)
+      ).get(payload.questionRefs.map(ref => ref.id));
     } catch {
       if (!signal.aborted) this.renderError("加载题库失败，请刷新重试。启动信息已保留。");
       return;
@@ -255,7 +257,10 @@ class QuizApp {
     let catalog: Question[];
     try {
       catalog =
-        loadedCatalog ?? (await loadQuestionCatalog(this.manifestUrl, this.manifest.catalogs.questions, signal));
+        loadedCatalog ??
+        (await (
+          await openQuestionDirectory(this.manifestUrl, this.manifest, signal)
+        ).get(session.questionRefs.map(ref => ref.id)));
     } catch {
       if (!signal.aborted) this.renderError("加载题库失败，已保存的进度仍在本地。请刷新重试。");
       return;

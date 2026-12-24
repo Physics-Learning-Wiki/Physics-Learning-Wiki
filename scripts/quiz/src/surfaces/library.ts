@@ -1,20 +1,21 @@
 import { openDetail, readList, restoreCard } from "../browse-history.js";
 import { createBackup, parseBackup, serializeBackup, MAX_BACKUP_FILE_BYTES } from "../backup.js";
 import { createAbortScope } from "../abort-scope.js";
-import { loadManifest, offerRetry, loadQuestionCatalog, resolveSiteUrl } from "../data.js";
+import { loadManifest, offerRetry, openQuestionDirectory, type QuestionDirectory, resolveSiteUrl } from "../data.js";
 import { typeset } from "../math.js";
 import { escapeHtml, hydrateAssets, renderQuestionStem } from "../question-renderer.js";
 import { createQuestionTools } from "../question-tools.js";
 import { QuizStore } from "../storage.js";
 import { launchLocalPractice } from "../practice-launcher.js";
-import type { Manifest, Question, QuizStorageData } from "../types.js";
+import type { Manifest, Question, QuestionRow, QuizStorageData } from "../types.js";
 
 type View = "mistakes" | "saved" | "data";
 export class LibrarySurface {
   private readonly abort: AbortController;
   private readonly releaseAbortScope: () => void;
   private store!: QuizStore;
-  private questions = new Map<string, Question>();
+  private directory?: Promise<QuestionDirectory>;
+  private metadata = new Map<string, QuestionRow>();
   private catalogError = "";
   private manifestUrl?: URL;
   private manifest?: Manifest;
@@ -35,24 +36,7 @@ export class LibrarySurface {
       this.store = new QuizStore(window.localStorage, manifest.preview);
       await this.store.ready();
       this.unsubscribe = this.store.subscribe(() => this.render());
-      if (this.route().view === "data") {
-        this.render();
-        void loadQuestionCatalog(this.manifestUrl, manifest.catalogs.questions, this.abort.signal)
-          .then(catalog => {
-            this.questions = new Map(catalog.map(q => [q.id, q]));
-          })
-          .catch(error => {
-            this.catalogError = error instanceof Error ? error.message : String(error);
-          });
-      } else {
-        try {
-          const catalog = await loadQuestionCatalog(this.manifestUrl, manifest.catalogs.questions, this.abort.signal);
-          this.questions = new Map(catalog.map(q => [q.id, q]));
-        } catch (error) {
-          this.catalogError = error instanceof Error ? error.message : String(error);
-        }
-        if (!this.abort.signal.aborted) this.render();
-      }
+      this.render();
     } catch (error) {
       if (this.abort.signal.aborted) return;
       this.catalogError = error instanceof Error ? error.message : String(error);
@@ -170,15 +154,23 @@ export class LibrarySurface {
     this.flash = "";
 
     if (route.view === "data") this.renderData(shell, snapshot);
-    else this.renderQuestions(shell, snapshot, route);
+    else {
+      const { signal } = this.cardAbort;
+      void this.renderQuestions(shell, snapshot, route).catch(error => {
+        if (signal.aborted || this.abort.signal.aborted) return;
+        this.catalogError = error instanceof Error ? error.message : "加载题库失败";
+        this.render();
+      });
+    }
     this.root.append(shell);
   }
 
-  private renderQuestions(
+  private async renderQuestions(
     shell: HTMLElement,
     snapshot: QuizStorageData,
     route: ReturnType<LibrarySurface["route"]>
-  ): void {
+  ): Promise<void> {
+    const { signal } = this.cardAbort;
     if (route.view === "mistakes") {
       const subNav = document.createElement("nav");
       subNav.className = "plw-quiz-library__sub-filters";
@@ -266,7 +258,7 @@ export class LibrarySurface {
                 : saved.collectionIds.includes(route.collection))
           )
           .map(([id]) => id)
-          .filter(id => this.questions.get(id)?.status === "published");
+          .filter(id => this.metadata.get(id)?.status === "published");
         if (!ids.length) {
           this.flash = "当前收藏夹没有可投稿的已发布题目．";
           this.render();
@@ -361,16 +353,32 @@ export class LibrarySurface {
                 ? r.collectionIds.length === 0
                 : r.collectionIds.includes(route.collection))
           );
-    const filtered = items.filter(([id]) => {
-      const q = this.questions.get(id);
-      return !route.q || `${id} ${q?.stemHtml ?? ""}`.toLowerCase().includes(route.q);
-    });
+    let text: Map<string, string> | undefined;
+    let directory: QuestionDirectory | undefined;
+    const waiting = document.createElement("p");
+    waiting.setAttribute("role", "status");
+    waiting.textContent = "正在加载相关题目…";
+    if (items.length && this.manifest && this.manifestUrl && !this.catalogError) {
+      shell.append(waiting);
+      this.directory ??= openQuestionDirectory(this.manifestUrl, this.manifest, this.abort.signal);
+      directory = await this.directory;
+      if (signal.aborted) return;
+      this.metadata = new Map(directory.rows.map(q => [q.id, q]));
+      if (route.q) text = await directory.text();
+      if (signal.aborted) return;
+    }
+    const filtered = items.filter(([id]) => !route.q || `${id} ${text?.get(id) ?? ""}`.toLowerCase().includes(route.q));
     filtered.sort((a, b) =>
       route.sort === "id"
         ? a[0].localeCompare(b[0])
         : ("updatedAt" in b[1] ? b[1].updatedAt : "").localeCompare("updatedAt" in a[1] ? a[1].updatedAt : "")
     );
 
+    const visible = filtered.slice(0, 100);
+    const details = directory ? await directory.get(visible.map(([id]) => id)) : [];
+    if (signal.aborted || this.abort.signal.aborted) return;
+    const questions = new Map(details.map(q => [q.id, q]));
+    waiting.remove();
     const countBadge = document.createElement("div");
     countBadge.className = "plw-quiz-library__count-badge";
     const countSpan = document.createElement("span");
@@ -383,8 +391,8 @@ export class LibrarySurface {
     shell.append(searchBar);
 
     const available = filtered
-      .map(([id]) => this.questions.get(id))
-      .filter((q): q is Question => !!q && (q.status === "published" || !!this.manifest?.preview));
+      .map(([id]) => this.metadata.get(id))
+      .filter((q): q is QuestionRow => !!q && (q.status === "published" || !!this.manifest?.preview));
 
     // Practice Launcher Panel
     if (this.manifest && available.length) {
@@ -415,8 +423,10 @@ export class LibrarySurface {
       const allBtn = document.createElement("button");
       allBtn.type = "button";
       allBtn.className = "plw-quiz-btn--primary plw-quiz-btn--sm";
-      allBtn.textContent = `练习全部 (${available.length} 题)`;
-      allBtn.addEventListener("click", () => this.startBatchPractice(available, available.length, route, snapshot));
+      allBtn.textContent = available.length > 50 ? "练习 50 题" : `练习全部 (${available.length} 题)`;
+      allBtn.addEventListener("click", () =>
+        this.startBatchPractice(available, Math.min(50, available.length), route, snapshot)
+      );
       actions.append(allBtn);
 
       practice.append(actions);
@@ -447,7 +457,7 @@ export class LibrarySurface {
 
     const origin = this.manifest && readList(this.manifest.bankFingerprint, this.manifest.preview);
     const ids = available.map(q => q.id);
-    for (const [id] of filtered.slice(0, 100)) {
+    for (const [id] of visible) {
       const card = document.createElement("article");
       card.className = "plw-quiz-library__card plw-quiz-question";
       card.id = `library-${id}`;
@@ -497,7 +507,7 @@ export class LibrarySurface {
       )}" title="点击查看题目详情与解析"><code>${escapeHtml(id)}</code> 🔗</a>`;
       metaLeft.append(title);
 
-      const q = this.questions.get(id);
+      const q = questions.get(id);
       if (q) {
         const typeMap: Record<string, string> = {
           single_choice: "单选",
@@ -652,7 +662,7 @@ export class LibrarySurface {
   }
 
   private startBatchPractice(
-    available: Question[],
+    available: QuestionRow[],
     count: number,
     route: ReturnType<LibrarySurface["route"]>,
     snapshot: QuizStorageData

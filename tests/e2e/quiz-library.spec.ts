@@ -215,3 +215,15 @@ test("copy tools use learner markdown and a fixed DeepSeek destination", async (
   await expect(deepseek).toHaveAttribute("target", "_blank");
   await expect(deepseek).toHaveAttribute("rel", "noopener noreferrer");
 });
+
+test("empty library and data view do not request question catalogs", async ({ page }) => {
+  const requests: string[] = [];
+  page.on("request", req => {
+    if (req.url().includes("/catalog/")) requests.push(req.url());
+  });
+  await page.goto(basePath + "quiz/library/");
+  await expect(page.locator(".plw-quiz-empty")).toBeVisible();
+  await page.getByRole("link", { name: "学习数据", exact: true }).click();
+  await expect(page.getByRole("button", { name: "导出学习档案" })).toBeVisible();
+  expect(requests).toEqual([]);
+});

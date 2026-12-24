@@ -1,6 +1,6 @@
 import { resolveSiteUrl } from "./data.js";
 import { newSeed, shuffle } from "./random.js";
-import type { Manifest, PracticeOrigin, Question } from "./types.js";
+import type { Manifest, PracticeOrigin, QuestionRow } from "./types.js";
 import type { QuizStore } from "./storage.js";
 
 export const LOCAL_PRACTICE_MAX_QUESTIONS = 50;
@@ -22,7 +22,7 @@ export interface PracticeLaunch {
 const key = (preview: boolean, id: string) => `plw.quiz.launch.v1.${preview ? "preview" : "prod"}.${id}`;
 
 export function launchLocalPractice(options: {
-  questions: Question[];
+  questions: QuestionRow[];
   count: number;
   title: string;
   origin: PracticeOrigin;
