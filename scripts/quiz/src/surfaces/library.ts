@@ -430,6 +430,15 @@ export class LibrarySurface {
       empty.innerHTML = `<p>${
         route.view === "mistakes" ? "这里还没有符合条件的错题。" : "这里还没有符合条件的收藏题。"
       }</p>`;
+      const browse = document.createElement("a");
+      browse.href = resolveSiteUrl("quiz/questions/");
+      browse.className = "md-button";
+      browse.textContent = "浏览题库";
+      const practice = document.createElement("a");
+      practice.href = resolveSiteUrl("quiz/sets/");
+      practice.className = "md-button";
+      practice.textContent = "开始一次练习";
+      empty.append(practice, browse);
       shell.append(empty);
     }
 

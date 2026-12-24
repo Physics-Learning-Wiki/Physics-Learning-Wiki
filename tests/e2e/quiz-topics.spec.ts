@@ -107,3 +107,15 @@ test("taxonomy failure leaves both catalogs and their other filters usable", asy
     await expect(page.locator(".plw-quiz-empty")).toBeVisible();
   }
 });
+
+test("set catalog appends batches and remembers the visible range", async ({ page }) => {
+  await page.goto(base + "sets/");
+  const cards = page.locator(".plw-quiz-landing__card");
+  await expect(cards).toHaveCount(16);
+  await page.locator(".plw-quiz-sets-more").click();
+  await expect(cards).toHaveCount(32);
+  await page.reload();
+  await expect(cards).toHaveCount(32);
+  await page.locator("#plw-btn-reset-sets-filters").click();
+  await expect(cards).toHaveCount(16);
+});

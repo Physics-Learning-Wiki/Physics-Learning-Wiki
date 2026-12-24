@@ -15,6 +15,7 @@ export class SetsSurface {
   private catalog: SetCatalogItem[] = [];
   private taxonomy?: TaxonomyCatalog;
 
+  private readonly batchSize = 16;
   private keyword = "";
   private selectedTopic = "all";
   private selectedSubtopic = "all";
@@ -64,6 +65,9 @@ export class SetsSurface {
       const params = new URL(window.location.href).searchParams;
       this.keyword = params.get("keyword")?.trim() ?? "";
       this.selectedTag = params.get("tag")?.trim() || "all";
+      this.selectedTopic = params.get("topic") || "all";
+      this.selectedSubtopic = params.get("subtopic") || "all";
+      this.selectedFeedbackMode = params.get("mode") || "all";
       this.render();
     } catch (err) {
       if (this.abort.signal.aborted) return;
@@ -81,9 +85,13 @@ export class SetsSurface {
     this.root.innerHTML = "";
   }
 
-  private updateSearchUrl(): void {
+  private updateSearchUrl(shown = this.batchSize): void {
     const url = new URL(window.location.href);
     for (const [key, value] of [
+      ["shown", shown > this.batchSize ? String(shown) : ""],
+      ["topic", this.selectedTopic === "all" ? "" : this.selectedTopic],
+      ["subtopic", this.selectedSubtopic === "all" ? "" : this.selectedSubtopic],
+      ["mode", this.selectedFeedbackMode === "all" ? "" : this.selectedFeedbackMode],
       ["keyword", this.keyword],
       ["tag", this.selectedTag === "all" ? "" : this.selectedTag]
     ]) {
@@ -170,7 +178,12 @@ export class SetsSurface {
       );
       subtopicSelect.disabled = topicSelect.disabled || this.selectedTopic === "all";
     };
+    if (!topicSelect.value) topicSelect.value = this.selectedTopic = "all";
     updateSubtopics();
+    if (!subtopicSelect.value) subtopicSelect.value = this.selectedSubtopic = "all";
+    const mode = filterBar.querySelector<HTMLSelectElement>("#plw-select-mode")!;
+    mode.value = this.selectedFeedbackMode;
+    if (!mode.value) mode.value = this.selectedFeedbackMode = "all";
     const compactMedia = window.matchMedia("(max-width: 700px)");
     filterBar.open = !compactMedia.matches;
     this.filterMediaCleanup?.();
@@ -185,7 +198,6 @@ export class SetsSurface {
       this.keyword = searchInput.value.trim();
       this.renderList(cardsGrid, countNotice);
     });
-    searchInput.addEventListener("change", () => this.updateSearchUrl());
 
     filterBar.querySelector("#plw-select-topic")?.addEventListener("change", e => {
       this.selectedTopic = (e.target as HTMLSelectElement).value;
@@ -233,11 +245,18 @@ export class SetsSurface {
     cardsGrid.className = "plw-quiz-landing__grid";
     container.append(cardsGrid);
 
-    this.renderList(cardsGrid, countNotice);
+    const shown = Number(new URL(location.href).searchParams.get("shown"));
+    this.renderList(
+      cardsGrid,
+      countNotice,
+      Number.isSafeInteger(shown) ? Math.max(this.batchSize, Math.min(shown, this.catalog.length)) : this.batchSize
+    );
     this.root.append(container);
   }
 
-  private renderList(grid: HTMLElement, countNotice: HTMLElement): void {
+  private renderList(grid: HTMLElement, countNotice: HTMLElement, limit = this.batchSize): void {
+    this.updateSearchUrl(limit);
+    grid.parentElement?.querySelector(".plw-quiz-sets-more")?.remove();
     grid.innerHTML = "";
 
     const keyword = this.keyword.toLowerCase();
@@ -277,8 +296,26 @@ export class SetsSurface {
       return;
     }
 
-    for (const item of filtered) {
-      grid.append(renderSetCard(item, this.manifest.preview));
-    }
+    const more = document.createElement("button");
+    more.type = "button";
+    more.className = "md-button plw-quiz-sets-more";
+    let shown = 0;
+    const appendBatch = (end: number) => {
+      for (const item of filtered.slice(shown, end)) grid.append(renderSetCard(item, this.manifest.preview));
+      shown = grid.childElementCount;
+      countNotice.textContent = `共显示 ${filtered.length} 个测试集合，已加载 ${shown} 个`;
+      if (shown === filtered.length) more.remove();
+      else {
+        more.textContent = `再显示 ${Math.min(this.batchSize, filtered.length - shown)} 个题集`;
+        grid.after(more);
+      }
+    };
+    more.onclick = () => {
+      const first = shown;
+      appendBatch(shown + this.batchSize);
+      this.updateSearchUrl(shown);
+      grid.children[first]?.querySelector<HTMLElement>("a[href]")?.focus();
+    };
+    appendBatch(limit);
   }
 }
