@@ -115,6 +115,44 @@ export class QuestionsSurface {
     const container = document.createElement("div");
     container.className = "plw-quiz-question-browser";
 
+    if (this.targetQuestionId) {
+      this.filterMediaCleanup?.();
+      this.cardAbort.abort();
+      this.cardAbort = new AbortController();
+      this.root.append(container);
+      const back = document.createElement("a");
+      back.href = resolveSiteUrl("quiz/questions/");
+      back.textContent = "返回题库";
+      back.className = "md-button";
+      container.append(back);
+      const item = this.questions.find(q => q.id === this.targetQuestionId);
+      if (!item) {
+        const alert = document.createElement("p");
+        alert.setAttribute("role", "alert");
+        alert.textContent = "未在题库中找到指定题目：" + this.targetQuestionId;
+        container.append(alert);
+        return;
+      }
+      const share = document.createElement("button");
+      share.type = "button";
+      share.className = "md-button";
+      share.textContent = "复制单题链接";
+      share.onclick = async () => {
+        const href = new URL(back.href);
+        href.searchParams.set("q", item.id);
+        try {
+          await navigator.clipboard.writeText(href.href);
+          share.textContent = "链接已复制";
+        } catch {
+          window.prompt("请复制单题链接", href.href);
+        }
+      };
+      container.append(share);
+      this.appendCards(container, [item]);
+      this.focusTargetQuestion();
+      return;
+    }
+
     // Collect available filter options
     const allTopics = new Set<string>();
 
@@ -366,13 +404,6 @@ export class QuestionsSurface {
       return true;
     });
 
-    let notFoundBanner = "";
-    if (this.targetQuestionId && !this.questions.some(q => q.id === this.targetQuestionId)) {
-      notFoundBanner = `<div class="plw-quiz-error" role="alert"><p>未在题库中找到指定题目：<code>${escapeHtml(
-        this.targetQuestionId
-      )}</code></p></div>`;
-    }
-
     const filterBar = listContainer.parentElement?.querySelector<HTMLElement>(".plw-quiz-filter-bar");
     const filters: Array<[string, string]> = [];
     if (this.keyword) {
@@ -396,7 +427,6 @@ export class QuestionsSurface {
     if (moreSummary) moreSummary.textContent = advancedCount ? `更多筛选（${advancedCount}）` : "更多筛选";
 
     countNotice.innerHTML = `
-      ${notFoundBanner}
       <p class="plw-quiz-sets__count-notice" role="status">共检索到 <strong>${
         filtered.length
       }</strong> 道题目（全库共 ${this.questions.length} 道）</p>
@@ -471,11 +501,29 @@ export class QuestionsSurface {
       return;
     }
 
-    const targetIndex = filtered.findIndex(question => question.id === this.targetQuestionId);
-    if (this.pendingTargetFocus && targetIndex >= this.visibleLimit) {
-      this.visibleLimit = targetIndex + 1;
+    this.appendCards(listContainer, filtered.slice(0, this.visibleLimit));
+    if (filtered.length > this.visibleLimit) {
+      const loadMore = document.createElement("button");
+      loadMore.type = "button";
+      loadMore.className = "plw-quiz-btn--secondary plw-quiz-question-browser__load-more";
+      loadMore.textContent = `再显示 ${Math.min(10, filtered.length - this.visibleLimit)} 道题目`;
+      loadMore.addEventListener("click", () => {
+        const previousLimit = this.visibleLimit;
+        this.visibleLimit += 10;
+        this.appendCards(listContainer, filtered.slice(previousLimit, this.visibleLimit));
+        if (filtered.length > this.visibleLimit) {
+          loadMore.textContent = `再显示 ${Math.min(10, filtered.length - this.visibleLimit)} 道题目`;
+          listContainer.append(loadMore);
+        } else loadMore.remove();
+        const nextCard = listContainer.querySelectorAll<HTMLElement>(".plw-quiz-question-browser__card")[previousLimit];
+        nextCard?.focus();
+      });
+      listContainer.append(loadMore);
     }
-    for (const q of filtered.slice(0, this.visibleLimit)) {
+  }
+
+  private appendCards(listContainer: HTMLElement, items: Question[]): void {
+    for (const q of items) {
       const renderCard = (): HTMLElement => {
         const card = document.createElement("article");
         card.className = "plw-quiz-question-browser__card plw-quiz-question";
@@ -540,25 +588,12 @@ export class QuestionsSurface {
 
         const permalink = qHeader.querySelector<HTMLAnchorElement>(".plw-quiz-question-browser__permalink");
         permalink?.addEventListener("click", e => {
+          if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button !== 0) return;
           e.preventDefault();
-          this.targetQuestionId = q.id;
-          this.pendingTargetFocus = false;
+          e.stopPropagation();
+          if (this.targetQuestionId === q.id) return;
           window.history.pushState(null, "", permalinkUrl);
-          for (const el of Array.from(listContainer.querySelectorAll(".plw-quiz-question-browser__card"))) {
-            el.classList.remove("is-targeted");
-          }
-          card.classList.add("is-targeted");
-          card.scrollIntoView({ behavior: "smooth", block: "center" });
-          card.focus({ preventScroll: true });
-          if (navigator.clipboard) {
-            navigator.clipboard
-              .writeText(permalink.href)
-              .then(() => {
-                const notice = card.querySelector<HTMLElement>(".plw-quiz-question-browser__copy-status");
-                if (notice) notice.textContent = "链接已复制";
-              })
-              .catch(() => {});
-          }
+          this.handlePopState();
         });
         const copyStatus = document.createElement("span");
         copyStatus.className = "plw-quiz-question-browser__copy-status";
@@ -695,10 +730,16 @@ export class QuestionsSurface {
         <summary class="plw-quiz-solution-details__summary">
           <span class="plw-quiz-solution-details__title">📖 查看参考答案与考点解析</span>
         </summary>
-        <div class="plw-quiz-solution-details__body">
-          <div class="plw-quiz-solution-text">${q.solutionHtml || "<p>暂无文字解析</p>"}</div>
-        </div>
-      `;
+        `;
+        details.addEventListener("toggle", () => {
+          if (!details.open || details.querySelector(".plw-quiz-solution-details__body")) return;
+          const body = document.createElement("div");
+          body.className = "plw-quiz-solution-details__body";
+          body.innerHTML = `<div class="plw-quiz-solution-text">${q.solutionHtml || "<p>暂无文字解析</p>"}</div>`;
+          details.append(body);
+          hydrateAssets(body, [q], this.manifestUrl);
+          void typeset(body);
+        });
         card.append(details);
         card.append(tools);
 
@@ -711,28 +752,11 @@ export class QuestionsSurface {
 
         return card;
       };
-      listContainer.append(renderCard());
+      const card = renderCard();
+      listContainer.append(card);
+      hydrateAssets(card, [q], this.manifestUrl);
+      void typeset(card);
     }
-
-    if (filtered.length > this.visibleLimit) {
-      const loadMore = document.createElement("button");
-      loadMore.type = "button";
-      loadMore.className = "plw-quiz-btn--secondary plw-quiz-question-browser__load-more";
-      loadMore.textContent = `再显示 ${Math.min(10, filtered.length - this.visibleLimit)} 道题目`;
-      loadMore.addEventListener("click", () => {
-        const previousLimit = this.visibleLimit;
-        this.visibleLimit += 10;
-        this.updateList(listContainer, countNotice);
-        const nextCard = listContainer.querySelectorAll<HTMLElement>(".plw-quiz-question-browser__card")[previousLimit];
-        nextCard?.focus();
-      });
-      listContainer.append(loadMore);
-    }
-
-    hydrateAssets(listContainer, this.questions, this.manifestUrl);
-    typeset(listContainer);
-
-    this.focusTargetQuestion();
   }
 
   private showTrialError(card: HTMLElement, reason: string): void {
