@@ -20,3 +20,26 @@ test("permalinks mount one card independent of catalog position", async ({ page,
   await expect(page.getByRole("alert").filter({ hasText: "未在题库中找到" })).toBeVisible();
   await expect(page.locator(".plw-quiz-question-browser__card")).toHaveCount(0);
 });
+
+test("detail navigation follows the filtered sequence across batches and returns to the same list", async ({
+  page
+}) => {
+  await page.goto(base);
+  const input = page.locator("#plw-filter-keyword");
+  await input.fill("cmc-");
+  const cards = page.locator(".plw-quiz-question-browser__card");
+  await expect(cards).toHaveCount(10);
+  const first = await cards.first().elementHandle();
+  await page.locator(".plw-quiz-question-browser__load-more").click();
+  expect(await first!.evaluate(el => el.isConnected)).toBe(true);
+  const next = await cards.nth(10).getAttribute("data-question-id");
+  await cards.nth(9).locator(".plw-quiz-tools-more > summary").click();
+  await cards.nth(9).locator(".plw-quiz-question-browser__permalink").click();
+  await page.getByRole("button", { name: "下一题", exact: true }).click();
+  await expect(cards).toHaveCount(1);
+  await expect(cards).toHaveAttribute("data-question-id", next!);
+  await page.getByRole("link", { name: "返回题库", exact: true }).click();
+  await expect(input).toHaveValue("cmc-");
+  await expect(cards).toHaveCount(20);
+  await expect(cards.nth(9)).toBeFocused();
+});

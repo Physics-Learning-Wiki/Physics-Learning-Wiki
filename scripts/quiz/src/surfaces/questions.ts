@@ -1,3 +1,4 @@
+import { openDetail, readList, restoreCard, type BrowseHistory } from "../browse-history.js";
 import {
   loadManifest,
   loadQuestionCatalog,
@@ -40,6 +41,9 @@ export class QuestionsSurface {
   private selectedDifficulty = "all";
   private selectedCognitive = "all";
   private selectedStyle = "all";
+  private sourceList?: BrowseHistory;
+  private restore?: BrowseHistory;
+  private order: string[] = [];
   private visibleLimit = 10;
   private pendingTargetFocus = false;
   private filterMediaCleanup?: () => void;
@@ -83,6 +87,7 @@ export class QuestionsSurface {
       this.targetQuestionId = params.questionId;
       this.pendingTargetFocus = Boolean(params.questionId);
 
+      this.readContext();
       this.render();
       window.addEventListener("popstate", this.handlePopState, { signal: this.abort.signal });
     } catch (err) {
@@ -102,11 +107,33 @@ export class QuestionsSurface {
     this.root.innerHTML = "";
   }
 
+  private readContext(): void {
+    const data = readList(this.manifest.bankFingerprint, this.manifest.preview);
+    if (this.targetQuestionId) {
+      this.sourceList = data?.ids.includes(this.targetQuestionId) ? data : undefined;
+    } else if (data?.from === "questions" && data.filters) {
+      [
+        this.keyword,
+        this.selectedTopic,
+        this.selectedSubtopic,
+        this.selectedConcept,
+        this.selectedType,
+        this.selectedDifficulty,
+        this.selectedCognitive,
+        this.selectedStyle
+      ] = data.filters;
+      this.visibleLimit = Math.min(this.questions.length, Math.max(10, Number(data.limit) || 10));
+      this.restore = data;
+    }
+  }
+
   private handlePopState = (): void => {
+    if (!location.pathname.endsWith("/quiz/questions/")) return;
     const params = readQuestionsParameters();
     if (params.questionId === this.targetQuestionId) return;
     this.targetQuestionId = params.questionId;
     this.pendingTargetFocus = Boolean(params.questionId);
+    this.readContext();
     this.render();
   };
 
@@ -124,6 +151,18 @@ export class QuestionsSurface {
       back.href = resolveSiteUrl("quiz/questions/");
       back.textContent = "返回题库";
       back.className = "md-button";
+      back.addEventListener("click", e => {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button !== 0) return;
+        e.preventDefault();
+        e.stopPropagation();
+        if (this.sourceList) {
+          history.back();
+          return;
+        }
+        history.pushState(null, "", back.href);
+        this.handlePopState();
+      });
+      if (this.sourceList?.from === "library") back.textContent = "返回我的题库";
       container.append(back);
       const item = this.questions.find(q => q.id === this.targetQuestionId);
       if (!item) {
@@ -148,6 +187,28 @@ export class QuestionsSurface {
         }
       };
       container.append(share);
+      const ids = this.sourceList?.ids ?? this.questions.map(q => q.id);
+      const pos = ids.indexOf(item.id);
+      const nav = document.createElement("nav");
+      nav.className = "plw-quiz-actions";
+      nav.setAttribute("aria-label", "单题导航");
+      for (const offset of [-1, 1]) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "plw-quiz-btn--secondary";
+        btn.textContent = offset === 1 ? "下一题" : "上一题";
+        const id = ids[pos + offset];
+        btn.disabled = !id;
+        btn.onclick = () => {
+          const url = new URL(location.href);
+          url.searchParams.set("q", id);
+          history.replaceState(history.state, "", url);
+          this.handlePopState();
+        };
+        nav.append(btn);
+      }
+      nav.insertBefore(document.createTextNode(` ${pos + 1} / ${ids.length} `), nav.lastChild);
+      container.append(nav);
       this.appendCards(container, [item]);
       this.focusTargetQuestion();
       return;
@@ -253,7 +314,7 @@ export class QuestionsSurface {
 
     const more = filterBar.querySelector<HTMLDetailsElement>(".plw-quiz-filter-more")!;
     const compactMedia = window.matchMedia("(max-width: 700px)");
-    more.open = !compactMedia.matches;
+    more.open = this.restore?.expanded ?? !compactMedia.matches;
     this.filterMediaCleanup?.();
     const onCompactChange = (event: MediaQueryListEvent) => {
       more.open = !event.matches;
@@ -496,6 +557,7 @@ export class QuestionsSurface {
       });
     });
 
+    this.order = filtered.map(q => q.id);
     if (filtered.length === 0) {
       listContainer.innerHTML = `<div class="plw-quiz-empty"><p>没有找到符合当前筛选条件的题目，请尝试放宽筛选条件。</p></div>`;
       return;
@@ -592,7 +654,26 @@ export class QuestionsSurface {
           e.preventDefault();
           e.stopPropagation();
           if (this.targetQuestionId === q.id) return;
-          window.history.pushState(null, "", permalinkUrl);
+          openDetail(permalinkUrl, {
+            from: "questions",
+            bank: this.manifest.bankFingerprint,
+            preview: this.manifest.preview,
+            originId: q.id,
+            ids: this.order,
+            filters: [
+              this.keyword,
+              this.selectedTopic,
+              this.selectedSubtopic,
+              this.selectedConcept,
+              this.selectedType,
+              this.selectedDifficulty,
+              this.selectedCognitive,
+              this.selectedStyle
+            ],
+            scroll: window.scrollY,
+            limit: this.visibleLimit,
+            expanded: this.root.querySelector<HTMLDetailsElement>(".plw-quiz-filter-more")?.open
+          });
           this.handlePopState();
         });
         const copyStatus = document.createElement("span");
@@ -754,6 +835,10 @@ export class QuestionsSurface {
       };
       const card = renderCard();
       listContainer.append(card);
+      if (this.restore?.originId === q.id) {
+        restoreCard(card, this.restore);
+        this.restore = undefined;
+      }
       hydrateAssets(card, [q], this.manifestUrl);
       void typeset(card);
     }

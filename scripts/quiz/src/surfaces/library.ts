@@ -1,3 +1,4 @@
+import { openDetail, readList, restoreCard } from "../browse-history.js";
 import { createBackup, parseBackup, serializeBackup, MAX_BACKUP_FILE_BYTES } from "../backup.js";
 import { createAbortScope } from "../abort-scope.js";
 import { loadManifest, loadQuestionCatalog, resolveSiteUrl } from "../data.js";
@@ -435,10 +436,42 @@ export class LibrarySurface {
     const list = document.createElement("div");
     list.className = "plw-quiz-library__list";
 
+    const origin = this.manifest && readList(this.manifest.bankFingerprint, this.manifest.preview);
+    const ids = available.map(q => q.id);
     for (const [id] of filtered.slice(0, 100)) {
       const card = document.createElement("article");
       card.className = "plw-quiz-library__card plw-quiz-question";
       card.id = `library-${id}`;
+      if (origin?.from === "library" && origin.originId === id) {
+        card.tabIndex = -1;
+        restoreCard(card, origin);
+      }
+      card.addEventListener("click", event => {
+        const link = (event.target as Element).closest<HTMLAnchorElement>("a[href]");
+        if (
+          !this.manifest ||
+          !link ||
+          link.href !== new URL(permalinkUrl, location.href).href ||
+          event.ctrlKey ||
+          event.metaKey ||
+          event.shiftKey ||
+          event.altKey ||
+          event.button !== 0
+        )
+          return;
+        event.preventDefault();
+        event.stopPropagation();
+        openDetail(link.href, {
+          from: "library",
+          bank: this.manifest.bankFingerprint,
+          preview: this.manifest.preview,
+          ids,
+          originId: id,
+          scroll: window.scrollY
+        });
+        // Different document: let the new entry mount its own article.
+        location.reload();
+      });
 
       // Card Header
       const cardHeader = document.createElement("div");
