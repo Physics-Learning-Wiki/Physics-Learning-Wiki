@@ -20,10 +20,9 @@ test("Mermaid loads locally only on its feature page and survives instant naviga
     }
   });
   page.on("pageerror", error => runtimeErrors.push(error.message));
-  const mermaidBundleRequested = page.waitForRequest(request => request.url().includes("/features/mermaid.js"));
 
   const sitemapReady = page.waitForResponse(response => new URL(response.url()).pathname.endsWith("/sitemap.xml"));
-  await page.goto(`${basePath}intro/about/`);
+  await page.goto(`${basePath}intro/about/`, { waitUntil: "domcontentloaded" });
   await sitemapReady;
   expect(mermaidRequests).toEqual([]);
 
@@ -35,7 +34,8 @@ test("Mermaid loads locally only on its feature page and survives instant naviga
   }, mechanicsUrl);
   await expect(page).toHaveURL(/\/Physics-Learning-Wiki\/mechanics\/$/);
   await expect(page.locator("article [data-plw-mermaid-source]").first()).toBeAttached();
-  expect(mermaidRequests.filter(url=>url.includes("/features/mermaid.js"))).toHaveLength(0);
+  expect(mermaidRequests.filter(url => url.includes("/features/mermaid.js"))).toHaveLength(0);
+  const mermaidBundleRequested = page.waitForRequest(request => request.url().includes("/features/mermaid.js"));
   await page.locator("article [data-plw-mermaid-source]").first().scrollIntoViewIfNeeded();
   await mermaidBundleRequested;
 
@@ -65,11 +65,13 @@ test("Mermaid loads locally only on its feature page and survives instant naviga
     await expect(diagrams).toHaveCount(sourceCount);
   }
 
-  await page.goBack();
-  await expect(page).toHaveURL(/\/Physics-Learning-Wiki\/intro\/about\/$/);
-  await page.goForward();
+  await page.goBack({ waitUntil: "domcontentloaded" });
+  // Material updates the fragment as the reader scrolls through headings.
+  await expect.poll(() => new URL(page.url()).pathname).toBe(basePath + "intro/about/");
+  await expect(sources).toHaveCount(0);
+  await page.goForward({ waitUntil: "domcontentloaded" });
+  await expect.poll(() => new URL(page.url()).pathname).toBe(basePath + "mechanics/");
   await sources.first().scrollIntoViewIfNeeded();
-  await expect(page).toHaveURL(/\/Physics-Learning-Wiki\/mechanics\/$/);
   await expect(diagrams).toHaveCount(sourceCount);
   expect(mermaidRequests.filter(url => url.includes("/features/mermaid.js"))).toHaveLength(1);
   expect(mermaidErrors).toEqual([]);
