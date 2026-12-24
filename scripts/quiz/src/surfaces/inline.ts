@@ -13,7 +13,7 @@ import {
 } from "../question-renderer.js";
 import { newSeed } from "../random.js";
 import { selectSetQuestions } from "../selection.js";
-import { createSession, generateSessionId } from "../session.js";
+import { createSession, generateSessionId, inspectSessionStatus } from "../session.js";
 import { QuizStore } from "../storage.js";
 import { createQuestionTools } from "../question-tools.js";
 import type {
@@ -41,6 +41,8 @@ export class InlineSurface {
   private submitted = false;
   private attemptSaved = false;
   private store!: QuizStore;
+  private taxonomy?: TaxonomyCatalog;
+  private restoreMessage = "";
   private session?: Session;
   private uncertain: Record<string, boolean> = {};
   private saveQueue: Promise<void> = Promise.resolve();
@@ -95,13 +97,71 @@ export class InlineSurface {
       }
 
       if (this.abort.signal.aborted) return;
-      this.questions = selectSetQuestions(this.bundle, this.seed, taxonomy);
+      this.taxonomy = taxonomy;
+      this.restoreOrPrepare();
       this.epoch = this.store.read().profileEpoch;
       this.render();
     } catch (err) {
       if (this.abort.signal.aborted) return;
       this.renderNotice(`自测加载失败：${err instanceof Error ? err.message : String(err)}`, "error");
     }
+  }
+
+  private restoreOrPrepare(): void {
+    const source = { type: "set" as const, id: this.bundle.set.id };
+    const pageId = this.root.dataset.pageId;
+    const previous =
+      pageId &&
+      this.store
+        .getActiveSessions(source)
+        .filter(
+          s =>
+            s.context?.surface === "inline" &&
+            s.context.pageId === pageId &&
+            s.state === "active" &&
+            [s.answers, s.locked, s.uncertain, s.committedResults].some(fields => Object.keys(fields).length)
+        )
+        .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))[0];
+    if (previous) {
+      const questions = selectSetQuestions(this.bundle, previous.seed, this.taxonomy);
+      const status = inspectSessionStatus(
+        [previous],
+        source,
+        previous.seed,
+        this.bundle.bankFingerprint,
+        this.bundle.selectionAlgorithmVersion,
+        questions
+      );
+      if (status.status === "restorable" && !previous.submittedAt) {
+        this.seed = previous.seed;
+        this.sessionId = previous.sessionId;
+        this.questions = questions;
+        this.session = previous;
+        this.started = true;
+        this.answers = structuredClone(previous.answers);
+        this.locked = { ...previous.locked };
+        this.uncertain = { ...previous.uncertain };
+        this.index = previous.currentIndex;
+        this.restoreMessage = "已恢复上次未完成的自测。";
+        return;
+      }
+      this.restoreMessage = "上次进度已保留，当前题组无法直接续答。";
+    }
+    this.questions = selectSetQuestions(this.bundle, this.seed, this.taxonomy);
+  }
+
+  private restart(): void {
+    this.seed = newSeed();
+    this.sessionId = generateSessionId();
+    this.restoreMessage = "";
+    this.answers = {};
+    this.locked = {};
+    this.uncertain = {};
+    this.submitted = this.attemptSaved = this.started = this.dirty = false;
+    this.session = undefined;
+    this.index = 0;
+    this.questions = selectSetQuestions(this.bundle, this.seed, this.taxonomy);
+    this.render();
   }
 
   // Serialize creation, edits and grading. Keep only the most recent edit
@@ -193,7 +253,9 @@ export class InlineSurface {
     container.className = "plw-quiz-inline";
 
     const title = this.root.dataset.title || this.bundle.set.title;
-    const runnerUrl = `${resolveSiteUrl("quiz/play/")}?set=${encodeURIComponent(this.bundle.set.id)}`;
+    const runnerUrl = `${resolveSiteUrl("quiz/play/")}?set=${encodeURIComponent(
+      this.bundle.set.id
+    )}&seed=${encodeURIComponent(this.seed)}`;
 
     // 1. Draft banner if preview
     if (this.bundle.preview && this.bundle.set.status === "draft") {
@@ -214,6 +276,30 @@ export class InlineSurface {
         )}" target="_blank" rel="noopener">全屏作答 ↗</a>
       </div>
     `;
+    if (this.restoreMessage) {
+      const notice = document.createElement("p");
+      notice.setAttribute("role", "status");
+      notice.textContent = this.restoreMessage;
+      header.append(notice);
+    }
+    container.addEventListener("click", event => {
+      const link = (event.target as Element).closest<HTMLAnchorElement>("a[href]");
+      if (
+        !link ||
+        link.getAttribute("href") !== runnerUrl ||
+        event.ctrlKey ||
+        event.metaKey ||
+        event.shiftKey ||
+        event.altKey
+      )
+        return;
+      event.preventDefault();
+      event.stopPropagation();
+      void this.enqueue(async () => {
+        if (this.started && !this.attemptSaved && !(await this.persist())) return;
+        if (!this.abort.signal.aborted) window.location.assign(link.href);
+      });
+    });
     container.append(header);
     const licenseNotice = renderLicenseNotice(this.bundle.set, "题集编排");
     if (licenseNotice) container.append(licenseNotice);
@@ -395,27 +481,20 @@ export class InlineSurface {
       }</div>
       `;
 
-      const restartBtn = document.createElement("button");
-      restartBtn.type = "button";
-      restartBtn.className = "plw-quiz-btn--secondary plw-quiz-btn--sm";
-      restartBtn.textContent = "重新自测";
-      restartBtn.addEventListener("click", async () => {
-        this.seed = newSeed();
-        this.sessionId = generateSessionId();
-        this.answers = {};
-        this.locked = {};
-        this.submitted = false;
-        this.attemptSaved = false;
-        this.session = undefined;
-        this.uncertain = {};
-        this.dirty = this.started = false;
-        this.index = 0;
-        this.render();
-      });
-      resultsBar.append(restartBtn);
       footer.append(resultsBar);
     }
 
+    const restartBtn = document.createElement("button");
+    restartBtn.type = "button";
+    restartBtn.className = "plw-quiz-btn--secondary";
+    restartBtn.textContent = "重新自测";
+    restartBtn.onclick = () => {
+      void this.enqueue(async () => {
+        if (this.started && !this.attemptSaved && !(await this.persist())) return;
+        if (!this.abort.signal.aborted) this.restart();
+      });
+    };
+    footer.append(restartBtn);
     container.append(footer);
     this.root.append(container);
     hydrateAssets(container, this.questions, this.manifestUrl);
@@ -530,6 +609,7 @@ export class InlineSurface {
       return false;
     }
     this.attemptSaved = true;
+    this.restoreMessage = "";
     return true;
   }
 

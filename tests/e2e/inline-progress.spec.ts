@@ -22,3 +22,20 @@ test("reading does not start practice and the first mark saves once", async ({ p
     .poll(() => sessions(page))
     .toMatchObject([{ uncertain: expect.any(Object), sessionRevision: expect.any(Number) }]);
 });
+
+test("an inline session resumes by page and seed without starting a second session", async ({ page }) => {
+  await page.goto(path, { waitUntil: "domcontentloaded" });
+  await page.getByLabel("标记存疑").first().check();
+  await expect.poll(() => sessions(page)).toHaveLength(1);
+  const [saved] = (await sessions(page)) as { seed: string }[];
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await expect(page.getByLabel("标记存疑").first()).toBeChecked();
+  await expect(page.locator(".plw-quiz-inline__runner-link")).toHaveAttribute("href", new RegExp("seed=" + saved.seed));
+  await page.locator(".plw-quiz-inline__runner-link").click();
+  await expect(page.locator(".plw-quiz-question")).toBeVisible();
+  expect(await sessions(page)).toHaveLength(1);
+  await page.goto(path, { waitUntil: "domcontentloaded" });
+  await page.getByRole("button", { name: "重新自测", exact: true }).click();
+  await expect(page.getByLabel("标记存疑").first()).not.toBeChecked();
+  expect(await sessions(page)).toHaveLength(1);
+});
