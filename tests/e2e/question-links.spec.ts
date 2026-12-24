@@ -43,3 +43,16 @@ test("detail navigation follows the filtered sequence across batches and returns
   await expect(cards).toHaveCount(20);
   await expect(cards.nth(9)).toBeFocused();
 });
+
+for (const asset of ["**/features/quiz.js", "**/css/quiz.css*", "**/question-bank/manifest.json"]) {
+  test("failed quiz load has a retry and escape route: " + asset, async ({ page }) => {
+    await page.route(asset, r => r.abort());
+    await page.goto(base);
+    await expect(page.getByRole("link", { name: "返回小测首页", exact: true })).toBeVisible();
+    const retry = page.getByRole("button", { name: "重新加载", exact: true });
+    await expect(retry).toBeVisible();
+    await page.unroute(asset);
+    await retry.click();
+    await expect(page.locator(".plw-quiz-question-browser__card").first()).toBeVisible();
+  });
+}

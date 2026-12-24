@@ -1,7 +1,7 @@
 import { openDetail, readList, restoreCard } from "../browse-history.js";
 import { createBackup, parseBackup, serializeBackup, MAX_BACKUP_FILE_BYTES } from "../backup.js";
 import { createAbortScope } from "../abort-scope.js";
-import { loadManifest, loadQuestionCatalog, resolveSiteUrl } from "../data.js";
+import { loadManifest, offerRetry, loadQuestionCatalog, resolveSiteUrl } from "../data.js";
 import { typeset } from "../math.js";
 import { escapeHtml, hydrateAssets, renderQuestionStem } from "../question-renderer.js";
 import { createQuestionTools } from "../question-tools.js";
@@ -160,6 +160,7 @@ export class LibrarySurface {
     ]
       .filter(Boolean)
       .join(" ");
+    if (this.catalogError) offerRetry(shell);
     if (notice) {
       const note = document.createElement("div");
       note.className = "plw-quiz-notice plw-quiz-library__notice";

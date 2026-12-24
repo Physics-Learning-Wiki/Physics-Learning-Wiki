@@ -75,3 +75,15 @@ export async function loadQuestionCatalog(
 ): Promise<Question[]> {
   return await fetchJson<Question[]>(new URL(relative, manifestUrl), signal);
 }
+
+export function offerRetry(root: HTMLElement): void {
+  const retry = document.createElement("button");
+  retry.type = "button";
+  retry.className = "md-button";
+  retry.textContent = "重新加载";
+  retry.onclick = () => window.location.reload();
+  const home = document.createElement("a");
+  home.href = resolveSiteUrl("quiz/");
+  home.textContent = "返回小测首页";
+  root.append(retry, home);
+}

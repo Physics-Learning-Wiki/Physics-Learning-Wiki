@@ -306,6 +306,19 @@ export function createFeatureRuntime(options: RuntimeOptions) {
         }
       }
     } catch (error) {
+      if (name === "quiz" && isCurrent(page, epoch)) {
+        const status = root.querySelector?.(".plw-quiz-pending [role=status]");
+        if (status) {
+          status.setAttribute("role", "alert");
+          status.textContent = "小测组件加载失败，请检查网络后重试。";
+          const retry = options.document.createElement("button");
+          retry.className = "md-button";
+          retry.type = "button";
+          retry.textContent = "重新加载";
+          retry.onclick = () => options.document.defaultView?.location.reload();
+          status.after(retry);
+        }
+      }
       if (!page.controller.signal.aborted) reportError(`PLW feature "${name}" failed to mount`, error);
     }
   };

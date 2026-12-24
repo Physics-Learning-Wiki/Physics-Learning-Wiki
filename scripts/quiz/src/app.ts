@@ -1,5 +1,6 @@
 import {
   loadManifest,
+  offerRetry,
   loadQuestionCatalog,
   loadSetBundle,
   loadSetCatalog,
@@ -571,9 +572,10 @@ class QuizApp {
       <div class="plw-quiz-error" role="alert">
         <h2>无法开始小测</h2>
         <p>${escapeHtml(message)}</p>
-        <p><a class="plw-quiz-landing__btn" href="${resolveSiteUrl("quiz/")}">返回小测首页</a></p>
+
       </div>
     `;
+    offerRetry(this.root);
   }
 
   private renderStaleSetNotice(source: QuizSource, reason: string, session: Session): void {

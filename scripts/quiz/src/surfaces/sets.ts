@@ -1,4 +1,4 @@
-import { loadManifest, loadSetCatalog, loadTaxonomyCatalog, resolveSiteUrl } from "../data.js";
+import { loadManifest, offerRetry, loadSetCatalog, loadTaxonomyCatalog, resolveSiteUrl } from "../data.js";
 import { createAbortScope } from "../abort-scope.js";
 import { escapeHtml } from "../question-renderer.js";
 import { renderSetCard } from "./set-card.js";
@@ -70,6 +70,7 @@ export class SetsSurface {
       this.root.innerHTML = `<div class="plw-quiz-error" role="alert"><h2>加载测试目录失败</h2><p>${escapeHtml(
         err instanceof Error ? err.message : String(err)
       )}</p></div>`;
+      offerRetry(this.root);
     }
   }
 

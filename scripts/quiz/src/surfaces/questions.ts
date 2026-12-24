@@ -1,6 +1,7 @@
 import { openDetail, readList, restoreCard, type BrowseHistory } from "../browse-history.js";
 import {
   loadManifest,
+  offerRetry,
   loadQuestionCatalog,
   loadTaxonomyCatalog,
   readQuestionsParameters,
@@ -95,6 +96,7 @@ export class QuestionsSurface {
       this.root.innerHTML = `<div class="plw-quiz-error" role="alert"><h2>加载题库失败</h2><p>${escapeHtml(
         err instanceof Error ? err.message : String(err)
       )}</p></div>`;
+      offerRetry(this.root);
     }
   }
 

@@ -21,7 +21,7 @@
 #plw-quiz-root {
   max-width: 100%;
   margin: 0;
-  min-height: 350px;
+  min-height: max(350px, 85svh);
 }
 
 /* 隐藏右侧无意义的二级目录栏，释放可用阅读宽度 */
@@ -2905,3 +2905,19 @@ legend.plw-quiz-choice-group__legend,
 .plw-quiz-library select {
   max-width: 100%;
 }
+
+/* Keep the footer below the first controls during module and data loading. */
+#plw-quiz-sets-root, #plw-quiz-questions-root { min-height: 72svh; }
+#plw-quiz-library-root { min-height: 60svh; }
+.plw-quiz-pending { padding: 1rem 0; }
+.plw-quiz-pending::after {
+  display: block;
+  content: "";
+  margin-top: 1rem;
+  height: 9rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .5rem;
+  background: var(--md-code-bg-color);
+}
+.plw-quiz-pending:has([role="alert"])::after { display: none; }
+.plw-quiz-pending button, .plw-quiz-error button { margin: .4rem; }
