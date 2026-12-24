@@ -224,3 +224,18 @@ test("404 retains working search and is excluded from its own results on mobile"
     expect(href).toContain("/Physics-Learning-Wiki/");
   }
 });
+
+test("header search never overwrites question IDs or library filters", async ({ page }) => {
+  for (const target of ["quiz/questions/?q=mech-dyn-newton-0002", "quiz/library/?view=saved&q=force"]) {
+    await page.goto(basePath + target);
+    const before = page.url();
+    await page.locator(".md-search__input").fill("牛顿");
+    await expect(page.locator(".md-search-result__meta")).toContainText("已显示");
+    await page.keyboard.press("Escape");
+    expect(page.url()).toBe(before);
+    await page.reload();
+    expect(page.url()).toBe(before);
+    if (target.includes("questions"))
+      await expect(page.locator(".is-targeted")).toHaveAttribute("data-question-id", "mech-dyn-newton-0002");
+  }
+});

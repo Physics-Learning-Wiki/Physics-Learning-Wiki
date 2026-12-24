@@ -190,11 +190,15 @@ export function mountSearch(
     return pagefindPromise;
   };
 
+  // Material keeps the header alive while swapping articles. Check the
+  // current surface for every write, including resets and debounced input.
+  const ownsQuery = () => !document.querySelector("#plw-quiz-questions-root, #plw-quiz-library-root");
   const updateQueryUrl = (query: string) => {
+    if (!ownsQuery()) return;
     const url = new URL(document.defaultView?.location.href ?? document.baseURI);
     if (query) url.searchParams.set("q", query);
     else url.searchParams.delete("q");
-    document.defaultView?.history.replaceState(null, "", url.href);
+    document.defaultView?.history.replaceState(document.defaultView.history.state, "", url.href);
   };
 
   const more = document.createElement("button");
@@ -398,8 +402,7 @@ export function mountSearch(
     { signal }
   );
 
-  const isQuizSurfaceWithQuery = Boolean(document.querySelector("#plw-quiz-questions-root, #plw-quiz-library-root"));
-  const initialQuery = isQuizSurfaceWithQuery
+  const initialQuery = !ownsQuery()
     ? null
     : new URL(document.defaultView?.location.href ?? document.baseURI).searchParams.get("q");
   if (initialQuery) {
