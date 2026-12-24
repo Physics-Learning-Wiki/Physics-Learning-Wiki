@@ -108,7 +108,7 @@ test("taxonomy failure leaves both catalogs and their other filters usable", asy
   }
 });
 
-test("set catalog appends batches and remembers the visible range", async ({ page }) => {
+test("set catalog appends batches and remembers the visible range", async ({ page, request }) => {
   await page.goto(base + "sets/");
   const cards = page.locator(".plw-quiz-landing__card");
   await expect(cards).toHaveCount(16);
@@ -118,4 +118,18 @@ test("set catalog appends batches and remembers the visible range", async ({ pag
   await expect(cards).toHaveCount(32);
   await page.locator("#plw-btn-reset-sets-filters").click();
   await expect(cards).toHaveCount(16);
+
+  const bank = "/Physics-Learning-Wiki/_generated/question-bank/";
+  const manifest = await (await request.get(bank + "manifest.json")).json();
+  const sets: { id: string; title: string; status: string; runnable: boolean }[] = await (
+    await request.get(bank + manifest.catalogs.sets)
+  ).json();
+  const published = sets.filter(s => s.status === "published");
+  for (let i = 16; i < published.length; i += 16) await page.locator(".plw-quiz-sets-more").press("Enter");
+  await expect(cards).toHaveCount(published.length);
+  await expect(page.locator(".plw-quiz-sets-more")).toHaveCount(0);
+  const links = await cards
+    .locator("a.plw-quiz-landing__btn")
+    .evaluateAll(anchors => anchors.map(a => new URL((a as HTMLAnchorElement).href).searchParams.get("set")));
+  expect(links).toEqual(published.filter(s => s.runnable).map(s => s.id));
 });
