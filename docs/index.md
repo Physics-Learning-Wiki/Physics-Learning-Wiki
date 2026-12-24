@@ -4,14 +4,20 @@ description: Physics Learning Wiki 是面向物理爱好者与大学本科生的
 status: stable
 ---
 
-## 欢迎来到 **Physics Learning Wiki**！[![GitHub stars](https://img.shields.io/github/stars/Physics-Learning-Wiki/Physics-Learning-Wiki.svg?style=social&label=Stars)](https://github.com/Physics-Learning-Wiki/Physics-Learning-Wiki)
+## 欢迎来到 **Physics Learning Wiki**！[![GitHub stars](https://img.shields.io/github/stars/Physics-Learning-Wiki/Physics-Learning-Wiki.svg?style=social&label=Stars){ width="86" height="20" }](https://github.com/Physics-Learning-Wiki/Physics-Learning-Wiki)
 
 ![物理术语和符号拼成的 PL Wiki](images/pl-wiki-word-cloud.webp#only-light){ width="2864" height="664" loading="lazy" }
 ![物理术语和符号拼成的 PL Wiki](images/pl-wiki-word-cloud-dark.webp#only-dark){ width="2864" height="664" loading="lazy" style="background: transparent; filter: none" }
 
 这里汇集面向物理爱好者与大学本科生的物理知识、学习笔记和参考资料，内容仍在持续建设中．
 
-按学科浏览下方内容，或使用页眉搜索查找具体概念、公式与章节．
+按学科浏览，或用页眉搜索概念、公式与章节．
+
+<div class="plw-shortcuts" markdown>
+
+[学习路线](intro/roadmap.md) [课程路线](courses/index.md) [知识小测](quiz/index.md)
+
+</div>
 
 <span id="建议先从这里开始" class="plw-title-anchor"></span>
 
@@ -20,7 +26,7 @@ status: stable
 
 ## 学科内容
 
-<div class="grid cards" markdown>
+<div class="grid cards plw-subjects" markdown>
 
 -   <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15.6 5.29c-1.1-.1-2.07.71-2.17 1.82L13.18 10H16v2h-3l-.44 5.07a3.986 3.986 0 0 1-4.33 3.63 4 4 0 0 1-3.06-1.87l1.5-1.5c.24.74.9 1.31 1.73 1.38 1.1.1 2.07-.71 2.17-1.82L11 12H8v-2h3.17l.27-3.07c.19-2.2 2.13-3.83 4.33-3.63 1.31.11 2.41.84 3.06 1.87l-1.5 1.5c-.24-.74-.9-1.31-1.73-1.38"/></svg></span>**[数学工具](math/index.md)**
 
@@ -64,7 +70,7 @@ status: stable
 
 ## 工具与参考
 
-<div class="grid cards" markdown>
+<div class="grid cards plw-subjects" markdown>
 
 -   <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 22a3 3 0 0 1-3-3c0-.6.18-1.16.5-1.63L9 7.81V6a1 1 0 0 1-1-1V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1v1.81l5.5 9.56c.32.47.5 1.03.5 1.63a3 3 0 0 1-3 3zm-1-3a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1c0-.21-.07-.41-.18-.57l-2.29-3.96L14 17l-5.07-5.07-3.75 6.5c-.11.16-.18.36-.18.57m8-9a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1"/></svg></span>**[实验物理](experiment/index.md)**
 

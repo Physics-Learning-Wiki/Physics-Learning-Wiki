@@ -44,11 +44,22 @@ test("mobile subject links and course references are readable without horizontal
   await expect(page.locator('[id="参考系与坐标系reference-frames-and-coordinate-systems"]')).toBeAttached();
 });
 
-test("all three Newton law statements are visible without opening details", async ({page})=>{
-  await page.goto(base+"mechanics/dynamics/newton-laws/");
-  const statements=page.locator("article h3").filter({hasText:/^表述/});
+test("all three Newton law statements are visible without opening details", async ({ page }) => {
+  await page.goto(base + "mechanics/dynamics/newton-laws/");
+  const statements = page.locator("article h3").filter({ hasText: /^表述/ });
   await expect(statements).toHaveCount(3);
-  for(const heading of await statements.all()){
+  for (const heading of await statements.all()) {
     await expect(heading.locator("xpath=following-sibling::*[1]/strong")).toBeVisible();
   }
+});
+
+test("mobile learners reach the first lesson from the middle of a card", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(base);
+  await expect(page.locator(".plw-shortcuts a")).toHaveCount(3);
+  await page.locator(".plw-subjects li").filter({ hasText: "经典力学" }).first().click();
+  const start = page.getByRole("link", { name: "运动学基础概念", exact: true });
+  await expect(start).toBeInViewport();
+  await start.click();
+  await expect(page).toHaveURL(/kinematics\/basic-concepts\//);
 });

@@ -247,3 +247,28 @@ button.md-header__button, button.md-search__icon { background: none; border: 0; 
   overflow-x: auto;
   padding-block: .15em;
 }
+
+/* Reading shortcuts retain the original chapter order and a single link per card. */
+.plw-shortcuts p { display: flex; flex-wrap: wrap; gap: .35rem; }
+.md-typeset .plw-shortcuts a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .15rem .55rem;
+  border-radius: .3rem;
+  background: var(--md-code-bg-color);
+  font-weight: 600;
+}
+.plw-subjects li { position: relative; }
+.plw-subjects li a::after { content: ""; position: absolute; inset: 0; }
+.plw-subjects li:focus-within { outline: 2px solid var(--md-typeset-a-color); }
+@media (max-width: 599px) {
+  .md-typeset .plw-reading-map table:not([class]) { display: block !important; border: none; }
+  .plw-reading-map thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .plw-reading-map tbody, .plw-reading-map tr { display: block; }
+  .plw-reading-map tr { padding: .65rem; border-bottom: 1px solid var(--md-default-fg-color--lightest); }
+  .md-typeset .plw-reading-map table:not([class]) td { display: block; padding: .25rem 0; border: 0; }
+  .plw-reading-map td:first-child { font-size: .85rem; }
+  .plw-reading-map td:nth-child(3) { color: var(--md-default-fg-color--light); }
+  .plw-reading-map a { display: inline-block; padding-block: .22rem; }
+}

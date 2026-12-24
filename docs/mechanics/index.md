@@ -8,11 +8,9 @@ description: 经典力学知识模块导引与内容看板，梳理运动学、�
 
 **经典力学（Classical Mechanics）** 是物理学中最古老、最基础的基石领域，主要研究宏观物体在相互作用下的运动与动力学规律．其核心思想与数学方法（微积分、矢量分析、微分方程、变分法）贯穿于整个物理学大厦．
 
-学完相关章节后，可用[中山大学力学期末真题](../courses/sysu-mechanics-exams.md#普通物理力学)选卷自测．
-
-??? note "补充说明"
-    大学《理论力学》跟课导引
-    如果你正在学习大学本科二年级的专业必修课《理论力学》，建议直接访问 **[理论力学课程路线](../courses/theoretical-mechanics.md)**．该路线按高校教学大纲组织，将数学工具、质点系与刚体动力学、达朗贝尔原理与分析力学体系按教学进度串联，更贴合课程学习需求．
+-   初学力学，从[运动学基础概念](./kinematics/basic-concepts.md)开始，先练习选取研究对象，再用位置变化描述运动．
+-   正在跟课，可按[理论力学课程路线](../courses/theoretical-mechanics.md)查找约束、虚功和拉格朗日方程等内容．
+-   复习备考，可用[中山大学力学期末真题](../courses/sysu-mechanics-exams.md#普通物理力学)选卷自测．
 
 ***
 
@@ -44,15 +42,19 @@ description: 经典力学知识模块导引与内容看板，梳理运动学、�
 
 Wiki 的力学模块严格按照物理知识体系组织，下表展示了当前各子模块的建设状态与推荐阅读指引：
 
+<div class="plw-reading-map" markdown>
+
 | 知识模块      | 包含子章节                                                                                                                                                                                                                                                                                                                                 | 成熟度                   | 学习重点与导引                                |
 | :-------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :-------------------- | :------------------------------------- |
-| **质点运动学** | [基础概念](./kinematics/basic-concepts.md)·[参考系与坐标系](./kinematics/reference-frames.md)·[直线运动](./kinematics/linear-motion.md)·[匀变速运动](./kinematics/uniformly-accelerated-motion.md)·[抛体运动](./kinematics/projectile-motion.md)                                                                                                              | **`status: review`**  | 矢径、速度与加速度矢量定义，平面极坐标与自然坐标系，相对运动与速度合成    |
-| **质点动力学** | [力的概念](./dynamics/force-concepts.md)·[牛顿运动定律](./dynamics/newton-laws.md)·[惯性力与转动系](./dynamics/inertial-force.md)·[动量与能量](./dynamics/momentum-energy.md)·[质点系动力学](./dynamics/system-of-particles.md)                                                                                                                                   | **`status: review`**  | 受力分析与动力学微分方程求解、非惯性系中科里奥利力、三大守恒定律与质心系   |
-| **刚体力学**  | [力矩与角动量](./rigid-body/torque-angular-momentum.md)·[转动惯量](./rigid-body/moment-of-inertia.md)·[刚体运动](./rigid-body/rigid-body.md)·[角动量守恒](./rigid-body/angular-momentum-conservation.md)·[复摆](./rigid-body/compound-pendulum.md)                                                                                                         | **`status: review`**  | 定轴转动微分方程、转动动能、平行轴与垂直轴定理、角动量守恒应用        |
-| **振动与波**  | [总览](./oscillation-wave/oscillation-wave.md)·[线性振动](./oscillation-wave/linear-oscillation.md)·[振动的合成](./oscillation-wave/superposition.md)·[非线性振动](./oscillation-wave/nonlinear.md)·[简谐波](./oscillation-wave/harmonic-wave.md)·[介质中的波](./oscillation-wave/wave-in-continuous-medium.md)·[多普勒效应](./oscillation-wave/doppler-effect.md) | **`status: review`**  | 阻尼与受迫振动共振、相位与旋转矢量法、机械波波动方程与能量传输        |
-| **引力与天体** | [万有引力与天体物理](./gravitation.md)                                                                                                                                                                                                                                                                                                         | **`status: planned`** | 开普勒定律推导、二体问题简化为有效单体势、引力势能              |
-| **流体力学**  | [流体力学基础](./fluid.md)                                                                                                                                                                                                                                                                                                                  | **`status: planned`** | 连续性方程、理想流体伯努利方程、黏性流体与雷诺数               |
-| **分析力学** | [导读](./analytical/index.md) · [约束与广义坐标](./analytical/constraints-generalized-coordinates.md) · [虚功](./analytical/virtual-work.md) · [达朗贝尔原理](./analytical/dalembert-principle.md) · [拉格朗日方程](./analytical/lagrangian.md) · [建模实例](./analytical/lagrangian-modeling.md) · [耗散](./analytical/nonconservative-forces.md) · [小振动](./analytical/small-oscillations.md) · [简正模](./analytical/normal-modes.md) · [双摆模态](./analytical/double-pendulum-modes.md) · [哈密顿力学](./analytical/hamiltonian.md) | 导论与小振动正文已提供；哈密顿体系为 `planned` | 从约束、虚位移进入拉格朗日建模，再通过二次近似求简正模与实际运动 |
+| **质点运动学** | [基础概念](./kinematics/basic-concepts.md)·[参考系与坐标系](./kinematics/reference-frames.md)·[直线运动](./kinematics/linear-motion.md)·[匀变速运动](./kinematics/uniformly-accelerated-motion.md)·[抛体运动](./kinematics/projectile-motion.md)                                                                                                              | 审校中  | 矢径、速度与加速度矢量定义，平面极坐标与自然坐标系，相对运动与速度合成    |
+| **质点动力学** | [力的概念](./dynamics/force-concepts.md)·[牛顿运动定律](./dynamics/newton-laws.md)·[惯性力与转动系](./dynamics/inertial-force.md)·[动量与能量](./dynamics/momentum-energy.md)·[质点系动力学](./dynamics/system-of-particles.md)                                                                                                                                   | 审校中  | 受力分析与动力学微分方程求解、非惯性系中科里奥利力、三大守恒定律与质心系   |
+| **刚体力学**  | [力矩与角动量](./rigid-body/torque-angular-momentum.md)·[转动惯量](./rigid-body/moment-of-inertia.md)·[刚体运动](./rigid-body/rigid-body.md)·[角动量守恒](./rigid-body/angular-momentum-conservation.md)·[复摆](./rigid-body/compound-pendulum.md)                                                                                                         | 审校中  | 定轴转动微分方程、转动动能、平行轴与垂直轴定理、角动量守恒应用        |
+| **振动与波**  | [总览](./oscillation-wave/oscillation-wave.md)·[线性振动](./oscillation-wave/linear-oscillation.md)·[振动的合成](./oscillation-wave/superposition.md)·[非线性振动](./oscillation-wave/nonlinear.md)·[简谐波](./oscillation-wave/harmonic-wave.md)·[介质中的波](./oscillation-wave/wave-in-continuous-medium.md)·[多普勒效应](./oscillation-wave/doppler-effect.md) | 审校中  | 阻尼与受迫振动共振、相位与旋转矢量法、机械波波动方程与能量传输        |
+| **引力与天体** | [万有引力与天体物理](./gravitation.md)                                                                                                                                                                                                                                                                                                         | 规划中 | 开普勒定律推导、二体问题简化为有效单体势、引力势能              |
+| **流体力学**  | [流体力学基础](./fluid.md)                                                                                                                                                                                                                                                                                                                  | 规划中 | 连续性方程、理想流体伯努利方程、黏性流体与雷诺数               |
+| **分析力学** | [导读](./analytical/index.md) · [约束与广义坐标](./analytical/constraints-generalized-coordinates.md) · [虚功](./analytical/virtual-work.md) · [达朗贝尔原理](./analytical/dalembert-principle.md) · [拉格朗日方程](./analytical/lagrangian.md) · [建模实例](./analytical/lagrangian-modeling.md) · [耗散](./analytical/nonconservative-forces.md) · [小振动](./analytical/small-oscillations.md) · [简正模](./analytical/normal-modes.md) · [双摆模态](./analytical/double-pendulum-modes.md) · [哈密顿力学](./analytical/hamiltonian.md) | 导论与小振动已有正文，哈密顿体系仍在建设中 | 从约束、虚位移进入拉格朗日建模，再通过二次近似求简正模与实际运动 |
+
+</div>
 
 ***
 
