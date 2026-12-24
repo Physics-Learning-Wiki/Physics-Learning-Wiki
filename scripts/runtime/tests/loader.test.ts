@@ -701,3 +701,16 @@ test("a stylesheet timeout prevents module import and mount", async () => {
   assert.match(await error.promise, /Stylesheet timed out/);
   assert.equal(imports, 0);
 });
+
+test("a failed same-origin sheet is not ready when Chromium still exposes link.sheet", () => {
+  const link = {
+    href: "https://example.test/quiz.css",
+    ownerDocument: { location: { origin: "https://example.test" }, baseURI: "https://example.test/" },
+    sheet: {
+      get cssRules() {
+        throw new Error("Cannot access rules");
+      }
+    }
+  } as unknown as HTMLLinkElement;
+  assert.equal(isStylesheetLinkReady(link), false);
+});

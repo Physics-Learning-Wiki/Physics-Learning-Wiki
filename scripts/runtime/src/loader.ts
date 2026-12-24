@@ -93,7 +93,12 @@ export function readCurrentFeatures(document: Document): { root: ParentNode; fea
 
 export function isStylesheetLinkReady(link: HTMLLinkElement): boolean {
   try {
-    return Boolean(link.sheet);
+    if (!link.sheet) return false;
+    // Chromium can expose a sheet after a blocked request. A successfully
+    // loaded same-origin stylesheet must also allow reading the rules.
+    const origin = link.ownerDocument?.location?.origin;
+    if (origin && new URL(link.href, link.ownerDocument.baseURI).origin === origin) void link.sheet.cssRules;
+    return true;
   } catch {
     return false;
   }
