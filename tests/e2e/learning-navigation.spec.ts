@@ -79,3 +79,50 @@ for (const scheme of ["light", "dark"] as const) {
     expect(images[0]).toContain("word-cloud" + (scheme === "dark" ? "-dark" : "") + ".w480.webp");
   });
 }
+
+for (const { system, saved, expected } of [
+  { system: "dark", saved: null, expected: "slate" },
+  { system: "dark", saved: "default", expected: "default" },
+  { system: "light", saved: "slate", expected: "slate" }
+] as const) {
+  test(`word cloud before the theme bundle loads with ${system} OS and ${saved ?? "no"} saved palette`, async ({
+    page
+  }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.emulateMedia({ colorScheme: system });
+    await page.route(/^https:\/\//, route => route.abort());
+    if (saved) {
+      // Persist a real selection from a different page, using the theme's own storage key.
+      await page.goto(base + "intro/about/");
+      await page
+        .locator(`input[data-md-color-media="(prefers-color-scheme: ${saved === "slate" ? "dark" : "light"})"]`)
+        .evaluate((input: HTMLInputElement) => input.click());
+      await expect(page.locator("body")).toHaveAttribute("data-md-color-scheme", saved);
+    }
+
+    const images: string[] = [];
+    page.on("request", request => {
+      if (request.url().includes("word-cloud")) images.push(request.url());
+    });
+    const bundle = "**/assets/javascripts/bundle.*.min.js";
+    let release!: () => void;
+    const pending = new Promise<void>(resolve => (release = resolve));
+    await page.route(bundle, async route => {
+      await pending;
+      await route.continue();
+    });
+    try {
+      await Promise.all([page.waitForRequest(bundle), page.goto(base, { waitUntil: "commit" })]);
+      await expect(page.locator("article img[src*='word-cloud']").first()).toBeAttached();
+      await expect(page.locator("body")).toHaveAttribute("data-md-color-scheme", expected);
+    } finally {
+      release();
+    }
+    await page.waitForLoadState("domcontentloaded");
+    await expect(page.locator("body")).toHaveAttribute("data-md-color-scheme", expected);
+    const current = page.locator('article img[src*="word-cloud"]:visible');
+    await expect.poll(() => current.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);
+    expect(images).toHaveLength(1);
+    expect(images[0]).toContain(`word-cloud${expected === "slate" ? "-dark" : ""}.w480.webp`);
+  });
+}
