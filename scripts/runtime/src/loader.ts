@@ -285,6 +285,22 @@ export function createFeatureRuntime(options: RuntimeOptions) {
       return;
     }
 
+    // A head stylesheet can fail before this loader subscribes to its error.
+    // Offer an escape route while waiting, without cancelling a slow download.
+    const pending = name === "quiz" ? root.querySelector?.(".plw-quiz-pending [role=status]") : null;
+    const showRetry = () => {
+      if (!pending?.isConnected || !isCurrent(page, epoch) || pending.parentElement?.querySelector("button")) return;
+      const retry = options.document.createElement("button");
+      retry.className = "md-button";
+      retry.type = "button";
+      retry.textContent = "重新加载";
+      retry.onclick = () => options.document.defaultView?.location.reload();
+      pending.after(retry);
+    };
+    if (pending) {
+      const timer = setTimeout(showRetry, 1800);
+      page.controller.signal.addEventListener("abort", () => clearTimeout(timer), { once: true });
+    }
     try {
       const stylesheets = getFeatureStylesheets(definition, root);
       await Promise.all(stylesheets.map(href => ensureFeatureStylesheet(href)));
@@ -306,18 +322,10 @@ export function createFeatureRuntime(options: RuntimeOptions) {
         }
       }
     } catch (error) {
-      if (name === "quiz" && isCurrent(page, epoch)) {
-        const status = root.querySelector?.(".plw-quiz-pending [role=status]");
-        if (status) {
-          status.setAttribute("role", "alert");
-          status.textContent = "小测组件加载失败，请检查网络后重试。";
-          const retry = options.document.createElement("button");
-          retry.className = "md-button";
-          retry.type = "button";
-          retry.textContent = "重新加载";
-          retry.onclick = () => options.document.defaultView?.location.reload();
-          status.after(retry);
-        }
+      if (pending && isCurrent(page, epoch)) {
+        pending.setAttribute("role", "alert");
+        pending.textContent = "小测组件加载失败，请检查网络后重试。";
+        showRetry();
       }
       if (!page.controller.signal.aborted) reportError(`PLW feature "${name}" failed to mount`, error);
     }
