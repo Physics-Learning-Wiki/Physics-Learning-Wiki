@@ -18,7 +18,7 @@ export async function writeQuestionIndex(root: string, manifest: Manifest, quest
   const save = async (kind: string, payload: object) => {
     const json = JSON.stringify({ bankFingerprint, ...payload });
     const hash = createHash("sha256").update(json).digest("hex").slice(0, 16);
-    const filename = `catalog/\${kind}.\${hash}.json`;
+    const filename = `catalog/${kind}.${hash}.json`;
     await fs.writeFile(path.join(root, filename), json);
     return filename;
   };

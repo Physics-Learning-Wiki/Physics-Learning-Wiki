@@ -1,4 +1,7 @@
-import { searchableQuestion } from "../question-index.js";
+import { mkdtemp, mkdir, readFile, rm } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { searchableQuestion, writeQuestionIndex } from "../question-index.js";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { parse } from "node-html-parser";
@@ -212,4 +215,37 @@ test("search text retains formulas and choices, without tags and solutions", () 
     solutionHtml: "不应命中"
   };
   assert.equal(searchableQuestion(q as any), "力 & 加速度 F=ma 合外力");
+});
+
+test("generated catalog, search and question parts have separate stable names", async t => {
+  const root = await mkdtemp(join(tmpdir(), "plw-parts-"));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  await mkdir(join(root, "catalog"));
+  const read = async (file: string) => JSON.parse(await readFile(join(root, file), "utf8"));
+  const manifest = {
+    schemaVersion: 3,
+    bankFingerprint: "bank",
+    preview: false,
+    catalogs: { questions: "catalog/all.json" }
+  } as Parameters<typeof writeQuestionIndex>[1];
+  const rows = Array.from({ length: 11 }, (_, i) => ({ id: "q" + i, status: "published", version: 1 })) as Parameters<
+    typeof writeQuestionIndex
+  >[2];
+  const publish = () =>
+    writeQuestionIndex(
+      root,
+      manifest,
+      rows,
+      rows.map(q => q.id)
+    );
+  await publish();
+  const first = await read("manifest.json");
+  const file = first.catalogs.questionIndex;
+  const index = await read(file);
+  assert.equal(first.catalogs.questions, manifest.catalogs.questions);
+  assert.equal(index.parts.length, 2);
+  assert.equal(new Set([file, index.search, ...index.parts]).size, 4);
+  assert.equal((await read(index.parts[1])).questions[0].id, "q10");
+  await publish();
+  assert.deepEqual(await read("manifest.json"), first);
 });
