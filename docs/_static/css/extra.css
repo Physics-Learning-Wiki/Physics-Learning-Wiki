@@ -289,3 +289,13 @@ button.md-header__button, button.md-search__icon { background: none; border: 0; 
   #myBtn { right: 0; bottom: .35rem; padding: .4rem; background: var(--md-default-bg-color); }
   #myBtn:focus-visible { right: .25rem; }
 }
+
+/* The entire reference remains available to find-in-page and print. Resolve
+   all sizes before anchor navigation so footnotes do not jump out of view. */
+@media screen {
+  article:not(:has(:target)) .plw-symbol-group:not(:focus-within) {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto calc(var(--plw-rows) * 3.5rem);
+  }
+  .no-js .plw-symbol-group { overflow-x: auto; }
+}

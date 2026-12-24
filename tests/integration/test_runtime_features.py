@@ -175,3 +175,12 @@ def test_community_submission_link_stays_under_site_prefix():
     for page, target in [("", "submit/"), ("community/", "../submit/"), ("community/item/", "../../submit/")]:
         soup = BeautifulSoup(transform_page_html(page_html("", banner), page), "html.parser")
         assert soup.select_one("aside a")["href"] == target
+
+
+def test_symbol_groups_are_stable_and_limited_to_the_reference():
+    fixture = page_html('<table><tr><td id="n8.19">矩阵</td></tr></table>')
+    assert "plw-symbol-group" not in transform_page_html(fixture, "mechanics/")
+    grouped = transform_page_html(fixture, "intro/symbol/")
+    soup = BeautifulSoup(transform_page_html(grouped, "intro/symbol/"), "html.parser")
+    assert len(soup.select(".plw-symbol-group")) == 1
+    assert soup.find(id="n8.19").get_text() == "矩阵"

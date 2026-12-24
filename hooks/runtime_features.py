@@ -181,6 +181,15 @@ def transform_page_html(output: str, page_url: str = "", search_metadata=None) -
                 diagram.attrs.pop("class", None)
             diagram["data-plw-mermaid-source"] = ""
 
+        # Keep the containment boundary stable when Material re-parents tables.
+        # Other lessons have different structures and do not opt in.
+        if page_url.strip("/") == "intro/symbol":
+            for table in article.select("table:not([class])"):
+                if not table.find_parent(class_="plw-symbol-group"):
+                    group = soup.new_tag("div", attrs={"class": "plw-symbol-group"})
+                    group["style"] = f"--plw-rows: {len(table.select('tr'))}"
+                    table.wrap(group)
+
         for formula in article.select(".arithmatex"):
             formula["data-pagefind-ignore"] = "all"
             searchable_text = _math_text_for_pagefind(formula.get_text())

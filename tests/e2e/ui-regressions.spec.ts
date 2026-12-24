@@ -138,3 +138,21 @@ for (const width of [320, 390]) {
     });
   });
 }
+
+test("long symbol tables keep print, footnote targets and accessible MathML", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(basePath + "intro/symbol/");
+  const groups = page.locator(".plw-symbol-group");
+  await expect(groups.first()).toHaveCSS("content-visibility", "auto");
+  await expect(groups.locator("mjx-assistive-mml").first()).toBeAttached();
+  await page.evaluate(() => {
+    location.hash = "n12.1";
+  });
+  await expect(page.locator('[id="n12.1"]').locator("..")).toBeInViewport();
+  await expect(groups.last()).toHaveCSS("content-visibility", "visible");
+  await page.evaluate(() => {
+    location.hash = "";
+  });
+  await page.emulateMedia({ media: "print" });
+  await expect(groups.last()).toHaveCSS("content-visibility", "visible");
+});
