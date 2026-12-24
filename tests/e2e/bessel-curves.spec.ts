@@ -29,7 +29,9 @@ test("course link loads the Bessel plot, which supports keyboard selection after
   await expect.poll(() => curve.evaluate(node => (node as SVGGraphicsElement).getBBox().width)).toBeGreaterThan(350);
   expect(await plot.evaluate(el => el.getBoundingClientRect().right <= window.innerWidth)).toBe(true);
   await page.goBack({ waitUntil: "domcontentloaded" });
-  await expect(page).toHaveURL(new RegExp(course + "$"));
+  // A scroll-linked heading fragment may have been restored with the course.
+  await expect.poll(() => new URL(page.url()).pathname).toBe(course);
+  await expect(plot).toHaveCount(0);
   await page.goForward({ waitUntil: "domcontentloaded" });
   await expect(plot.getByRole("combobox")).toHaveCount(1);
   await expect(first).toBeChecked();
