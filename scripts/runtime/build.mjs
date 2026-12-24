@@ -3,6 +3,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
+import { publishStylesheet } from "../build/stylesheet.mjs";
 import { fileURLToPath } from "node:url";
 import { build } from "esbuild";
 
@@ -42,3 +43,5 @@ if (check) {
   await fs.writeFile(OUTPUT, generated);
   console.log(`Wrote ${path.relative(ROOT, OUTPUT)} (${generated.byteLength} bytes).`);
 }
+
+await publishStylesheet("runtime", "extra", check);

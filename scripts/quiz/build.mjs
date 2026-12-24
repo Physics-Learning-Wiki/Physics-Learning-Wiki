@@ -1,3 +1,4 @@
+import { publishStylesheet } from "../build/stylesheet.mjs";
 import {build} from "esbuild";
 import {mkdir, readFile, rm} from "node:fs/promises";
 import {dirname, resolve} from "node:path";
@@ -32,3 +33,5 @@ if (check) {
   const content = await readFile(output);
   process.stdout.write(`built ${output} (${content.length} bytes)\n`);
 }
+
+await publishStylesheet("quiz", "quiz", check);

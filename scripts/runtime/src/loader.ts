@@ -362,6 +362,9 @@ export function subscribeDocumentLifecycle(
   };
 }
 
+const quizStylesheet = (root: ParentNode) =>
+  (root as Element).getAttribute("data-plw-quiz-css") ?? "_static/css/quiz.css";
+
 const featureRegistry: FeatureRegistry = {
   "concept-reference": {
     stylesheet: "_static/css/features/concept-reference.css",
@@ -378,7 +381,7 @@ const featureRegistry: FeatureRegistry = {
     moduleUrl: "_static/js/features/bessel-curves.js"
   },
   quiz: {
-    stylesheets: ["_static/css/quiz.css?v=6", root => (root as Element).getAttribute("data-plw-math-css") ?? undefined],
+    stylesheets: [quizStylesheet, root => (root as Element).getAttribute("data-plw-math-css") ?? undefined],
     moduleUrl: "_static/js/features/quiz.js"
   },
   submit: {
@@ -392,7 +395,7 @@ const featureRegistry: FeatureRegistry = {
   "quiz-set-contribute": {
     stylesheets: [
       "_static/css/features/quiz-set-contribute.css?v=1",
-      "_static/css/quiz.css?v=6",
+      quizStylesheet,
       root => (root as Element).getAttribute("data-plw-math-css") ?? undefined
     ],
     moduleUrl: "_static/js/features/quiz-set-contribute.js"

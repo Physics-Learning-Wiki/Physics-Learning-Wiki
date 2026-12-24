@@ -26,6 +26,7 @@ test("quiz assets are lazy, quiz sessions survive navigation, and runners resume
   await expect(page.locator(".plw-quiz-home-featured")).toBeVisible();
   await expect(page.locator('head link[data-plw-feature="quiz"]')).toHaveCount(1);
   await expect(page.locator('head link[data-plw-feature="quiz"]')).toHaveAttribute("href", /quiz\.css\?v=\d+$/);
+  expect(quizRequests.filter(path => path.endsWith("/css/quiz.css"))).toHaveLength(1);
   expect(quizRequests.filter(path => path.endsWith("/features/quiz.js"))).toHaveLength(1);
   expect(quizRequests.some(path => path.endsWith("/manifest.json"))).toBe(true);
   expect(quizRequests.some(path => /\/catalog\/sets\.[^/]+\.json$/.test(path))).toBe(true);

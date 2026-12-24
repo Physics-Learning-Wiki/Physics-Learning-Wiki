@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import posixpath
 import re
+import zlib
 from pathlib import Path
 
 from bs4 import BeautifulSoup
@@ -59,7 +60,8 @@ MATH_REPLACEMENTS = {
     "\\infty": "inf",
     "\\partial": "d",
 }
-QUIZ_STYLESHEET = "_static/css/quiz.css?v=5"
+_QUIZ_CSS = Path(__file__).resolve().parents[1] / "docs/_static/css/quiz.css"
+QUIZ_STYLESHEET = f"_static/css/quiz.css?v={zlib.crc32(_QUIZ_CSS.read_bytes())}"
 FEATURE_STYLESHEETS = {
     "bessel-curves": "_static/css/features/bessel-curves.css",
     "sphere-fields": "_static/css/features/sphere-fields.css",
@@ -138,7 +140,8 @@ def transform_page_html(output: str, page_url: str = "", search_metadata=None) -
                     meta = soup.new_tag("meta", attrs={"data-pagefind-meta": f"{name}[content]", "content": value})
                     article.insert(0, meta)
 
-        if "quiz" in features and soup.head is not None:
+        if {"quiz", "quiz-set-contribute"}.intersection(features) and soup.head is not None:
+            article["data-plw-quiz-css"] = QUIZ_STYLESHEET
             stylesheet = _page_relative_asset(page_url, QUIZ_STYLESHEET)
             if not soup.head.select_one(f'link[rel="stylesheet"][href="{stylesheet}"]'):
                 soup.head.append(
