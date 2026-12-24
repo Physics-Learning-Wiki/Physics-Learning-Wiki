@@ -105,4 +105,16 @@ test("progress and library expose their actual navigation roles", async ({ page 
   const views = page.getByRole("navigation", { name: "我的题库视图" });
   await expect(views).toBeVisible();
   await expect(views.locator('[aria-current="page"]')).toHaveCount(1);
+  await page.locator('header label[title="切换至浅色模式"]').click();
+  await page.locator('header label[title="切换至深色模式"]').click();
+  await expect(page.locator("body")).toHaveAttribute("data-md-color-scheme", "slate");
+  await expectReadableContrast(page.getByRole("navigation", { name: "错题状态筛选" }).locator('[aria-current="page"]'));
+});
+
+test("pending diagram source wraps on a phone without a separate scrolling region", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(base + "mechanics/", { waitUntil: "domcontentloaded" });
+  const source = page.locator("article [data-plw-mermaid-source] > code").first();
+  await expect(source).toBeAttached();
+  await expect.poll(() => source.evaluate(element => element.scrollWidth <= element.clientWidth)).toBe(true);
 });

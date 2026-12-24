@@ -2945,3 +2945,7 @@ legend.plw-quiz-choice-group__legend,
 [data-md-color-scheme="slate"] .plw-quiz-library__tabs .plw-quiz-tab-item.is-active {
   --plw-quiz-primary: #b6c2ff;
 }
+
+[data-md-color-scheme="slate"] .plw-quiz-library__sub-filters .plw-quiz-filter-chip[aria-current="page"] {
+  --plw-quiz-primary: #4054db;
+}

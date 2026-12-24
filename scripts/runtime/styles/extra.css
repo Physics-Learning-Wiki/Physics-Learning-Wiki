@@ -302,3 +302,9 @@ button.md-header__button, button.md-search__icon { background: none; border: 0; 
 
 .md-typeset .plw-prerequisites a, .md-typeset .page-copyright a,
 .md-copyright a { text-decoration: underline; text-underline-offset: .14em; }
+
+/* Before a diagram is in range, keep its plain-text fallback readable by keyboard. */
+.md-typeset pre[data-plw-mermaid-source] > code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
