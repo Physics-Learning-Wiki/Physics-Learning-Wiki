@@ -227,3 +227,31 @@ test("empty library and data view do not request question catalogs", async ({ pa
   await expect(page.getByRole("button", { name: "导出学习档案" })).toBeVisible();
   expect(requests).toEqual([]);
 });
+
+test("saved order survives navigation across batches, refresh and history traversal", async ({ page }) => {
+  await page.goto(basePath + "quiz/questions/", { waitUntil: "domcontentloaded" });
+  const cards = page.locator(".plw-quiz-question-browser__card");
+  await page.locator(".plw-quiz-question-browser__load-more").click();
+  await expect(cards).toHaveCount(20);
+  for (let i = 0; i < 20; i++) {
+    const card = cards.nth(i);
+    await card.getByRole("button", { name: "☆ 收藏", exact: true }).click();
+    await expect(card.getByRole("button", { name: "★ 已收藏", exact: true })).toBeVisible();
+  }
+  await page.goto(basePath + "quiz/library/?view=saved", { waitUntil: "domcontentloaded" });
+  const list = page.locator(".plw-quiz-library__card-title a");
+  await expect(list).toHaveCount(20);
+  const ids = await list.locator("code").allTextContents();
+  await list.nth(9).press("Enter");
+  await expect(cards).toHaveAttribute("data-question-id", ids[9]);
+  await page.getByRole("button", { name: "下一题", exact: true }).press("Enter");
+  await expect(cards).toHaveAttribute("data-question-id", ids[10]);
+  expect(new URL(page.url()).searchParams.toString()).toBe("q=" + encodeURIComponent(ids[10]));
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await expect(cards).toHaveAttribute("data-question-id", ids[10]);
+  await page.getByRole("link", { name: "返回我的题库", exact: true }).press("Enter");
+  await expect(list).toHaveCount(20);
+  await expect(page.locator(".plw-quiz-library__card").nth(9)).toBeFocused();
+  await page.goForward({ waitUntil: "domcontentloaded" });
+  await expect(cards).toHaveAttribute("data-question-id", ids[10]);
+});

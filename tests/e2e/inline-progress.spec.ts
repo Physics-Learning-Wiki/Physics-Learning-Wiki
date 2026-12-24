@@ -39,3 +39,62 @@ test("an inline session resumes by page and seed without starting a second sessi
   await expect(page.getByLabel("标记存疑").first()).not.toBeChecked();
   expect(await sessions(page)).toHaveLength(1);
 });
+
+test("real answers survive inline grading, reload and fullscreen practice", async ({ page }) => {
+  await page.goto(path, { waitUntil: "domcontentloaded" });
+  const cards = page.locator(".plw-quiz-inline__card[data-question-id]");
+  const first = cards.nth(0);
+  const second = cards.nth(1);
+  const third = cards.nth(2);
+  const choice = ".plw-quiz-choice input";
+  await first.locator(".plw-quiz-choice").first().click();
+  await expect.poll(() => sessions(page)).toHaveLength(1);
+  await first.getByRole("button", { name: "检查答案" }).press("Enter");
+  await expect(first.locator(".plw-quiz-feedback")).toBeVisible();
+  await second.locator(".plw-quiz-choice").last().click();
+  await third.locator(".plw-quiz-choice").first().click();
+  await third.getByLabel("标记存疑").check();
+  await expect
+    .poll(async () => {
+      const [record] = (await sessions(page)) as {
+        answers: Record<string, unknown>;
+        uncertain: Record<string, boolean>;
+      }[];
+      return [Object.keys(record.answers).length, Object.values(record.uncertain).includes(true)];
+    })
+    .toEqual([3, true]);
+  const [saved] = (await sessions(page)) as { sessionId: string; answers: Record<string, unknown> }[];
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await expect(first.locator(".plw-quiz-feedback")).toBeVisible();
+  await expect(first.locator(choice).first()).toBeDisabled();
+  await expect(second.locator(choice).last()).toBeChecked();
+  await expect(third.locator(choice).first()).toBeChecked();
+  await expect(third.getByLabel("标记存疑")).toBeChecked();
+  await page.locator(".plw-quiz-inline__runner-link").press("Enter");
+  await expect(page.locator(".plw-quiz-question")).toBeVisible();
+  await expect.poll(() => sessions(page)).toMatchObject([{ sessionId: saved.sessionId, answers: saved.answers }]);
+  await page.goBack({ waitUntil: "domcontentloaded" });
+  await expect(second.locator(choice).last()).toBeChecked();
+  await expect(first.locator(".plw-quiz-feedback")).toBeVisible();
+  expect(await sessions(page)).toHaveLength(1);
+});
+
+test("a partial numeric answer including zero is saved without a unit", async ({ page }) => {
+  await page.goto(path, { waitUntil: "domcontentloaded" });
+  const input = page.getByLabel("数值答案", { exact: true }).first();
+  await input.fill(" ");
+  await input.blur();
+  expect(await sessions(page)).toHaveLength(0);
+  await input.fill("0");
+  await expect.poll(() => sessions(page)).toHaveLength(1);
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await expect(input).toHaveValue("0");
+  await input.press("End");
+  await input.pressSequentially(".125");
+  await expect(input).toHaveValue("0.125");
+  await page.locator(".plw-quiz-inline__runner-link").click();
+  await expect(page.locator(".plw-quiz-question")).toBeVisible();
+  await page.goBack({ waitUntil: "domcontentloaded" });
+  await expect(input).toHaveValue("0.125");
+  expect(await sessions(page)).toHaveLength(1);
+});
