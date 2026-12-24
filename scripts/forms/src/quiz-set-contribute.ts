@@ -409,6 +409,10 @@ export async function mount(root: ParentNode, { signal }: FeatureMountContext) {
         try {
           if (next === 3) validate();
           step = next;
+          for (const button of Array.from(container.querySelectorAll("[data-set-step]"))) {
+            if (button === b) button.setAttribute("aria-current", "step");
+            else button.removeAttribute("aria-current");
+          }
           container.querySelectorAll<HTMLElement>("[data-set-panel]").forEach(p => {
             p.hidden = Number(p.dataset.setPanel) !== step;
           });

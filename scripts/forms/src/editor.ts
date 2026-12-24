@@ -20,6 +20,7 @@ export function createEditor(
 ): EditorHandle | undefined {
   if (signal.aborted) return undefined;
 
+  let generation = 0;
   let previewTimer: ReturnType<typeof setTimeout> | undefined;
   const previewRender: NonNullable<EasyMDE.Options["previewRender"]> = function (
     this: MarkdownPreviewContext,
@@ -29,17 +30,34 @@ export function createEditor(
     const html = sanitizePreviewHtml(this.parent.markdown(markdown));
     previewElement.innerHTML = html;
     if (previewTimer) clearTimeout(previewTimer);
-    previewTimer = setTimeout(() => {
-      void loadPreviewMathJax(signal)
-        .then(async mathJax => {
-          if (signal.aborted || !previewElement.isConnected) return;
-          mathJax.typesetClear?.([previewElement]);
-          await mathJax.typesetPromise?.([previewElement]);
-        })
-        .catch(error => {
-          if (!signal.aborted) console.warn("Math preview could not be rendered", error);
-        });
-    }, 250);
+    const current = ++generation;
+    const active = () => current === generation && !signal.aborted && previewElement.isConnected;
+    const renderMath = async () => {
+      try {
+        const mathJax = await loadPreviewMathJax(signal);
+        if (!active()) return;
+        mathJax.typesetClear?.([previewElement]);
+        await mathJax.typesetPromise?.([previewElement]);
+      } catch {
+        if (!active()) return;
+        const message = document.createElement("div");
+        message.setAttribute("role", "status");
+        message.className = "submit-preview-error";
+        message.textContent = "公式预览暂不可用，原文已保留。";
+        const retry = document.createElement("button");
+        retry.type = "button";
+        retry.className = "submit-button";
+        retry.textContent = "重试公式预览";
+        retry.onclick = () => {
+          if (!active()) return;
+          previewElement.innerHTML = html;
+          void renderMath();
+        };
+        message.append(retry);
+        previewElement.prepend(message);
+      }
+    };
+    previewTimer = setTimeout(() => void renderMath(), 250);
     return previewElement.innerHTML;
   };
 
@@ -69,6 +87,7 @@ export function createEditor(
   const dispose = () => {
     if (disposed) return;
     disposed = true;
+    generation++;
     signal.removeEventListener("abort", dispose);
     if (previewTimer) clearTimeout(previewTimer);
     for (const label of labels) label.htmlFor = textarea.id;

@@ -16,6 +16,9 @@ description: "向本站提交物理学习内容、笔记与修订建议．"
     提示：如果你希望为题库贡献自测练习题，请前往专用通道：[贡献题目](quiz/contribute.md)．
 
 <form id="submission-form" method="post" onsubmit="return false">
+  <div class="submit-draft" data-draft-placeholder>
+    <p>草稿仅保存在当前浏览器．若编辑器未载入，请先备份正文再刷新．</p>
+  </div>
   <div class="submit-field">
     <label for="submit-type">投稿类型 <span class="submit-required">*</span></label>
     <select id="submit-type" data-submission-field="/type" name="type" required>

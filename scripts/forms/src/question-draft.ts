@@ -87,7 +87,9 @@ export function mountQuestionDraft(form: HTMLFormElement, editors: Record<string
   imported.accept = "application/json,.json";
   imported.setAttribute("aria-label", "导入题目草稿");
   panel.append(notice, restore, discard, exported, imported);
-  form.prepend(panel);
+  const placeholder = form.querySelector("[data-draft-placeholder]");
+  if (placeholder) placeholder.replaceWith(panel);
+  else form.prepend(panel);
   let pending: QuestionDraft | undefined,
     dirty = false,
     disposed = false;

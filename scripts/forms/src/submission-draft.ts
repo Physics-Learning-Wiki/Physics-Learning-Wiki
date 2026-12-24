@@ -41,7 +41,9 @@ export function mountSubmissionDraft(form: HTMLFormElement, editor: EditorHandle
   imported.accept = "application/json,.json";
   imported.setAttribute("aria-label", "导入草稿");
   panel.append(notice, restore, discard, exported, imported);
-  form.prepend(panel);
+  const placeholder = form.querySelector("[data-draft-placeholder]");
+  if (placeholder) placeholder.replaceWith(panel);
+  else form.prepend(panel);
   let pending: SubmissionDraft | undefined;
   let dirty = false;
   let completed = false;

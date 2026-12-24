@@ -478,3 +478,16 @@
 #set-search-results { max-height: 22rem; overflow: auto; margin: .5rem 0; }
 #set-question-editor { border: 1px solid var(--md-accent-fg-color); border-radius: .5rem; padding: 1rem; }
 #set-message:empty { display: none; }
+
+.submit-draft { min-block-size: 7.5rem; }
+@media (max-width: 599px) {
+  .submit-draft { min-block-size: 9rem; }
+  .submit-draft input[type=file] { max-width: 100%; }
+}
+.submit-preview-error { padding: .5rem; border-inline-start: 3px solid currentColor; }
+.md-typeset .EasyMDEContainer .editor-statusbar { color: var(--md-default-fg-color); }
+#plw-quiz-set-contribute button[aria-current=step] {
+  border-color: var(--md-typeset-a-color);
+  box-shadow: inset 0 -3px var(--md-typeset-a-color);
+  font-weight: bold;
+}

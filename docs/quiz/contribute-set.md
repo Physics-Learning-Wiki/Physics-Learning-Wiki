@@ -19,7 +19,7 @@ hide:
     <label for="set-import">导入 JSON 草稿</label><input id="set-import" type="file" accept="application/json,.json">
   </div>
   <nav class="set-toolbar" aria-label="题集编辑步骤">
-    <button type="button" data-set-step="1">1．基本信息</button>
+    <button type="button" data-set-step="1" aria-current="step">1．基本信息</button>
     <button type="button" data-set-step="2">2．编排题目</button>
     <button type="button" data-set-step="3">3．预览投稿</button>
   </nav>

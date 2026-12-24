@@ -857,3 +857,21 @@ test("question submission server errors keep the editor and render the shared er
   await expect(page.locator(".CodeMirror").first()).toContainText("质量是惯性大小的量度");
   await expect(page.locator("#q-submit-success")).toBeHidden();
 });
+
+test("offline formula preview preserves text and retries in place", async ({ page }) => {
+  await mockTurnstile(page);
+  await page.route(mathJaxUrl, r => r.abort());
+  await page.goto(basePath + "submit/");
+  await expect(page.locator(".CodeMirror")).toHaveCount(1);
+  await setEditorText(page, 0, "保留原文 $F=ma$");
+  await page.locator('.editor-toolbar button[title="预览"]').click();
+  const retry = page.getByRole("button", { name: "重试公式预览" });
+  await expect(retry).toBeVisible();
+  await expect(page.locator(".editor-preview-active")).toContainText("保留原文");
+  await page.route(mathJaxUrl, r =>
+    r.fulfill({ contentType: "text/javascript", body: "window.MathJax={typesetPromise:async()=>{}}" })
+  );
+  await retry.click();
+  await expect(retry).toHaveCount(0);
+  await expect(page.locator(".editor-preview-active")).toContainText("保留原文");
+});

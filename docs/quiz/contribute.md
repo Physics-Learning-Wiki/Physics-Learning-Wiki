@@ -15,6 +15,9 @@ status: review
 ***
 
 <form id="plw-question-contribute-form" method="post" onsubmit="return false">
+  <div class="submit-draft" data-draft-placeholder>
+    <p>草稿仅保存在当前浏览器．若编辑器未载入，请先备份正文再刷新．</p>
+  </div>
   <div class="submit-field">
     <label for="q-submit-type">题型 <span class="submit-required">*</span></label>
     <select id="q-submit-type" data-submission-field="/payload/question/type" required>
