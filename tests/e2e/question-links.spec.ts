@@ -56,3 +56,14 @@ for (const asset of ["**/features/quiz.js", "**/css/quiz.css*", "**/question-ban
     await expect(page.locator(".plw-quiz-question-browser__card").first()).toBeVisible();
   });
 }
+
+test("published deep links load one part without full or search catalogs", async ({ page }) => {
+  const files: string[] = [];
+  page.on("request", request => {
+    if (request.url().includes("/catalog/")) files.push(request.url().split("/").pop()!);
+  });
+  await page.goto(base + "?q=mech-dyn-newton-0002");
+  await expect(page.locator(".is-targeted")).toBeVisible();
+  expect(files.filter(f => f.startsWith("part."))).toHaveLength(1);
+  expect(files.some(f => /^(questions|search)\./.test(f))).toBe(false);
+});

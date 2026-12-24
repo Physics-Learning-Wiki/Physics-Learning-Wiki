@@ -2,7 +2,8 @@ import { openDetail, readList, restoreCard, type BrowseHistory } from "../browse
 import {
   loadManifest,
   offerRetry,
-  loadQuestionCatalog,
+  openQuestionDirectory,
+  type QuestionDirectory,
   loadTaxonomyCatalog,
   readQuestionsParameters,
   resolveSiteUrl
@@ -22,14 +23,16 @@ import { QuizStore } from "../storage.js";
 import { createQuestionTools } from "../question-tools.js";
 import { TopicTree } from "../topics.js";
 import { fillTopicSelect } from "../topic-select.js";
-import type { Attempt, Manifest, Question, TaxonomyCatalog, UserAnswer } from "../types.js";
+import type { Attempt, Manifest, Question, QuestionRow, TaxonomyCatalog, UserAnswer } from "../types.js";
 
 export class QuestionsSurface {
   private readonly abort: AbortController;
   private readonly releaseAbortScope: () => void;
   private manifestUrl!: URL;
   private manifest!: Manifest;
-  private questions: Question[] = [];
+  private directory!: QuestionDirectory;
+  private questions: QuestionRow[] = [];
+  private searchTexts?: Map<string, string>;
   private taxonomy?: TaxonomyCatalog;
   private store!: QuizStore;
 
@@ -68,21 +71,14 @@ export class QuestionsSurface {
       this.store = new QuizStore(window.localStorage, this.manifest.preview);
       await this.store.ready();
 
-      this.questions = await loadQuestionCatalog(this.manifestUrl, this.manifest.catalogs.questions, this.abort.signal);
-      this.questions = this.questions.filter(question => this.manifest.preview || question.status === "published");
-
-      if (this.manifest.catalogs.taxonomy) {
-        try {
-          this.taxonomy = await loadTaxonomyCatalog(
-            this.manifestUrl,
-            this.manifest.catalogs.taxonomy,
-            this.abort.signal
-          );
-        } catch {
-          // optional
-        }
-      }
-
+      const { signal } = this.abort;
+      [this.directory, this.taxonomy] = await Promise.all([
+        openQuestionDirectory(this.manifestUrl, this.manifest, signal),
+        this.manifest.catalogs.taxonomy
+          ? loadTaxonomyCatalog(this.manifestUrl, this.manifest.catalogs.taxonomy, signal).catch(() => undefined)
+          : undefined
+      ]);
+      this.questions = this.directory.rows;
       if (this.abort.signal.aborted) return;
       const params = readQuestionsParameters();
       this.targetQuestionId = params.questionId;
@@ -211,8 +207,9 @@ export class QuestionsSurface {
       }
       nav.insertBefore(document.createTextNode(` ${pos + 1} / ${ids.length} `), nav.lastChild);
       container.append(nav);
-      this.appendCards(container, [item]);
-      this.focusTargetQuestion();
+      void this.populate(container, [item]).then(ok => {
+        if (ok) this.focusTargetQuestion();
+      });
       return;
     }
 
@@ -330,7 +327,9 @@ export class QuestionsSurface {
       this.updateList(listContainer, countNotice);
     };
 
-    filterBar.querySelector("#plw-filter-keyword")?.addEventListener("input", e => {
+    const keyword = filterBar.querySelector<HTMLInputElement>("#plw-filter-keyword")!;
+    keyword.addEventListener("input", e => {
+      if ((e as InputEvent).isComposing) return;
       this.keyword = (e.target as HTMLInputElement).value.trim().toLowerCase();
       refresh();
     });
@@ -418,27 +417,37 @@ export class QuestionsSurface {
     select.value = this.selectedConcept;
   }
 
-  private matchesTopic(question: Question): boolean {
+  private matchesTopic(question: QuestionRow): boolean {
     const topicId = this.selectedSubtopic !== "all" ? this.selectedSubtopic : this.selectedTopic;
     return this.topicTree.matches(question.topicIds, topicId === "all" ? undefined : topicId);
   }
 
-  private updateList(listContainer: HTMLElement, countNotice: HTMLElement): void {
+  private async updateList(listContainer: HTMLElement, countNotice: HTMLElement): Promise<void> {
     this.cardAbort.abort();
     this.cardAbort = new AbortController();
     listContainer.innerHTML = "";
 
+    const { signal } = this.cardAbort;
+    if (this.keyword && !this.searchTexts) {
+      countNotice.textContent = "正在加载题干和选项索引…";
+      try {
+        this.searchTexts = await this.directory.text();
+      } catch {
+        if (!signal.aborted) {
+          countNotice.textContent = "题目检索暂不可用，请重试。";
+          offerRetry(countNotice);
+        }
+        return;
+      }
+      if (signal.aborted) return;
+    }
     const filtered = this.questions.filter(q => {
       if (this.keyword) {
         const topicNames = (q.topicIds ?? []).map(t => this.taxonomy?.topics[t]?.title ?? t).join(" ");
         const conceptNames = (q.conceptIds ?? []).map(c => this.taxonomy?.concepts[c]?.title ?? c).join(" ");
-        const choicesText =
-          "choices" in q && Array.isArray((q as { choices?: Array<{ contentHtml?: string }> }).choices)
-            ? (q as { choices: Array<{ contentHtml?: string }> }).choices.map(c => c.contentHtml ?? "").join(" ")
-            : "";
-        const text = `${q.id} ${q.stemHtml ?? ""} ${topicNames} ${conceptNames} ${choicesText} ${(
-          q.conceptIds ?? []
-        ).join(" ")} ${(q.topicIds ?? []).join(" ")}`.toLowerCase();
+        const text = [q.id, this.searchTexts?.get(q.id), topicNames, conceptNames, ...q.conceptIds, ...q.topicIds]
+          .join(" ")
+          .toLowerCase();
         if (!text.includes(this.keyword)) return false;
       }
 
@@ -565,16 +574,19 @@ export class QuestionsSurface {
       return;
     }
 
-    this.appendCards(listContainer, filtered.slice(0, this.visibleLimit));
+    if (!(await this.populate(listContainer, filtered.slice(0, this.visibleLimit))) || signal.aborted) return;
     if (filtered.length > this.visibleLimit) {
       const loadMore = document.createElement("button");
       loadMore.type = "button";
       loadMore.className = "plw-quiz-btn--secondary plw-quiz-question-browser__load-more";
       loadMore.textContent = `再显示 ${Math.min(10, filtered.length - this.visibleLimit)} 道题目`;
-      loadMore.addEventListener("click", () => {
+      loadMore.addEventListener("click", async () => {
         const previousLimit = this.visibleLimit;
+        loadMore.disabled = true;
+        if (!(await this.populate(listContainer, filtered.slice(previousLimit, previousLimit + 10))) || signal.aborted)
+          return;
         this.visibleLimit += 10;
-        this.appendCards(listContainer, filtered.slice(previousLimit, this.visibleLimit));
+        loadMore.disabled = false;
         if (filtered.length > this.visibleLimit) {
           loadMore.textContent = `再显示 ${Math.min(10, filtered.length - this.visibleLimit)} 道题目`;
           listContainer.append(loadMore);
@@ -583,6 +595,29 @@ export class QuestionsSurface {
         nextCard?.focus();
       });
       listContainer.append(loadMore);
+    }
+  }
+
+  private async populate(container: HTMLElement, rows: QuestionRow[]): Promise<boolean> {
+    const { signal } = this.cardAbort;
+    const status = document.createElement("p");
+    status.setAttribute("role", "status");
+    status.textContent = "正在加载题目…";
+    container.append(status);
+    try {
+      const items = await this.directory.get(rows.map(row => row.id));
+      if (signal.aborted || this.abort.signal.aborted) return false;
+      status.remove();
+      this.appendCards(container, items);
+      return true;
+    } catch {
+      if (!signal.aborted && !this.abort.signal.aborted) {
+        status.setAttribute("role", "alert");
+        status.textContent = "题目加载失败，题库可能已更新。";
+        container.append(status);
+        offerRetry(container);
+      }
+      return false;
     }
   }
 
