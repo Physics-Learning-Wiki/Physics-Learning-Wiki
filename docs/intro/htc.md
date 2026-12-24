@@ -134,8 +134,6 @@ description: "介绍通过 GitHub、网页投稿及邮箱参与本站贡献的�
 4.  将这些更改推送（push）到你克隆的分支仓库；
 5.  提交 Pull Request 至主仓库．
 
-详细的操作方式可以参考 [Git](../tools/git.md) 页面．
-
 #### 向 Pull Request 追加更改
 
 在 clone 下来的本地分支仓库中继续进行修改，并提交（commit）以及推送（push）这些更改即可．你的更改会被自动追加在 Pull Request 中．

@@ -190,6 +190,9 @@ def transform_page_html(output: str, page_url: str = "", search_metadata=None) -
             for element in soup.select(selector):
                 element["data-pagefind-ignore"] = "all"
 
+    # The community banner in the theme uses a domain-root link.
+    for link in soup.select('aside.md-status--community a[href="/submit/"]'):
+        link["href"] = _page_relative_asset(page_url, "submit") + "/"
     _replace_search_root(soup)
 
     return str(soup)

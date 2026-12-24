@@ -35,7 +35,7 @@ description: "介绍第二章 热平衡态的统计分布律，内容包括学�
 -   如果你刚开始学习统计物理，建议严格按上面的顺序阅读．前三个页面构成本章的主线：先建立分布函数的概念，再推广到外场中的分布，最后用能均分定理连接宏观热容．
 -   如果你已经熟悉麦克斯韦分布，可以直接从第 3 页（能均分定理）开始，重点关注经典理论的局限性和量子修正．
 -   如果你关心量子统计，第 4-7 页是重点．注意第 4 页是从经典到量子的过渡桥梁．
--   如果你需要概率论基础，请先参阅 [概率论的基本概念](../math/probability-statistics/basic-concepts.md) 和 [一维随机变量及其分布](../math/probability-statistics/one-dimensional-random-variables-and-distributions.md)．
+-   如果你需要概率论基础，请先参阅 [概率论的基本概念](../../math/probability-statistics/basic-concepts.md) 和 [一维随机变量及其分布](../../math/probability-statistics/one-dimensional-random-variables-and-distributions.md)．
 
 ## 学习衔接
 

@@ -166,3 +166,10 @@ def test_static_template_search_root_is_rewritten_and_excluded(tmp_path: Path) -
     assert result.body is not None
     assert result.body.get("data-pagefind-ignore") == "all"
     assert not result.body.has_attr("data-pagefind-body")
+
+
+def test_community_submission_link_stays_under_site_prefix():
+    banner = '<aside class="md-status--community"><a href="/submit/">提交勘误</a></aside>'
+    for page, target in [("", "submit/"), ("community/", "../submit/"), ("community/item/", "../../submit/")]:
+        soup = BeautifulSoup(transform_page_html(page_html("", banner), page), "html.parser")
+        assert soup.select_one("aside a")["href"] == target
