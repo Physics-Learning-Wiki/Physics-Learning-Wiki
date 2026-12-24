@@ -24,9 +24,8 @@ def build_site(project_root: Path, tmp_path: Path, *, preview: bool = False) -> 
         [sys.executable, "-m", "mkdocs", "build", "--clean", "--site-dir", str(destination)],
         cwd=project_root,
         env=environment,
+        # Let pytest capture both streams so failed builds include MkDocs diagnostics.
         check=True,
-        capture_output=True,
-        text=True,
     )
     return destination
 
