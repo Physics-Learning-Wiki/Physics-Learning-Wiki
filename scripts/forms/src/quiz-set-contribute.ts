@@ -14,7 +14,7 @@ import { parseQuizSetDraft, type QuizSetDraft } from "./quiz-set-draft.js";
 import { renderDraftMarkdown, trialSet } from "./quiz-set-preview.js";
 import { loadPreviewMathJax } from "./math-preview.js";
 import { hydrateAssets } from "../../quiz/src/question-renderer.js";
-import { loadManifest, loadQuestionCatalog } from "../../quiz/src/data.js";
+import { loadManifest, openQuestionDirectory, type QuestionDirectory } from "../../quiz/src/data.js";
 import type { Question } from "../../quiz/src/types.js";
 import type { FeatureMountContext } from "./types.js";
 
@@ -56,6 +56,35 @@ export async function mount(root: ParentNode, { signal }: FeatureMountContext) {
   let submittedContent: string | undefined;
   const contentSnapshot = () => JSON.stringify({ ...data, updatedAt: 0 });
   const manifestUrl = new URL("_generated/question-bank/manifest.json", siteRoot(document));
+  let directory: Promise<QuestionDirectory> | undefined;
+  let catalogVersion: string | undefined;
+  function getDirectory() {
+    if (!directory) {
+      directory = loadManifest(manifestUrl, signal).then(manifest => {
+        if (manifest.preview) throw new Error("请在正式题库中编排投稿。");
+        catalogVersion = manifest.bankFingerprint;
+        return openQuestionDirectory(manifestUrl, manifest, signal);
+      });
+      directory.catch(() => {
+        directory = undefined;
+      });
+    }
+    return directory;
+  }
+  async function selectedDetails(revalidate = false) {
+    const ids = data.quizSet.selection.items.flatMap(item => (item.kind === "existing" ? [item.questionId] : []));
+    if (!ids.length) return;
+    const reader = await getDirectory();
+    if (revalidate) {
+      const current = await loadManifest(manifestUrl, signal);
+      if (current.preview || current.bankFingerprint !== catalogVersion)
+        throw new Error("题库已更新，请导出草稿并刷新后复核题目。");
+    }
+    const missing = ids.filter(id => !catalog.has(id));
+    if (missing.length) for (const question of await reader.get(missing)) catalog.set(question.id, question);
+    signal.throwIfAborted();
+  }
+
   const text = (selector: string) => form.querySelector<HTMLInputElement>(selector)!.value.trim();
   const tell = (value: string) => {
     message.textContent = value;
@@ -180,6 +209,8 @@ export async function mount(root: ParentNode, { signal }: FeatureMountContext) {
       label.textContent = `${index + 1}．${item.kind === "existing" ? "引用已有题目" : "本次新题"}：${
         q
           ? ("stemHtml" in q ? String(q.stemHtml).replace(/<[^>]*>/g, "") : String(q.stem)).slice(0, 100)
+          : item.kind === "existing"
+          ? item.questionId
           : "题目已不可用"
       }`;
       row.append(label);
@@ -403,11 +434,16 @@ export async function mount(root: ParentNode, { signal }: FeatureMountContext) {
   container.querySelectorAll<HTMLButtonElement>("[data-set-step]").forEach(b =>
     b.addEventListener(
       "click",
-      () => {
+      async () => {
         readMetadata();
         const next = Number(b.dataset.setStep);
         try {
-          if (next === 3) validate();
+          if (next === 2) void loadSearch();
+          if (next === 3) {
+            await selectedDetails();
+            if (signal.aborted) return;
+            validate();
+          }
           step = next;
           for (const button of Array.from(container.querySelectorAll("[data-set-step]"))) {
             if (button === b) button.setAttribute("aria-current", "step");
@@ -515,12 +551,14 @@ export async function mount(root: ParentNode, { signal }: FeatureMountContext) {
       if (saving) return;
       void (async () => {
         try {
+          saving = true;
+          await selectedDetails(true);
+          if (signal.aborted) return;
           validate();
           if (!revisionLoaded) throw new Error("请先载入最新修订与管理回执．");
           if (!form.querySelector<HTMLInputElement>("#set-license")!.checked)
             throw new Error("请明确确认来源与 CC BY-SA 4.0 许可．");
           if (!verification.token) throw new Error("请完成人机验证．");
-          saving = true;
           const snapshot = contentSnapshot();
           const value = envelope();
           const { schemaVersion, submissionId, licenseVersion, ...input } = value;
@@ -600,57 +638,69 @@ export async function mount(root: ParentNode, { signal }: FeatureMountContext) {
   }
   fill();
   form.querySelector<HTMLFieldSetElement>("#set-editor-fields")!.disabled = !revisionLoaded;
-  try {
-    const manifest = await loadManifest(manifestUrl, signal);
-    const questions = await loadQuestionCatalog(manifestUrl, manifest.catalogs.questions, signal);
-    if (!signal.aborted) {
-      catalog = new Map(questions.filter(q => q.status === "published").map(q => [q.id, q]));
-      render();
-    }
+  let searchStarted = false;
+  const loadSearch = async () => {
+    if (searchStarted) return;
+    searchStarted = true;
     const search = container.querySelector<HTMLInputElement>("#set-search")!;
     const searchResults = container.querySelector<HTMLElement>("#set-search-results")!;
-    const searchQuestions = () => {
-      searchResults.replaceChildren();
-      const keyword = search.value.trim().toLowerCase();
-      [...catalog.values()]
-        .filter(q =>
-          `${q.id} ${q.stemHtml.replace(/<[^>]*>/g, "")} ${q.topicIds.join(" ")} ${q.conceptIds.join(" ")}`
-            .toLowerCase()
-            .includes(keyword)
-        )
-        .slice(0, 30)
-        .forEach(q => {
+    searchResults.textContent = "正在加载题目索引…";
+    try {
+      const reader = await getDirectory();
+      const texts = await reader.text();
+      if (signal.aborted) return;
+      const rows = reader.rows.filter(row => row.status === "published");
+      const searchQuestions = () => {
+        searchResults.replaceChildren();
+        const keyword = search.value.trim().toLowerCase();
+        const hits = rows
+          .filter(q =>
+            [q.id, texts.get(q.id), ...q.topicIds, ...q.conceptIds].join(" ").toLowerCase().includes(keyword)
+          )
+          .slice(0, 30);
+        if (!hits.length) searchResults.textContent = "没有匹配的题目。";
+        for (const q of hits) {
           const row = document.createElement("details"),
             summary = document.createElement("summary");
-          summary.textContent = `${q.id}：${q.stemHtml.replace(/<[^>]*>/g, "").slice(0, 80)}`;
+          summary.textContent = `${q.id}：${texts.get(q.id)?.slice(0, 80) ?? ""}`;
           const body = document.createElement("div");
           body.dataset.questionId = q.id;
-          body.innerHTML = q.stemHtml;
-          row.append(
-            summary,
-            body,
-            button("加入题集", () => {
-              if (!data.quizSet.selection.items.some(i => i.kind === "existing" && i.questionId === q.id))
-                data.quizSet.selection.items.push({ kind: "existing", questionId: q.id });
-              render();
-              save();
-            })
-          );
-          row.addEventListener(
-            "toggle",
-            () => {
-              if (row.open) hydrateAssets(row, [q], manifestUrl);
-            },
-            { signal }
-          );
+          const add = button("加入题集", () => {
+            if (!data.quizSet.selection.items.some(i => i.kind === "existing" && i.questionId === q.id))
+              data.quizSet.selection.items.push({ kind: "existing", questionId: q.id });
+            render();
+            save();
+          });
+          add.disabled = true;
+          row.append(summary, body, add);
+          row.ontoggle = async () => {
+            if (!row.open || !add.disabled) return;
+            body.textContent = "正在加载题目…";
+            try {
+              const [detail] = await reader.get([q.id]);
+              if (signal.aborted || !row.isConnected) return;
+              if (!detail) throw new Error("题目已下架");
+              catalog.set(detail.id, detail);
+              body.innerHTML = detail.stemHtml;
+              hydrateAssets(body, [detail], manifestUrl);
+              add.disabled = false;
+            } catch {
+              body.textContent = "题目暂不可用，请重新展开。";
+            }
+          };
           searchResults.append(row);
-        });
-    };
-    search.addEventListener("input", searchQuestions, { signal });
-    searchQuestions();
-  } catch {
-    if (!signal.aborted) tell("已有题库暂时无法加载，草稿和新题编辑仍可使用．");
-  }
+        }
+      };
+      search.addEventListener("input", searchQuestions, { signal });
+      searchQuestions();
+    } catch {
+      searchStarted = false;
+      if (!signal.aborted) {
+        searchResults.textContent = "已有题库暂时无法加载，草稿和新题编辑仍可使用．";
+        searchResults.append(button("重试加载", () => void loadSearch()));
+      }
+    }
+  };
   void verification.ready.catch(() => {});
   let disposed = false;
   const dispose = () => {

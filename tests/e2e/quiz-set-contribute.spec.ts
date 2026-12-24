@@ -324,3 +324,22 @@ test("set receipt revises the latest version and refuses a stale local draft", a
   expect(posted.baseRevision).toBe(3);
   expect(posted.payload.quizSet.newQuestions[0].clientId).toBe(clientId);
 });
+
+test("existing questions are not fetched during set metadata editing", async ({ page }) => {
+  await mockTurnstile(page);
+  const files: string[] = [];
+  page.on("request", req => {
+    if (req.url().includes("/catalog/")) files.push(req.url());
+  });
+  await page.goto(base + "quiz/contribute-set/");
+  await expect(page.locator('[data-set-step="1"]')).toHaveAttribute("aria-current", "step");
+  expect(files).toEqual([]);
+  await page.locator('[data-set-step="2"]').click();
+  const first = page.locator("#set-search-results details").first();
+  await expect(first).toBeVisible();
+  expect(files.some(path => path.includes("/part."))).toBe(false);
+  await first.locator("summary").click();
+  await expect(first.getByRole("button", { name: "加入题集" })).toBeEnabled();
+  expect(files.filter(path => path.includes("/part."))).toHaveLength(1);
+  expect(files.some(path => path.includes("/questions."))).toBe(false);
+});
