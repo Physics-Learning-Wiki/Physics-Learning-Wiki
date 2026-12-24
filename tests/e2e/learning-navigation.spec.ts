@@ -63,3 +63,19 @@ test("mobile learners reach the first lesson from the middle of a card", async (
   await start.click();
   await expect(page).toHaveURL(/kinematics\/basic-concepts\//);
 });
+
+for (const scheme of ["light", "dark"] as const) {
+  test("mobile word cloud selects only the active palette: " + scheme, async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.emulateMedia({ colorScheme: scheme });
+    const images: string[] = [];
+    page.on("request", req => {
+      if (req.url().includes("word-cloud")) images.push(req.url());
+    });
+    await page.goto(base, { waitUntil: "domcontentloaded" });
+    const current = page.locator('article img[src*="word-cloud"]:visible').first();
+    await expect.poll(() => current.evaluate((el: HTMLImageElement) => el.naturalWidth)).toBeGreaterThan(0);
+    expect(images).toHaveLength(1);
+    expect(images[0]).toContain("word-cloud" + (scheme === "dark" ? "-dark" : "") + ".w480.webp");
+  });
+}

@@ -13,6 +13,7 @@ const defaultSiteDirectory = path.join(repositoryRoot, "site");
 const overrideFile = path.join(scriptDirectory, "image-overrides.json");
 const MIN_VARIANT_SOURCE_BYTES = 128 * 1024;
 const VARIANT_WIDTHS = [480, 960, 1440];
+const HOME_CLOUDS = new Set(["images/pl-wiki-word-cloud.webp","images/pl-wiki-word-cloud-dark.webp"]);
 const DEFAULT_SIZES = "(max-width: 720px) 100vw, 720px";
 const URL_ORIGIN = "https://plw-image-optimizer.invalid";
 const RASTER_EXTENSIONS = new Set([".png", ".jpg", ".jpeg"]);
@@ -128,7 +129,9 @@ function isExcludedAsset(absolutePath, siteDirectory) {
 function getImageContext(img, siteDirectory, documentBase, imageIndex) {
   if (img.closest("[data-plw-no-optimize]")) return undefined;
   const source = resolveLocalUrl(img.getAttribute("src"), { ...documentBase, siteDirectory });
-  if (!source || !RASTER_EXTENSIONS.has(path.extname(source.absolutePath).toLowerCase())) return undefined;
+  if (!source) return undefined;
+  const relative = toPosixPath(path.relative(siteDirectory,source.absolutePath));
+  if (!RASTER_EXTENSIONS.has(path.extname(source.absolutePath).toLowerCase()) && !HOME_CLOUDS.has(relative)) return undefined;
   if (isExcludedAsset(source.absolutePath, siteDirectory)) return undefined;
 
   const relativeOutput = toPosixPath(path.relative(siteDirectory, source.absolutePath));
@@ -300,7 +303,7 @@ async function loadOverrides() {
   return raw.images;
 }
 
-/** Optimize local PNG/JPEG references inside a generated MkDocs site directory. */
+/** Optimize local PNG/JPEG references and the two homepage word clouds inside a generated MkDocs site directory. */
 export async function optimizeImages(siteDirectory = defaultSiteDirectory) {
   const requestedSiteDirectory = path.resolve(siteDirectory);
   const resolvedSiteDirectory = await realpath(requestedSiteDirectory);
@@ -371,7 +374,7 @@ export async function optimizeImages(siteDirectory = defaultSiteDirectory) {
 
       const dimensions = imageDimensions(metadata);
       const extension = path.extname(imageContext.source.absolutePath).toLowerCase();
-      const expectedFormat = extension === ".png" ? "png" : "jpeg";
+      const expectedFormat = extension === ".png" ? "png" : extension === ".webp" ? "webp" : "jpeg";
       if (metadata.format !== expectedFormat || !dimensions.width || !dimensions.height) {
         statsSummary.skipped += 1;
         continue;
@@ -393,12 +396,15 @@ export async function optimizeImages(siteDirectory = defaultSiteDirectory) {
         continue;
       }
 
-      const override = overrides[imageContext.sourceRelative];
+      const cloud=HOME_CLOUDS.has(imageContext.sourceRelative);
+      const override = overrides[imageContext.sourceRelative] ?? (cloud?{mode:"lossy",quality:88}:undefined);
+      // Both palette images remain lazy so the hidden sibling is not requested.
+      if(cloud)img.setAttribute("fetchpriority","high");
       const cacheKey = `${imageContext.sourceRelative}:${JSON.stringify(override ?? {})}`;
       let variantsPromise = variantCache.get(cacheKey);
       if (!variantsPromise) {
         variantsPromise = (async () => {
-          const widthSet = [...new Set([...VARIANT_WIDTHS, dimensions.width])]
+          const widthSet = [...new Set(cloud ? [480, 800, 1200, 1600] : [...VARIANT_WIDTHS, dimensions.width])]
             .filter(width => width > 0 && width <= dimensions.width)
             .sort((left, right) => left - right);
           const variants = [];

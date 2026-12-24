@@ -209,3 +209,22 @@ async function exists(filename) {
     return false;
   }
 }
+
+test("homepage clouds keep their palette fragment, fallback and only intended WebP variants",async t=>{
+ // libvips can retain an open WebP file on Windows after the test.
+ const previous=sharp.cache();
+ sharp.cache(false);
+ t.after(()=>sharp.cache({memory:previous.memory.max,files:previous.files.max,items:previous.items.max}));
+ const data=await fixture();
+ t.after(()=>removeFixture(data.temporaryDirectory));
+ const filename="images/pl-wiki-word-cloud.webp";
+ await sharp(path.join(data.siteDirectory,"images/large.png")).resize(1200).webp({lossless:true}).toFile(path.join(data.siteDirectory,filename));
+ const page=path.join(data.siteDirectory,"index.html");
+ await writeFile(page,`<article class="md-content__inner md-typeset"><img src="${filename}#only-light" loading="lazy"></article>`);
+ await optimizeImages(data.siteDirectory);
+ const html=parse(await readFile(page,"utf8"));
+ const source=html.querySelector("picture source");
+ assert.match(source.getAttribute("srcset"),/w480\.webp#only-light 480w/);
+ assert.equal(html.querySelector("picture img").getAttribute("src"),filename+"#only-light");
+ assert.equal(html.querySelector("picture img").getAttribute("fetchpriority"),"high");
+});
