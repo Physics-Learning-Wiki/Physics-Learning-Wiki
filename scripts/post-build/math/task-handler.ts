@@ -428,7 +428,8 @@ export const taskHandler = new (class implements TaskHandler<MathGlobalInitializ
           "#plw-quiz-root, #plw-quiz-sets-root, #plw-quiz-questions-root, #plw-quiz-library-root, #plw-quiz-home-root, .plw-quiz-inline-root"
         )
       );
-    const needsMathContract = hasStaticMath || hasDynamicQuiz;
+    const hasDynamicLab = features.includes("interactive-lab");
+    const needsMathContract = hasStaticMath || hasDynamicQuiz || hasDynamicLab;
 
     if (needsMathContract) {
       const pagePath = path.relative(this.siteDir, filePath);

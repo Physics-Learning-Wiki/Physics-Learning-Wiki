@@ -23,6 +23,7 @@
     "features:build:check": "node scripts/features/build.mjs --check",
     "site:build": "bash scripts/build/build-site.sh",
     "features:typecheck": "tsc -p tsconfig.features.json",
+    "features:test": "node --loader ts-node/esm --test scripts/features/tests/interactive-lab.test.ts",
     "e2e:smoke": "playwright test tests/e2e/smoke.spec.ts",
     "e2e": "playwright test",
     "e2e:quiz": "playwright test tests/e2e/quiz.spec.ts tests/e2e/quiz-library.spec.ts tests/e2e/quiz-topics.spec.ts tests/e2e/inline-progress.spec.ts tests/e2e/question-links.spec.ts",

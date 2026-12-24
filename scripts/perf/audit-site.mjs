@@ -31,6 +31,7 @@ const REPRESENTATIVE_PAGES = [
 const FEATURE_RESOURCE_PATTERNS = {
   besselCurves: /(?:^|\/)features\/bessel-curves\.(?:js|css)/i,
   sphereFields: /(?:^|\/)features\/sphere-fields\.(?:js|css)/i,
+  interactiveLab: /(?:^|\/)features\/interactive-lab\.(?:js|css)/i,
   conceptReference: /(?:^|\/)features\/concept-reference\.(?:js|css)/i,
   math: /mathjax\.css/i,
   mermaid: /(?:mermaid(?:-responsive|-loader)?\.js|mermaid(?:\.min)?\.js|mermaid@)/i,
@@ -46,6 +47,7 @@ const FEATURE_RESOURCE_PATTERNS = {
 const FEATURE_SELECTORS = {
   "bessel-curves": "[data-plw-bessel-curves]",
   "sphere-fields": "[data-plw-sphere-fields]",
+  "interactive-lab": "[data-plw-interactive]",
   "concept-reference": "a[data-plw-concept]",
   math: "mjx-container, .arithmatex",
   mermaid: "[data-plw-mermaid-source], .mermaid",
@@ -139,7 +141,8 @@ function checkPageMath(page, failures) {
   const features = (article?.getAttribute("data-plw-features") ?? "").split(/\s+/);
   const declaredCss = article?.getAttribute("data-plw-math-css");
   const hasMath = page.html.includes("mjx-container") && Boolean(page.root.querySelector("mjx-container"));
-  const needsCss = hasMath || features.includes("quiz") || features.includes("quiz-set-contribute");
+  const needsCss =
+    hasMath || features.includes("quiz") || features.includes("quiz-set-contribute") || features.includes("interactive-lab");
   const links = page.references.links.filter(link => /mathjax\.css(?:\?|$)/i.test(link.href));
   const expectedLinks = hasMath ? 1 : 0;
   if (page.html.includes("arithmatex")) failures.push(`${page.path}: unrendered arithmatex markup`);

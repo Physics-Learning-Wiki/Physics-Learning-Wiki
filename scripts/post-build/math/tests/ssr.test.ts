@@ -157,7 +157,7 @@ test("renderMathInQuestion processes stem, solution, hints, choices, and feedbac
   assert.equal(question.feedback.choicesHtml.B, "<p>纯文本反馈</p>");
 });
 
-for (const feature of ["quiz", "quiz-set-contribute"])
+for (const feature of ["quiz", "quiz-set-contribute", "interactive-lab"])
   test(`post-build math CSS supports ${feature} without static math`, async () => {
     const handler = Object.assign(Object.create(taskHandler), {
       siteDir: "/site",
@@ -180,7 +180,7 @@ for (const feature of ["quiz", "quiz-set-contribute"])
     const article = quizDoc.querySelector("article");
     assert.equal(article?.getAttribute("data-plw-math-css"), "assets/stylesheets/mathjax.css?hash=test-hash-123");
     const headLinks = quizDoc.querySelectorAll("head link[rel='stylesheet']");
-    assert.equal(headLinks.length, 0, "Should not inject head link for quiz-only page");
+    assert.equal(headLinks.length, 0, `Should not inject head link for ${feature}-only page`);
   });
 
 test("post-build taskHandler.process ignores pages without math and without quiz", async () => {

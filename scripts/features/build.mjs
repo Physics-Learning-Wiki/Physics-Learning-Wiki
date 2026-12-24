@@ -79,7 +79,9 @@ for (const [source, asset] of [
   ["bessel-curves.ts", "js/features/bessel-curves.js"],
   ["bessel-curves.css", "css/features/bessel-curves.css"],
   ["sphere-fields.ts", "js/features/sphere-fields.js"],
-  ["sphere-fields.css", "css/features/sphere-fields.css"]
+  ["sphere-fields.css", "css/features/sphere-fields.css"],
+  ["interactive-lab.ts", "js/features/interactive-lab.js"],
+  ["interactive-lab/styles.css", "css/features/interactive-lab.css"]
 ]) {
   const output = path.join(ROOT, "docs/_static", asset);
   const result = await build({
