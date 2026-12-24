@@ -43,3 +43,12 @@ test("mobile subject links and course references are readable without horizontal
   await expect(page.locator("main article h2").first()).not.toContainText("Reference Frames and Coordinate Systems");
   await expect(page.locator('[id="参考系与坐标系reference-frames-and-coordinate-systems"]')).toBeAttached();
 });
+
+test("all three Newton law statements are visible without opening details", async ({page})=>{
+  await page.goto(base+"mechanics/dynamics/newton-laws/");
+  const statements=page.locator("article h3").filter({hasText:/^表述/});
+  await expect(statements).toHaveCount(3);
+  for(const heading of await statements.all()){
+    await expect(heading.locator("xpath=following-sibling::*[1]/strong")).toBeVisible();
+  }
+});
