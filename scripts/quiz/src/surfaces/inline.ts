@@ -41,7 +41,13 @@ export class InlineSurface {
   private submitted = false;
   private attemptSaved = false;
   private store!: QuizStore;
-  private session!: Session;
+  private session?: Session;
+  private uncertain: Record<string, boolean> = {};
+  private saveQueue: Promise<void> = Promise.resolve();
+  private dirty = false;
+  private started = false;
+  private index = 0;
+  private epoch = "";
   private renderAbort = new AbortController();
 
   constructor(private readonly root: HTMLElement, parentSignal: AbortSignal) {
@@ -90,7 +96,7 @@ export class InlineSurface {
 
       if (this.abort.signal.aborted) return;
       this.questions = selectSetQuestions(this.bundle, this.seed, taxonomy);
-      if (!(await this.registerSession())) return;
+      this.epoch = this.store.read().profileEpoch;
       this.render();
     } catch (err) {
       if (this.abort.signal.aborted) return;
@@ -98,26 +104,77 @@ export class InlineSurface {
     }
   }
 
-  private async registerSession(): Promise<boolean> {
+  // Serialize creation, edits and grading. Keep only the most recent edit
+  // while a write is in flight, including during an instant navigation.
+  private enqueue(action: () => Promise<void>): Promise<void> {
+    this.saveQueue = this.saveQueue.then(action).catch(() => this.saveFailure("unavailable"));
+    return this.saveQueue;
+  }
+
+  private changed(index: number): void {
+    this.started = this.dirty = true;
+    this.index = index;
+    void this.enqueue(async () => {
+      if (this.dirty) await this.persist();
+    });
+  }
+
+  private async persist(): Promise<boolean> {
+    if (this.session && !this.dirty) return true;
     const snapshot = this.store.read();
-    const session = createSession(
-      { type: "set", id: this.bundle.set.id },
-      this.seed,
-      this.bundle.bankFingerprint,
-      this.bundle.selectionAlgorithmVersion,
-      this.bundle.preview,
-      this.questions,
-      { surface: "inline", pageId: this.root.dataset.pageId },
-      snapshot.profileEpoch
-    );
-    session.sessionId = this.sessionId;
-    const saved = await this.store.createSession(session, snapshot.revision);
-    if (!saved.ok) {
-      this.renderNotice(`无法保存自测：${saved.reason}`, "error");
+    const next = this.session
+      ? structuredClone(this.session)
+      : createSession(
+          { type: "set", id: this.bundle.set.id },
+          this.seed,
+          this.bundle.bankFingerprint,
+          this.bundle.selectionAlgorithmVersion,
+          this.bundle.preview,
+          this.questions,
+          { surface: "inline", pageId: this.root.dataset.pageId },
+          this.epoch || snapshot.profileEpoch
+        );
+    next.sessionId = this.sessionId;
+    next.currentIndex = this.index;
+    next.answers = structuredClone(this.answers);
+    next.uncertain = { ...this.uncertain };
+    this.dirty = false;
+    const result = this.session
+      ? await this.store.updateSession(next)
+      : await this.store.createSession(next, snapshot.revision);
+    if (!result.ok) {
+      this.dirty = true;
+      this.saveFailure(result.reason);
       return false;
     }
-    this.session = saved.value;
+    this.session = result.value;
+    if (!this.abort.signal.aborted) this.root.querySelector(".plw-quiz-save-error")?.remove();
     return true;
+  }
+
+  private saveFailure(reason: string): void {
+    if (this.abort.signal.aborted) return;
+    this.root.querySelector(".plw-quiz-save-error")?.remove();
+    const alert = document.createElement("div");
+    alert.className = "plw-quiz-save-error";
+    alert.setAttribute("role", "alert");
+    alert.textContent =
+      (reason === "limit_exceeded"
+        ? "未完成练习已满，请先完成已有练习。"
+        : reason === "conflict" || reason === "stale_profile"
+        ? "其他页面已更新进度，请保留本页答案并核对最新记录。"
+        : "暂时无法写入本机进度。") + "本页输入尚未保存。";
+    const retry = document.createElement("button");
+    retry.type = "button";
+    retry.textContent = "重试保存";
+    retry.onclick = () => this.changed(this.index);
+    const link = document.createElement("a");
+    link.href = resolveSiteUrl("quiz/");
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.textContent = "查看未完成练习";
+    alert.append(retry, link);
+    this.root.prepend(alert);
   }
 
   destroy(): void {
@@ -203,6 +260,17 @@ export class InlineSurface {
       const qHeader = document.createElement("div");
       qHeader.className = "plw-quiz-inline__q-header";
       qHeader.innerHTML = `<span class="plw-quiz-inline__q-num">第 ${index + 1} 题</span>`;
+      const mark = document.createElement("label");
+      const checkbox = document.createElement("input");
+      checkbox.type = "checkbox";
+      checkbox.checked = Boolean(this.uncertain[question.id]);
+      checkbox.disabled = Boolean(this.locked[question.id]) || this.submitted;
+      checkbox.onchange = () => {
+        this.uncertain[question.id] = checkbox.checked;
+        this.changed(index);
+      };
+      mark.append(checkbox, " 标记存疑");
+      qHeader.append(mark);
       card.append(qHeader);
 
       card.append(renderQuestionStem(question));
@@ -222,6 +290,17 @@ export class InlineSurface {
         locked: isLocked,
         onAnswerChange: nextAnswer => {
           this.answers[question.id] = nextAnswer;
+          const meaningful =
+            nextAnswer !== null &&
+            (typeof nextAnswer === "boolean" ||
+              (typeof nextAnswer === "string"
+                ? nextAnswer.trim()
+                : Array.isArray(nextAnswer)
+                ? nextAnswer.length
+                : "value" in nextAnswer
+                ? nextAnswer.value.trim() || nextAnswer.unit
+                : nextAnswer.text.trim() || nextAnswer.levelId));
+          if (meaningful || this.started) this.changed(index);
           if (checkBtn) {
             checkBtn.disabled = !isAnswerComplete(question, nextAnswer);
           }
@@ -243,19 +322,31 @@ export class InlineSurface {
         checkBtn.disabled = !isAnswerComplete(question, answer);
         checkBtn.addEventListener("click", async () => {
           checkBtn!.disabled = true;
-          const next = structuredClone(this.session);
-          next.answers = { ...this.answers };
-          next.locked[question.id] = true;
-          const result = makeResult(question, this.answers[question.id] ?? null, false);
-          const saved = await this.store.commitQuestion(next, result);
-          if (!saved.ok) {
-            this.renderNotice(`检查结果未保存：${saved.reason}`, "error");
-            return;
+          (control as HTMLFieldSetElement).disabled = true;
+          checkbox.disabled = true;
+          await this.enqueue(async () => {
+            if (!(await this.persist()) || !this.session) return;
+            const next = structuredClone(this.session);
+            next.answers = { ...this.answers };
+            next.locked[question.id] = true;
+            const result = makeResult(
+              question,
+              this.answers[question.id] ?? null,
+              Boolean(this.uncertain[question.id])
+            );
+            const saved = await this.store.commitQuestion(next, result);
+            if (!saved.ok) {
+              this.saveFailure(saved.reason);
+              return;
+            }
+            this.session = saved.value;
+            this.locked[question.id] = true;
+            if ((await this.checkInlineCompletion()) && !this.abort.signal.aborted) this.render();
+          });
+          if (!this.locked[question.id]) {
+            checkBtn!.disabled = false;
+            (control as HTMLFieldSetElement).disabled = checkbox.disabled = false;
           }
-          this.session = saved.value;
-          this.locked[question.id] = true;
-          await this.checkInlineCompletion();
-          this.render();
         });
         card.append(checkBtn);
       }
@@ -290,7 +381,7 @@ export class InlineSurface {
     if (this.isAllAnsweredOrChecked()) {
       const resultsBar = document.createElement("div");
       resultsBar.className = "plw-quiz-inline__summary";
-      const results = this.questions.map(q => makeResult(q, this.answers[q.id] ?? null, false));
+      const results = this.questions.map(q => makeResult(q, this.answers[q.id] ?? null, Boolean(this.uncertain[q.id])));
       const pointsEarned = results.reduce(
         (sum, result) => sum + (result.evaluation?.score ?? (result.correct ? 1 : 0)),
         0
@@ -315,7 +406,11 @@ export class InlineSurface {
         this.locked = {};
         this.submitted = false;
         this.attemptSaved = false;
-        if (await this.registerSession()) this.render();
+        this.session = undefined;
+        this.uncertain = {};
+        this.dirty = this.started = false;
+        this.index = 0;
+        this.render();
       });
       resultsBar.append(restartBtn);
       footer.append(resultsBar);
@@ -329,13 +424,14 @@ export class InlineSurface {
 
   private requestSubmit(): void {
     const progress = countProgress(this.questions, this.answers, {});
-    const complete = async () => {
-      const success = await this.checkInlineCompletion(true);
-      if (!success) return;
-      this.submitted = true;
-      this.render();
-      this.root.querySelector<HTMLElement>(".plw-quiz-inline__score")?.focus();
-    };
+    const complete = () =>
+      this.enqueue(async () => {
+        const success = await this.checkInlineCompletion(true);
+        if (!success) return;
+        this.submitted = true;
+        this.render();
+        this.root.querySelector<HTMLElement>(".plw-quiz-inline__score")?.focus();
+      });
     if (progress.unanswered === 0) {
       complete();
       return;
@@ -397,11 +493,12 @@ export class InlineSurface {
   private async checkInlineCompletion(force = false): Promise<boolean> {
     if (!force && !this.isAllAnsweredOrChecked()) return true;
     if (this.attemptSaved) return true;
+    if (!(await this.persist()) || !this.session) return false;
 
     // Record attempt idempotently
     const questionResults: QuestionResult[] = this.questions.map(q => {
       const ans = this.answers[q.id] ?? null;
-      return makeResult(q, ans, false);
+      return makeResult(q, ans, Boolean(this.uncertain[q.id]));
     });
     const score = questionResults.filter(r => r.correct).length;
     const pointsEarned = questionResults.reduce(
@@ -429,7 +526,7 @@ export class InlineSurface {
     const next = { ...this.session, answers: { ...this.answers }, locked: { ...this.locked } };
     const saved = await this.store.completeSession(next, attempt);
     if (!saved.ok) {
-      this.renderNotice(`自测结果未保存：${saved.reason}`, "error");
+      this.saveFailure(saved.reason);
       return false;
     }
     this.attemptSaved = true;
