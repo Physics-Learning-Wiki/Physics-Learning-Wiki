@@ -62,8 +62,16 @@ test("published deep links load one part without full or search catalogs", async
   page.on("request", request => {
     if (request.url().includes("/catalog/")) files.push(request.url().split("/").pop()!);
   });
-  await page.goto(base + "?q=mech-dyn-newton-0002");
-  await expect(page.locator(".is-targeted")).toBeVisible();
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(base + "?q=mech-dyn-newton-0002", { waitUntil: "domcontentloaded" });
+  await expect(page.locator(".is-targeted")).toBeFocused();
+  const nav = page.getByRole("navigation", { name: "单题导航" });
+  await expect(nav).toBeInViewport({ ratio: 1 });
+  await expect(page.locator(".is-targeted .plw-quiz-stem")).toBeInViewport();
+  await expect(page.getByRole("link", { name: "返回题库", exact: true })).toBeInViewport({ ratio: 1 });
+  await expect
+    .poll(async () => (await nav.boundingBox())!.y)
+    .toBeGreaterThanOrEqual((await page.locator(".md-header").boundingBox())!.height);
   expect(files.filter(f => f.startsWith("part."))).toHaveLength(1);
   expect(files.some(f => /^(questions|search)\./.test(f))).toBe(false);
 });

@@ -899,7 +899,11 @@ export class QuestionsSurface {
     this.pendingTargetFocus = false;
     requestAnimationFrame(() => {
       if (!target.isConnected) return;
-      target.scrollIntoView({ block: "center" });
+      // The card may be taller than the viewport. Keep navigation and the
+      // beginning of the question together below Material's fixed header.
+      const header = document.querySelector(".md-header")?.getBoundingClientRect().height ?? 0;
+      const start = this.root.getBoundingClientRect().top - header - 12;
+      window.scrollBy({ top: start, behavior: "instant" });
       target.focus({ preventScroll: true });
     });
   }
