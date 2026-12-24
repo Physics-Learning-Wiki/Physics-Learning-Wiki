@@ -608,7 +608,17 @@ export class QuestionsSurface {
       const items = await this.directory.get(rows.map(row => row.id));
       if (signal.aborted || this.abort.signal.aborted) return false;
       status.remove();
-      this.appendCards(container, items);
+      // Give the browser a chance to paint and process answers between
+      // groups of formula-heavy cards. Restore history in one pass so its
+      // previous scroll position is available before focus is moved.
+      const batchSize = this.restore ? Math.max(1, items.length) : 2;
+      for (let i = 0; i < items.length; i += batchSize) {
+        if (i > 0) {
+          await new Promise<void>(resolve => setTimeout(resolve, 0));
+          if (signal.aborted || this.abort.signal.aborted) return false;
+        }
+        this.appendCards(container, items.slice(i, i + batchSize));
+      }
       return true;
     } catch {
       if (!signal.aborted && !this.abort.signal.aborted) {

@@ -75,3 +75,28 @@ test("published deep links load one part without full or search catalogs", async
   expect(files.filter(f => f.startsWith("part."))).toHaveLength(1);
   expect(files.some(f => /^(questions|search)\./.test(f))).toBe(false);
 });
+
+test("changing a filter while cards are appended discards the stale batch", async ({ page }) => {
+  await page.goto(base, { waitUntil: "domcontentloaded" });
+  const input = page.locator("#plw-filter-keyword");
+  const cards = page.locator(".plw-quiz-question-browser__card");
+  await expect(cards).toHaveCount(10);
+  await input.fill("mech-dyn-newton-0002");
+  await expect(cards).toHaveCount(1);
+  await input.evaluate(el => {
+    const input = el as HTMLInputElement;
+    const list = document.querySelector(".plw-quiz-questions__list")!;
+    const observer = new MutationObserver(() => {
+      if (!list.querySelector(".plw-quiz-question-browser__card")) return;
+      observer.disconnect();
+      input.value = "mech-dyn-newton-0002";
+      input.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+    observer.observe(list, { childList: true });
+    input.value = "";
+    input.dispatchEvent(new Event("input", { bubbles: true }));
+  });
+  await expect(input).toHaveValue("mech-dyn-newton-0002");
+  await expect(cards).toHaveAttribute("data-question-id", "mech-dyn-newton-0002");
+  await expect(page.locator(".plw-quiz-question-browser__load-more")).toHaveCount(0);
+});
