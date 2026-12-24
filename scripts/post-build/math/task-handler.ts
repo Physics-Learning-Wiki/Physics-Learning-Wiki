@@ -1,3 +1,4 @@
+import { searchableQuestion, writeQuestionIndex } from "./question-index.js";
 import module from "module";
 import fs from "fs";
 import path from "path";
@@ -358,6 +359,13 @@ export const taskHandler = new (class implements TaskHandler<MathGlobalInitializ
 
     log("Rendering math in question bank bundles");
     const questionBankRoot = path.join(siteDir, "_generated", "question-bank");
+    const metaPath = path.join(questionBankRoot, "manifest.json");
+    const manifest = fs.existsSync(metaPath) ? JSON.parse(await fs.promises.readFile(metaPath, "utf8")) : undefined;
+    const catalogPath =
+      manifest?.catalogs?.questions && !manifest.preview
+        ? path.resolve(questionBankRoot, manifest.catalogs.questions)
+        : undefined;
+    let catalog;
     const questionBankFiles = await walkFiles(questionBankRoot).catch((error: NodeJS.ErrnoException) => {
       if (error.code === "ENOENT") return [];
       throw error;
@@ -367,6 +375,7 @@ export const taskHandler = new (class implements TaskHandler<MathGlobalInitializ
       const data = JSON.parse(raw);
       const questions = Array.isArray(data) ? data : Array.isArray(data?.questions) ? data.questions : undefined;
       if (!questions) continue;
+      if (path.resolve(filePath) === catalogPath) catalog = { questions, text: questions.map(searchableQuestion) };
       const source = path.relative(siteDir, filePath);
       for (const [index, question] of questions.entries()) {
         const id = typeof question?.id === "string" ? question.id : `index ${index}`;
@@ -375,6 +384,8 @@ export const taskHandler = new (class implements TaskHandler<MathGlobalInitializ
       await fs.promises.writeFile(filePath, JSON.stringify(data), "utf-8");
     }
 
+    if (catalogPath && !catalog) throw new Error("Missing published question catalog");
+    if (catalog) await writeQuestionIndex(questionBankRoot, manifest, catalog.questions, catalog.text);
     log("Remove client-side rendering assets");
     await fs.promises.rm(path.join(siteDir, "_static/js/math-csr.js"), { force: true });
     await fs.promises.rm(path.join(siteDir, "assets/vendor/mathjax"), { recursive: true, force: true });

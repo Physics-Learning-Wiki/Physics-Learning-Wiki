@@ -72,3 +72,31 @@ def test_home_language_and_retired_assets(built_site: Path) -> None:
     assert not (built_site / "search" / "search_index.js").exists()
     assert not (built_site / "_static" / "js" / "math-csr.js").exists()
     assert not (built_site / "assets" / "vendor" / "mathjax").exists()
+
+
+def test_shards_reassemble_exactly_and_search_is_plain_text(built_site: Path) -> None:
+    bank = built_site / "_generated" / "question-bank"
+
+    def load(relative):
+        return json.loads((bank / relative).read_text(encoding="utf-8"))
+
+    manifest = load("manifest.json")
+    full = load(manifest["catalogs"]["questions"])
+    index = load(manifest["catalogs"]["questionIndex"])
+    search = load(index["search"])
+    assert index["bankFingerprint"] == search["bankFingerprint"] == manifest["bankFingerprint"]
+    assert len(index["rows"]) == len(search["text"]) == len(full)
+    assert all("<mjx-container" not in text for text in search["text"])
+    offset = 0
+    for number, filename in enumerate(index["parts"]):
+        part = load(filename)
+        assert part["bankFingerprint"] == index["bankFingerprint"]
+        assert 1 <= len(part["questions"]) <= 10
+        for question in part["questions"]:
+            assert full[offset] == question
+            meta = index["rows"][offset]
+            assert meta["part"] == number
+            assert meta["id"] == question["id"] and meta["version"] == question["version"]
+            assert "solutionHtml" not in meta and "answer" not in meta
+            offset += 1
+    assert offset == len(full)

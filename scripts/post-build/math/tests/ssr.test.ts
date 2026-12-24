@@ -1,3 +1,4 @@
+import { searchableQuestion } from "../question-index.js";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { parse } from "node-html-parser";
@@ -202,4 +203,13 @@ test("post-build taskHandler.process ignores pages without math and without quiz
   assert.equal(article?.getAttribute("data-plw-math-css"), undefined);
   const headLinks = doc.querySelectorAll("head link[rel='stylesheet']");
   assert.equal(headLinks.length, 0);
+});
+
+test("search text retains formulas and choices, without tags and solutions", () => {
+  const q = {
+    stemHtml: "<p>力 &amp; 加速度 <span>F=ma</span></p>",
+    choices: [{ contentHtml: "<em>合外力</em>" }],
+    solutionHtml: "不应命中"
+  };
+  assert.equal(searchableQuestion(q as any), "力 & 加速度 F=ma 合外力");
 });
