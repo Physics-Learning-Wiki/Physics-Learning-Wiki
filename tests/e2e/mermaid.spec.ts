@@ -34,6 +34,9 @@ test("Mermaid loads locally only on its feature page and survives instant naviga
     link.click();
   }, mechanicsUrl);
   await expect(page).toHaveURL(/\/Physics-Learning-Wiki\/mechanics\/$/);
+  await expect(page.locator("article [data-plw-mermaid-source]").first()).toBeAttached();
+  expect(mermaidRequests.filter(url=>url.includes("/features/mermaid.js"))).toHaveLength(0);
+  await page.locator("article [data-plw-mermaid-source]").first().scrollIntoViewIfNeeded();
   await mermaidBundleRequested;
 
   const sources = page.locator("article [data-plw-mermaid-source]");
@@ -65,6 +68,7 @@ test("Mermaid loads locally only on its feature page and survives instant naviga
   await page.goBack();
   await expect(page).toHaveURL(/\/Physics-Learning-Wiki\/intro\/about\/$/);
   await page.goForward();
+  await sources.first().scrollIntoViewIfNeeded();
   await expect(page).toHaveURL(/\/Physics-Learning-Wiki\/mechanics\/$/);
   await expect(diagrams).toHaveCount(sourceCount);
   expect(mermaidRequests.filter(url => url.includes("/features/mermaid.js"))).toHaveLength(1);

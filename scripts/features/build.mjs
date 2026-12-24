@@ -74,6 +74,7 @@ runFeatureBuild("runtime", "scripts/runtime/build.mjs");
 runFeatureBuild("quiz", "scripts/quiz/build.mjs");
 await buildMermaid();
 for (const [source, asset] of [
+  ["mermaid-loader.ts", "js/features/mermaid-loader.js"],
   ["concept-reference.ts", "js/features/concept-reference.js"],
   ["bessel-curves.ts", "js/features/bessel-curves.js"],
   ["bessel-curves.css", "css/features/bessel-curves.css"],

@@ -384,7 +384,7 @@ const featureRegistry: FeatureRegistry = {
     moduleUrl: "_static/js/features/concept-reference.js"
   },
   math: mathFeatureDefinition,
-  mermaid: { moduleUrl: "_static/js/features/mermaid.js" },
+  mermaid: { moduleUrl: "_static/js/features/mermaid-loader.js" },
   "sphere-fields": {
     stylesheet: "_static/css/features/sphere-fields.css",
     moduleUrl: "_static/js/features/sphere-fields.js"

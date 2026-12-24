@@ -33,7 +33,7 @@ const FEATURE_RESOURCE_PATTERNS = {
   sphereFields: /(?:^|\/)features\/sphere-fields\.(?:js|css)/i,
   conceptReference: /(?:^|\/)features\/concept-reference\.(?:js|css)/i,
   math: /mathjax\.css/i,
-  mermaid: /(?:mermaid(?:-responsive)?\.js|mermaid(?:\.min)?\.js|mermaid@)/i,
+  mermaid: /(?:mermaid(?:-responsive|-loader)?\.js|mermaid(?:\.min)?\.js|mermaid@)/i,
   quizJs: /(?:quiz-app|features\/quiz)\.js/i,
   quizCss: /quiz\.css/i,
   submit: /(?:submit-form|features\/submit)\.(?:js|css)/i,
