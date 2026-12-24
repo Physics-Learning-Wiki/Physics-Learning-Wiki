@@ -13,15 +13,15 @@ hide:
   <p id="set-message" role="alert" aria-live="polite"></p>
   <p id="set-draft-notice" role="status">草稿仅保存在本机；管理凭证与许可确认分别处理．</p>
   <div class="set-toolbar">
-    <button type="button" id="set-restore">恢复本机草稿</button>
-    <button type="button" id="set-discard">忽略旧草稿</button>
-    <button type="button" id="set-export">导出 JSON 草稿</button>
-    <label for="set-import">导入 JSON 草稿</label><input id="set-import" type="file" accept="application/json,.json">
+    <button disabled type="button" id="set-restore">恢复本机草稿</button>
+    <button disabled type="button" id="set-discard">忽略旧草稿</button>
+    <button disabled type="button" id="set-export">导出 JSON 草稿</button>
+    <label for="set-import">导入 JSON 草稿</label><input disabled id="set-import" type="file" accept="application/json,.json">
   </div>
   <nav class="set-toolbar" aria-label="题集编辑步骤">
-    <button type="button" data-set-step="1" aria-current="step">1．基本信息</button>
-    <button type="button" data-set-step="2">2．编排题目</button>
-    <button type="button" data-set-step="3">3．预览投稿</button>
+    <button disabled type="button" data-set-step="1" aria-current="step">1．基本信息</button>
+    <button disabled type="button" data-set-step="2">2．编排题目</button>
+    <button disabled type="button" data-set-step="3">3．预览投稿</button>
   </nav>
   <form id="plw-quiz-set-form">
     <fieldset id="set-editor-fields" disabled>

@@ -343,3 +343,28 @@ test("existing questions are not fetched during set metadata editing", async ({ 
   expect(files.filter(path => path.includes("/part."))).toHaveLength(1);
   expect(files.some(path => path.includes("/questions."))).toBe(false);
 });
+
+test("draft and step controls wait for the editor before accepting clicks", async ({ page }) => {
+  await mockTurnstile(page);
+  let release!: () => void;
+  const gate = new Promise<void>(resolve => {
+    release = resolve;
+  });
+  await page.route("**/features/quiz-set-contribute.js", async route => {
+    await gate;
+    await route.continue();
+  });
+  await page.goto(base + "quiz/contribute-set/", { waitUntil: "domcontentloaded" });
+  const restore = page.locator("#set-restore");
+  const next = page.locator('[data-set-step="2"]');
+  try {
+    await expect(restore).toBeDisabled();
+    await expect(next).toBeDisabled();
+  } finally {
+    release();
+  }
+  await expect(restore).toBeEnabled();
+  await next.click();
+  await expect(next).toHaveAttribute("aria-current", "step");
+  await expect(page.locator("#set-new")).toBeVisible();
+});

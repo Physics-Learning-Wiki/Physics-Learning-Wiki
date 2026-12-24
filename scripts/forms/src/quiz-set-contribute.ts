@@ -701,11 +701,18 @@ export async function mount(root: ParentNode, { signal }: FeatureMountContext) {
       }
     }
   };
+  // Static controls must not accept clicks before the draft has been read
+  // and the handlers are bound. Reset cached articles on instant navigation.
+  const toolbar = Array.from(
+    container.querySelectorAll<HTMLButtonElement | HTMLInputElement>(".set-toolbar button, .set-toolbar input")
+  );
+  for (const control of toolbar) control.disabled = false;
   void verification.ready.catch(() => {});
   let disposed = false;
   const dispose = () => {
     if (disposed) return;
     disposed = true;
+    for (const control of toolbar) control.disabled = true;
     if (data.editing) readMetadata();
     save();
     stopEditor();
