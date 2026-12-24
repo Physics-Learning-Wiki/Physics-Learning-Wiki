@@ -112,3 +112,29 @@ test("formula indexing remains searchable without exposing duplicate formula tex
   });
   expect(hits.some((url: string) => url.includes("mechanics/dynamics/newton-laws/"))).toBe(true);
 });
+
+for (const width of [320, 390]) {
+  test.describe("small viewport " + width, () => {
+    test.use({ viewport: { width, height: 844 }, isMobile: true, hasTouch: true });
+    test("wide tables, math and quiz cards keep overflow local", async ({ page }) => {
+      await page.route(/^https:\/\//, r => r.abort());
+      for (const path of [
+        "quiz/",
+        "quiz/sets/",
+        "quiz/course-exams/",
+        "thermodynamics/chapter-1/gas/",
+        "intro/symbol/"
+      ]) {
+        await page.goto(basePath + path);
+        if (path.startsWith("quiz")) await expect(page.locator(".plw-quiz-landing__card").first()).toBeVisible();
+        await page.evaluate(() => document.fonts.ready);
+        await expect
+          .poll(
+            () => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth),
+            { message: path }
+          )
+          .toBeLessThanOrEqual(0);
+      }
+    });
+  });
+}

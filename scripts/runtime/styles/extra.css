@@ -237,3 +237,13 @@ button.md-header__button, button.md-search__icon { background: none; border: 0; 
 .md-typeset a:focus-visible, button:focus-visible, [role="button"]:focus-visible {
   outline: 2px solid var(--md-typeset-a-color); outline-offset: 3px;
 }
+
+/* Contain the absolutely positioned Pagefind text in its scrolling table. */
+.md-typeset__scrollwrap { position: relative; }
+.md-typeset .footnote p > mjx-container[overflow="scroll"] {
+  display: inline-block;
+  max-width: 100%;
+  vertical-align: middle;
+  overflow-x: auto;
+  padding-block: .15em;
+}

@@ -103,7 +103,7 @@ body:has(#plw-quiz-root.plw-quiz-in-progress) .md-content__inner > .md-content__
 
 .plw-quiz-landing__grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
   gap: 1.25rem;
   margin: 1rem 0 1.5rem;
   list-style: none;
@@ -2921,3 +2921,7 @@ legend.plw-quiz-choice-group__legend,
 }
 .plw-quiz-pending:has([role="alert"])::after { display: none; }
 .plw-quiz-pending button, .plw-quiz-error button { margin: .4rem; }
+
+.plw-quiz-landing__grid > * { min-width: 0; overflow-wrap: anywhere; }
+.plw-quiz-sets-more { display: block; margin: 1.2rem auto; }
+.plw-quiz-empty .md-button, .plw-quiz-question-browser > .md-button { margin: .25rem; }
