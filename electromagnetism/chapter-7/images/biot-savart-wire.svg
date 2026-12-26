@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="title desc"><title id="title">直导线的毕奥–萨伐尔积分</title><desc id="desc">从导线上的源点指向右侧场点 P 的位移为 R。电流沿正 z，纸面上的正 x 与正 z 确定正 y 指向纸内。</desc>
+<rect width="720" height="380" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#475569"/></marker></defs>
+<g font-family="Arial, Microsoft YaHei, sans-serif" font-size="17" fill="#172033">
+<text x="24" y="30" fill="#172033" font-size="17">直导线的毕奥–萨伐尔积分</text>
+<path d="M125 225 L575 225" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<path d="M215 300 L215 58" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+<text x="581" y="231" fill="#172033" font-size="22">+x</text>
+<text x="170" y="68" fill="#172033" font-size="22">+z</text>
+<path d="M215 273 L215 85" fill="none" stroke="#155da0" stroke-width="2"/>
+<circle cx="215" cy="273" r="4" fill="#155da0" stroke="#155da0" stroke-width="2"/>
+<circle cx="215" cy="85" r="4" fill="#155da0" stroke="#155da0" stroke-width="2"/>
+<text x="167" y="278" fill="#172033" font-size="22">z₁</text>
+<text x="167" y="91" fill="#172033" font-size="22">z₂</text>
+<path d="M215 162 L215 121" fill="none" stroke="#ba2636" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="139" y="146" fill="#ba2636" font-size="22">I dℓ′</text>
+<path d="M220 161 L447 221" fill="none" stroke="#155da0" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="313" y="174" fill="#155da0" font-size="22">R</text>
+<circle cx="452" cy="225" r="4" fill="#155da0" stroke="#155da0" stroke-width="2"/>
+<text x="457" y="215" fill="#172033" font-size="22">P</text>
+<text x="321" y="253" fill="#172033" font-size="22">a</text>
+<circle cx="454" cy="265" r="9" fill="#ffffff" stroke="#155da0" stroke-width="2"/>
+<path d="M450 261 L458 269" fill="none" stroke="#155da0" stroke-width="2"/>
+<path d="M450 269 L458 261" fill="none" stroke="#155da0" stroke-width="2"/>
+<text x="475" y="272" fill="#172033" font-size="22">dB 沿 +y</text>
+</g></svg>

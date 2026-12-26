@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 265" width="390" height="265">
+  <title>电偶极子放电时 A、B 两点的位置及局部电场</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#155e75"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="388" height="263" rx="8" fill="#fff" stroke="#cbd5e1"/>
+  <path d="M190 101V181" fill="none" stroke="#475569" stroke-width="3"/>
+  <g fill="none" stroke="#155e75" stroke-width="2.8" marker-end="url(#arrow)">
+    <path d="M279 141V181"/>
+    <path d="M103 53L69 35"/>
+  </g>
+  <circle cx="190" cy="101" r="13" fill="#b91c1c"/>
+  <circle cx="190" cy="181" r="13" fill="#1d4ed8"/>
+  <g fill="#fff" font-family="sans-serif" font-size="20" text-anchor="middle">
+    <text x="190" y="108">+</text>
+    <text x="190" y="188">−</text>
+  </g>
+  <g fill="#155e75">
+    <circle cx="279" cy="141" r="4"/>
+    <circle cx="103" cy="53" r="4"/>
+  </g>
+  <g fill="#0f172a" font-family="sans-serif" font-size="17">
+    <text x="291" y="146">A</text>
+    <text x="100" y="42">B</text>
+    <text x="291" y="178" font-style="italic">E</text>
+    <text x="54" y="32" font-style="italic">E</text>
+    <text x="190" y="225" text-anchor="middle">蓝色箭头表示局部电场</text>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 290" width="280" height="290">
+  <title>两个等量异号点电荷位于菱形中上下两个正三角形的中心</title>
+  <rect x="1" y="1" width="278" height="288" rx="8" fill="#fff" stroke="#cbd5e1"/>
+  <path d="M140 25L208 143L140 261L72 143Z" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <path d="M72 143H208" fill="none" stroke="#475569" stroke-width="1.4"/>
+  <circle cx="140" cy="104" r="5" fill="#b91c1c"/>
+  <circle cx="140" cy="182" r="5" fill="#1d4ed8"/>
+  <circle cx="140" cy="143" r="3" fill="#0f172a"/>
+  <g fill="#0f172a" font-family="sans-serif" font-size="17">
+    <text x="151" y="110">+q</text>
+    <text x="151" y="188">−q</text>
+    <text x="147" y="137">O</text>
+    <text x="217" y="149">B</text>
+    <text x="153" y="267">A</text>
+  </g>
+</svg>

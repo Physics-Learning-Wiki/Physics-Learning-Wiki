@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 660 310" role="img" aria-labelledby="title desc">
+  <title id="title">匀速滑动杆回路</title>
+  <desc id="desc">滑动杆在回路右侧并向右运动，正向沿杆向上，实际电流向下，磁力向左．</desc>
+  <defs>
+    <marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#185b96"/></marker>
+<marker id="red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#9f2540"/></marker>
+<marker id="ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#253347"/></marker>
+  </defs>
+  <rect width="660" height="310" fill="#fff"/>
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="18" fill="#253347">
+    <rect x="105" y="89" width="279" height="141" fill="#edf5fc"/>
+    <circle cx="134" cy="115" r="2.8" fill="#185b96"/>
+    <circle cx="134" cy="158" r="2.8" fill="#185b96"/>
+    <circle cx="134" cy="207" r="2.8" fill="#185b96"/>
+    <circle cx="180" cy="115" r="2.8" fill="#185b96"/>
+    <circle cx="180" cy="158" r="2.8" fill="#185b96"/>
+    <circle cx="180" cy="207" r="2.8" fill="#185b96"/>
+    <circle cx="226" cy="115" r="2.8" fill="#185b96"/>
+    <circle cx="226" cy="158" r="2.8" fill="#185b96"/>
+    <circle cx="226" cy="207" r="2.8" fill="#185b96"/>
+    <circle cx="272" cy="207" r="2.8" fill="#185b96"/>
+    <circle cx="318" cy="207" r="2.8" fill="#185b96"/>
+    <circle cx="364" cy="207" r="2.8" fill="#185b96"/>
+    <circle cx="410" cy="115" r="2.8" fill="#185b96"/>
+    <circle cx="410" cy="158" r="2.8" fill="#185b96"/>
+    <circle cx="410" cy="207" r="2.8" fill="#185b96"/>
+    <circle cx="456" cy="115" r="2.8" fill="#185b96"/>
+    <circle cx="502" cy="115" r="2.8" fill="#185b96"/>
+    <circle cx="548" cy="115" r="2.8" fill="#185b96"/>
+    <path d="M105 89 H560 M105 230 H560 M105 89 V130
+      l-9 5 l18 8 l-18 8 l18 8 l-18 8 l18 8 l-9 5 V230"
+      fill="none" stroke="#253347" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M384 89 V230" stroke="#185b96" stroke-width="8"/>
+    <text x="390" y="81">B</text>
+    <text x="390" y="251">A</text>
+    <text x="79" y="162">R</text>
+    <text x="105" y="50" fill="#185b96">B₀、+z 朝向读者</text>
+
+    <path d="M350 187 V128" stroke="#253347" stroke-width="2.4"
+      stroke-dasharray="5 4" marker-end="url(#ink)"/>
+    <text x="279" y="145">正向</text>
+    <path d="M409 102 V170" stroke="#9f2540" stroke-width="3" marker-end="url(#red)"/>
+    <text x="421" y="143" fill="#9f2540">电流 I</text>
+    <path d="M519 191 H412" stroke="#9f2540" stroke-width="3" marker-end="url(#red)"/>
+    <text x="450" y="216" fill="#9f2540">杆受磁力</text>
+    <path d="M413 51 H518" stroke="#185b96" stroke-width="3" marker-end="url(#blue)"/>
+    <text x="461" y="40" fill="#185b96">v</text>
+
+    <path d="M53 89 H66 M59 89 V230 M53 230 H66
+      M105 264 V276 M105 270 H384 M384 264 V276"
+      fill="none" stroke="#566578" stroke-width="1.5"/>
+    <text x="43" y="166" fill="#566578">ℓ</text>
+    <text x="244" y="292" text-anchor="middle" fill="#566578">x</text>
+    <g stroke="#253347" stroke-width="1.8">
+      <path d="M583 230 H629" marker-end="url(#ink)"/>
+      <path d="M583 230 V183" marker-end="url(#ink)"/>
+    </g>
+    <text x="632" y="235">x</text>
+    <text x="578" y="176">y</text>
+  </g>
+</svg>

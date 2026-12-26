@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="title desc"><title id="title">电压相量的相加</title><desc id="desc">以电流为相位参考，电阻的电压相量水平向右。电感箭头向上，电容箭头向下且更长。电源箭头落在第四象限。</desc>
+<rect width="720" height="380" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#475569"/></marker></defs>
+<g font-family="Arial, Microsoft YaHei, sans-serif" font-size="17" fill="#172033">
+<text x="24" y="30" fill="#172033" font-size="17">电压相量的相加</text>
+<path d="M102 185 L591 185" fill="none" stroke="#dce5ed" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M235 345 L235 61" fill="none" stroke="#dce5ed" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="599" y="190" fill="#475569" font-size="14">实部</text>
+<text x="246" y="67" fill="#475569" font-size="14">虚部</text>
+<path d="M235 185 L235 91" fill="none" stroke="#ba2636" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M235 185 L235 322" fill="none" stroke="#147563" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M235 185 L390 185" fill="none" stroke="#155da0" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M390 185 L390 228" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M235 185 L390 228" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<circle cx="235" cy="185" r="3" fill="#475569" stroke="#475569" stroke-width="2"/>
+<text x="113" y="97" fill="#ba2636" font-size="16">Ũ<tspan baseline-shift="sub" font-size="11">L</tspan>（电感）</text>
+<text x="113" y="323" fill="#147563" font-size="16">Ũ<tspan baseline-shift="sub" font-size="11">C</tspan>（电容）</text>
+<text x="400" y="167" fill="#155da0" font-size="16">Ũ<tspan baseline-shift="sub" font-size="11">R</tspan>（电阻）</text>
+<text x="403" y="214" fill="#475569" font-size="16">Ũ<tspan baseline-shift="sub" font-size="11">s</tspan>（电源）</text>
+<text x="435" y="260" fill="#475569" font-size="14">净电抗为负</text>
+</g></svg>

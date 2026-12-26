@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 540 290" width="540" height="290" role="img" aria-labelledby="title desc">
+<title id="title">双缝到屏上同一点的两条路径</title>
+<desc id="desc">上缝与下缝关于水平轴对称，屏上观察点在水平轴上方．</desc>
+<rect width="540" height="290" rx="10" fill="#f8fafc"/>
+<g fill="none" stroke="#344658" stroke-width="2">
+<path stroke-width="6" d="M100 20V93M100 107V193M100 207V233M450 20V233"/>
+<path d="M100 150H450M100 150L450 45" stroke-dasharray="6 4" stroke="#64748b" stroke-width="1.5"/>
+<path d="M100 100L450 45" stroke="#0369a1" stroke-width="2.8"/>
+<path d="M100 200L450 45" stroke="#ab4416" stroke-width="2.8"/>
+<path d="M163 150A63 63 0 0 0 160.35 131.9"/>
+<path d="M41 100H57M49 100V200M41 200H57M477 45H493M485 45V150M477 150H493M100 244V260M100 252H450M450 244V260"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="18" fill="#203245" font-style="italic">
+<text x="65" y="99">S₁</text><text x="65" y="205">S₂</text><text x="68" y="156">O</text><text x="22" y="155">d</text><text x="171" y="144">θ</text>
+<text x="259" y="281">D</text><text x="496" y="104">y</text><text x="461" y="36">P</text><text x="461" y="171">0</text>
+<text x="252" y="64" fill="#0369a1">r₁</text><text x="191" y="180" fill="#ab4416">r₂</text>
+</g>
+<circle cx="450" cy="45" r="5" fill="#192e40"/>
+</svg>

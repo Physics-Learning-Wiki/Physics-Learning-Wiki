@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 276" role="img" aria-labelledby="title description">
+  <title id="title">同一点的球坐标与柱坐标径向距离</title>
+  <desc id="description">P 位于 z 轴与 P 所在的剖面。O 到 P 的斜线是球坐标半径 ρ。A 是 P 在 z 轴上的垂足，A 到 P 的横线是柱坐标半径 r。正 z 轴与 OP 的夹角是球坐标极角 θ。</desc>
+  <rect x="1" y="1" width="538" height="274" rx="13" fill="#fbfcfe" stroke="#c8d2e0"/>
+  <g fill="none" stroke="#536378" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M112 247V30m-5 10 5-10 5 10"/>
+    <path d="M112 221h356" stroke-dasharray="6 6"/>
+    <path d="M350 77v144" stroke-dasharray="6 6"/>
+    <path d="M112 90h13V77"/>
+  </g>
+  <path d="M112 221 350 77" stroke="#1d5797" stroke-width="4" stroke-linecap="round"/>
+  <path d="M112 77h238" stroke="#a13b13" stroke-width="4" stroke-linecap="round"/>
+  <path d="M112 169a52 52 0 0 1 44.48 25.08" fill="none" stroke="#354760" stroke-width="2.3"/>
+  <g fill="#253247">
+    <circle cx="112" cy="221" r="4.6"/>
+    <circle cx="112" cy="77" r="4.6"/>
+    <circle cx="350" cy="77" r="5.1"/>
+  </g>
+  <g fill="#253247" font-family="system-ui, sans-serif" font-size="22">
+    <text x="91" y="39" font-style="italic">z</text>
+    <text x="83" y="85">A</text>
+    <text x="80" y="229">O</text>
+    <text x="361" y="84">P</text>
+    <text x="405" y="249" font-size="19">xy 平面</text>
+    <text x="127" y="172" font-style="italic">θ</text>
+    <text x="232" y="60" text-anchor="middle" fill="#8d3512">r = AP</text>
+    <text x="251" y="161" fill="#1d5797">ρ = OP</text>
+  </g>
+</svg>
