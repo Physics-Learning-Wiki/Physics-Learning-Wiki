@@ -120,6 +120,14 @@ def test_normalize_list_item_compact_display() -> None:
     assert "$" not in rendered
 
 
+def test_numbered_parts_continue_after_a_display_equation() -> None:
+    source = "1. 推导下式．\n\n$$\nx=1\n$$\n\n2. 解释条件．\n3. 举例．"
+    soup = BeautifulSoup(render_markdown(source), "html.parser")
+    assert [ol.get("start", "1") for ol in soup.select("ol")] == ["1", "2"]
+    assert [li.get_text() for li in soup.select("li")] == ["推导下式．", "解释条件．", "举例．"]
+    assert soup.select_one("div.arithmatex") is not None
+
+
 def test_normalize_nested_list_compact_display() -> None:
     src = "1. 结论：\n   - 子项：\n     $$E=mc^2$$"
     rendered = render_markdown(src)

@@ -19,6 +19,7 @@ ALLOWED_TAGS = {
 }
 ALLOWED_ATTRIBUTES = {
     "*": ["class", "aria-label"],
+    "ol": ["start"],
     "a": ["href", "title", "class", "aria-label"],
     "img": ["src", "alt", "title", "class", "data-plw-asset", "loading", "decoding"],
 }
@@ -203,7 +204,9 @@ def render_markdown(source: str) -> str:
 
     rendered = markdown.markdown(
         source_for_md,
-        extensions=["pymdownx.arithmatex", "pymdownx.superfences"],
+        # An equation can split a numbered problem into separate HTML lists.
+        # Preserve the author's next item number instead of restarting at one.
+        extensions=["sane_lists", "pymdownx.arithmatex", "pymdownx.superfences"],
         extension_configs={
             "pymdownx.arithmatex": {"generic": True},
             "pymdownx.superfences": {
