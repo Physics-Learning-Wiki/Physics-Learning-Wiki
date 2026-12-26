@@ -148,6 +148,8 @@ def check_file(filepath: Path) -> list[str]:
             issues.append(f"{filepath}:{lineno}: 行间定界符 $$ 必须独占一行")
         if re.match(r"^\s*#{1,6}\s", line) and heading_math.search(line):
             issues.append(f"{filepath}:{lineno}: 标题不能含数学公式，请把公式移到正文并保留旧锚点")
+        if re.search(r"^\s*#{1,6}\s.*\{#\s+[^}]*\}\s*$", line):
+            issues.append(f"{filepath}:{lineno}: 标题锚点的 # 后留空会生成空 ID，请核对自动锚点或改用独立锚点")
 
     # 检查行间公式中 \frac 应为 \dfrac（支持跨行 $$ 块，跳过 Markdown 代码）
     in_display_math = False

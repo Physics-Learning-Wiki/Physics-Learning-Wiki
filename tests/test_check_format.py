@@ -60,3 +60,10 @@ def test_math_placement_distinguishes_headings_and_literal_examples(tmp_path: Pa
     assert not _check_text(tmp_path, r"### `\sigma` 与 `\(v\)` 的写法" + "\n")
     example = "## `$x$` 的写法\n\n```markdown\n## 求 $x$\n内嵌 $$a$$\n```\n"
     assert not _check_text(tmp_path, example)
+
+
+def test_empty_heading_id_after_markdown_formatting(tmp_path: Path) -> None:
+    assert any("空 ID" in i for i in _check_text(tmp_path, "## 定律 {# 定律}\n"))
+    assert not _check_text(tmp_path, "## 毕奥–萨伐尔定律\n")
+    assert not _check_text(tmp_path, "## 定律 {#law}\n")
+    assert not _check_text(tmp_path, "## 语法 `{# 内容}`\n")
