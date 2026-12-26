@@ -96,13 +96,16 @@ def discover_page_contracts(root: Path) -> tuple[dict[str, PageContract], list[I
                 )
             )
 
-        relative = path.relative_to(docs).with_suffix("").as_posix()
+        # MkDocs maps both section/index.md and section.md to section/.
+        source = path.relative_to(docs)
+        folder = source.parent if source.name == "index.md" else source.with_suffix("")
+        relative = "/".join(folder.parts)
         title_match = re.search(r"^##\s+(.+)$", post.content, re.MULTILINE)
         pages[page_id] = PageContract(
             path=path,
             page_id=page_id,
             title=str(post.metadata.get("title") or (title_match.group(1) if title_match else page_id)),
-            url=f"../../{relative}/",
+            url=f"../../{relative}/" if relative else "../../",
             objectives=objective_map,
             assessments=assessment_placements,
         )

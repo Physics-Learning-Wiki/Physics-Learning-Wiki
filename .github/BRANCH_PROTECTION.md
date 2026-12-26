@@ -20,7 +20,7 @@
 
 | 检查项名称 (Context) | 来源工作流 | 职责与保护内容 |
 | :--- | :--- | :--- |
-| `Check Characters` | `.github/workflows/check-characters.yml` | 校验 Markdown 标点符号规范、全角句号、防止混排字符 |
+| `Check Characters` | `.github/workflows/check-characters.yml` | 按字符映射表检查混用字符，全角点等正文规范另按格式手册审阅 |
 | `Physics-Learning-Wiki Page Build` | `.github/workflows/build.yml` | 全量题库校验、源码测试与类型检查、MkDocs 全站构建、页面审计和浏览器检查 |
 
 仅修改 `docs/intro/contributors.md`、`data/contributors-generated.json` 中一个或两个现有文件的 PR，运行普通页面导航和贡献者墙两项浏览器检查．其余 PR、主分支推送和手动构建运行全套 Playwright．

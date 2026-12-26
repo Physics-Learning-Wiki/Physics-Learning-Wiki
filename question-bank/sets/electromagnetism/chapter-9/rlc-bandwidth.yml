@@ -1,0 +1,12 @@
+schema_version: 1
+id: electromagnetism.chapter-9.transfer
+title: 从扫频读数检验串联电路的暂态
+description: 先判断一个条件变化的影响，再从另一组观测量反推模型参数并自评．
+status: published
+feedback_mode: immediate
+selection:
+  type: fixed
+  questions:
+  - rlc-bandwidth-read
+  - rlc-bandwidth-apply
+  order: fixed

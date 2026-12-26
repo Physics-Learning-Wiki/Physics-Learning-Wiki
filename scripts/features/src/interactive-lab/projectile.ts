@@ -157,6 +157,7 @@ export function mount(host: HTMLElement, { signal, storage }: LabContext): () =>
   let readout: ReadoutRefs | undefined;
   let records = loadRecords(storage);
   let insightView: InsightView = "gravity";
+  let selectedGravity: number | undefined;
   let clipId = uniqueId("plot-clip");
 
   const stageSvg = createSvgElement(doc, "svg", {
@@ -618,6 +619,7 @@ export function mount(host: HTMLElement, { signal, storage }: LabContext): () =>
       points: measuredPoints(parameters, solution)
     };
     records = [...records, record].slice(-MAX_RECORDS);
+    selectedGravity = record.gravity;
     persist();
     renderRecords();
     renderInsights();
@@ -771,9 +773,8 @@ export function mount(host: HTMLElement, { signal, storage }: LabContext): () =>
     scheduleMath();
   }
 
-  function meanRecordedGravity(): number | null {
-    if (!records.length) return null;
-    return records.reduce((sum, record) => sum + record.gravity, 0) / records.length;
+  function relativeDifference(fit: number, range: number): number {
+    return (200 * Math.abs(fit - range)) / (fit + range);
   }
 
   function requirement(text: string): HTMLElement {
@@ -816,10 +817,7 @@ export function mount(host: HTMLElement, { signal, storage }: LabContext): () =>
 
     if (fit && range) {
       const difference = Math.abs(fit.gravity - range.mean);
-      const recorded = meanRecordedGravity();
-      const reference =
-        recorded && recorded > 0 ? recorded : Math.max(Math.abs(fit.gravity), Math.abs(range.mean), 1e-9);
-      const percent = (difference / reference) * 100;
+      const percent = relativeDifference(fit.gravity, range.mean);
       panel.append(
         createElement(
           doc,
@@ -828,7 +826,7 @@ export function mount(host: HTMLElement, { signal, storage }: LabContext): () =>
           `两种方法相差 ${format(difference, 3)} m/s²（${format(percent, 2)}%）。` +
             (percent <= 1
               ? "结果高度一致，说明轨迹采样与射程方程互相吻合。"
-              : "差异较明显，可检查记录参数、轨迹采样或空气阻力等模型外因素。")
+              : "差异较明显，可检查参数和轨迹采样的舍入误差。")
         )
       );
     }
@@ -938,18 +936,20 @@ export function mount(host: HTMLElement, { signal, storage }: LabContext): () =>
     const panel = createElement(doc, "div", "plw-lab__conclusion");
     panel.append(createElement(doc, "span", "plw-lab__conclusion-label", "数据一致性"));
     panel.append(
-      createMathBlock(doc, String.raw`\Delta = \frac{|g_{\mathrm{fit}} - g_{\mathrm{range}}|}{\bar g}\times 100\%`)
+      createMathBlock(
+        doc,
+        String.raw`\Delta = \frac{|g_{\mathrm{fit}} - g_{\mathrm{range}}|}{(g_{\mathrm{fit}} + g_{\mathrm{range}})/2}\times 100\%`
+      )
     );
 
     const fit = summary.fit;
     const range = summary.rangeGravity;
     if (!fit || !range) {
-      panel.append(requirement("需要至少一次包含完整轨迹点的记录，并且射程反推可用，才能比较两种独立反演结果。"));
+      panel.append(requirement("需要至少一次包含完整轨迹点的记录，并且射程反推可用，才能比较两种反演结果。"));
       return panel;
     }
 
-    const reference = Math.max(Math.abs(fit.gravity), Math.abs(range.mean), 1e-9);
-    const percent = (Math.abs(fit.gravity - range.mean) / reference) * 100;
+    const percent = relativeDifference(fit.gravity, range.mean);
     panel.append(
       createElement(
         doc,
@@ -965,8 +965,8 @@ export function mount(host: HTMLElement, { signal, storage }: LabContext): () =>
         "p",
         "plw-lab__method",
         percent <= 1
-          ? "两种独立反演高度一致，说明数据内部自洽，采样点与解析模型吻合。"
-          : "两种方法差异偏大。可优先检查记录中的角度、高度和初速度；若模型开启空气阻力，系统性偏差也会增大。"
+          ? "两种反演高度一致。轨迹点与射程来自同一模拟，只能检验模型内部是否自洽。"
+          : "两种方法差异偏大。可优先检查记录中的角度、高度和初速度；轨迹点取整也会引入差异。"
       )
     );
     return panel;
@@ -986,8 +986,27 @@ export function mount(host: HTMLElement, { signal, storage }: LabContext): () =>
   }
 
   function renderInsights(focusTab = false): void {
-    const summary: RecordSummary = summarizeRecords(records);
+    const fields = [...new Set(records.map(record => record.gravity))];
+    if (selectedGravity === undefined || !fields.includes(selectedGravity)) selectedGravity = fields[0];
+    const summary = summarizeRecords(records.filter(record => record.gravity === selectedGravity));
     const fragment = doc.createDocumentFragment();
+    if (fields.length > 1) {
+      const label = createElement(doc, "label", "plw-lab__method", "不同重力环境分组计算。选择要分析的重力加速度 ");
+      const select = createElement(doc, "select");
+      for (const gravity of fields) {
+        const option = createElement(doc, "option", undefined, `${format(gravity, 2)} m/s²`);
+        option.value = String(gravity);
+        option.selected = gravity === selectedGravity;
+        select.append(option);
+      }
+      select.addEventListener("change", () => {
+        selectedGravity = Number(select.value);
+        renderInsights();
+        shell.insights.querySelector("select")?.focus();
+      });
+      label.append(select);
+      fragment.append(label);
+    }
 
     if (!summary.count) {
       fragment.append(createElement(doc, "p", "plw-lab__empty", "还没有记录。先做几次实验，下面的结论会随数据更新。"));
@@ -1008,7 +1027,7 @@ export function mount(host: HTMLElement, { signal, storage }: LabContext): () =>
           createMetric(
             "射程反推 g",
             `${format(estimate.mean, 3)} ± ${format(estimate.standardDeviation, 3)} m/s²`,
-            `${estimate.count} 次独立反演的平均值与标准差`
+            `${estimate.count} 次反演的平均值与标准差`
           )
         );
       }

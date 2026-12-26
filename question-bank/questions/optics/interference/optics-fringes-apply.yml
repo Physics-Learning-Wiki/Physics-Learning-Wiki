@@ -1,0 +1,68 @@
+schema_version: 3
+id: optics-fringes-apply
+version: 1
+status: published
+locale: zh-CN
+topics:
+- optics.interference
+concepts:
+- interference.path-difference
+objectives:
+- optics.interference.fringe-spacing
+related_pages:
+- optics.interference
+type: free_response
+choice_order: fixed
+stem: 空气中两条同相窄缝相距 $0.25\,\mathrm{mm}$，屏距 $1.50\,\mathrm{m}$，中央附近连续六条亮纹的首末跨度为 $15.0\,\mathrm{mm}$．在远场近轴近似下求波长，并说明把跨度除以六为何不对．
+response:
+  format: plain_text
+  required: true
+  min_chars: 8
+  max_chars: 4000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未能根据给定条件写出可用的关系式
+    points: 0
+  - id: partial
+    label: 已写出间距关系但间隔计数或单位换算有误
+    points: 0.5
+  - id: complete
+    label: 辨明五段间隔，反求波长并核对长度单位
+    points: 1
+reference_answer: 六个亮点之间有五个间隔，所以 $\Delta y=3.00\,\mathrm{mm}$．由 $\lambda=d\Delta y/D$ 得 $\lambda=5.0\times10^{-7}\,\mathrm
+  m=500\,\mathrm{nm}$．跨度对应级次差五，计入两端亮点后才是六个点．
+solution: 六个亮点之间有五个间隔，所以 $\Delta y=3.00\,\mathrm{mm}$．由 $\lambda=d\Delta y/D$ 得 $\lambda=5.0\times10^{-7}\,\mathrm m=500\,\mathrm{nm}$．跨度对应级次差五，计入两端亮点后才是六个点．
+feedback:
+  correct: 辨明五段间隔，反求波长并核对长度单位．
+  incorrect: 已写出间距关系但间隔计数或单位换算有误时，可对照参考解答补齐条件和检查步骤．
+difficulty: 2
+cognitive_level: apply
+style: modeling
+estimated_seconds: 240
+provenance:
+  type: original
+  note: 本题为对应教学模型独立设问，所给参数均为教学设定．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-26'
+    question_version: 1
+    content_fingerprint: sha256:e87f29ce19a0c469b4897bd5a24dfa5800dc8b26be3385bfbc5362d7bc63ae93
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-26'
+    question_version: 1
+    content_fingerprint: sha256:e87f29ce19a0c469b4897bd5a24dfa5800dc8b26be3385bfbc5362d7bc63ae93
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-26'
+    question_version: 1
+    content_fingerprint: sha256:e87f29ce19a0c469b4897bd5a24dfa5800dc8b26be3385bfbc5362d7bc63ae93

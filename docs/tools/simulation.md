@@ -1,4 +1,5 @@
 ---
+description: 用 Mathematica 与 MATLAB 求解阻尼振子，对照 Python 检查模型方程、初值和阻尼参数．
 author: Physics Learning Wiki
 ---
 
@@ -47,7 +48,7 @@ Mathematica 的核心优势在于：符号计算、数值计算、图形和交�
 ### 一个阻尼振子的例子
 
 ```wolfram
-eq = x''[t] + 0.2 x'[t] + 4 x[t] == 0;
+eq = x''[t] + 0.30 x'[t] + 4 x[t] == 0;
 sol = NDSolveValue[
   {eq, x[0] == 1, x'[0] == 0},
   x,
@@ -62,7 +63,7 @@ Plot[
 ]
 ```
 
-这个例子做的事情和 Python 中的 ODE 示例本质上是一样的：建立方程，给初始条件，数值求解，然后画图．不同之处在于 Mathematica 更强调「交互式 notebook + 内建符号能力」这一路径．
+与 [Python 算例](./python-scicomp.md) 和下方 MATLAB 算例对照时，初位移取 $1$、初速度取 $0$，速度项的系数均为 $2\gamma=0.30$．先核对三条曲线的初值和衰减包络，再只把该系数改为 $0.20$，预测振幅会衰减得更快还是更慢．不同之处在于 Mathematica 更强调「交互式 notebook + 内建符号能力」这一路径．
 
 ### Mathematica 特别适合哪些事
 

@@ -1,7 +1,7 @@
 ---
 author: Physics Learning Wiki, 匿名同学
 status: review
-description: "介绍麦克斯韦速率分布律，内容包括学习目标、§1 概率论预备知识、§2 统计规律与分布函数．"
+description: 区分速度空间密度与速率分布，从独立性和各向同性推导分布律，并比较三种特征速率．
 ---
 
 ## 麦克斯韦速率分布律
@@ -26,7 +26,7 @@ description: "介绍麦克斯韦速率分布律，内容包括学习目标、§1
 
 本页的推导需要用到概率论的基本概念．下面做一个简要回顾；如需详细学习，请参阅概率论相关页面．
 
-??? note "前置知识：概率论速览"
+???+ note "前置知识：概率论速览"
     **随机变量**：将随机实验的结果映射为实数的函数．分为离散型和连续型．
     
     **概率密度函数（PDF）**：对于连续随机变量 $X$，概率密度函数 $f(x)$ 满足：
@@ -39,7 +39,7 @@ description: "介绍麦克斯韦速率分布律，内容包括学习目标、§1
     
     **数学期望**：$E[X] = \displaystyle\int_{-\infty}^{+\infty} x\,f(x)\,\mathrm{d}x$，度量分布的「中心」位置．
     
-    **高斯积分**：$\displaystyle\int_0^{+\infty} x^n\,e^{-\alpha x^2}\,\mathrm{d}x$ 可通过递推公式计算，最基本的结果是 $\displaystyle\int_{-\infty}^{+\infty} e^{-\alpha x^2}\,\mathrm{d}x = \sqrt{\dfrac{\pi}{\alpha}}$．
+    **高斯积分**．对 $\alpha>0$、非负整数 $n$，$\displaystyle\int_0^{+\infty} x^n\,e^{-\alpha x^2}\,\mathrm{d}x$ 可通过递推公式计算，最基本的结果是 $\displaystyle\int_{-\infty}^{+\infty} e^{-\alpha x^2}\,\mathrm{d}x = \sqrt{\dfrac{\pi}{\alpha}}$．
     
     详细内容请参阅：[概率论的基本概念](../../math/probability-statistics/basic-concepts.md)、[一维随机变量及其分布](../../math/probability-statistics/one-dimensional-random-variables-and-distributions.md)、[随机变量的数字特征](../../math/probability-statistics/characteristic-values-of-random-variables.md)．
 
@@ -263,18 +263,18 @@ $F(v)$ 曲线具有以下特征：
 下表给出了氧气分子（$M = 32\;\text{g/mol}$，$T = 273\;\text{K}$）在各速率区间内的分子百分比：
 
 | 速率区间（m/s） | 分子百分比 (%) |
-| :--------: | :-------: |
-|    0–100   |    1.4    |
-|   100–200  |    8.1    |
-|   200–300  |    16.7   |
-|   300–400  |    21.4   |
-|   400–500  |    20.5   |
-|   500–600  |    15.1   |
-|   600–700  |    9.2    |
-|   700–800  |    4.8    |
-|   800–900  |    2.0    |
-|  900–1000  |    0.7    |
-|   > 1000   |    0.1    |
+| :-------: | :-------: |
+|   0–100   |    1.4    |
+|  100–200  |    8.1    |
+|  200–300  |    16.7   |
+|  300–400  |    21.4   |
+|  400–500  |    20.5   |
+|  500–600  |    15.1   |
+|  600–700  |    9.2    |
+|  700–800  |    4.8    |
+|  800–900  |    2.0    |
+|  900–1000 |    0.7    |
+|   > 1000  |    0.1    |
 
 可以看到，大多数分子的速率集中在 200–600 m/s 范围内，其中 300–400 m/s 区间占比最大（对应最概然速率附近）．
 
@@ -282,7 +282,9 @@ $F(v)$ 曲线具有以下特征：
 
 速率分布函数 $F(v)$ 描述了分子速率的完整统计信息．在实际问题中，我们常用几个有明确物理意义的 **特征速率** 来概括分布的主要特征．
 
-### 最概然速率 $v_p$
+<span id="最概然速率-v_p"></span>
+
+### 最概然速率
 
 最概然速率是速率分布函数 $F(v)$ 取极大值时对应的速率．通过求解 $\dfrac{\mathrm{d}F}{\mathrm{d}v} = 0$：
 
@@ -300,7 +302,9 @@ $$
 
 物理意义：$v_p$ 是概率密度最大的速率——在 $v_p$ 附近单位速率区间内的分子比例最高．
 
-### 平均速率 $\bar{v}$
+<span id="平均速率-barv"></span>
+
+### 平均速率
 
 平均速率为所有分子速率的统计平均值：
 
@@ -314,7 +318,9 @@ $$
 \bar{v} = \sqrt{\dfrac{8kT}{\pi m}} = \sqrt{\dfrac{8RT}{\pi M_{\text{mol}}}} \approx 1.60\sqrt{\dfrac{RT}{M_{\text{mol}}}}
 $$
 
-### 方均根速率 $v_{\text{rms}}$
+<span id="方均根速率-v_textrms"></span>
+
+### 方均根速率
 
 方均根速率为速率平方平均值的平方根，与分子的平均动能直接相关：
 
@@ -376,7 +382,7 @@ $$
 
 泻流的一个重要应用是 **同位素分离**．在相同温度下，轻分子的平均速率大于重分子，因此轻分子通过小孔的泻流速率更快．利用这一原理，可以通过反复泻流来富集特定同位素．
 
-??? note "例题：铀同位素分离"
+???+ note "例题：铀同位素分离"
     **题目**：$\text{UF}_6$ 气体中 $^{235}\text{UF}_6$ 和 $^{238}\text{UF}_6$ 的泻流速率之比是多少？
     
     **解答**：泻流速率 $\propto \bar{v} \propto 1/\sqrt{M_{\text{mol}}}$．因此：
@@ -389,7 +395,7 @@ $$
 
 ## §8 例题
 
-??? note "例题 1：氧气分子在 300 K 下的特征速率"
+???+ note "例题 1：氧气分子在 300 K 下的特征速率"
     **题目**：计算氧气分子（$M_{\text{mol}} = 32\;\text{g/mol} = 0.032\;\text{kg/mol}$）在 $T = 300\;\text{K}$ 下的最概然速率、平均速率和方均根速率．已知 $R = 8.31\;\text{J/(mol·K)}$．
     
     **解答**：
@@ -408,7 +414,7 @@ $$
     
     **讨论**：$v_p < \bar{v} < v_{\text{rms}}$（$395 < 446 < 484\;\text{m/s}$），与理论预期一致．这些速率都远小于地球逃逸速度（$11.2\;\text{km/s}$），因此氧气分子在常温下不会逃逸地球大气．
 
-??? note "例题 2：速率在某区间内的分子比例"
+???+ note "例题 2：速率在某区间内的分子比例"
     **题目**：在 $T = 300\;\text{K}$ 下，氮气分子（$M_{\text{mol}} = 28\;\text{g/mol}$）中，速率在 $400$ 到 $500\;\text{m/s}$ 之间的分子约占多少？
     
     **解答**：最概然速率为：
@@ -448,5 +454,5 @@ $$
 
 -   前置知识：[概率论的基本概念](../../math/probability-statistics/basic-concepts.md)、[一维随机变量及其分布](../../math/probability-statistics/one-dimensional-random-variables-and-distributions.md)、[随机变量的数字特征](../../math/probability-statistics/characteristic-values-of-random-variables.md)
 -   本章导读：[第二章 热平衡态的统计分布律](./index.md)
--   下一节：[玻尔兹曼密度分布](./boltzmann-density-distribution.md)—将麦克斯韦分布推广到存在外场（如重力场）的情形
--   相关内容：[能均分定理与热容](./equipartition-theorem-and-heat-capacity.md)—用特征速率的结果理解能量均分
+-   下一节：[玻尔兹曼密度分布](./boltzmann-density-distribution.md)，改看同一温度下不同高度的粒子数密度．
+-   相关内容：[能均分定理与热容](./equipartition-theorem-and-heat-capacity.md)，从平动动能转到不同能量项的贡献．

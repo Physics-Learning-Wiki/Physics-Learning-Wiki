@@ -81,6 +81,10 @@ for (const [source, asset] of [
   ["sphere-fields.ts", "js/features/sphere-fields.js"],
   ["sphere-fields.css", "css/features/sphere-fields.css"],
   ["interactive-lab.ts", "js/features/interactive-lab.js"],
+  ["interactive-lab/projectile.ts", "js/features/lab-projectile.js"],
+  ["interactive-lab/rlc.ts", "js/features/lab-rlc.js"],
+  ["interactive-lab/interference.ts", "js/features/lab-interference.js"],
+  ["interactive-lab/coexistence.ts", "js/features/lab-coexistence.js"],
   ["interactive-lab/styles.css", "css/features/interactive-lab.css"]
 ]) {
   const output = path.join(ROOT, "docs/_static", asset);

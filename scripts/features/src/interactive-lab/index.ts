@@ -1,65 +1,41 @@
 import { createLabStorage } from "./storage.js";
-import { mount as mountProjectile } from "./projectile.js";
-import type { LabContext, LabDefinition } from "./types.js";
+import type { LabDefinition } from "./types.js";
 
-/**
- * Lab registry.
- *
- * Add a new interactive by implementing `LabDefinition` and registering it
- * here. The host page only needs:
- *
- *   <div data-plw-interactive data-lab="projectile-motion"></div>
- *
- * The shared loader handles CSS, storage, instant-navigation disposal and
- * theme-aware layout, so new labs stay focused on their own model and controls.
- */
-const labs: Record<string, LabDefinition> = {
-  "projectile-motion": {
-    id: "projectile-motion",
-    title: "抛体运动数据实验室",
-    mount: mountProjectile
-  }
-};
+// Only load the model for the current host. HTML fallback stays in place until mount.
+const modules = new Map([
+  ["projectile-motion", "lab-projectile.js"],
+  ["series-rlc", "lab-rlc.js"],
+  ["double-slit", "lab-interference.js"],
+  ["phase-coexistence", "lab-coexistence.js"]
+]);
 
-export function mount(root: ParentNode, { signal }: { signal: AbortSignal }): (() => void) | void {
-  const hosts = [...root.querySelectorAll<HTMLElement>("[data-plw-interactive]")];
-  if (!hosts.length) return;
-
+export function mount(root: ParentNode, { signal }: { signal: AbortSignal }): () => void {
   const disposers: Array<() => void> = [];
-  for (const host of hosts) {
-    const labId = host.dataset.lab?.trim() ?? "";
-    const lab = labs[labId];
-    if (!lab) {
-      host.textContent = `未注册的互动实验：${labId || "(缺少 data-lab)"}`;
-      host.classList.add("plw-lab__missing");
-      continue;
-    }
-
-    const controller = new AbortController();
-    const onAbort = (): void => controller.abort();
-    signal.addEventListener("abort", onAbort, { once: true });
-    const context: LabContext = {
-      signal: controller.signal,
-      storage: createLabStorage(lab.id, 1)
-    };
-
-    try {
-      const dispose = lab.mount(host, context);
-      disposers.push(() => {
-        signal.removeEventListener("abort", onAbort);
-        controller.abort();
-        if (typeof dispose === "function") dispose();
-      });
-    } catch (error) {
-      controller.abort();
-      signal.removeEventListener("abort", onAbort);
-      host.textContent = `互动实验加载失败：${error instanceof Error ? error.message : String(error)}`;
-      host.classList.add("plw-lab__missing");
-    }
-  }
-
-  if (!disposers.length) return;
-  return () => {
-    for (const dispose of disposers.splice(0)) dispose();
+  const controller = new AbortController();
+  const dispose = () => {
+    controller.abort();
+    signal.removeEventListener("abort", dispose);
+    for (const release of disposers.splice(0)) release();
   };
+  if (signal.aborted) return dispose;
+  signal.addEventListener("abort", dispose, { once: true });
+
+  for (const host of root.querySelectorAll<HTMLElement>("[data-plw-interactive]")) {
+    const id = host.dataset.lab ?? "";
+    const file = modules.get(id);
+    if (!file) continue;
+    const fallback = Array.from(host.childNodes);
+    import(new URL(file, import.meta.url).href)
+      .then((lab: Pick<LabDefinition, "mount">) => {
+        if (controller.signal.aborted || !root.contains(host)) return;
+        const release = lab.mount(host, { signal: controller.signal, storage: createLabStorage(id, 1) });
+        if (release) disposers.push(release);
+      })
+      .catch((error: unknown) => {
+        if (controller.signal.aborted) return;
+        host.replaceChildren(...fallback);
+        console.warn("Interactive lab unavailable", id, error);
+      });
+  }
+  return dispose;
 }

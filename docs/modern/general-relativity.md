@@ -18,11 +18,14 @@ assessments:
 -   **几何单位**：$c=G=1$（常用于黑洞/测地线推导）
 -   **SI 单位**：保留 $c,G$（适合数值估算与实验量级）
 
-??? note "符号约定（请先看）"
-        - 指标：希腊字母 $\mu,\nu,\dots=0,1,2,3$，其中 $x^0=ct$．  
-        - 度规号：本文默认 **$(-,+,+,+)$**（时间分量为负）．  
-        - 爱因斯坦求和约定：重复上下指标自动求和．  
-        - 4-速度：$u^\mu=\dfrac{dx^\mu}{d\tau}$，其中 $\tau$ 为固有时．
+先修可从 [固有时](concept:proper-time) 和 [度规、联络](../math/differential-geometry.md) 回顾．
+
+**全篇符号约定**
+
+-   指标：希腊字母 $\mu,\nu,\dots=0,1,2,3$，其中 $x^0=ct$．
+-   度规号：本文默认 $(-,+,+,+)$（时间分量为负）．
+-   爱因斯坦求和约定：重复上下指标自动求和．
+-   4 - 速度：$u^\mu=\dfrac{dx^\mu}{d\tau}$，其中 $\tau$ 为固有时．
 
 ***
 
@@ -106,8 +109,6 @@ $$
 
 物理意义：度规决定「距离/时间」的测量方式，因此也决定自由粒子的运动．
 
-<a id="22-固有时与-4---速度"></a>
-
 ### 2.2 固有时与 4 - 速度
 
 对时类轨迹（可作为粒子世界线），定义固有时：
@@ -150,8 +151,7 @@ $$
 \boxed{\ \Gamma^{\rho}_{\ \mu\nu}=\frac12 g^{\rho\sigma}\left(\partial_\mu g_{\nu\sigma}+\partial_\nu g_{\mu\sigma}-\partial_\sigma g_{\mu\nu}\right)\ }
 $$
 
-??? note "小提醒：克里斯托费尔 不是张量"
-        它依赖坐标系选择（可以在某点选取局部惯性系使其为 0），但它组合成的曲率张量是坐标不变量．
+联络系数本身不是张量．可以在一点选局部惯性坐标使其为零，但曲率张量一般不会同时消失．曲率张量的分量随坐标变换，张量是否为零却与坐标选择无关．
 
 ***
 
@@ -159,23 +159,55 @@ $$
 
 ### 3.1 从「极值固有时」推导测地线方程
 
-自由粒子在两事件间走「固有时最大」（或作用量极值）的路径：
+对自由有质量粒子，在固定事件之间改变类时路径，真实世界线使固有时取驻值．在足够短的局部区间，类时测地线给出局部最大固有时；跨越长区间时不能直接断言全局最大．按上文的号差，用任意单调递增参数 $\lambda$，记 $\dot x^\mu=\mathrm dx^\mu/\mathrm d\lambda$，有
 
 $$
-S=-mc\int d\tau=-mc\int \sqrt{-g_{\mu\nu}\dot x^\mu\dot x^\nu}\,d\lambda,
+\begin{aligned}
+L&=\sqrt{-g_{\mu\nu}\dot x^\mu\dot x^\nu}
+=c\,\dfrac{\mathrm d\tau}{\mathrm d\lambda}>0,\\
+S&=-mc^2\int\mathrm d\tau=-mc\int L\,\mathrm d\lambda .
+\end{aligned}
 $$
 
-其中 $\dot x^\mu=\dfrac{dx^\mu}{d\lambda}$，$\lambda$ 是参数．
-
-对该拉格朗日量做变分（略去常数并选取仿射参数），可得欧拉 - 拉格朗日方程最终化为：
+第一式中的根号来自类时间隔的负号．第二式两边都是能量乘时间．常因子不影响路径的驻值条件，直接对 $L$ 应用 [欧拉–拉格朗日方程](../math/variational-methods/calculus-of-variations.md#2-欧拉---拉格朗日方程的经典推导) 即可．先在固定坐标下对速度求偏导，再在固定速度下对坐标求偏导，得到
 
 $$
-\boxed{\ \dfrac{d^2 x^\rho}{d\tau^2}+\Gamma^{\rho}_{\ \mu\nu}\dfrac{dx^\mu}{d\tau}\dfrac{dx^\nu}{d\tau}=0\ }
+\dfrac{\partial L}{\partial\dot x^\nu}=-\dfrac{g_{\nu\mu}\dot x^\mu}{L},
+\qquad
+\dfrac{\partial L}{\partial x^\nu}
+=-\dfrac{\partial_\nu g_{\alpha\beta}\dot x^\alpha\dot x^\beta}{2L}.
 $$
 
-这就是测地线方程：自由落体「没有外力」，但坐标加速度可不为零．
+沿曲线对第一项求全导数，既要对度规、速度求导，又要对 $1/L$ 求导．乘以 $-L$ 并整理得
 
-### 3.2 牛顿极限：测地线如何还原 $\mathbf{a}=\mathbf{g}$
+$$
+g_{\nu\mu}\ddot x^\mu+
+\left(\partial_\alpha g_{\nu\beta}
+-\dfrac12\partial_\nu g_{\alpha\beta}\right)
+\dot x^\alpha\dot x^\beta
+=\dfrac{\dot L}{L}g_{\nu\mu}\dot x^\mu .
+$$
+
+乘积 $\dot x^\alpha\dot x^\beta$ 对换指标后不变，可将括号中第一项换成交换前后的平均值．再乘 $g^{\rho\nu}$ 升指标，括号变成联络系数．右边只沿切向，反映参数选取的影响．在变分完成后取 $\lambda=\tau$，此时 $L=c$，得到
+
+$$
+\dfrac{\mathrm d^2 x^\rho}{\mathrm d\tau^2}
++\Gamma^\rho{}_{\mu\nu}
+\dfrac{\mathrm dx^\mu}{\mathrm d\tau}
+\dfrac{\mathrm dx^\nu}{\mathrm d\tau}=0 .
+$$
+
+使方程具有这种零右端形式的参数称为仿射参数．作常系数线性变换并加常数，仿射性仍保持．这条方程允许坐标加速度非零．
+
+<span id="geodesic-erratum"></span>
+
+**为什么类光曲线要换一种做法？** 自测题 q-000650 第 1 版曾将类光曲线代入含 $\dot L/L$ 的推导．取平直时空 $x^0=x^1=\lambda$，其他坐标为零，即使 $\lambda$ 是仿射参数，仍有 $L=0$，比值没有定义．第 2 版已将这两种曲线分开处理．
+
+类光测地线可改从二次被积式 $F=g_{\mu\nu}\dot x^\mu\dot x^\nu/2$ 出发．先对一般固定端点路径变分，速度偏导直接为 $g_{\nu\mu}\dot x^\mu$，上面求导过程中不再有 $1/L$，立刻得到以 $\lambda$ 为仿射参数的零右端方程．再选非零初切矢满足 $F=0$．度规相容性和测地线方程保证 $\mathrm dF/\mathrm d\lambda=g(\dot x,\nabla_{\dot x}\dot x)=0$，所以整条解都满足零范数．若一开始就限制所有候选路径的 $F$ 恒为零，作用量将无法区分这些路径．两种变分方法可对照 [马里兰大学相对论讲义](https://physics.umd.edu/grt/taj/675d/675bnotes.html)．
+
+<span id="32-牛顿极限测地线如何还原-mathbfamathbfg"></span>
+
+### 3.2 牛顿极限下的自由落体加速度
 
 在弱场、低速下，度规可写成
 
@@ -255,7 +287,9 @@ $$
 
 其中 $T_{\mu\nu}$ 为能动量张量，描述能量密度、动量流、压强/剪应力等．
 
-### 5.2 为什么是 $G_{\mu\nu}$？（最常用的「推导动机」）
+<span id="52-为什么是-g_munu最常用的推导动机"></span>
+
+### 5.2 选择爱因斯坦张量的理由
 
 我们希望左边是：
 
@@ -266,26 +300,26 @@ $$
 
 在这些条件下，最自然且最简单的选择就是 $G_{\mu\nu}$．
 
-??? note "更系统的推导：希尔伯特 - 爱因斯坦（Hilbert-Einstein）（Hilbert–Einstein）作用量"
-        取总作用量  
+??? note "另一条路线：爱因斯坦–希尔伯特作用量"
+    以 $x^0=ct$ 为时间坐标，记 $g$ 为度规行列式．不含宇宙学常数的总作用量可写为
     
-        $$  
-        S=\dfrac{c^3}{16\pi G}\int R\sqrt{-g}\,d^4x+S_{\text{matter}}.  
-        $$  
+    $$
+    S=\dfrac{c^3}{16\pi G}\int R\sqrt{-g}\,\mathrm d^4x+S_{\mathrm{matter}}.
+    $$
     
-        对 $g_{\mu\nu}$ 变分可得 $G_{\mu\nu}=\frac{8\pi G}{c^4}T_{\mu\nu}$．
-    
-        （完整变分细节较长，竞赛/入门通常只要求理解「为何是 $R$、为何要 $\sqrt{-g}$、为何能得到守恒」．）
+    在内部取紧支撑的度规变分，边界项消失，驻值条件给出上面的场方程．这里仅列出作用量作为进一步推导的起点．
 
-### 5.3 常见物质：理想流体的 $T_{\mu\nu}$
+<span id="53-常见物质理想流体的-t_munu"></span>
+
+### 5.3 理想流体的能动量张量
 
 宇宙学与恒星结构常用「理想流体」：
 
 $$
-T^{\mu\nu}=(\rho c^2+p)u^\mu u^\nu + p\,g^{\mu\nu},
+T^{\mu\nu}=(\rho c^2+p)\dfrac{u^\mu u^\nu}{c^2} + p\,g^{\mu\nu},
 $$
 
-其中 $\rho$ 为质量密度（或能量密度除以 $c^2$），$p$ 为各向同性压强．
+其中 $\rho c^2$ 为局部流体静止系中的总能量密度（包含内能），$p$ 为各向同性压强．在局部正交惯性坐标中取 $u^\mu=(c,0,0,0)$，则 $T^{00}=(\rho c^2+p)-p=\rho c^2$，三个空间对角元都等于 $p$．若四速度归一化为 $-1$，则对应的是这里的 $u^\mu/c$．参见 [Menon 讲义的理想流体一节](https://spectrum.troy.edu/gmenon/General%20Relativity%20Lecture%20Notes.pdf#page=57)．
 
 ***
 
@@ -378,7 +412,7 @@ $$
 
 ### 7.3 能量与角动量守恒（测地线的第一积分）
 
-史瓦西 度规对 $t$、$\phi$ 不显含，导致守恒量：
+取类时运动的轨道平面为赤道面．史瓦西度规不显含 $t$、$\phi$，对应的单位质量能量与角动量守恒，分别为
 
 $$
 E\equiv\left(1-\dfrac{r_s}{r}\right)c^2\dfrac{dt}{d\tau},\qquad
@@ -607,13 +641,19 @@ $$
 \delta\int n\,dl=0
 $$
 
-把光线当作在介质中传播的射线．
-4\. 在小偏折近似中，偏折角约为
+令光从左向右，未扰动轨迹为 $y=b>0$，质量位于原点．对 $\int n(x,y)\sqrt{1+y'^2}\,\mathrm dx$ 取驻值，小偏角下有 $\mathrm d(ny')/\mathrm dx\approx\partial_y n$．远处 $n\to1$，一阶近似下沿未偏折路径积分，得到有符号的斜率变化
 
 $$
-\alpha\approx\int_{-\infty}^{+\infty}\dfrac{\partial}{\partial b}\left(\dfrac{2GM}{c^2\sqrt{x^2+b^2}}\right)dx
-=\dfrac{4GM}{bc^2}.
+\begin{aligned}
+\Delta y'&\approx-\dfrac{2GMb}{c^2}\int_{-\infty}^{+\infty}
+\dfrac{\mathrm dx}{(x^2+b^2)^{3/2}}\\
+&=-\dfrac{2GM}{bc^2}
+\left[\dfrac{x}{\sqrt{x^2+b^2}}\right]_{-\infty}^{+\infty}
+=-\dfrac{4GM}{bc^2}.
+\end{aligned}
 $$
+
+负号表示光线向质量所在的一侧弯折．偏折角大小为 $\alpha\approx|\Delta y'|=4GM/(bc^2)$，要求 $GM/(bc^2)\ll1$．
 
 ***
 
@@ -681,18 +721,26 @@ $$
 V_{\text{eff}}^{(\text{null})}(r)=\left(1-\dfrac{2M}{r}\right)\dfrac{L^2}{r^2}.
 $$
 
-求导并令 $dV/dr=0$ 得
+固定非零角动量 $L$ 求导，得 $V'=2L^2(3M-r)/r^4$，所以 $r=3M$ 是极大值点，光子圆轨道不稳定．类光运动用仿射参数，不能用固有时．
+
+**类时圆轨道** 以下取 $\lambda=\tau$，$L$ 为单位质量角动量．检验径向扰动时要保持 $L$ 不变．若先把圆轨道的 $L$ 写成半径的函数再求导，比较的就成了不同角动量的轨道．从第 7.4 节的有效势出发，
 
 $$
-r=3M.
+\begin{aligned}
+V'&=\dfrac{2M}{r^2}-\dfrac{2L^2}{r^3}
++\dfrac{6ML^2}{r^4},\\
+V''&=-\dfrac{4M}{r^3}+\dfrac{6L^2}{r^4}
+-\dfrac{24ML^2}{r^5}.
+\end{aligned}
 $$
 
-4.  **时类（有质量）** 圆轨道的稳定性由二阶导数决定：稳定要求 $\dfrac{d^2V_{\text{eff}}}{dr^2}>0$．
-    对 史瓦西，稳定圆轨道存在于 $r>6M$；临界点为
+令 $V'=0$ 得 $L^2=Mr^2/(r-3M)$，故类时圆轨道要求 $r>3M$．代回已求出的二阶导数，有
 
 $$
-r_{\text{ISCO}}=6M.
+V''\big|_{\mathrm{circ}}=\dfrac{2M(r-6M)}{r^3(r-3M)} .
 $$
+
+径向方程为 $\ddot r=-V'/2$，在邻近圆轨道的非零径向速度处可对能量式求导得到，再由连续性延拓至转向点．对小扰动 $\delta r$ 线性化得到 $\delta\ddot r=-V''\delta r/2$．因此 $r>6M$ 有回复作用，$3M<r<6M$ 扰动会增长．$r_{\mathrm{ISCO}}=6M$ 是二者之间的临界半径．
 
 ***
 
@@ -759,11 +807,13 @@ $$
 
 ## 10. 习题（含提示/答案要点）
 
+配套自测第 4 题考查如何选取作用量．先独立写出变分时允许改变的路径，再用 [类光曲线的反例](#geodesic-erratum) 核对每次约分的条件．
+
 ### 10.1 基础题
 
 1.  证明：在局部惯性系中，某点可令 $\Gamma^{\rho}_{\ \mu\nu}=0$，但一般不能令 $\partial_\sigma g_{\mu\nu}=0$ 同时在邻域处处为 0．
 2.  设弱场度规 $g_{00}=-(1+2\Phi/c^2)$，证明静止钟的频移满足 $\Delta\nu/\nu\approx-\Delta\Phi/c^2$．
-3.  写出理想流体 $T^{\mu\nu}$ 并解释各项物理意义．
+3.  写出理想流体 $T^{\mu\nu}$，在流体静止系核对能量密度和压强．若两者单位不一致，回看 [四速度归一化](#53-常见物质理想流体的-t_munu)．
 
 ### 10.2 计算题（更贴近竞赛/考题）
 
@@ -798,11 +848,12 @@ $$
 -   `light_deflection_weak_field.png`
 
 ??? note "示例代码（生成弱场光偏折图）"
-    ```pythonimport numpy as np
+    ```python
+    import numpy as np
     import matplotlib.pyplot as plt
     
     M = 1.0
-    b = np.linspace(4.0, 80.0, 800)
+    b = np.linspace(40.0, 800.0, 800)
     alpha = 4 * M / b
     plt.plot(b, alpha)
     plt.xlabel(r"$b/M$")

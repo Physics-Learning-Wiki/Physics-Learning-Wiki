@@ -90,3 +90,9 @@ math.differential-geometry:
 math.calculus:
   title: 微积分与分析基础
   parent: math
+
+optics:
+  title: 光学
+optics.interference:
+  title: 光程与干涉
+  parent: optics

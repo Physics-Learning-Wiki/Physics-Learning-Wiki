@@ -35,13 +35,12 @@ description: 为大学物理初学者、自学者和希望补回基础的竞赛�
 
 ## 推荐主线顺序
 
-1.  先从 [数学工具](../math/index.md) 中补齐微积分、矢量分析和线性代数里最常用的部分．
-2.  从 [经典力学](../mechanics/index.md) 开始，建立建模、受力分析、守恒律和微分方程的基本能力．
-3.  接着学习 [热学与统计物理](../thermodynamics/index.md)，训练你用宏观量描述复杂系统，并理解热过程的方向性．
-4.  然后进入 [电磁学](../electromagnetism/index.md)，从电场、磁场、电路与电磁波理解相互作用的场论描述．
-5.  再学习 [光学](../optics/index.md)，把几何图景、波动图景和实验现象连接起来．
-6.  在完成以上主线后，再进入 [近代物理](../modern/index.md)，理解相对论和量子理论为什么必须出现．
-7.  [实验物理](../experiment/index.md) 与 [计算物理与工具](../tools/index.md) 建议全程并行，用来帮助你把理论和真实问题连接起来．
+1.  从 [运动学](../mechanics/kinematics/basic-concepts.md) 和 [牛顿定律](../mechanics/dynamics/newton-laws.md) 开始．能画受力图并列出分量方程后，再用 [动量与能量](../mechanics/dynamics/momentum-energy.md) 比较不同方法．求瞬时变化率时补 [导数](../math/calculus/derivative.md)，累积变化量时补 [积分](../math/calculus/integral.md)．
+2.  [热学](../thermodynamics/index.md) 先认识温度、热量和物态方程，再用 [第一定律](../thermodynamics/chapter-3/index.md) 计算能量收支，用 [第二定律](../thermodynamics/chapter-4/index.md) 判断方向．想从微观解释热容，可并行读 [平衡分布](../thermodynamics/chapter-2/index.md)，区分分子速率与高度分布．
+3.  [电磁学](../courses/electromagnetism.md) 从电场走到电路与电磁波．每章先独立做一道题，找出第一处不会的步骤，再返回推导或补充 [数学工具](../math/index.md)．
+4.  [光学](../optics/index.md) 可从 [几何光学](../optics/geometric.md) 学习成像，也可先复习 [波的相位](../mechanics/oscillation-wave/harmonic-wave.md#wave-phase)，再从 [双缝干涉](../optics/interference.md) 学习由光程差预测条纹．衍射和偏振器件尚待建设．
+5.  [近代物理](../modern/index.md) 有两个起点．高速运动从 [狭义相对论](../modern/special-relativity.md) 入手，微观现象从 [波粒二象性](../modern/quantum/wave-particle.md) 入手．广义相对论供具备基础的读者选学，后续量子力学仍需课程教材配合．
+6.  全程可用 [实验物理](../experiment/index.md) 与 [计算工具](../tools/index.md) 检验模型．例如用 [单摆案例](../experiment/error-analysis/case-studies.md) 核对原始读数、校准与最终报告．
 
 ## 竞赛与专题如何放置
 
@@ -58,7 +57,7 @@ description: 为大学物理初学者、自学者和希望补回基础的竞赛�
 ### 本科跟课
 
 -   按学校课表与教材确定学习顺序，在学科目录中查找相应章节．
--   大一经典力学可查阅 [经典力学学科内容](../mechanics/index.md)；大二理论力学可参考 [理论力学阅读线索](../courses/theoretical-mechanics.md)．[分析力学导读](../mechanics/analytical/index.md)已串起约束、虚功、达朗贝尔原理和拉格朗日建模等内容，哈密顿体系仍在建设中．
+-   大一经典力学可查阅 [经典力学学科内容](../mechanics/index.md)；大二理论力学可参考 [理论力学阅读线索](../courses/theoretical-mechanics.md)．[分析力学导读](../mechanics/analytical/index.md) 已串起约束、虚功、达朗贝尔原理和拉格朗日建模等内容，哈密顿体系仍在建设中．
 -   [课程路线总览](../courses/index.md) 还整理了电磁学与数学物理方法的部分阅读线索，可辅助查阅先修知识，但不能据此判断课程内容已经齐全．
 -   定期对照教学大纲检查尚未覆盖的内容，并用教材或课堂讲义补足．
 

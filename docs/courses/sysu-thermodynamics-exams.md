@@ -18,7 +18,7 @@ page_id: courses.sysu-thermodynamics-exams
 
 用小测和过程考试复习物态方程、节流与熵判据．期末卷和免修卷适合练习循环、混合和分布计算．
 
-[在课程真题中按学期选卷](../quiz/course-exams.md?school=中山大学&course=热学)．草稿题集可在本地开启 `PLW_QUIZ_PREVIEW=1` 后试做．整卷交卷后可核对答案和自评要点．
+[在课程真题中按学期选卷](../quiz/course-exams.md?school=中山大学&course=热学)．
 
 ## 做完后回学
 
@@ -34,4 +34,4 @@ page_id: courses.sysu-thermodynamics-exams
 
 本课程不同于普通物理《热学》．2025 年 6 月 25 日的学生回忆只保留可辨认的部分题目，未恢复原卷分值，不把课程习题解析当作期末答案．
 
-[按「热力学与统计物理」选卷](../quiz/course-exams.md?school=中山大学&course=热力学与统计物理)．新增草稿仅在本地题库预览可试做．
+[按「热力学与统计物理」选卷](../quiz/course-exams.md?school=中山大学&course=热力学与统计物理)．

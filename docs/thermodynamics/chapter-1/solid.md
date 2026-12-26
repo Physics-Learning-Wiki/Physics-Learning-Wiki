@@ -1,6 +1,12 @@
 ---
 author: Physics Learning Wiki
+status: planned
+meta:
+  - name: robots
+    content: noindex, follow
 ---
+
+本页是建设提纲，以下为拟讲范围．可先比较 [固体的热容](../chapter-2/equipartition-theorem-and-heat-capacity.md#固体的热容) 与理想气体热容．
 
 ## 固体
 
@@ -8,7 +14,7 @@ author: Physics Learning Wiki
 
 ## 学习目标
 
-读完本页后，你应该能够：
+计划讨论以下问题．
 
 -   从结构与束缚的角度理解固体与气体的基本差别．
 -   知道热学里为什么要区分晶体、非晶体等不同固体图景．
@@ -20,7 +26,7 @@ author: Physics Learning Wiki
 
 ## 本页将重点处理什么
 
-正文扩写时，这一页会重点讲：
+后续将围绕以下内容展开．
 
 1.  固体的结构稳定性从何而来；
 2.  晶体与非晶体的基本区别；
@@ -30,7 +36,4 @@ author: Physics Learning Wiki
 
 ## 学习衔接
 
--   建议先读：[气体](./gas.md)
--   读完本页后可以继续阅读：[化学键](./chemical-bond.md)
-
-如果说气体页让你看见了「自由运动」的一端，那么固体页会让你看见「强约束结构」的另一端．
+[回到第一章](./index.md)·[继续学习热力学第一定律](../chapter-3/index.md)

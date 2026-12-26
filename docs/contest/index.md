@@ -27,10 +27,10 @@ status: review
 ## 这部分怎么用
 
 1.  先阅读 [竞赛学习路线](./roadmap.md)，判断自己是在做基础补强、题型整理还是赛事准备．
-2.  再结合 [学习资源](./resources.md)、[考试策略](./strategy.md) 和 [常见错误](./common-mistakes.md) 安排训练．
+2.  数学竞赛可从 [CMC 初赛](./cmc.md) 选卷．物理赛事专题、资源、考试策略和常见错误仍在建设中．
 3.  如果你准备的是 CUPT，还应同时并行阅读 [实验物理](../experiment/index.md) 与 [计算物理与工具](../tools/index.md)．
 
-可在[竞赛题集](../quiz/contest-sets.md)按赛事选择试卷．
+可在 [竞赛题集](../quiz/contest-sets.md) 按赛事选择试卷．
 
 ## 对贡献者的建议
 

@@ -1,33 +1,23 @@
 ---
 
 status: review
-description: "介绍本章建议阅读顺序，内容包括概率论基础、定义、条件概率与贝叶斯定理．"
+description: 从事件与分布选择概率工具，按需要进入统计推断和实验拟合，区分当前可读专题与规划内容．
 ---
-
-???+ note "注意"
-    该页面有待完善．如果遇到错误或不完整的地方，欢迎提交 [Issue](https://github.com/Physics-Learning-Wiki/Physics-Learning-Wiki/issues)
-
-概率论和统计学是研究随机现象的数学分支．在物理学中，它们是统计力学和量子力学的理论基础，并且在实验数据分析中不可或缺．
 
 ## 本章建议阅读顺序
 
-1.  [概率论的基本概念](./probability-statistics/basic-concepts.md)
-2.  [一维随机变量及其分布](./probability-statistics/one-dimensional-random-variables-and-distributions.md)
-3.  [多维随机变量及其分布](./probability-statistics/multivariate-random-variables-and-distributions.md)
-4.  [随机变量的数字特征](./probability-statistics/characteristic-values-of-random-variables.md)
-5.  [大数定律及中心极限定理](./probability-statistics/law-of-large-numbers-and-central-limit-theorem.md)
-6.  [样本及抽样分布](./probability-statistics/sample-and-sampling-distribution.md)
-7.  [参数估计](./probability-statistics/parameter-estimation.md)
-8.  [假设检验](./probability-statistics/hypothesis-testing.md)
-9.  [方差分析及回归分析](./probability-statistics/analysis-of-variance-and-regression-analysis.md)
-10. [附表](./probability-statistics/appendix-tables.md)
+1.  [概率论的基本概念](./probability-statistics/basic-concepts.md) 与 [一维随机变量及其分布](./probability-statistics/one-dimensional-random-variables-and-distributions.md) 帮你从事件转到计数与区间概率．
+2.  先读 [数字特征](./probability-statistics/characteristic-values-of-random-variables.md) 中单个随机变量的期望与方差，再看 [大数定律及中心极限定理](./probability-statistics/law-of-large-numbers-and-central-limit-theorem.md) 怎样描述独立重复抽样．
+3.  需要处理样本时，顺读 [抽样分布](./probability-statistics/sample-and-sampling-distribution.md)、[参数估计](./probability-statistics/parameter-estimation.md) 与 [假设检验](./probability-statistics/hypothesis-testing.md)，按需查 [附表](./probability-statistics/appendix-tables.md)．
+
+[多维分布](./probability-statistics/multivariate-random-variables-and-distributions.md) 和 [方差分析及回归分析](./probability-statistics/analysis-of-variance-and-regression-analysis.md) 仍在规划中．只需辨认事件的交集和条件概率时，可回看 [基础篇](./probability-statistics/basic-concepts.md#条件概率)．需要根据实验点估计斜率和截距时，先用 [直线拟合与结果检验](../experiment/error-analysis/least-squares.md)，它不覆盖一般方差分析．
 
 ## 概率论基础
 
 ### 定义
 
 -   **样本空间 ($\Omega$)**：一个随机实验所有可能结果的集合．
--   **事件（A）**：样本空间的一个子集．
+-   **事件（A）**：样本空间的可测子集．
 -   **概率 (P(A))**：一个事件发生的可能性的度量，是一个介于 0 和 1 之间的数字．
 
 **概率公理**（柯尔莫哥洛夫公理）：
@@ -38,7 +28,7 @@ description: "介绍本章建议阅读顺序，内容包括概率论基础、定
 
 ### 条件概率与贝叶斯定理
 
-**条件概率**  $P(A|B)$ 是指在事件 $B$ 已经发生的条件下，事件 $A$ 发生的概率．
+当 $P(B)>0$ 时，**条件概率**  $P(A|B)$ 是指在事件 $B$ 已经发生的条件下，事件 $A$ 发生的概率．
 
 $$
 P(A|B) = \dfrac{P(A \cap B)}{P(B)}
@@ -46,9 +36,9 @@ $$
 
 其中 $P(A \cap B)$ 是 $A$ 和 $B$ 同时发生的概率．
 
-如果 $P(A|B) = P(A)$，则称事件 $A$ 和 $B$ 是 **独立的**．
+一般以 $P(A\cap B)=P(A)P(B)$ 定义 **独立**．当 $P(B)>0$ 时，这等价于 $P(A\mid B)=P(A)$．
 
-**贝叶斯定理（Bayes' Theorem）** 描述了在获得新证据后，如何更新一个假设的概率．
+**贝叶斯定理（Bayes' Theorem）** 描述了在获得新证据后，如何更新一个假设的概率．下式要求 $P(A)>0$、$P(B)>0$．
 
 $$
 P(A|B) = \dfrac{P(B|A)P(A)}{P(B)}
@@ -63,8 +53,8 @@ $$
 
 **随机变量**(Random Variable) 是一个函数，它将样本空间中的每个结果映射到一个实数．
 
--   **离散随机变量**：只能取有限个或可数个值．
--   **连续随机变量**：可以取一个区间内的任何值．
+-   **离散随机变量**：在有限或可数个值上的概率总和为 1．
+-   **连续随机变量**：本章只讨论具有概率密度的连续情形．
 
 **概率分布** 描述了随机变量取各个值的概率．
 
@@ -72,6 +62,8 @@ $$
 -   对于连续随机变量，我们使用 **概率密度函数（PDF）** $f(x)$，其中事件 $a \le X \le b$ 的概率为 $P(a \le X \le b) = \int_a^b f(x)dx$．PDF 本身不是概率，但它描述了概率在数轴上的分布密度．
 
 ### 期望与方差
+
+以下假定二阶矩有限．
 
 -   **期望（Expectation）** 或均值 ($\mu$) 是随机变量的平均值，是其概率分布的中心趋势的度量．
     -   离散：$E[X] = \mu = \sum_x x p(x)$
@@ -90,10 +82,10 @@ $$
 ### 离散分布
 
 -   **伯努利分布（Bernoulli Distribution）**：单次试验，结果只有两种（成功或失败）．
--   **二项分布（Binomial Distribution）**：$n$ 次独立的伯努利试验中成功次数的分布．
+-   **二项分布（Binomial Distribution）**：$n$ 次成功概率相同且彼此独立的伯努利试验中成功次数的分布．
 
     $$
-    P(X=k) = \binom{n}{k} p^k (1-p)^{n-k}
+    P(X=k) = \dbinom{n}{k} p^k (1-p)^{n-k}
     $$
 
     其中 $p$ 是单次试验的成功概率．
@@ -103,7 +95,7 @@ $$
     P(X=k) = \dfrac{\lambda^k e^{-\lambda}}{k!}
     $$
 
-    其中 $\lambda$ 是单位时间/空间内的平均事件数．在放射性衰变等物理现象中很常见．
+    其中 $\lambda$ 是选定时间窗或空间区间内的平均事件数．在放射性衰变等物理现象中很常见．
 
 ### 连续分布
 
@@ -114,8 +106,8 @@ $$
     f(x) = \dfrac{1}{\sigma\sqrt{2\pi}} e^{-\dfrac{(x-\mu)^2}{2\sigma^2}}
     $$
 
-    由均值 $\mu$ 和标准差 $\sigma$ 完全确定．中心极限定理表明，大量独立随机变量之和（或均值）近似服从正态分布．
--   **指数分布（Exponential Distribution）**：描述独立随机事件发生的时间间隔的概率．
+    由均值 $\mu$ 和标准差 $\sigma$ 完全确定．在独立同分布、方差有限且非零等条件下，中心极限定理说明标准化的和渐近服从标准正态分布．
+-   **指数分布（Exponential Distribution）**：在齐次泊松过程中描述相邻两次事件的等待时间．
 
     $$
     f(t) = \lambda e^{-\lambda t} \quad (t \ge 0)
@@ -123,7 +115,7 @@ $$
 
     其中 $\lambda$ 是事件发生的速率．
 
-\*\* 例题：\*\* 放射性粒子计数器在 1 秒内平均记录到 4 次衰变．假设衰变事件服从泊松分布，求在下一秒内恰好记录到 3 次衰变的概率．**解：** 这里平均速率 $\lambda = 4$．我们要求 $P(X=3)$．
+**例题** 放射性粒子计数器在 1 秒内平均记录到 4 次衰变．假设衰变事件服从泊松分布，求在下一秒内恰好记录到 3 次衰变的概率．**解：** 这里一秒内的平均计数 $\lambda = 4$．我们要求 $P(X=3)$．
 根据泊松分布公式：
 
 $$
@@ -137,16 +129,16 @@ $$
 在统计力学中，我们处理由巨大数量的粒子（如原子或分子）组成的系统．我们无法追踪每个粒子的状态，而是使用概率分布来描述系统的宏观性质．
 
 -   **微正则系综**：孤立系统，能量、体积、粒子数固定．系统在每个可及的微观状态上等概率分布．
--   **正则系综**：与恒温热库接触的系统，体积、粒子数固定，能量可以交换．粒子处于能量为 $E$ 的状态的概率与 **玻尔兹曼因子（Boltzmann factor）** $e^{-E/k_B T}$ 成正比．
+-   **正则系综**：与恒温热库接触的系统，体积、粒子数固定，能量可以交换．系统处于能量为 $E_i$ 的特定微观态 $i$ 的概率与 **玻尔兹曼因子（Boltzmann factor）**$\exp(-E_i/(k_B T))$ 成正比．
 
     $$
-    P(E) \propto e^{-E/k_B T}
+    P_i \propto \exp\left(-\dfrac{E_i}{k_B T}\right)
     $$
 
-    其中 $k_B$ 是玻尔兹曼常量，$T$ 是温度．
+    其中 $k_B$ 是玻尔兹曼常量，$T$ 是热力学温度．若关心某个离散能量的总概率，还要把具有该能量的所有微观态的概率相加．
 -   **巨正则系综**：与热库和粒子库接触的系统，能量和粒子数都可以交换．
 
-**麦克斯韦 - 玻尔兹曼分布（Maxwell-Boltzmann distribution）** 是一个描述理想气体在热平衡状态下，分子速率分布的概率密度函数．
+**麦克斯韦 - 玻尔兹曼分布（Maxwell–Boltzmann distribution）** 是一个描述理想气体在热平衡状态下，分子速率分布的概率密度函数．
 
 $$
 f(v) = 4\pi \left(\dfrac{m}{2\pi k_B T}\right)^{3/2} v^2 e^{-\dfrac{mv^2}{2k_B T}}

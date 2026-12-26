@@ -1,0 +1,12 @@
+schema_version: 1
+id: thermodynamics.phase-coexistence.transfer
+title: 共存段上的相比例
+description: 先判断一个条件变化的影响，再从另一组观测量反推模型参数并自评．
+status: published
+feedback_mode: immediate
+selection:
+  type: fixed
+  questions:
+  - thermal-lever-read
+  - thermal-lever-apply
+  order: fixed

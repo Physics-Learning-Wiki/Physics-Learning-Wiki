@@ -1,0 +1,68 @@
+schema_version: 3
+id: thermal-lever-apply
+version: 1
+status: published
+locale: zh-CN
+topics:
+- thermodynamics.states
+concepts:
+- thermal.phase-equilibrium
+objectives:
+- thermodynamics.phase-coexistence.lever-rule
+related_pages:
+- thermodynamics.phase-coexistence
+type: free_response
+choice_order: fixed
+stem: 固定量纯物质在同一温度下的饱和液体和饱和蒸气总体积分别为 $2.0\,\mathrm L$ 与 $10.0\,\mathrm L$．平衡共存时总体积为 $4.0\,\mathrm L$．求气相占总物质的量的比例，并说明它占总体积的比例是否相同．忽略界面体积．
+response:
+  format: plain_text
+  required: true
+  min_chars: 8
+  max_chars: 4000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未能根据给定条件写出可用的关系式
+    points: 0
+  - id: partial
+    label: 能求出物质的量比例但未区分体积分数
+    points: 0.5
+  - id: complete
+    label: 从两端体积算出气相比例并正确解释两种分数
+    points: 1
+reference_answer: 两相贡献按物质的量比例线性加和，$4.0=2.0(1-x_g)+10.0x_g$，所以 $x_g=0.25$．气相体积为 $0.25\times10.0\,\mathrm L=2.5\,\mathrm L$，占总体积的
+  $62.5\%$，高于物质的量比例．
+solution: 两相贡献按物质的量比例线性加和，$4.0=2.0(1-x_g)+10.0x_g$，所以 $x_g=0.25$．气相体积为 $0.25\times10.0\,\mathrm L=2.5\,\mathrm L$，占总体积的 $62.5\%$，高于物质的量比例．
+feedback:
+  correct: 从两端体积算出气相比例并正确解释两种分数．
+  incorrect: 对照参考解答，先定位条件、建模或计算中第一处不一致的地方．
+difficulty: 2
+cognitive_level: apply
+style: modeling
+estimated_seconds: 240
+provenance:
+  type: original
+  note: 本题为对应教学模型独立设问，所给参数均为教学设定．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-26'
+    question_version: 1
+    content_fingerprint: sha256:e68d72b03d298c656eb5ba3a130cf2ce617e8b1b7b3bde7cf38cfbaeb19f54ec
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-26'
+    question_version: 1
+    content_fingerprint: sha256:e68d72b03d298c656eb5ba3a130cf2ce617e8b1b7b3bde7cf38cfbaeb19f54ec
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-26'
+    question_version: 1
+    content_fingerprint: sha256:e68d72b03d298c656eb5ba3a130cf2ce617e8b1b7b3bde7cf38cfbaeb19f54ec

@@ -50,3 +50,20 @@ def test_spacing_preserves_anchor_ids_and_reports_visible_text(tmp_path: Path) -
     assert len(issues) == 2
     assert any(f":1:{len(anchor)}:" in issue for issue in issues)
     assert any(f":1:{len(anchor) + 1}:" in issue for issue in issues)
+
+
+def test_math_placement_distinguishes_headings_and_literal_examples(tmp_path: Path) -> None:
+    assert any("独占一行" in i for i in _check_text(tmp_path, "结论 $$x=1$$ 成立．\n"))
+    assert any("标题不能" in i for i in _check_text(tmp_path, "### 求 $x$ 的导数\n"))
+    for title in (r"## 标准差 \sigma", r"### \(v\) 的意义", r"#### \[T\]"):
+        assert any("标题不能" in i for i in _check_text(tmp_path, title + "\n"))
+    assert not _check_text(tmp_path, r"### `\sigma` 与 `\(v\)` 的写法" + "\n")
+    example = "## `$x$` 的写法\n\n```markdown\n## 求 $x$\n内嵌 $$a$$\n```\n"
+    assert not _check_text(tmp_path, example)
+
+
+def test_empty_heading_id_after_markdown_formatting(tmp_path: Path) -> None:
+    assert any("空 ID" in i for i in _check_text(tmp_path, "## 定律 {# 定律}\n"))
+    assert not _check_text(tmp_path, "## 毕奥–萨伐尔定律\n")
+    assert not _check_text(tmp_path, "## 定律 {#law}\n")
+    assert not _check_text(tmp_path, "## 语法 `{# 内容}`\n")

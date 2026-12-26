@@ -2,6 +2,8 @@ import { resolveSiteUrl } from "../data.js";
 import { createAbortScope } from "../abort-scope.js";
 import {
   countProgress,
+  describeSummary,
+  reviewNeeds,
   isAnswerComplete,
   isResponseEntered,
   makeResult,
@@ -1023,21 +1025,19 @@ export class PlaySurface {
     const uncertainCount = attempt.questionResults.filter(result => result.uncertain).length;
 
     const incorrectResults = attempt.questionResults.filter(r => !r.correct && r.evaluation?.mode !== "self_assessed");
-    const reviewSuggestions =
-      answeredCount > 0
-        ? Object.entries(objectiveSummary)
-            .filter(([, stat]) => stat.correct < stat.total)
-            .sort((a, b) => b[1].total - b[1].correct - (a[1].total - a[1].correct))
-            .slice(0, 3)
-            .map(([id]) => {
-              const detail = objectiveDetails.get(id);
-              if (!detail) return `<li>回顾本次答错题目的解析</li>`;
-              const url = new URL(detail.url, this.manifestUrl);
-              url.hash = detail.anchor;
-              return `<li><a href="${escapeHtml(url.href)}">${escapeHtml(detail.title)}</a></li>`;
-            })
-            .join("")
-        : "";
+    const reviewSuggestions = Object.entries(objectiveSummary)
+      .map(([id, stat]) => ({ id, ...reviewNeeds(stat) }))
+      .filter(item => item.reason)
+      .sort((a, b) => b.count - a.count)
+      .slice(0, 3)
+      .map(({ id, reason }) => {
+        const detail = objectiveDetails.get(id);
+        if (!detail) return `<li>${reason} · 回顾下方逐题解析</li>`;
+        const url = new URL(detail.url, this.manifestUrl);
+        url.hash = detail.anchor;
+        return `<li>${reason} · <a href="${escapeHtml(url.href)}">${escapeHtml(detail.title)}</a></li>`;
+      })
+      .join("");
 
     let conceptsHtml = "";
     if (Object.keys(conceptSummary).length > 0) {
@@ -1052,11 +1052,7 @@ export class PlaySurface {
                   <span class="plw-quiz-result__summary-id">${escapeHtml(
                     this.taxonomy?.concepts[cid]?.title ?? (cid === "other" ? "其他概念" : cid)
                   )}</span>
-                  <span class="plw-quiz-result__summary-stat">${stat.correct} / ${
-                  stat.total - stat.selfAssessed
-                } 自动正确${stat.selfAssessed > 0 ? ` · ${stat.selfAssessed} 题自评` : ""}${
-                  stat.uncertain > 0 ? ` (${stat.uncertain} 题存疑)` : ""
-                }</span>
+                  <span class="plw-quiz-result__summary-stat">${describeSummary(stat)}</span>
                 </div>
               `
               )
@@ -1079,11 +1075,7 @@ export class PlaySurface {
                   <span class="plw-quiz-result__summary-id">${escapeHtml(
                     objectiveDetails.get(oid)?.title ?? (oid === "general" ? "综合学习目标" : oid)
                   )}</span>
-                  <span class="plw-quiz-result__summary-stat">${stat.correct} / ${
-                  stat.total - stat.selfAssessed
-                } 自动正确${stat.selfAssessed > 0 ? ` · ${stat.selfAssessed} 题自评` : ""}${
-                  stat.uncertain > 0 ? ` (${stat.uncertain} 题存疑)` : ""
-                }</span>
+                  <span class="plw-quiz-result__summary-stat">${describeSummary(stat)}</span>
                 </div>
               `
               )

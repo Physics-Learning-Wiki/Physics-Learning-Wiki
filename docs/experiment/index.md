@@ -23,8 +23,8 @@ status: review
 ## 推荐阅读顺序
 
 1.  [误差分析与数据处理](./error-analysis.md)：先建立「数据为什么需要被分析」的观念．
-2.  [常用测量仪器](./instruments.md)：理解仪器能测什么、如何测、误差从哪里来．
-3.  [基础物理实验](./basic-experiments.md)：把测量、分析和物理模型放到完整实验流程里．
+2.  [测量仪器与计量溯源](./error-analysis/metrology.md) 帮助你按量程和分辨率选择仪器，并读懂校准信息．
+3.  用 [单摆和铜棒案例](./error-analysis/case-studies.md) 从原始记录开始，复算结果并写出测量报告．
 
 ## 阅读这部分时要特别注意
 

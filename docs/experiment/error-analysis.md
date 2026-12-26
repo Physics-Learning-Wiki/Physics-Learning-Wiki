@@ -26,7 +26,7 @@ description: 从原始测量记录出发，学习重复测量、系统效应、�
 5.  [直线拟合与结果检验](error-analysis/least-squares.md)、[一般线性参数估计](error-analysis/linear-parameters.md)、[非线性拟合与线性化](error-analysis/nonlinear-fitting.md)、[组合测量的数据处理](error-analysis/combined-measurements.md)：从拟合直线推广到参数和模型的估计．
 6.  [综合数据处理与实验报告](error-analysis/case-studies.md)：沿单摆与铜棒案例复现从原始记录到报告的过程．正在写报告的读者也可先浏览此页，再回查所需步骤．
 
-综合案例的题集已公开，可直接练习；其他专题的题集目前是草稿，仅在草稿预览中可见，等待人工审核后发布．自由作答按参考答案和评分标准自评．
+各专题的在线练习见相应页末的「开始小测」．建议先独立写下测量模型和输入量，再用解析检查是否漏掉共同校准项．自由作答按参考答案和评分标准自评．
 
 ## 两套贯穿案例
 
@@ -49,7 +49,7 @@ description: 从原始测量记录出发，学习重复测量、系统效应、�
 
 回到自己的实验，检查是否能回答：测量模型是什么？原始数据保留在哪里？显著系统效应如何处理？输入量是否相关？结论由哪些假设支撑？报告能否被另一位读者复算？
 
-实际操作可继续阅读 [常用测量仪器](instruments.md)；编程与作图基础见 [Python 科学计算](../tools/python-scicomp.md) 和 [绘图工具](../tools/plotting.md)．仪器页目前仍待建设，本章用到的必要仪器假设均在例题中说明．
+选择量程和核对校准信息可查 [测量仪器与计量溯源](error-analysis/metrology.md)；编程与作图基础见 [Python 科学计算](../tools/python-scicomp.md) 和 [绘图工具](../tools/plotting.md)．仪器页目前仍待建设，本章用到的必要仪器假设均在例题中说明．
 
 ## 参考资料与注释
 
