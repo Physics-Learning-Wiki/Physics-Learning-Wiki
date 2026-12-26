@@ -1,7 +1,7 @@
 ---
 author: Physics Learning Wiki, Leafuke, 匿名同学
 status: review
-description: "介绍第三章 热力学第一定律，内容包括学习目标、本章建议阅读顺序、使用这一章的方式．"
+description: 由系统边界判断热与功的方向，用热容和物态方程计算典型过程，再分析循环效率．
 ---
 
 ## 第三章 热力学第一定律
@@ -31,5 +31,5 @@ description: "介绍第三章 热力学第一定律，内容包括学习目标�
 
 ## 学习衔接
 
--   建议先读：[热平衡态的统计分布律](../chapter-2/index.md)
--   读完本章后可以继续阅读：[循环过程和卡诺循环](./cycle-process-and-carnot-cycle.md)
+-   建议先读：[热量](../chapter-1/heat-and-its-nature.md) 与 [理想气体物态方程](../chapter-1/gas.md#ideal-gas-law)．若需要热容的微观解释，可选读 [经典统计分布](../chapter-2/index.md)．
+-   读完本章后可以继续阅读 [第四章 热力学第二定律](../chapter-4/index.md)．

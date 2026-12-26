@@ -173,8 +173,9 @@ def page_source(issue: dict) -> str:
 
 def index_source(issues: list[dict], page=1, total_pages=1) -> str:
     lines = [
-        "---", "title: 社区角", "status: community", "---", "",
-        "这里展示经人工审核收录的社区稿件，供学习与交流参考．", "",
+        "---", "title: 社区角", "status: review",
+        "description: 浏览社区收录的物理学习稿件，了解收录检查与学科审校的范围及参与投稿的途径．", "---", "",
+        "编辑组检查投稿是否符合收录要求．这项检查不代表已完成学科审校，请结合各篇的说明阅读．", "",
     ]
     if not issues:
         lines.append('<p>暂无社区投稿．快来<a href="../submit.md">提交你的第一篇投稿</a>吧！</p>')

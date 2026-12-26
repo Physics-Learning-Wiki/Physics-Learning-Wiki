@@ -1,7 +1,7 @@
 schema_version: 1
 id: experiment.error-analysis.repeated-measurements
 title: 重复测量与统计描述：专题习题
-description: 15 道草稿练习，覆盖重复测量的数值计算、置信区间和推导自评．
+description: 练习重复测量的数值计算、置信区间和推导自评．
 status: published
 tags:
 - 误差分析与数据处理
@@ -32,6 +32,6 @@ authors:
   kind: ai
 provenance:
   type: original
-  note: 对应误差分析课程的固定教学题集，题目均为原创草稿．
+  note: 对应误差分析课程的固定教学题集，题目均为原创．
   ai_assisted: true
 license: CC-BY-SA-4.0

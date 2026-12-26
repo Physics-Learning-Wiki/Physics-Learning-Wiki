@@ -1,4 +1,5 @@
 ---
+description: 近代物理章节写作约定，帮助作者区分实验事实、公设与数学推论，说明经典模型的适用边界．
 author: Physics Learning Wiki
 ---
 

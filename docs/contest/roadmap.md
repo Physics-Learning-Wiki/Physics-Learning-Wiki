@@ -1,4 +1,5 @@
 ---
+description: 按基础补习、专题训练与正式备赛三个阶段安排练习，区分中学物理竞赛和大学生学术竞赛所需的准备．
 author: Physics Learning Wiki
 ---
 
@@ -33,8 +34,8 @@ author: Physics Learning Wiki
 ### 中学物理竞赛/奥赛路线
 
 1.  先完成力学和电磁学主干，再补热学与光学．
-2.  结合 [学习资源](./resources.md) 做专题阅读和题型归纳．
-3.  用 [常见错误](./common-mistakes.md) 和 [考试策略](./strategy.md) 做复盘．
+2.  先在 [电磁学路线](../courses/electromagnetism.md) 选一章，闭卷尝试综合推导题．
+3.  展开分步解答，区分审题、建模和运算错误，改变一个条件后再做一次．
 4.  在刷题之外，定期回到主线页面确认自己没有只记套路．
 
 ### CUPT/大学生学术竞赛路线

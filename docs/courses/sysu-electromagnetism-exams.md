@@ -31,7 +31,7 @@ assessments:
 
 题集按资料题序编排．填空涉及多个结果时，按题目所列次序写出单位和方向．交卷后可核对答案、推导和自评要点．
 
-[按学年选择中山大学电磁学试卷](../quiz/course-exams.md?school=中山大学&course=电磁学)．草稿题集可在本地开启 `PLW_QUIZ_PREVIEW=1` 后试做．
+[按学年选择中山大学电磁学试卷](../quiz/course-exams.md?school=中山大学&course=电磁学)．
 
 ## 做完后回学
 
@@ -51,4 +51,4 @@ assessments:
 
 2018、2019 学年第 2 学期 A 卷分别有 6、7 道大题；后者考试日为 2020 年 6 月 30 日．两份原件都未附答案，新增解答为独立推导．2025 年 6 月 26 日的材料是考后回忆，不作为正式整卷．
 
-[按「电动力学」选卷](../quiz/course-exams.md?school=中山大学&course=电动力学)．新增草稿仅在本地题库预览可试做．
+[按「电动力学」选卷](../quiz/course-exams.md?school=中山大学&course=电动力学)．

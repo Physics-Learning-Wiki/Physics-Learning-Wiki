@@ -1,0 +1,64 @@
+schema_version: 3
+id: rlc-bandwidth-read
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.circuits
+concepts:
+- circuits.series-resonance
+objectives:
+- electromagnetism.chapter-9.bandwidth-check
+related_pages:
+- electromagnetism.chapter-9.resonance-and-power
+type: single_choice
+choice_order: shuffle
+stem: 理想串联 RLC 电路在固定电源电压有效值下扫频．只把总串联电阻增至原来的两倍，每条电阻功率曲线均除以自身峰值．归一化图中的半功率带宽和实际最大功率分别怎样变化？
+choices:
+- id: A
+  content: 带宽加倍，峰值功率减半
+- id: B
+  content: 两者都不变
+- id: C
+  content: 带宽减半，峰值功率加倍
+- id: D
+  content: 带宽加倍，峰值功率不变
+answer:
+  choice: A
+solution: 由 $\Delta\omega=R/L$ 和 $P_{\max}=U_{\mathrm{rms}}^2/R$ 可分别得到两倍与一半．
+feedback:
+  correct: 带宽与电阻成正比，峰值功率与电阻成反比．
+  incorrect: 先写出未归一化的峰值功率．
+  choices:
+    A: 带宽与电阻成正比，峰值功率与电阻成反比．
+    B: 归一化只固定了图中的峰高．
+    C: 应把电源电压有效值固定，不能把电流固定．
+    D: 图中峰高相同不代表实际功率相同．
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
+provenance:
+  type: original
+  note: 本题为对应教学模型独立设问，所给参数均为教学设定．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-26'
+    question_version: 1
+    content_fingerprint: sha256:326d306c946924e1112eb5f2129169b8964cf0f92dfb7e710b864428662cfc44
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-26'
+    question_version: 1
+    content_fingerprint: sha256:326d306c946924e1112eb5f2129169b8964cf0f92dfb7e710b864428662cfc44
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-26'
+    question_version: 1
+    content_fingerprint: sha256:326d306c946924e1112eb5f2129169b8964cf0f92dfb7e710b864428662cfc44

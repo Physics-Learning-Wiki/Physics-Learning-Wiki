@@ -2,6 +2,7 @@ import { expect, test } from "@playwright/test";
 
 const forbiddenOrdinaryPageRequests = [
   /(?:^|\/)features\/concept-reference\.(?:js|css)/i,
+  /(?:^|\/)features\/(?:interactive-lab|lab-[a-z-]+)\.(?:js|css)/i,
   /mathjax\.css/i,
   /(?:^|\/)features\/mermaid\.js/i,
   /(?:^|\/)features\/quiz\.js/i,
@@ -25,9 +26,12 @@ test("ordinary pages navigate without loading page-specific features", async ({ 
   await page.goto("/Physics-Learning-Wiki/intro/about/");
   await expect(page.locator("article.md-content__inner.md-typeset")).toBeVisible();
   // The noindex FAQ uses regular navigation; instant transitions have dedicated coverage.
-  await page.getByRole("link", { name: "F.A.Q.", exact: true }).click();
+  const faq = "F.A.Q.（建设中）";
+  await page.getByRole("link", { name: faq, exact: true }).click();
   await expect(page).toHaveURL(/\/Physics-Learning-Wiki\/intro\/faq\//);
-  await expect(page.getByRole("heading", { name: "F.A.Q.", exact: true })).toBeVisible();
+  await expect(page.getByRole("heading", { name: faq, exact: true })).toBeVisible();
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", "noindex, follow");
+  await expect(page.locator("article").getByRole("link", { name: "参与方式" })).toBeVisible();
   expect(eagerFeatureRequests).toEqual([]);
   expect(pageErrors).toEqual([]);
 });

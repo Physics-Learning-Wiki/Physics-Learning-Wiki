@@ -1,18 +1,21 @@
 # Interactive Lab Framework
 
 A small, dependency-free framework for interactive physics widgets that match
-the site's light/dark theme. The first lab is **projectile motion**; more labs
-can be added without changing the runtime loader, page hooks, or CSS pipeline.
+the site's light/dark theme. The shared entry loads only the requested lab. Projectile motion uses a record table.
+The series RLC, double-slit and two-phase models share the prediction and comparison layout.
 
 ## Architecture
 
 ```text
 scripts/features/src/interactive-lab/
-├── index.ts             # registry + mount/dispose lifecycle
+├── index.ts             # lazy module registry + mount/dispose lifecycle
 ├── types.ts             # LabDefinition / LabContext / LabStorage contracts
 ├── storage.ts           # versioned localStorage with memory fallback
 ├── shell.ts             # shared card, controls, metrics, shell DOM (incl. expand)
 ├── math.ts              # Arithmatex/MathJax helpers for runtime math
+├── investigation.ts       # prediction, feedback, accessible readings and plots
+├── models.ts              # three pure comparison models
+├── rlc.ts, interference.ts, coexistence.ts
 ├── projectile.ts        # projectile lab UI
 ├── projectile-model.ts  # pure physics / data-derivation functions
 └── styles.css           # theme-aware visual language
@@ -60,14 +63,12 @@ export function mount(host: HTMLElement, { signal, storage }: LabContext) {
 }
 ```
 
-3. Register the factory in `index.ts`:
-
-```ts
-const labs: Record<string, LabDefinition> = {
-  "projectile-motion": { id: "projectile-motion", title: "…", mount: mountProjectile },
-  "lens-imaging": { id: "lens-imaging", title: "…", mount: mountLens }
-};
-```
+3. Add the TypeScript entry and its output filename in `scripts/features/build.mjs`.
+   Register the same output basename in the `modules` map in `index.ts`.
+   Use a distinct `data-lab` value and include a readable fallback with data and a check.
+   For a prediction lesson, use `investigate` in `investigation.ts`, keep the answer optional,
+   and point `revisit` to a stable anchor on the host page.
+   The lab stores no Quiz answer. Formal transfer exercises use normal Quiz sets.
 
 4. Use `storage.read()` / `storage.write()` for records. Keys are scoped by lab
    id and version, so labs never collide.

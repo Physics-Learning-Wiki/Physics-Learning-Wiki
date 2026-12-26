@@ -8,7 +8,7 @@ status: review
 
 热学与统计物理研究的是：当系统包含大量粒子时，我们如何不用跟踪每一个粒子的轨迹，而是用少数宏观量描述系统，并解释热现象为什么会自发地朝某个方向发展．
 
-学完相关章节后，可用[中山大学热学历年真题集](../courses/sysu-thermodynamics-exams.md)选卷自测．
+复习时可查 [热学历年考点与回学指引](../courses/sysu-thermodynamics-exams.md)，按需要重做相关例题．
 
 ## 为什么要学这一模块
 
@@ -25,38 +25,20 @@ status: review
 
 ## 当前重构后的章节结构
 
-本模块正在从「几个大页」改成「章节导读 + 子页面」的学习路线．当前建议按下面的顺序推进：
+初学者先从 [第一章](./chapter-1/index.md) 的 [温度](./chapter-1/temperature.md)、[热量](./chapter-1/heat-and-its-nature.md)、[相变与共存](./chapter-1/phase-transitions-and-coexistence.md) 读到 [气体物态方程](./chapter-1/gas.md#ideal-gas-law)．在这里可按问题选择路线．
 
-1.  [第一章 热学基本概念和物质聚集态](./chapter-1/index.md)：先把温度、热量、物态和典型物质状态建立起来．
-2.  [第二章 热平衡态的统计分布律](./chapter-2/index.md)：先建立平衡态下粒子分布与统计描述的基本图景．
-3.  [第三章 热力学第一定律](./chapter-3/index.md)：把能量守恒、热、功、内能和焓连接起来．
+### 宏观热力学
 
-其中第一章已进一步拆成下面七个主题页：
+会用温度、压强和体积描述气体后，可以直接进入第三章．
 
-1.  [温度](./chapter-1/temperature.md)
-2.  [热量及其本质](./chapter-1/heat-and-its-nature.md)
-3.  [物质聚集态随状态参量的转化与共存](./chapter-1/phase-transitions-and-coexistence.md)
-4.  [气体](./chapter-1/gas.md)
-5.  [固体](./chapter-1/solid.md)
-6.  [化学键](./chapter-1/chemical-bond.md)
-7.  [液体](./chapter-1/liquid.md)
+1.  [热力学第一定律](./chapter-3/index.md) 从系统边界和功的正负出发，依次学习热容与焓、理想气体过程、循环与卡诺效率．练习时比较同一气体在等温膨胀和绝热膨胀中的能量收支．
+2.  [热力学第二定律](./chapter-4/index.md) 从热机效率上限走到熵和自由能．先看 [自由膨胀的熵变](./chapter-4/clausius-inequality-and-entropy.md#自由膨胀)，试着说明绝热过程何时熵仍会增加．
 
-第二章已进一步拆成下面七个主题页：
+### 经典统计分布
 
-1.  [麦克斯韦速度分布律](./chapter-2/maxwell-velocity-distribution.md)
-2.  [玻尔兹曼密度分布](./chapter-2/boltzmann-density-distribution.md)
-3.  [能均分定理与热容](./chapter-2/equipartition-theorem-and-heat-capacity.md)
-4.  [量子气体中粒子按能级的分布](./chapter-2/quantum-gas-energy-level-distribution.md)
-5.  [费米气体](./chapter-2/fermi-gas.md)
-6.  [玻色气体](./chapter-2/bose-gas.md)
-7.  [宏观态的概率和熵](./chapter-2/macrostate-probability-and-entropy.md)
+从 [第二章导读](./chapter-2/index.md) 开始，先用 [麦克斯韦速率分布](./chapter-2/maxwell-velocity-distribution.md) 计算速率区间的概率，再用 [玻尔兹曼密度分布](./chapter-2/boltzmann-density-distribution.md) 比较不同高度的分子数，最后用 [能均分定理](./chapter-2/equipartition-theorem-and-heat-capacity.md) 估算内能和热容．读完可转入第三章，或回到 [热容的宏观定义](./chapter-3/gas-heat-capacity-internal-energy-enthalpy.md#heat-capacity) 核对计算．
 
-第三章已进一步拆成下面三个主题页：
-
-1.  [从能量守恒到热力学第一定律](./chapter-3/energy-conservation-to-first-law.md)
-2.  [气体的热容 内能和焓](./chapter-3/gas-heat-capacity-internal-energy-enthalpy.md)
-3.  [热力学第一定律对理想气体的应用](./chapter-3/first-law-ideal-gas.md)
-4.  [循环过程和卡诺循环](./chapter-3/cycle-process-and-carnot-cycle.md)
+第一章的固体、化学键和液体专题仍是提纲．第二章的量子气体和一般宏观态计数仍在建设中．两条入门路线都可以先跳过这些专题．
 
 ## 阅读这部分时要特别注意
 

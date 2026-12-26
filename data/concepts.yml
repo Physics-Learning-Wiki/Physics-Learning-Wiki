@@ -358,3 +358,63 @@ concepts:
     english: Radiation pressure
     summary: 电磁辐射向表面传递法向动量所产生的压强，取决于入射方向以及吸收和反射情况．
     target: electromagnetism/chapter-10/radiation-pressure.md#radiation-pressure
+  ideal-gas-law:
+    name: 理想气体物态方程
+    summary: 热平衡时，理想气体的压强与体积的乘积正比于物质的量与热力学温度的乘积．对真实气体采用这一模型要检验稀薄程度等条件．
+    target: thermodynamics/chapter-1/gas.md#ideal-gas-law
+  barometric-law:
+    name: 等温气压公式
+    summary: 在均匀重力场中，温度和组成不随高度改变的理想气体达到静力平衡时，压强随高度按指数规律下降．
+    target: thermodynamics/chapter-2/boltzmann-density-distribution.md#barometric-law
+  state-variable:
+    name: 状态量
+    summary: 由系统的状态确定的量，其变化只取决于初末状态．内能和熵都是状态量．
+    target: thermodynamics/chapter-3/energy-conservation-to-first-law.md#state-and-process
+  process-quantity:
+    name: 过程量
+    summary: 需要指定过程才能确定的量．例如相同初末态之间沿不同路径传递的热量可以不同．
+    target: thermodynamics/chapter-3/energy-conservation-to-first-law.md#state-and-process
+  heat-capacity:
+    name: 热容
+    summary: 在指定过程中，系统吸收的微小热量与相应温度变化之比的极限．总热容与摩尔热容相差一个物质的量因子．
+    target: thermodynamics/chapter-3/gas-heat-capacity-internal-energy-enthalpy.md#heat-capacity
+  entropy:
+    name: 熵
+    summary: 对平衡态定义的热力学状态量．两平衡态之间的熵变可沿连接它们的可逆路径，对微元吸热量除以热力学温度后积分求得．
+    target: thermodynamics/chapter-4/clausius-inequality-and-entropy.md#entropy-change
+  wave-phase:
+    name: 波的相位
+    summary: 描述某处振动在一个周期中所处阶段的角量．两列同频波在观察点的相位差决定叠加时的相长或相消程度．
+    target: mechanics/oscillation-wave/harmonic-wave.md#wave-phase
+  refraction-law:
+    name: 折射定律
+    summary: 两种均匀各向同性透明介质的静止界面上，入射角和折射角均从法线量起，两侧折射率与相应角的正弦之积相等．
+    target: optics/geometric.md#refraction-law
+  thin-lens:
+    name: 薄透镜
+    summary: 在近轴成像中忽略厚度引起的主面分离，用一个透镜平面表示两次折射的模型．
+    target: optics/geometric.md#thin-lens
+  optical-path:
+    name: 光程
+    summary: 沿光路对折射率按几何路程积分所得的量．在均匀介质中等于折射率与几何路程的乘积．
+    target: optics/interference.md#optical-path
+  fringe-spacing:
+    name: 双缝条纹间距
+    summary: 相邻同类条纹中心的间距．在远场近轴近似下，它与介质中的波长和屏距成正比，与缝距成反比．
+    target: optics/interference.md#fringe-spacing
+  lorentz-transformation:
+    name: 洛伦兹变换
+    summary: 联系惯性系之间同一事件的时空坐标、保持时空间隔不变的线性变换．
+    target: modern/special-relativity.md#lorentz-transformation
+  proper-time:
+    name: 固有时
+    summary: 沿一条类时世界线运动的理想钟在两个事件之间记录的时间间隔．
+    target: modern/special-relativity.md#proper-time
+  photoelectric-effect:
+    name: 光电效应
+    summary: 这里指光照使电子逸出材料表面的现象．单光子模型中，光子能量至少要达到材料的逸出功．
+    target: modern/quantum/wave-particle.md#photoelectric-effect
+  de-broglie-wavelength:
+    name: 德布罗意波长
+    summary: 与确定非零动量的粒子对应的物质波波长，等于普朗克常量除以动量大小．
+    target: modern/quantum/wave-particle.md#de-broglie-wavelength

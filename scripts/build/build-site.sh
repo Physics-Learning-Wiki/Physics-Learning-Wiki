@@ -25,6 +25,9 @@ corepack yarn features:build
 echo "[build] Building MkDocs site"
 uv run mkdocs build --clean -v
 
+echo "[build] Checking learning paths and rendered anchors"
+uv run python -m scripts.learning_paths
+
 echo "[build] Indexing Pagefind search"
 corepack yarn search:index
 

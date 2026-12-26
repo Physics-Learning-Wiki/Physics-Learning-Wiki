@@ -17,7 +17,7 @@
   course: 热学
   page: courses/sysu-thermodynamics-exams.md
   title: 中山大学热学历年真题集
-  description: 按学期选择小测、过程考试、期末或免修试卷．
+  description: 按学期查阅小测、过程考试、期末或免修考试的考点．
 - school: 中山大学
   course: 力学
   page: courses/sysu-mechanics-exams.md
@@ -27,7 +27,7 @@
   course: 理论力学
   page: courses/sysu-mechanics-exams.md
   title: 中山大学理论力学期末真题
-  description: 练习约束建模、小振动、正则方程和作用量变分．
+  description: 查看约束建模、小振动、正则方程和作用量变分的卷面范围．
 - contest: 全国大学生数学竞赛（CMC）
   page: contest/cmc.md
   title: CMC 非数学类初赛备赛导引

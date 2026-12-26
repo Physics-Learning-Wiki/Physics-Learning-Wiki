@@ -173,6 +173,8 @@ export function estimateGravityFromRange(
  * intercept and gives a direct, explainable estimate.
  */
 export function fitGravityFromRecords(records: ProjectileRecord[]): GravityFit | null {
+  // A single slope only has meaning when all records share the same field.
+  if (records.some(record => record.gravity !== records[0].gravity)) return null;
   let sumUU = 0;
   let sumUV = 0;
   let pointCount = 0;
@@ -300,7 +302,8 @@ export function summarizeRecords(records: ProjectileRecord[]): RecordSummary {
     return { count: 0, pointCount: 0, fit: null, rangeGravity: null, angleComparison: null };
   }
 
-  const gravityEstimates = records
+  const sameField = records.every(record => record.gravity === records[0].gravity);
+  const gravityEstimates = (sameField ? records : [])
     .map(record => estimateGravityFromRange(record))
     .filter((value): value is number => value !== null);
   const fit = fitGravityFromRecords(records);

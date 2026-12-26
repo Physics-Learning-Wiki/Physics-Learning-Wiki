@@ -1,0 +1,70 @@
+schema_version: 3
+id: rlc-bandwidth-apply
+version: 1
+status: published
+locale: zh-CN
+topics:
+- electromagnetism.circuits
+concepts:
+- circuits.series-resonance
+objectives:
+- electromagnetism.chapter-9.bandwidth-check
+related_pages:
+- electromagnetism.chapter-9.resonance-and-power
+type: free_response
+choice_order: fixed
+stem: 理想串联 RLC 回路总电阻为 $30\,\Omega$．在电源电压有效值固定的稳态扫频中，两个半功率角频率为 $800$ 和 $1250\,\mathrm{rad/s}$．求电感与谐振角频率，判断另一实验读出的阶跃振铃包络衰减率
+  $225\,\mathrm{s^{-1}}$ 是否与该回路相容．
+response:
+  format: plain_text
+  required: true
+  min_chars: 8
+  max_chars: 4000
+  rows: 6
+grading:
+  mode: self_assessed
+  rubric:
+  - id: incomplete
+    label: 未能根据给定条件写出可用的关系式
+    points: 0
+  - id: partial
+    label: 仅反推出电感或漏检欠阻尼条件
+    points: 0.5
+  - id: complete
+    label: 求得电感与谐振角频率，并用带宽核对衰减率和欠阻尼条件
+    points: 1
+reference_answer: 角频率带宽为 $450\,\mathrm{rad/s}$，故 $L=R/\Delta\omega\approx66.7\,\mathrm{mH}$．谐振角频率为 $\sqrt{\omega_-\omega_+}=1000\,\mathrm{rad/s}$．衰减率
+  $\alpha=\Delta\omega/2=225\,\mathrm{s^{-1}}$ 小于谐振角频率，允许欠阻尼振铃，符合读数．
+solution: 角频率带宽为 $450\,\mathrm{rad/s}$，故 $L=R/\Delta\omega\approx66.7\,\mathrm{mH}$．谐振角频率为 $\sqrt{\omega_-\omega_+}=1000\,\mathrm{rad/s}$．衰减率
+  $\alpha=\Delta\omega/2=225\,\mathrm{s^{-1}}$ 小于谐振角频率，允许欠阻尼振铃，符合读数．
+feedback:
+  correct: 求得电感与谐振角频率，并用带宽核对衰减率和欠阻尼条件．
+  incorrect: 对照参考解答，先定位条件、建模或计算中第一处不一致的地方．
+difficulty: 2
+cognitive_level: apply
+style: modeling
+estimated_seconds: 240
+provenance:
+  type: original
+  note: 本题为对应教学模型独立设问，所给参数均为教学设定．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-26'
+    question_version: 1
+    content_fingerprint: sha256:c151d397e75610ecda9c743574cfc7152081a94e5571c72da482579919dcf5b3
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-26'
+    question_version: 1
+    content_fingerprint: sha256:c151d397e75610ecda9c743574cfc7152081a94e5571c72da482579919dcf5b3
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-26'
+    question_version: 1
+    content_fingerprint: sha256:c151d397e75610ecda9c743574cfc7152081a94e5571c72da482579919dcf5b3

@@ -14,9 +14,7 @@ prerequisites:
 
 磁针附近的通电导线会使磁针偏转．描述这种磁作用的场量叫磁感应强度，记作 $\boldsymbol B$，也常简称磁场．它在 SI 中的单位是特斯拉，$1\,\mathrm T=1\,\mathrm{N/(A\,m)}$．磁场作用在带电粒子上的力垂直于速度和磁场，判向方法见 [洛伦兹力](./magnetic-forces-and-particle-motion.md#洛伦兹力)．
 
-<span id="毕奥萨伐尔定律"></span>
-
-## 毕奥–萨伐尔定律
+## 毕奥–萨伐尔定律 {# 毕奥萨伐尔定律}
 
 要求某点的磁场，可以把回路分成短线段，把各段贡献当作矢量相加．在真空中，细导线上的电流为 $I$，源点的位置为 $\boldsymbol r'$，场点的位置为 $\boldsymbol r$．令 $\boldsymbol R=\boldsymbol r-\boldsymbol r'$，电流元 $I\,\mathrm{d}\boldsymbol\ell'$ 沿约定电流的方向，则毕奥–萨伐尔定律给出
 

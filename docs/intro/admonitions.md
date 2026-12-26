@@ -1,4 +1,5 @@
 ---
+description: 判断定义、例题、易错条件和补充推导的可见性，选择正文、默认展开或折叠的呈现方式．
 author: Physics Learning Wiki
 ---
 

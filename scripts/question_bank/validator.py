@@ -272,6 +272,13 @@ def validate_set(
 
     set_id = data.get("id")
     set_status = data.get("status", "draft")
+    if set_status == "published" and re.search(
+        r"仅供草稿预览|待人工审核草稿|草稿[， ]?待人工审核|草稿预览，待人工审核|道草稿练习",
+        str(data.get("description", "")),
+    ):
+        issues.append(Issue.error(path, "description", "published set describes itself as a draft"))
+    elif set_status == "published" and "草稿" in str(data.get("description", "")):
+        issues.append(Issue.warning(path, "description", "check draft wording in published set"))
     selection = data.get("selection", {})
     sel_type = selection.get("type")
 

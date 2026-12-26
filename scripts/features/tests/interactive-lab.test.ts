@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { coexistence, doubleSlit, seriesRLC } from "../src/interactive-lab/models.js";
 
 import {
   estimateGravityFromRange,
@@ -115,4 +116,55 @@ test("empty and malformed input is handled defensively", () => {
   assert.equal(isProjectileRecord({ id: "x", createdAt: 0 }), false);
   assert.equal(isProjectileRecord({ ...makeRecord(EARTH), points: [{ x: "1", y: 2 }] }), false);
   assert.equal(isProjectileRecord(makeRecord(EARTH)), true);
+});
+
+test("a shared gravity is undefined across different simulation environments", () => {
+  const shots = [makeRecord(EARTH), makeRecord({ ...EARTH, gravity: 1.62 })];
+  assert.equal(fitGravityFromRecords(shots), null);
+  assert.equal(summarizeRecords(shots).fit, null);
+  assert.equal(summarizeRecords(shots).rangeGravity, null);
+});
+
+test("same RLC model predicts a step peak and half-power frequencies", () => {
+  for (const r of [10, 20, 40, 80]) {
+    const circuit = seriesRLC(r);
+    assert.equal(circuit.voltage(0), 0);
+    assert.ok(Math.abs(circuit.voltage(2000) - 5) < 1e-8);
+    assert.ok(circuit.voltage(circuit.peakMs - 0.01) < circuit.peak);
+    assert.ok(circuit.voltage(circuit.peakMs + 0.01) < circuit.peak);
+    assert.equal(circuit.bandwidth, 2 * circuit.decay);
+    assert.ok(Math.abs(circuit.high - circuit.low - 10 * r) < 1e-9);
+    assert.ok(Math.abs(circuit.low * circuit.high - 1e6) < 1e-8);
+    assert.equal(circuit.normalizedPower(1000), 1);
+    for (const w of [circuit.low, circuit.high]) assert.ok(Math.abs(circuit.normalizedPower(w) - 0.5) < 1e-10);
+  }
+  assert.equal(seriesRLC(20).peak.toFixed(2), "8.65");
+  assert.equal(seriesRLC(40).peak.toFixed(2), "7.63");
+  assert.equal(seriesRLC(20).maxWatts, 2 * seriesRLC(40).maxWatts);
+  assert.throws(() => seriesRLC(200), RangeError);
+});
+
+test("double slit uses signed path difference, counts gaps and respects symmetry", () => {
+  const s = doubleSlit(0.3, 600, 2, 2);
+  assert.equal(s.spacingMm, 4);
+  assert.equal(s.phasePi, 1);
+  assert.ok(s.intensity < 1e-12);
+  assert.equal(s.intensityAt(0), 1);
+  assert.equal(doubleSlit(0.6, 600, 2, 2).intensity, 1);
+  assert.equal(doubleSlit(0.3, 600, 2, -2).differenceNm, -300);
+  assert.equal(doubleSlit(0.25, 500, 1.5, 0).spacingMm * 5, 15);
+  assert.equal(s.intensityAt(-1), s.intensityAt(1));
+  assert.throws(() => doubleSlit(0, 600, 2, 0), RangeError);
+});
+
+test("coexistence separates volume fraction from amount, including saturation endpoints", () => {
+  for (const v of [1, 1.1, 3, 5, 8.9, 9]) {
+    const s = coexistence(v);
+    assert.equal(s.gas + s.liquid, 1);
+    assert.ok(Math.abs(s.gasLitres + s.liquidLitres - v) < 1e-12);
+  }
+  assert.equal(coexistence(3).gas, 0.25);
+  assert.equal(coexistence(3).gasVolumeFraction, 0.75);
+  assert.equal(coexistence(5).gasVolumeFraction, 0.9);
+  assert.throws(() => coexistence(10), RangeError);
 });

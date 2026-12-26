@@ -4,10 +4,9 @@ description: Physics Learning Wiki 是面向物理爱好者与大学本科生的
 status: stable
 ---
 
-## 欢迎来到 **Physics Learning Wiki**！[![GitHub stars](https://img.shields.io/github/stars/Physics-Learning-Wiki/Physics-Learning-Wiki.svg?style=social&label=Stars){ width="86" height="20" }](https://github.com/Physics-Learning-Wiki/Physics-Learning-Wiki)
+## 欢迎来到 **Physics Learning Wiki**！[![GitHub stars](https://img.shields.io/github/stars/Physics-Learning-Wiki/Physics-Learning-Wiki.svg?style=social&label=Stars){width="86" height="20"}](https://github.com/Physics-Learning-Wiki/Physics-Learning-Wiki)
 
-![物理术语和符号拼成的 PL Wiki](images/pl-wiki-word-cloud.webp#only-light){ width="2864" height="664" loading="lazy" }
-![物理术语和符号拼成的 PL Wiki](images/pl-wiki-word-cloud-dark.webp#only-dark){ width="2864" height="664" loading="lazy" style="background: transparent; filter: none" }
+![物理术语和符号拼成的 PL Wiki](images/pl-wiki-word-cloud.webp#only-light){width="2864" height="664" loading="lazy"}![物理术语和符号拼成的 PL Wiki](images/pl-wiki-word-cloud-dark.webp#only-dark){width="2864" height="664" loading="lazy" style="background: transparent; filter: none"}
 
 这里汇集面向物理爱好者与大学本科生的物理知识、学习笔记和参考资料，内容仍在持续建设中．
 
@@ -15,14 +14,13 @@ status: stable
 
 <div class="plw-shortcuts" markdown>
 
-[学习路线](intro/roadmap.md) [课程路线](courses/index.md) [知识小测](quiz/index.md)
+[学习路线](intro/roadmap.md)  [课程路线](courses/index.md)  [知识小测](quiz/index.md)
 
 </div>
 
 <span id="建议先从这里开始" class="plw-title-anchor"></span>
 
-<span id="本站的组织方式" class="plw-title-anchor"></span>
-<span id="主线学习模块" class="plw-title-anchor"></span>
+<span id="本站的组织方式" class="plw-title-anchor"></span><span id="主线学习模块" class="plw-title-anchor"></span>
 
 ## 学科内容
 
@@ -56,13 +54,13 @@ status: stable
 
     ***
 
-    连接几何成像、波动干涉与衍射偏振，走向现代物理光学基础．
+    学习反射、折射与近轴成像，再用光程差解释双缝干涉．衍射和偏振专题待建．
 
 -   <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg></span>**[近代物理](modern/index.md)**
 
     ***
 
-    迈向狭义与广义相对论、量子力学基础与微观粒子物理观念．
+    从狭义相对论或波粒二象性入门，具备时空与几何基础后可选读广义相对论．
 
 </div>
 

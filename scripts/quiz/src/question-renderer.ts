@@ -1,3 +1,4 @@
+import { resolveSiteUrl } from "./data.js";
 import { isAnswerComplete, makeResult } from "./grading.js";
 import { quizLicenseNotices, RIGHTS_CONTACT } from "./licenses.js";
 import type { Question, QuizRights, SelfAssessedAnswer, UserAnswer } from "./types.js";
@@ -12,6 +13,20 @@ export function renderQuestionStem(question: Question): HTMLElement {
   const stem = document.createElement("div");
   stem.className = "plw-quiz-stem";
   stem.innerHTML = question.stemHtml;
+  // Only a retained first edition needs the erratum. Version 2 includes the corrected derivation.
+  if (question.id === "q-000650" && question.version === 1) {
+    const note = document.createElement("aside");
+    note.className = "admonition warning";
+    note.setAttribute("aria-label", "已知勘误");
+    const link = document.createElement("a");
+    link.href = resolveSiteUrl("modern/general-relativity/#geodesic-erratum");
+    link.textContent = "查看适用条件与类光推导";
+    note.append(
+      "第 1 版勘误（已在第 2 版修正）．根式法要求线元非零并选对号差．类光曲线上的根式恒为零，不能约去，请改用二次作用量．",
+      link
+    );
+    stem.prepend(note);
+  }
   const notice = renderLicenseNotice(question, "本题");
   if (notice) stem.append(notice);
   return stem;
@@ -397,6 +412,27 @@ export function renderFeedback(options: FeedbackOptions): HTMLElement {
     <div class="plw-quiz-feedback-text">${feedbackHtml}</div>
     ${solutionBlock}
   `;
+
+  if (!result.correct || uncertain) {
+    const targets = question.objectivesDetail?.length ? question.objectivesDetail : question.relatedPagesDetail ?? [];
+    if (targets.length) {
+      const review = document.createElement("p");
+      review.className = "plw-quiz-revisit";
+      review.append(question.objectivesDetail?.length ? "回看关键步骤　" : "回到相关页面　");
+      const base = new URL(resolveSiteUrl("_generated/question-bank/manifest.json"), document.baseURI);
+      for (const target of targets) {
+        const href = new URL(target.url, base);
+        if (href.origin !== base.origin) continue;
+        if ("anchor" in target && typeof target.anchor === "string") href.hash = target.anchor;
+        const link = document.createElement("a");
+        link.href = href.href;
+        link.textContent = target.title;
+        if (review.childElementCount) review.append(" · ");
+        review.append(link);
+      }
+      if (review.childElementCount) area.append(review);
+    }
+  }
 
   if (reportUrl) {
     const report = document.createElement("a");

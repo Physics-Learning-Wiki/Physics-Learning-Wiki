@@ -1,0 +1,64 @@
+schema_version: 3
+id: thermal-lever-read
+version: 1
+status: published
+locale: zh-CN
+topics:
+- thermodynamics.states
+concepts:
+- thermal.phase-equilibrium
+objectives:
+- thermodynamics.phase-coexistence.lever-rule
+related_pages:
+- thermodynamics.phase-coexistence
+type: single_choice
+choice_order: shuffle
+stem: 固定量的纯物质在三相点和临界点之间的某一温度下处于气液平衡．保持温度不变，缓慢减小体积，两相始终共存．忽略界面与重力效应，压强和气相物质的量怎样变化？
+choices:
+- id: A
+  content: 压强增大，气相减少
+- id: B
+  content: 压强不变，气相增多
+- id: C
+  content: 压强不变，气相减少
+- id: D
+  content: 压强减小，气相不变
+answer:
+  choice: C
+solution: 同温共存的两相摩尔体积固定，平均摩尔体积下降要求气相所占物质的量比例下降．
+feedback:
+  correct: 等温压缩时一部分蒸气凝结，压强仍为饱和蒸气压．
+  incorrect: 确认等温线是否仍在水平段内．
+  choices:
+    A: 仍在共存段，压强由温度确定．
+    B: 同温下气相摩尔体积更大，压缩使气相减少．
+    C: 等温压缩时一部分蒸气凝结，压强仍为饱和蒸气压．
+    D: 相比例不变时定温共存物的总体积也不变．
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
+provenance:
+  type: original
+  note: 本题为对应教学模型独立设问，所给参数均为教学设定．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-26'
+    question_version: 1
+    content_fingerprint: sha256:eb6564876d360096c3d0f18167e9123d8865549f774643da1ce139d6a2335d74
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-26'
+    question_version: 1
+    content_fingerprint: sha256:eb6564876d360096c3d0f18167e9123d8865549f774643da1ce139d6a2335d74
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-26'
+    question_version: 1
+    content_fingerprint: sha256:eb6564876d360096c3d0f18167e9123d8865549f774643da1ce139d6a2335d74

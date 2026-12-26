@@ -182,7 +182,7 @@ test("recorded shots expose selectable gravity, optimum-angle, range and consist
   await expect(insights).toContainText("印证了射程关于 45° 对称");
 
   await insights.getByRole("button", { name: "数据一致性", exact: true }).click();
-  await expect(insights).toContainText("两种独立反演高度一致");
+  await expect(insights).toContainText("两种反演高度一致");
 });
 
 test("LaTeX formulas render and the lab expands to a large overlay", async ({ page }) => {
@@ -250,4 +250,20 @@ test("projectile lab degrades to readable instructions without JavaScript", asyn
   } finally {
     await context.close();
   }
+});
+
+test("mixing Earth and Moon records never fits a shared gravity", async ({ page }) => {
+  await page.goto(labPage);
+  const lab = page.locator("[data-plw-interactive]");
+  const save = lab.getByRole("button", { name: "记录本次数据" });
+  await save.click();
+  await lab.getByRole("button", { name: /月球/ }).click();
+  await save.click();
+  const panel = lab.locator(".plw-lab__insights");
+  await expect(panel).toContainText("轨迹拟合 g = 1.620");
+  await expect(panel).not.toContainText("5.710");
+  await panel.getByRole("combobox").selectOption("9.8");
+  await expect(panel).toContainText("射程反推 g = 9.800");
+  await page.reload();
+  await expect(panel.getByRole("combobox").locator("option")).toHaveCount(2);
 });

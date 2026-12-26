@@ -1,4 +1,5 @@
 ---
+description: 力学正文的编写与审校要点，涵盖研究对象、参考系、受力分析、守恒条件和例题建模．
 author: Physics Learning Wiki
 ---
 

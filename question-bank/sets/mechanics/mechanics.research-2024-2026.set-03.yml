@@ -1,7 +1,7 @@
 schema_version: 1
 id: mechanics.research-2024-2026.set-03
 title: 近期研究中的经典力学：第3组
-description: 本科研究背景练习；覆盖analytical、dynamics。全套为待人工审核草稿。
+description: 从研究场景中提取物理模型，练习分析力学、动力学．
 status: published
 feedback_mode: immediate
 selection:

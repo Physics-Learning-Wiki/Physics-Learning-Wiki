@@ -3,6 +3,8 @@ import test from "node:test";
 
 import {
   countProgress,
+  describeSummary,
+  reviewNeeds,
   gradeQuestion,
   gradeNumericAnswer,
   isAnswerComplete,
@@ -214,4 +216,33 @@ test("isResponseEntered distinguishes valid text from rubric selection", () => {
   const progComplete = countProgress([question], { "q-free": { text: "完整答案内容", levelId: null } }, {}, "complete");
   assert.equal(progComplete.answered, 0);
   assert.equal(progComplete.unanswered, 1);
+});
+
+test("review priorities distinguish self ratings, answers, omissions and explicit doubts", () => {
+  const q = {
+    ...base,
+    type: "free_response",
+    response: { format: "plain_text", required: true },
+    grading: {
+      mode: "self_assessed",
+      rubric: [
+        { id: "full", label: "完整", points: 2 },
+        { id: "partial", label: "部分", points: 1 }
+      ]
+    }
+  } as Question;
+  const full = makeResult(q, { text: "proof", levelId: "full" }, false);
+  const partial = makeResult(q, { text: "step", levelId: "partial" }, false);
+  const summary = summarizeObjectives([full])["obj-1"];
+  assert.equal(describeSummary(summary), "1 题自评（1 题满档）");
+  assert.equal(reviewNeeds(summary).reason, "");
+  assert.equal(reviewNeeds(summarizeObjectives([{ ...full, uncertain: true }])["obj-1"]).reason, "主动标疑");
+  const mixed = summarizeObjectives([
+    full,
+    partial,
+    makeResult(q, null, false),
+    makeResult({ ...base, type: "true_false", answer: { value: true } }, false, false)
+  ])["obj-1"];
+  assert.deepEqual(reviewNeeds(mixed), { count: 3, reason: "客观题答错、自评未满档、未作答" });
+  assert.equal(describeSummary(mixed), "0 / 1 自动正确 · 2 题自评（1 题满档） · 1 题未答");
 });

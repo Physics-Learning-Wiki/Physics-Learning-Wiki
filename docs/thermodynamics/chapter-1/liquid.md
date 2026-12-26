@@ -1,6 +1,12 @@
 ---
 author: Physics Learning Wiki
+status: planned
+meta:
+  - name: robots
+    content: noindex, follow
 ---
+
+本页是建设提纲，以下为拟讲范围．液相比例的计算见 [气液共存的杠杆定则](./phase-transitions-and-coexistence.md#lever-rule)．
 
 ## 液体
 
@@ -8,7 +14,7 @@ author: Physics Learning Wiki
 
 ## 学习目标
 
-读完本页后，你应该能够：
+计划讨论以下问题．
 
 -   理解液体为何常被看成介于气体和固体之间、但又不能简单折中的物态．
 -   认识液体的短程有序、可流动性和界面效应这些关键特征．
@@ -20,7 +26,7 @@ author: Physics Learning Wiki
 
 ## 本页将重点处理什么
 
-正文扩写时，这一页会重点讲：
+后续将围绕以下内容展开．
 
 1.  液体的结构特征与短程有序；
 2.  液体为何能流动却又难以显著压缩；
@@ -30,7 +36,4 @@ author: Physics Learning Wiki
 
 ## 学习衔接
 
--   建议先读：[物质聚集态随状态参量的转化与共存](./phase-transitions-and-coexistence.md)、[化学键](./chemical-bond.md)
--   读完本页后可以继续阅读：[热平衡态的统计分布律](../chapter-2/index.md)
-
-第一章到这里会完成从经验概念到物态图景的铺垫，下一步就该进入 [热平衡态的统计分布律](../chapter-2/index.md)．
+[回到第一章](./index.md)·[继续学习热力学第一定律](../chapter-3/index.md)

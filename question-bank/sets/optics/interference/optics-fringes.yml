@@ -1,0 +1,12 @@
+schema_version: 1
+id: optics.interference.transfer
+title: 双缝干涉的条纹与尺度
+description: 先判断一个条件变化的影响，再从另一组观测量反推模型参数并自评．
+status: published
+feedback_mode: immediate
+selection:
+  type: fixed
+  questions:
+  - optics-fringes-read
+  - optics-fringes-apply
+  order: fixed

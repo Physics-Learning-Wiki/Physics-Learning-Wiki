@@ -12,4 +12,4 @@ page_id: courses.sysu-probability-exams
 
 [按「概率与数理统计」筛选](../quiz/course-exams.md?school=中山大学&course=概率与数理统计)．
 
-新增题集处于草稿状态，仅在开启 `PLW_QUIZ_PREVIEW=1` 的本地预览中试做，尚未完成人工审核．
+可作答的卷别以课程真题目录为准．选卷前先核对课程名称和学期，交卷后按解析重做失分步骤．

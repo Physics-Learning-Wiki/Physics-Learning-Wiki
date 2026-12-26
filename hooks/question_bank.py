@@ -7,7 +7,9 @@ import re
 import posixpath
 import sys
 from pathlib import Path
-from urllib.parse import urlencode
+from urllib.parse import parse_qs, urlencode, urlsplit
+
+from bs4 import BeautifulSoup
 
 import yaml
 from mkdocs.exceptions import ConfigurationError
@@ -49,6 +51,41 @@ def on_config(config, **kwargs):
     return config
 
 
+def _has_papers(catalog, kind, filters):
+    return any(
+        item.get("runnable") and item.get("exam", {}).get("kind") == kind
+        and all(str(item["exam"].get(k, "")) == v for k, v in filters.items() if k != "tag")
+        and ("tag" not in filters or filters["tag"] in item.get("tags", []))
+        for item in catalog
+    )
+
+
+def on_page_content(html, page, **kwargs):
+    """Match explicit directory facets, leaving free-text searches to the live index."""
+    if "course-exams/" not in html and "contest-sets/" not in html:
+        return html
+    directories = {
+        get_relative_url("quiz/course-exams/", page.url): "course",
+        get_relative_url("quiz/contest-sets/", page.url): "contest",
+    }
+    soup = BeautifulSoup(html, "html.parser")
+    changed = False
+    for link in soup.select("a[href]"):
+        dest = urlsplit(link["href"])
+        kind = directories.get(dest.path)
+        if dest.scheme or dest.netloc or not kind:
+            continue
+        query = parse_qs(dest.query)
+        fields = ("school", "course", "term", "tag") if kind == "course" else ("contest", "tag")
+        filters = {k: query[k][0] for k in fields if k in query}
+        if not filters or _has_papers(_context["sets_catalog"].values(), kind, filters):
+            continue
+        label = " · ".join(filters.values())
+        link.replace_with(f"「{label}」暂无可作答试卷，可先使用本页的考点与回学指引")
+        changed = True
+    return str(soup) if changed else html
+
+
 def _exam_guide_content(markdown, page, config, files):
     index_marker = "<!-- exam-guide-index -->"
     guides_attr = 'data-exam-guides="[]"'
@@ -71,11 +108,7 @@ def _exam_guide_content(markdown, page, config, files):
             continue
         doc_link = posixpath.relpath(guide["page"], posixpath.dirname(page.file.src_uri))
         line = f'- [{title}]({doc_link})　{guide["description"]}'
-        available = any(
-            item["runnable"] and item.get("exam", {}).get("kind") == kind
-            and all(item["exam"].get(k) == v for k, v in filters.items())
-            for item in catalog
-        )
+        available = _has_papers(catalog, kind, filters)
         if available:
             directory = "contest-sets.md" if kind == "contest" else "course-exams.md"
             line += f' [浏览试卷]({directory}?{urlencode(filters)})'

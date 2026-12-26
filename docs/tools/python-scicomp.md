@@ -1,4 +1,5 @@
 ---
+description: 从 Python 环境和数组运算开始，用数值积分、阻尼振子和数据拟合练习科学计算与结果核对．
 author: Physics Learning Wiki
 ---
 
@@ -203,7 +204,7 @@ print(g)
 
 当你已经知道误差传播的物理意义时，这个库会非常方便；但如果你还没有学过误差分析，建议同时阅读 [误差分析与数据处理](../experiment/error-analysis.md)．
 
-需要从原始记录完整复算时，可使用[单摆与铜棒的两套教学脚本](../experiment/error-analysis/case-studies.md#下载与复现)．其中分别说明共同校准分量为何不能靠平均消除，以及拟合参数的协方差怎样传到最终物理量．
+需要从原始记录完整复算时，可使用 [单摆与铜棒的两套教学脚本](../experiment/error-analysis/case-studies.md#下载与复现)．其中分别说明共同校准分量为何不能靠平均消除，以及拟合参数的协方差怎样传到最终物理量．
 
 ### 如果你需要处理单位
 

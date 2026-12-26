@@ -940,3 +940,85 @@ body.plw-lab-expanded::before {
     transition: none;
   }
 }
+
+/* Two views of one model. On a phone each figure keeps its own scale and labels. */
+.plw-investigation {
+  --study-ink: color-mix(in srgb, var(--md-default-fg-color) 83%, var(--md-default-bg-color));
+  --study-active: color-mix(in srgb, var(--md-typeset-a-color) 76%, var(--md-default-fg-color));
+  --study-secondary: color-mix(in srgb, var(--md-default-fg-color) 68%, var(--md-default-bg-color));
+  font-variant-numeric: tabular-nums;
+}
+
+.plw-investigation .plw-lab__stage {
+  display: grid;
+  gap: .65rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  padding: .7rem .35rem;
+}
+.plw-investigation .plw-study-figure {
+  position: relative;
+  text-align: center;
+  min-width: 0;
+  font-size: .74rem;
+  color: var(--study-ink);
+}
+.plw-investigation .plw-study-figure svg { display: block; width: 100%; max-width: 26rem; margin: .45rem auto 0; }
+.plw-study-figure text { fill: currentColor; font: 13.5px var(--md-text-font-family, sans-serif); }
+.plw-study-figure .axis, .plw-study-figure .wall { stroke: var(--study-ink); stroke-width: 1.2; }
+.plw-study-figure .wall { stroke-width: 4; }
+.plw-study-figure .grid { stroke: var(--study-secondary); stroke-opacity: .24; }
+.plw-study-figure .guide { stroke: var(--study-secondary); stroke-dasharray: 3 4; }
+.plw-study-figure .series { fill: none; stroke: var(--study-active); stroke-width: 2.5; }
+.plw-study-figure .reference { fill: none; stroke: var(--study-secondary); stroke-width: 1.8; stroke-dasharray: 6 4; }
+.plw-study-figure .marker { fill: var(--study-active); stroke: var(--md-default-bg-color); stroke-width: 1.4; }
+.plw-study-figure .band { fill: var(--study-active); fill-opacity: .12; }
+.plw-study-figure .liquid { fill: color-mix(in srgb, #156d98 85%, var(--md-default-fg-color)); }
+.plw-study-figure .gas { fill: color-mix(in srgb, #a5dbeb 89%, var(--md-default-bg-color)); }
+.plw-study-figure .probe { stroke: var(--study-secondary); stroke-width: 2; stroke-dasharray: 3 2; }
+.plw-study-figure .stripe { fill: #a2f4ed; }
+.plw-study-figure .dark-screen { fill: #081825; }
+.plw-investigation .plw-lab__table-wrap { overflow: visible; margin-top: .45rem; }
+.plw-investigation .plw-lab__choice { flex: 1 1 auto; white-space: normal; min-height: 2.1rem; }
+.plw-investigation .plw-lab__choice.is-selected { box-shadow: inset 0 0 0 2px currentColor; }
+.plw-investigation .plw-lab__control-label,
+.plw-investigation .plw-lab__panel-title { color: var(--study-ink); white-space: normal; }
+.plw-investigation .plw-lab__insight-grid { display: block; }
+.plw-investigation .plw-lab__insights p,
+.plw-investigation .plw-study-feedback { font-size:.76rem; margin:.45rem 0; }
+.plw-investigation .plw-study-feedback:empty { display:none; }
+.plw-investigation .plw-lab__metric-value { font-size:.89rem; white-space: normal; }
+.plw-investigation .plw-lab__metric-detail { color: var(--study-ink); }
+.plw-investigation .plw-lab__sidebar,
+.plw-investigation .plw-lab__layout > * { min-width:0; }
+/* The text theme adds document margins to h3/h4. Lab headings belong to controls. */
+.md-typeset .plw-investigation {
+  padding: clamp(.55rem, 2vw, 1rem);
+}
+.md-typeset .plw-investigation .plw-lab__title { margin: .24rem 0; }
+.md-typeset .plw-investigation .plw-lab__panel-title,
+.md-typeset .plw-investigation .plw-lab__eyebrow,
+.md-typeset .plw-investigation .plw-lab__lede,
+.md-typeset .plw-investigation .plw-lab__hint { margin: 0; color: var(--study-ink); }
+.md-typeset .plw-investigation .plw-lab__eyebrow { color: var(--study-active); }
+.plw-investigation .plw-lab__panel { padding:.62rem; }
+.plw-investigation .plw-lab__layout { margin-top:.55rem; gap:.55rem; }
+.plw-investigation .plw-lab__controls { margin-top:.35rem; gap:.45rem; }
+.plw-investigation .plw-lab__choice,
+.plw-investigation .plw-lab__metric-label,
+.plw-investigation .plw-lab__control-label,
+.plw-investigation .plw-lab__unit { color: var(--study-ink); }
+.plw-investigation .plw-lab__choice.is-selected { color: var(--study-active); }
+.plw-investigation .plw-lab__metric-label { white-space: normal; font-size:.64rem; }
+.plw-investigation .plw-lab__stage { padding:.52rem .25rem; }
+@container plw-lab (max-width: 560px) {
+  .plw-investigation .plw-lab__layout, .plw-investigation.is-expanded .plw-lab__layout {
+    grid-template-columns:minmax(0,1fr);
+    grid-template-areas:"stage" "controls" "formula";
+  }
+  .plw-investigation .plw-lab__controls { grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr)); }
+}
+@container plw-lab (max-width: 370px) {
+  .plw-investigation .plw-lab__header { display:grid; gap:.4rem; }
+  .plw-investigation .plw-lab__control-head { flex-wrap:wrap; }
+  .plw-investigation .plw-lab__choice { font-size:.73rem; }
+}

@@ -1,0 +1,64 @@
+schema_version: 3
+id: optics-fringes-read
+version: 1
+status: published
+locale: zh-CN
+topics:
+- optics.interference
+concepts:
+- interference.path-difference
+objectives:
+- optics.interference.fringe-spacing
+related_pages:
+- optics.interference
+type: single_choice
+choice_order: shuffle
+stem: 双缝在空气中受同一束单色平面波垂直照射，缝距不变．远场近轴条件下，屏距变为原来的两倍，波长变为原来的一半，相邻亮纹间距如何变化？
+choices:
+- id: A
+  content: 减半
+- id: B
+  content: 不变
+- id: C
+  content: 加倍
+- id: D
+  content: 变为四倍
+answer:
+  choice: B
+solution: 用 $\Delta y=\lambda D/d$．屏距与波长的变化相互抵消，缝距固定，所以亮纹间距不变．
+feedback:
+  correct: 波长与屏距的乘积保持不变．
+  incorrect: 先列出间距对波长、屏距、缝距的依赖．
+  choices:
+    A: 只考虑了波长的变化．
+    B: 波长与屏距的乘积保持不变．
+    C: 还需考虑波长缩短的影响．
+    D: 条纹间距随波长增大而增大．
+difficulty: 1
+cognitive_level: understand
+style: conceptual
+estimated_seconds: 90
+provenance:
+  type: original
+  note: 本题为对应教学模型独立设问，所给参数均为教学设定．
+  ai_assisted: true
+authors:
+- name: Codex
+  kind: ai
+license: CC-BY-SA-4.0
+review:
+  physics:
+  - github: Leafuke
+    reviewed_on: '2026-12-26'
+    question_version: 1
+    content_fingerprint: sha256:5b9469c1d2ca93171c1ecab1cf45513d841de2e6f7068b2bc1d28fcf62864eb0
+  pedagogy:
+  - github: Leafuke
+    reviewed_on: '2026-12-26'
+    question_version: 1
+    content_fingerprint: sha256:5b9469c1d2ca93171c1ecab1cf45513d841de2e6f7068b2bc1d28fcf62864eb0
+  copyright:
+  - github: Leafuke
+    reviewed_on: '2026-12-26'
+    question_version: 1
+    content_fingerprint: sha256:5b9469c1d2ca93171c1ecab1cf45513d841de2e6f7068b2bc1d28fcf62864eb0

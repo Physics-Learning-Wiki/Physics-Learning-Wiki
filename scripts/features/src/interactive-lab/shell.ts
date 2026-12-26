@@ -38,6 +38,7 @@ export interface LabShellOptions {
   controlsTitle?: string;
   derivationTitle?: string;
   recordsTitle?: string;
+  predictionFirst?: boolean;
   insightsTitle?: string;
   signal?: AbortSignal;
 }
@@ -141,7 +142,12 @@ export function createLabShell(host: HTMLElement, options: LabShellOptions): Lab
   const insights = createElement(doc, "div", "plw-lab__insight-grid");
   insightsSection.append(insightsTitle, insights);
 
-  root.append(header, layout, recordsSection, insightsSection);
+  if (options.predictionFirst) {
+    root.classList.add("plw-investigation");
+    root.append(header, recordsSection, layout, insightsSection);
+  } else {
+    root.append(header, layout, recordsSection, insightsSection);
+  }
   host.replaceChildren(root);
 
   return {

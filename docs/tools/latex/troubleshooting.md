@@ -1,4 +1,5 @@
 ---
+description: 从编译日志定位 LaTeX 错误，排查物理写作中常见的公式、字体和排版问题．
 author: Physics Learning Wiki Team
 ---
 

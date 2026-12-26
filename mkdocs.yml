@@ -30,13 +30,13 @@ nav:
       - 数学物理方法: courses/mathematical-methods-for-physics.md
     - 数学符号表: intro/symbol.md
     - 术语表: glossary/glossary.md
-    - F.A.Q.: intro/faq.md
+    - F.A.Q.（建设中）: intro/faq.md
     - 关于本站:
       - 关于本项目: intro/about.md
       - Physics Learning Wiki 不是什么: intro/what-pl-wiki-is-not.md
-      - 镜像站列表: intro/mirrors.md
+      - 镜像站列表（建设中）: intro/mirrors.md
       - 友情链接: intro/friend-links.md
-      - 致谢: intro/thanks.md
+      - 致谢（建设中）: intro/thanks.md
       - 贡献者: intro/contributors.md
     - 参与贡献:
       - 如何参与: intro/htc.md
@@ -109,13 +109,13 @@ nav:
       - 概率与统计简介: math/probability.md
       - 概率论的基本概念: math/probability-statistics/basic-concepts.md
       - 一维随机变量及其分布: math/probability-statistics/one-dimensional-random-variables-and-distributions.md
-      - 多维随机变量及其分布: math/probability-statistics/multivariate-random-variables-and-distributions.md
+      - 多维随机变量及其分布（建设中）: math/probability-statistics/multivariate-random-variables-and-distributions.md
       - 随机变量的数字特征: math/probability-statistics/characteristic-values-of-random-variables.md
       - 大数定律及中心极限定理: math/probability-statistics/law-of-large-numbers-and-central-limit-theorem.md
       - 样本及抽样分布: math/probability-statistics/sample-and-sampling-distribution.md
       - 参数估计: math/probability-statistics/parameter-estimation.md
       - 假设检验: math/probability-statistics/hypothesis-testing.md
-      - 方差分析及回归分析: math/probability-statistics/analysis-of-variance-and-regression-analysis.md
+      - 方差分析及回归分析（建设中）: math/probability-statistics/analysis-of-variance-and-regression-analysis.md
       - 附表: math/probability-statistics/appendix-tables.md
     - 常用特殊函数:
       - 模块概览: math/special-functions.md
@@ -145,7 +145,7 @@ nav:
       - 刚体: mechanics/rigid-body/rigid-body.md
       - 角动量守恒: mechanics/rigid-body/angular-momentum-conservation.md
       - 复摆: mechanics/rigid-body/compound-pendulum.md
-    - 流体力学: mechanics/fluid.md
+    - 流体力学（建设中）: mechanics/fluid.md
     - 振动与波: 
       - 总览: mechanics/oscillation-wave/oscillation-wave.md
       - 线性振动: mechanics/oscillation-wave/linear-oscillation.md
@@ -154,7 +154,7 @@ nav:
       - 简谐波: mechanics/oscillation-wave/harmonic-wave.md
       - 连续介质中的波: mechanics/oscillation-wave/wave-in-continuous-medium.md
       - 多普勒效应: mechanics/oscillation-wave/doppler-effect.md
-    - 万有引力与天体物理: mechanics/gravitation.md
+    - 万有引力与天体物理（建设中）: mechanics/gravitation.md
     - 分析力学:
       - 分析力学导读: mechanics/analytical/index.md
       - 约束、自由度与广义坐标: mechanics/analytical/constraints-generalized-coordinates.md
@@ -175,18 +175,18 @@ nav:
       - 2. 热量及其本质: thermodynamics/chapter-1/heat-and-its-nature.md
       - 3. 物质聚集态随状态参量的转化与共存: thermodynamics/chapter-1/phase-transitions-and-coexistence.md
       - 4. 气体: thermodynamics/chapter-1/gas.md
-      - 5. 固体: thermodynamics/chapter-1/solid.md
-      - 6. 化学键: thermodynamics/chapter-1/chemical-bond.md
-      - 7. 液体: thermodynamics/chapter-1/liquid.md
+      - 5. 固体（建设中）: thermodynamics/chapter-1/solid.md
+      - 6. 化学键（建设中）: thermodynamics/chapter-1/chemical-bond.md
+      - 7. 液体（建设中）: thermodynamics/chapter-1/liquid.md
     - 热平衡态的统计分布律:
       - 章节导读: thermodynamics/chapter-2/index.md
-      - 1. 麦克斯韦速度分布率: thermodynamics/chapter-2/maxwell-velocity-distribution.md
+      - 1. 麦克斯韦速率分布律: thermodynamics/chapter-2/maxwell-velocity-distribution.md
       - 2. 玻尔兹曼密度分布: thermodynamics/chapter-2/boltzmann-density-distribution.md
-      - 3. 能均分定理与热容量: thermodynamics/chapter-2/equipartition-theorem-and-heat-capacity.md
-      - 4. 量子气体中粒子按能级的分布: thermodynamics/chapter-2/quantum-gas-energy-level-distribution.md
-      - 5. 费米气体: thermodynamics/chapter-2/fermi-gas.md
-      - 6. 玻色气体: thermodynamics/chapter-2/bose-gas.md
-      - 7. 宏观态的概率和熵: thermodynamics/chapter-2/macrostate-probability-and-entropy.md
+      - 3. 能均分定理与热容: thermodynamics/chapter-2/equipartition-theorem-and-heat-capacity.md
+      - 4. 量子气体中粒子按能级的分布（建设中）: thermodynamics/chapter-2/quantum-gas-energy-level-distribution.md
+      - 5. 费米气体（建设中）: thermodynamics/chapter-2/fermi-gas.md
+      - 6. 玻色气体（建设中）: thermodynamics/chapter-2/bose-gas.md
+      - 7. 宏观态的概率和熵（建设中）: thermodynamics/chapter-2/macrostate-probability-and-entropy.md
     - 热力学第一定律:
       - 章节导读: thermodynamics/chapter-3/index.md
       - 1. 从能量守恒到热力学第一定律: thermodynamics/chapter-3/energy-conservation-to-first-law.md
@@ -301,20 +301,20 @@ nav:
     - 几何光学: optics/geometric.md
     - 波动光学:
       - 干涉: optics/interference.md
-      - 衍射: optics/diffraction.md
-      - 偏振: optics/polarization.md
-    - 现代光学基础: optics/modern.md
+      - 衍射（建设中）: optics/diffraction.md
+      - 偏振（建设中）: optics/polarization.md
+    - 现代光学基础（建设中）: optics/modern.md
   - 近代物理:
     - 近代物理简介: modern/index.md
     - 狭义相对论: modern/special-relativity.md
     - 广义相对论基础: modern/general-relativity.md
     - 量子力学基础:
       - 波粒二象性: modern/quantum/wave-particle.md
-      - 薛定谔方程: modern/quantum/schrodinger.md
-      - 算符与测量: modern/quantum/operators.md
-    - 原子物理: modern/atomic.md
-    - 原子核与粒子物理: modern/nuclear-particle.md
-    - 固体物理基础: modern/solid-state.md
+      - 薛定谔方程（建设中）: modern/quantum/schrodinger.md
+      - 算符与测量（建设中）: modern/quantum/operators.md
+    - 原子物理（建设中）: modern/atomic.md
+    - 原子核与粒子物理（建设中）: modern/nuclear-particle.md
+    - 固体物理基础（建设中）: modern/solid-state.md
   - 实验物理:
     - 实验简介: experiment/index.md
     - 误差分析与数据处理:
@@ -335,7 +335,7 @@ nav:
       - 组合测量的数据处理: experiment/error-analysis/combined-measurements.md
       - 综合数据处理与实验报告: experiment/error-analysis/case-studies.md
       - 复算数据与脚本: experiment/error-analysis/examples/readme.md
-    - 常用测量仪器: experiment/instruments.md
+    - 常用测量仪器（建设中）: experiment/instruments.md
   - 计算物理与工具:
     - 工具简介: tools/index.md
     - LaTeX 物理写作:
@@ -370,16 +370,16 @@ nav:
   - 竞赛相关:
     - 竞赛简介: contest/index.md
     - 赛事:
-      - CPhO (全国中学生物理竞赛): contest/cpho.md
-      - IPhO (国际物理奥林匹克): contest/ipho.md
-      - APhO (亚洲物理奥林匹克): contest/apho.md
-      - CUPT (中国大学生物理学术竞赛): contest/cupt.md
+      - CPhO (全国中学生物理竞赛)（建设中）: contest/cpho.md
+      - IPhO (国际物理奥林匹克)（建设中）: contest/ipho.md
+      - APhO (亚洲物理奥林匹克)（建设中）: contest/apho.md
+      - CUPT (中国大学生物理学术竞赛)（建设中）: contest/cupt.md
       - CMC (全国大学生数学竞赛): contest/cmc.md
     - 学习路线: contest/roadmap.md
-    - 学习资源: contest/resources.md
+    - 学习资源（建设中）: contest/resources.md
     - 技巧:
-      - 考试策略: contest/strategy.md
-      - 常见错误: contest/common-mistakes.md
+      - 考试策略（建设中）: contest/strategy.md
+      - 常见错误（建设中）: contest/common-mistakes.md
 # Theme
 theme:
   name: null

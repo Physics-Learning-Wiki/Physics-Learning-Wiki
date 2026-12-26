@@ -157,36 +157,69 @@ export function countProgress(
   };
 }
 
-export function summarizeConcepts(
-  results: readonly QuestionResult[]
-): Record<string, { correct: number; total: number; uncertain: number; selfAssessed: number }> {
-  const summary: Record<string, { correct: number; total: number; uncertain: number; selfAssessed: number }> = {};
+interface LearningSummary {
+  total: number;
+  correct: number;
+  incorrect: number;
+  unanswered: number;
+  uncertain: number;
+  selfAssessed: number;
+  selfComplete: number;
+}
+
+function summarize(results: readonly QuestionResult[], by: "conceptIds" | "objectiveIds") {
+  const summary: Record<string, LearningSummary> = Object.create(null);
   for (const result of results) {
-    const concepts = result.conceptIds && result.conceptIds.length > 0 ? result.conceptIds : ["other"];
-    for (const cid of concepts) {
-      const item = (summary[cid] ??= { correct: 0, total: 0, uncertain: 0, selfAssessed: 0 });
-      item.total += 1;
-      if (result.evaluation?.mode === "self_assessed") item.selfAssessed += 1;
-      else if (result.correct) item.correct += 1;
-      if (result.uncertain) item.uncertain += 1;
+    const ids = result[by];
+    for (const id of ids?.length ? ids : [by === "conceptIds" ? "other" : "general"]) {
+      const item = (summary[id] ??= {
+        total: 0,
+        correct: 0,
+        incorrect: 0,
+        unanswered: 0,
+        uncertain: 0,
+        selfAssessed: 0,
+        selfComplete: 0
+      });
+      item.total++;
+      if (result.uncertain) item.uncertain++;
+      if (result.unanswered) item.unanswered++;
+      else if (result.evaluation?.mode === "self_assessed") {
+        item.selfAssessed++;
+        if (result.correct) item.selfComplete++;
+      } else if (result.correct) item.correct++;
+      else item.incorrect++;
     }
   }
   return summary;
 }
 
-export function summarizeObjectives(
-  results: readonly QuestionResult[]
-): Record<string, { correct: number; total: number; uncertain: number; selfAssessed: number }> {
-  const summary: Record<string, { correct: number; total: number; uncertain: number; selfAssessed: number }> = {};
-  for (const result of results) {
-    const objectives = result.objectiveIds && result.objectiveIds.length > 0 ? result.objectiveIds : ["general"];
-    for (const oid of objectives) {
-      const item = (summary[oid] ??= { correct: 0, total: 0, uncertain: 0, selfAssessed: 0 });
-      item.total += 1;
-      if (result.evaluation?.mode === "self_assessed") item.selfAssessed += 1;
-      else if (result.correct) item.correct += 1;
-      if (result.uncertain) item.uncertain += 1;
-    }
-  }
-  return summary;
+export const summarizeConcepts = (results: readonly QuestionResult[]) => summarize(results, "conceptIds");
+export const summarizeObjectives = (results: readonly QuestionResult[]) => summarize(results, "objectiveIds");
+
+export function describeSummary(item: LearningSummary): string {
+  const automatic = item.correct + item.incorrect;
+  return [
+    automatic && `${item.correct} / ${automatic} 自动正确`,
+    item.selfAssessed && `${item.selfAssessed} 题自评（${item.selfComplete} 题满档）`,
+    item.unanswered && `${item.unanswered} 题未答`,
+    item.uncertain && `${item.uncertain} 题存疑`
+  ]
+    .filter(Boolean)
+    .join(" · ");
+}
+
+export function reviewNeeds(item: LearningSummary) {
+  const partial = item.selfAssessed - item.selfComplete;
+  return {
+    count: item.incorrect + partial + item.unanswered,
+    reason: [
+      item.incorrect && "客观题答错",
+      partial && "自评未满档",
+      item.unanswered && "未作答",
+      item.uncertain && "主动标疑"
+    ]
+      .filter(Boolean)
+      .join("、")
+  };
 }

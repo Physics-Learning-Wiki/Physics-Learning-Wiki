@@ -1,7 +1,7 @@
 ---
 author: Physics Learning Wiki
 status: review
-description: "介绍第四章 热力学第二定律，内容包括学习目标、本章建议阅读顺序、使用这一章的方式．"
+description: 判断热机效率上限，计算不同路径连接的两态之间的熵变，并按约束选择自由能判据．
 ---
 
 ## 第四章 热力学第二定律
@@ -39,4 +39,4 @@ description: "介绍第四章 热力学第二定律，内容包括学习目标�
 ## 学习衔接
 
 -   建议先读：[热力学第一定律](../chapter-3/index.md)
--   读完本章后可以继续阅读：
+-   读完可用 [热学历年试卷导读](../../courses/sysu-thermodynamics-exams.md) 按考点回查，或回到 [热学导读](../index.md) 补充统计分布．

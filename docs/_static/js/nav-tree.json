@@ -890,7 +890,7 @@ const NAV_TREE = [
         "label": "solid-state"
       },
       {
-        "label": "special-relativity"
+        "label": "狭义相对论"
       },
       {
         "label": "quantum",
@@ -902,7 +902,7 @@ const NAV_TREE = [
             "label": "schrodinger"
           },
           {
-            "label": "wave-particle"
+            "label": "波粒二象性"
           }
         ]
       }
@@ -912,22 +912,22 @@ const NAV_TREE = [
     "label": "index",
     "children": [
       {
-        "label": "diffraction"
+        "label": "衍射（建设中）"
       },
       {
-        "label": "geometric"
+        "label": "几何光学"
       },
       {
-        "label": "interference"
+        "label": "干涉与双缝条纹"
       },
       {
-        "label": "modern"
+        "label": "现代光学基础（建设中）"
       },
       {
         "label": "optics-writing"
       },
       {
-        "label": "polarization"
+        "label": "偏振（建设中）"
       }
     ]
   },
@@ -1007,25 +1007,25 @@ const NAV_TREE = [
         "label": "index",
         "children": [
           {
-            "label": "boltzmann-density-distribution"
+            "label": "玻尔兹曼密度分布与等温气压"
           },
           {
-            "label": "bose-gas"
+            "label": "玻色气体（建设中）"
           },
           {
             "label": "equipartition-theorem-and-heat-capacity"
           },
           {
-            "label": "fermi-gas"
+            "label": "费米气体（建设中）"
           },
           {
-            "label": "macrostate-probability-and-entropy"
+            "label": "宏观态的概率和熵（建设中）"
           },
           {
             "label": "maxwell-velocity-distribution"
           },
           {
-            "label": "quantum-gas-energy-level-distribution"
+            "label": "量子气体中粒子按能级的分布（建设中）"
           }
         ]
       },

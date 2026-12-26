@@ -1,7 +1,7 @@
 schema_version: 1
 id: mechanics.analytical.foundations-review
 title: 分析力学导论与建模：阶段测验
-description: 按约束、虚功、广义力、方程、建模与耗散六个任务各选两题，整卷提交后回看反馈．草稿预览，待人工审核．
+description: 按约束、虚功、广义力、方程、建模与耗散六个任务各选两题，整卷提交后回看反馈．
 status: published
 tags:
 - 分析力学

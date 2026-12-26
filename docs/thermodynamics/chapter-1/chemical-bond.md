@@ -1,6 +1,12 @@
 ---
 author: Physics Learning Wiki
+status: planned
+meta:
+  - name: robots
+    content: noindex, follow
 ---
+
+本页是建设提纲，以下为拟讲范围．若只需判断相区，可先读 [物态转化与共存](./phase-transitions-and-coexistence.md)．
 
 ## 化学键
 
@@ -8,7 +14,7 @@ author: Physics Learning Wiki
 
 ## 学习目标
 
-读完本页后，你应该能够：
+计划讨论以下问题．
 
 -   理解化学键在热学第一章中的角色不是化学补课，而是解释物态差异的微观来源．
 -   知道键强度、平衡距离和势能形状会怎样影响物质的宏观热学性质．
@@ -20,7 +26,7 @@ author: Physics Learning Wiki
 
 ## 本页将重点处理什么
 
-正文扩写时，这一页会重点讲：
+后续将围绕以下内容展开．
 
 1.  势能曲线与平衡距离的基本图像；
 2.  离子键、共价键、金属键及分子间作用的简要区分；
@@ -29,7 +35,4 @@ author: Physics Learning Wiki
 
 ## 学习衔接
 
--   建议先读：[固体](./solid.md)
--   读完本页后可以继续阅读：[液体](./liquid.md)
-
-这一页会把第一章从「看现象」推进到「问这些现象为什么会出现」．
+[回到第一章](./index.md)·[继续学习热力学第一定律](../chapter-3/index.md)

@@ -1,6 +1,6 @@
 schema_version: 3
 id: q-000650
-version: 1
+version: 2
 status: published
 locale: zh-CN
 related_pages:
@@ -12,273 +12,130 @@ concepts:
 - gr.geodesic.affine-parameter
 type: free_response
 choice_order: fixed
-stem: '考虑连接两个固定事件 $A$、$B$ 的曲线 $x^\mu(\lambda)$，作用量取为
+stem: '采用号差 $(-,+,+,+)$，$x^0=ct$．设度规光滑且非退化，以度规相容、无挠联络为准．考虑光滑的未来指向类时曲线 $x^\mu(\lambda)$，参数单调，记 $\dot x^\mu=\mathrm dx^\mu/\mathrm
+  d\lambda$．固定两端事件和参数端值，在保持类时的变分中取
 
 
   $$
 
-  S[x]=\int_{\lambda_1}^{\lambda_2}\mathrm{d}\lambda\,L,
+  S_1=\int_{\lambda_1}^{\lambda_2}L\,\mathrm d\lambda,\qquad
 
-  \qquad
-
-  L=\sqrt{g_{\mu\nu}(x)\dot x^\mu\dot x^\nu},
-
-  \qquad
-
-  \dot x^\mu\equiv\frac{\mathrm{d}x^\mu}{\mathrm{d}\lambda}.
+  L=\sqrt{-g_{\mu\nu}\dot x^\mu\dot x^\nu}>0 .
 
   $$
 
 
-  在端点固定的变分 $\delta x^\mu(\lambda_1)=\delta x^\mu(\lambda_2)=0$ 下，证明
+  1. 由驻值条件推出
 
 
   $$
 
-  \ddot x^\sigma+\Gamma^\sigma{}_{\alpha\beta}\dot x^\alpha\dot x^\beta
+  \ddot x^\rho+\Gamma^\rho{}_{\alpha\beta}\dot x^\alpha\dot x^\beta
 
-  =\frac{\dot L}{L}\dot x^\sigma,
-
-  $$
-
-
-  其中
-
-
-  $$
-
-  \Gamma^\sigma{}_{\alpha\beta}
-
-  =\frac{1}{2}g^{\sigma\nu}
-
-  \left(\partial_\alpha g_{\beta\nu}+\partial_\beta g_{\alpha\nu}-\partial_\nu g_{\alpha\beta}\right).
+  =\dfrac{\dot L}{L}\dot x^\rho .
 
   $$
 
 
-  再说明：为什么选择仿射参数后，右端消失，得到标准的测地线方程？如果改用 $S''=\int g_{\mu\nu}\dot x^\mu\dot x^\nu\,\mathrm{d}\lambda$，情况会怎样？
+  2. 说明选用固有时后右端为何为零，解释为什么类光轨迹不能沿用此证明．
 
-  '
+  3. 改取 $S_2=\int F\,\mathrm d\lambda$，其中 $F=g_{\mu\nu}\dot x^\mu\dot x^\nu/2$．允许一般光滑固定端点变分，证明可得仿射参数的测地线方程．如何从解中选择类光测地线？若提前要求所有候选曲线均类光，会丢掉什么信息？'
 response:
   format: plain_text
   required: true
   min_chars: 150
   max_chars: 12000
   rows: 16
-  placeholder: 从 $\delta L$ 开始，分部积分并整理出 $\ddot x^\sigma$ 项……
+  placeholder: 从 $\delta L$ 开始，分部积分并整理出 $\ddot x^\rho$ 项……
 grading:
   mode: self_assessed
   rubric:
   - id: incomplete
-    label: 尚未掌握
+    label: 只写最终方程，或仍把零范数代入含分母的公式．
     points: 0
   - id: partial
-    label: 部分掌握
+    label: 已正确处理类时变分并辨明类光除零，但未完成二次变分或范数守恒论证．
     points: 0.5
   - id: complete
-    label: 基本掌握
+    label: 根式条件、边界项、联络对称化、仿射参数、类光反例与二次作用量的初值筛选均有依据．
     points: 1
-reference_answer: '变分给出
+reference_answer: 类时曲线的 $L=c\,\mathrm d\tau/\mathrm d\lambda$ 可作除数．对速度项分部积分，端点变分为零；将度规导数对称化并升指标得到题设方程．选 $\lambda=\tau$ 后 $L=c$，右端为零．类光情形
+  $L$ 恒为零，根式推导失效．二次作用量的速度偏导不含分母，给出 $\nabla_{\dot x}\dot x=0$．取非零零范数初切矢，度规相容性保证范数沿解保持为零．
+solution: '固定参数取变分，$\delta\dot x^\mu=\mathrm d(\delta x^\mu)/\mathrm d\lambda$．利用度规对称性合并两项速度变分，得到
 
 
   $$
 
-  \delta S
+  \delta S_1=-\int\left(
 
-  =\int\mathrm{d}\lambda\left[
+  \dfrac{\partial_\nu g_{\alpha\beta}\dot x^\alpha\dot x^\beta}{2L}\delta x^\nu+
 
-  \frac{1}{2L}\partial_\rho g_{\mu\nu}\dot x^\mu\dot x^\nu\delta x^\rho
-
-  +\frac{1}{L}g_{\mu\nu}\dot x^\mu\delta\dot x^\nu
-
-  \right].
+  \dfrac{g_{\nu\mu}\dot x^\mu}{L}\delta\dot x^\nu\right)\mathrm d\lambda .
 
   $$
 
 
-  对第二项分部积分并用端点固定条件，得到
+  把第二项的导数移到系数上．因为两端 $\delta x^\nu=0$，边界项消失．令任意内点变分的系数为零，再乘 $L$，有
 
 
   $$
 
-  \partial_\nu g_{\alpha\beta}\dot x^\alpha\dot x^\beta
+  \dfrac{\mathrm d}{\mathrm d\lambda}(g_{\nu\mu}\dot x^\mu)
 
-  -2\frac{\mathrm{d}}{\mathrm{d}\lambda}\left(g_{\mu\nu}\dot x^\mu\right)
+  -\dfrac12\partial_\nu g_{\alpha\beta}\dot x^\alpha\dot x^\beta
 
-  +2\frac{\dot L}{L}g_{\mu\nu}\dot x^\mu=0 .
-
-  $$
-
-
-  展开导数、用 $g^{\nu\sigma}$ 升指标，即得题给方程。若 $\lambda$ 为仿射参数，则 $L$ 沿曲线为常数，$\dot L=0$，方程化为标准测地线方程。$S''$ 不含根号，变分直接给出仿射参数化的测地线方程。
-
-  '
-solution: '记
-
-
-  $$
-
-  A\equiv g_{\mu\nu}\dot x^\mu\dot x^\nu,
-
-  \qquad L=\sqrt{A}.
+  =\dfrac{\dot L}{L}g_{\nu\mu}\dot x^\mu .
 
   $$
 
 
-  对曲线作变分 $x^\mu\to x^\mu+\delta x^\mu$，有 $\delta\dot x^\mu=\dfrac{\mathrm{d}}{\mathrm{d}\lambda}\delta x^\mu$，并且
+  全导数给出 $g_{\nu\mu}\ddot x^\mu+\partial_\alpha g_{\nu\beta}\dot x^\alpha\dot x^\beta$．后项只取系数关于 $\alpha,\beta$ 的对称部分．用逆度规升指标后，速度二次项的系数为
 
 
   $$
 
-  \delta A
+  \Gamma^\rho{}_{\alpha\beta}
 
-  =\partial_\rho g_{\mu\nu}\,\delta x^\rho\,\dot x^\mu\dot x^\nu
+  =\dfrac12 g^{\rho\nu}
 
-  +2g_{\mu\nu}\dot x^\mu\,\delta\dot x^\nu,
-
-  $$
-
-
-  其中用了 $g_{\mu\nu}=g_{\nu\mu}$。因此
-
-
-  $$
-
-  \delta S
-
-  =\int\mathrm{d}\lambda\,
-
-  \left[
-
-  \frac{1}{2L}\partial_\rho g_{\mu\nu}\dot x^\mu\dot x^\nu\,\delta x^\rho
-
-  +\frac{1}{L}g_{\mu\nu}\dot x^\mu\,\delta\dot x^\nu
-
-  \right].
+  (\partial_\alpha g_{\nu\beta}+\partial_\beta g_{\nu\alpha}-\partial_\nu g_{\alpha\beta}),
 
   $$
 
 
-  对第二项分部积分：
+  即得题设方程．在驻值路径上改取固有时或它的正斜率仿射变换，$L$ 为非零常数，沿切向的附加项消失．不能在变分前把被积式固定为常数．
+
+
+  类光轨迹的固有时不增长．平直时空取 $x^0=x^1=\lambda$、$x^2=x^3=0$ 即有 $L=0$，曲线参数即使仿射也不能除以零．改对 $S_2$ 直接取变分，得到
 
 
   $$
 
-  \int_{\lambda_1}^{\lambda_2}\mathrm{d}\lambda\,
+  \dfrac{\mathrm d}{\mathrm d\lambda}(g_{\nu\mu}\dot x^\mu)
 
-  \frac{1}{L}g_{\mu\nu}\dot x^\mu\,\delta\dot x^\nu
-
-  =\left[\frac{1}{L}g_{\mu\nu}\dot x^\mu\,\delta x^\nu\right]_{\lambda_1}^{\lambda_2}
-
-  -\int_{\lambda_1}^{\lambda_2}\mathrm{d}\lambda\,
-
-  \frac{\mathrm{d}}{\mathrm{d}\lambda}
-
-  \left(\frac{1}{L}g_{\mu\nu}\dot x^\mu\right)\delta x^\nu .
+  -\dfrac12\partial_\nu g_{\alpha\beta}\dot x^\alpha\dot x^\beta=0.
 
   $$
 
 
-  边界项因 $\delta x^\nu(\lambda_1)=\delta x^\nu(\lambda_2)=0$ 而消失。由于 $\delta x^\nu$ 任意，得到
+  同样展开、对称化、升指标，即得 $\nabla_{\dot x}\dot x=0$．二次作用量对一般重新参数化不保持不变，方程确定了仿射参数类．若初始切向量非零且满足 $F=0$，则
 
 
   $$
 
-  \frac{1}{2L}\partial_\nu g_{\alpha\beta}\dot x^\alpha\dot x^\beta
-
-  -\frac{\mathrm{d}}{\mathrm{d}\lambda}
-
-  \left(\frac{1}{L}g_{\mu\nu}\dot x^\mu\right)=0 .
+  \dfrac{\mathrm dF}{\mathrm d\lambda}=g(\dot x,\nabla_{\dot x}\dot x)=0,
 
   $$
 
 
-  两边乘以 $L$：
-
-
-  $$
-
-  \frac{1}{2}\partial_\nu g_{\alpha\beta}\dot x^\alpha\dot x^\beta
-
-  -\frac{\mathrm{d}}{\mathrm{d}\lambda}\left(g_{\mu\nu}\dot x^\mu\right)
-
-  +\frac{\dot L}{L}g_{\mu\nu}\dot x^\mu=0 .
-
-  $$
-
-
-  展开全导数：
-
-
-  $$
-
-  \frac{\mathrm{d}}{\mathrm{d}\lambda}\left(g_{\mu\nu}\dot x^\mu\right)
-
-  =\partial_\rho g_{\mu\nu}\dot x^\rho\dot x^\mu+g_{\mu\nu}\ddot x^\mu .
-
-  $$
-
-
-  用 $g^{\nu\sigma}$ 升指标，并利用对称性合并 $\partial_\alpha g_{\beta\nu}$ 与 $\partial_\beta g_{\alpha\nu}$，得到
-
-
-  $$
-
-  \ddot x^\sigma
-
-  +\frac{1}{2}g^{\sigma\nu}
-
-  \left(\partial_\alpha g_{\beta\nu}+\partial_\beta g_{\alpha\nu}-\partial_\nu g_{\alpha\beta}\right)
-
-  \dot x^\alpha\dot x^\beta
-
-  =\frac{\dot L}{L}\dot x^\sigma .
-
-  $$
-
-
-  括号内正是 Levi-Civita 联络 $\Gamma^\sigma{}_{\alpha\beta}$，于是
-
-
-  $$
-
-  \ddot x^\sigma+\Gamma^\sigma{}_{\alpha\beta}\dot x^\alpha\dot x^\beta
-
-  =\frac{\dot L}{L}\dot x^\sigma .
-
-  $$
-
-
-  如果选择仿射参数，使 $L$ 沿曲线保持常数（例如类时曲线取固有时，类光曲线取仿射参数），则 $\dot L=0$，右端消失，得到标准测地线方程
-
-
-  $$
-
-  \ddot x^\sigma+\Gamma^\sigma{}_{\alpha\beta}\dot x^\alpha\dot x^\beta=0 .
-
-  $$
-
-
-  若改用不含根号的作用量
-
-
-  $$
-
-  S''=\int g_{\mu\nu}\dot x^\mu\dot x^\nu\,\mathrm{d}\lambda,
-
-  $$
-
-
-  变分直接给出仿射参数化的测地线方程；这个作用量不再具有任意重参数化不变性，但用来推导测地线更方便。
-
-  '
+  从而沿解始终为类光．固定两端时还需解能连接所给事件，任意事件对并不一定允许类光解．若把所有试探曲线都限制为类光，$S_2$ 恒为零，无法从驻值条件筛选轨迹．'
 hints:
-- 先令 $A=g_{\mu\nu}\dot x^\mu\dot x^\nu$，则 $L=\sqrt{A}$。
-- 把 $\delta\dot x^\nu$ 分部积分，边界项因端点固定而消失。
-- 最后用 $g^{\nu\sigma}$ 升指标，并注意 $g_{\mu\nu}$ 对称。
+- 先按号差确定根号内的符号，写出允许除以 $L$ 的条件．
+- 分部积分时保留 $1/L$ 的导数，比较两个作用量的速度偏导．
+- 用平直时空的直线检验根式，再检查二次形式沿测地线的导数．
 feedback:
-  correct: 正确：通过变分与分部积分得到含 L'/L 的方程，并说明仿射参数使右端消失。
-  incorrect: 请检查：先令 A=g_{μν}ẋ^μẋ^ν，再对 δẋ^ν 分部积分；最后用 g^{νσ} 升指标。
+  correct: 已区分参数选取和曲线类型，并用范数守恒检验了类光解．再试把仿射参数作非线性重标，观察哪一项重新出现．
+  incorrect: 先检查第一次出现 $1/L$ 的位置．若 $\dot L$ 和 $L$ 同时为零，改从二次作用量的速度偏导开始；若只得到仿射方程，还要补出初始零范数沿解保持的理由．
 difficulty: 3
 cognitive_level: analyze
 style: modeling
@@ -295,16 +152,16 @@ license: CC-BY-SA-4.0
 review:
   physics:
   - github: Leafuke
-    reviewed_on: '2026-10-23'
-    question_version: 1
-    content_fingerprint: sha256:4afe24f7354db5e21aca95bff5c4e0a3447689734ab43e66c9f8b3282f5bd4fe
+    reviewed_on: '2026-12-26'
+    question_version: 2
+    content_fingerprint: sha256:9b332d906a4a6612c813dd90b2f13814ee7aaf2590ee4135fafa1786baa1437b
   pedagogy:
   - github: Leafuke
-    reviewed_on: '2026-10-23'
-    question_version: 1
-    content_fingerprint: sha256:4afe24f7354db5e21aca95bff5c4e0a3447689734ab43e66c9f8b3282f5bd4fe
+    reviewed_on: '2026-12-26'
+    question_version: 2
+    content_fingerprint: sha256:9b332d906a4a6612c813dd90b2f13814ee7aaf2590ee4135fafa1786baa1437b
   copyright:
   - github: Leafuke
-    reviewed_on: '2026-10-23'
-    question_version: 1
-    content_fingerprint: sha256:4afe24f7354db5e21aca95bff5c4e0a3447689734ab43e66c9f8b3282f5bd4fe
+    reviewed_on: '2026-12-26'
+    question_version: 2
+    content_fingerprint: sha256:9b332d906a4a6612c813dd90b2f13814ee7aaf2590ee4135fafa1786baa1437b
