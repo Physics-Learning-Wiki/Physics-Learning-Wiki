@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 328" role="img" aria-labelledby="title desc">
+  <title id="title">正向锁孔围道</title>
+  <desc id="desc">正实轴沿割线移除。上侧向外，大圆逆时针，下侧向内，小圆顺时针。负实轴上的负一在围道内。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#155f83"/>
+    </marker>
+    <marker id="axis-arrow" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#607284"/>
+    </marker>
+  </defs>
+  <rect width="592" height="328" rx="14" fill="#f8fbfe" stroke="#cfdae3"/>
+  <path d="M298.15 161.89 379.33 144.63
+           A122 122 0 1 0 379.33 195.37 L298.15 178.11
+           A39 39 0 1 1 298.15 161.89Z"
+        fill="#e5f1f8" stroke="#155f83" stroke-width="2.7" stroke-linejoin="round"/>
+  <g fill="none" stroke="#607284" stroke-width="1.35" marker-end="url(#axis-arrow)">
+    <path d="M111 170H486"/>
+    <path d="M260 298V24"/>
+  </g>
+  <path d="M260 170H463" fill="none" stroke="#a05129" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <g fill="none" stroke="#155f83" stroke-width="2.7" marker-end="url(#arrow)">
+    <path d="M327 155.75 350 150.86"/>
+    <path d="M272.4 48.63 A122 122 0 0 0 248.23 48.57"/>
+    <path d="M350 189.14 327 184.25"/>
+    <path d="M273.34 206.65 A39 39 0 0 1 251.22 208"/>
+  </g>
+  <circle cx="190" cy="170" r="4.4" fill="#912840"/>
+  <circle cx="260" cy="170" r="2.6" fill="#344b5e"/>
+  <g fill="#253b4d" font-family="'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="17">
+    <text x="272" y="35">Im z</text>
+    <text x="495" y="176">Re z</text>
+    <text x="245" y="189">0</text>
+    <text x="182" y="156" fill="#912840">−1</text>
+    <text x="120" y="70">大圆弧</text>
+    <text x="278" y="232">小圆弧</text>
+    <text x="389" y="137">上侧</text>
+    <text x="389" y="216">下侧</text>
+    <text x="417" y="190" fill="#89421f">割线</text>
+  </g>
+</svg>

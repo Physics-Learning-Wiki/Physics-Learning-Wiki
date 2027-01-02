@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 314" width="640" height="314" role="img" aria-labelledby="title desc">
+<title id="title">遏止电压的方向</title>
+<desc id="desc">光斜照左侧金属板，电子向右射出．右侧电极比左侧低 U 伏，电子所受电场力向左．</desc>
+<rect width="640" height="314" rx="12" fill="#f5f8fc"/>
+<g font-family="sans-serif" font-size="21" fill="#132d49">
+<rect x="98" y="84" width="16" height="145" fill="#355a78"/><rect x="511" y="84" width="16" height="145" fill="#355a78"/>
+<text x="23" y="65">金属发射极</text><text x="471" y="65">收集极</text>
+<path d="M230 20 128 128m2-17-2 17 17-3" fill="none" stroke="#aa4a05" stroke-width="5"/>
+<text x="244" y="38" fill="#973700">入射光</text>
+<path d="M268 134H414l-17-8m17 8-17 8" stroke="#137866" fill="none" stroke-width="4"/>
+<text x="276" y="114" fill="#116353">电子速度</text>
+<circle cx="248" cy="134" r="12" fill="#0d4668"/><path d="M241 134H255" stroke="#fff" stroke-width="3"/>
+<path d="M248 161H132l17 8m-17-8 17-8" stroke="#ac4408" fill="none" stroke-width="4"/>
+<text x="138" y="195" fill="#963b08">电子受力</text>
+<path d="M312 208H465l-17-8m17 8-17 8" stroke="#233e61" fill="none" stroke-width="3"/>
+<text x="335" y="195">电场方向</text>
+<text x="32" y="265">电势取零</text><text x="454" y="265">电势为 −U</text>
+</g></svg>

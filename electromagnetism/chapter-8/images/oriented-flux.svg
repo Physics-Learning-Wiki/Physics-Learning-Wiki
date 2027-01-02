@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 660 275" role="img" aria-labelledby="title desc">
+  <title id="title">回路取向与磁场投影</title>
+  <desc id="desc">面对正法向时，回路正向为逆时针．侧面视图中的磁场和法向成夹角 θ．</desc>
+  <defs>
+    <marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#185b96"/></marker>
+<marker id="red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#9f2540"/></marker>
+<marker id="ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#253347"/></marker>
+  </defs>
+  <rect width="660" height="275" fill="#fff"/>
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="18" fill="#253347">
+    <text x="151" y="36" text-anchor="middle">俯视回路</text>
+    <circle cx="151" cy="151" r="74" fill="#eaf3fb" stroke="#253347" stroke-width="2.5"/>
+    <g fill="none" stroke="#185b96" stroke-width="3">
+      <path d="M225 151 A74 74 0 0 0 201 96" marker-end="url(#blue)"/>
+      <path d="M77 151 A74 74 0 0 0 101 206" marker-end="url(#blue)"/>
+    </g>
+    <circle cx="151" cy="151" r="10" fill="#fff" stroke="#253347" stroke-width="1.6"/>
+    <circle cx="151" cy="151" r="3.2"/>
+    <text x="151" y="188" text-anchor="middle">n 朝向读者</text>
+    <text x="151" y="251" text-anchor="middle" fill="#185b96">逆时针为正向</text>
+    <path d="M300 41 V237" stroke="#cad3de"/>
+
+    <text x="577" y="36" text-anchor="middle">侧视曲面</text>
+    <path d="M351 211 H621" stroke="#253347" stroke-width="2.5"/>
+    <path d="M434 209 V66" stroke="#253347" stroke-width="2.5" marker-end="url(#ink)"/>
+    <text x="428" y="59">n</text>
+    <path d="M434 211 L558 92" stroke="#185b96" stroke-width="3" marker-end="url(#blue)"/>
+    <text x="568" y="96" fill="#185b96">B</text>
+    <path d="M434 92 H556" stroke="#566578" stroke-width="1.7" stroke-dasharray="6 5"/>
+    <text x="452" y="81" fill="#566578">B cos θ</text>
+    <path d="M434 163 A48 48 0 0 1 469 178" fill="none" stroke="#566578" stroke-width="1.8"/>
+    <text x="449" y="155" fill="#566578">θ</text>
+    <text x="521" y="248" text-anchor="middle">曲面所在平面</text>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="540" height="265" viewBox="0 0 540 265" role="img" aria-labelledby="title desc">
+<title id="title">会聚薄透镜成倒立缩小实像</title>
+<desc id="desc">物距三倍焦距，像距一点五倍焦距．平行于主轴的光线折射后经过右焦点，与通过光心的光线相交．</desc>
+<rect width="540" height="265" rx="10" fill="#f8fafc"/>
+<path d="M340 12Q312 128 340 214Q368 128 340 12Z" fill="#c9e6ef" stroke="#448296" stroke-width="1.4"/>
+<g stroke="#405566" fill="none" stroke-width="1.5">
+<path d="M18 131H523M340 13V212" stroke-dasharray="6 4"/>
+<path d="M40 213V227M40 220H490M340 213V227M490 213V227"/>
+<path d="M40 131V53M33 65L40 53L47 65M490 131V170M483 158L490 170L497 158" stroke-width="3.5"/>
+<path d="M40 53H340L520 193.4M164 48L175 53L164 58M385 82L391 92.78L379 90" stroke="#0369a1" stroke-width="2.4"/>
+<path d="M40 53L520 177.8M172 82L182 89.92L169 92M400 141L410 149.2L397 152" stroke="#ab4416" stroke-width="2.4"/>
+</g>
+<g fill="#192e40">
+<circle cx="340" cy="131" r="3.5"/><circle cx="440" cy="131" r="3.5"/><circle cx="490" cy="170" r="3.5"/>
+</g>
+<g font-family="Arial,sans-serif" font-style="italic" font-size="18" fill="#203245">
+<text x="16" y="98">h</text><text x="34" y="38">A</text><text x="499" y="152">h′</text><text x="477" y="199">A′</text>
+<text x="315" y="155">O</text><text x="439" y="115">F′</text><text x="171" y="248">s = 3f</text><text x="383" y="248">s′ = 1.5f</text>
+</g></svg>

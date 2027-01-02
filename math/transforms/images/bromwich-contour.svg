@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 580 350" width="580" height="350" role="img" aria-labelledby="contour-title contour-desc">
+  <title id="contour-title">Bromwich 反演的左半圆闭合路径</title>
+  <desc id="contour-desc">路径沿实部为 c 的直线向上，沿左半圆弧从上端回到下端，逆时针包围实轴上的极点 −b 和 −a。</desc>
+  <rect x="1" y="1" width="578" height="348" rx="12" fill="#fafcfe" stroke="#b8c8d7" stroke-width="2"/>
+  <path d="M418 319 V31 A144 144 0 0 0 418 319 Z" fill="#deedf4"/>
+  <g fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M34 175 H538 M529 168 L538 175 L529 182"/>
+    <path d="M376 328 V21 M369 30 L376 21 L383 30"/>
+  </g>
+  <g fill="none" stroke="#155678" stroke-width="3.5" stroke-linecap="round">
+    <path d="M418 319 V31"/>
+    <path d="M418 31 A144 144 0 0 0 418 319"/>
+  </g>
+  <g fill="#155678">
+    <path d="M418 85 L410 106 L426 106 Z"/>
+    <path d="M302 260 L284 247 L297 239 Z"/>
+    <circle cx="418" cy="31" r="4.5"/>
+    <circle cx="418" cy="319" r="4.5"/>
+  </g>
+  <g fill="#a24425">
+    <circle cx="306" cy="175" r="6"/>
+    <circle cx="345" cy="175" r="6"/>
+  </g>
+  <g font-family="system-ui, Segoe UI, sans-serif" font-size="19">
+    <g fill="#334155">
+      <text x="492" y="204">Re(s)</text>
+      <text x="311" y="32">Im(s)</text>
+      <text x="384" y="199">0</text>
+    </g>
+    <g fill="#155678" font-weight="600">
+      <text x="433" y="38">c + iT</text>
+      <text x="433" y="198">c</text>
+      <text x="433" y="324">c − iT</text>
+      <text x="438" y="112">Bromwich</text>
+    </g>
+    <g fill="#8a351b" font-weight="600" text-anchor="middle">
+      <text x="306" y="200">−b</text>
+      <text x="345" y="200">−a</text>
+    </g>
+  </g>
+</svg>

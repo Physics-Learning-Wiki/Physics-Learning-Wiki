@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 540 315" role="img" aria-labelledby="title desc">
+  <title id="title">圆柱形时变磁场的截面</title>
+  <desc id="desc">虚线标出磁场边界．磁场朝向读者且增强时，固定圆周上的感生电场沿顺时针方向．</desc>
+  <defs>
+    <marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#185b96"/></marker>
+<marker id="red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#9f2540"/></marker>
+<marker id="ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#253347"/></marker>
+  </defs>
+  <rect width="540" height="315" fill="#fff"/>
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="18" fill="#253347">
+    <circle cx="250" cy="157" r="72" fill="#eaf3fb" stroke="#185b96"
+      stroke-width="2.5" stroke-dasharray="7 5"/>
+    <circle cx="198" cy="131" r="2.8" fill="#185b96"/>
+    <circle cx="198" cy="157" r="2.8" fill="#185b96"/>
+    <circle cx="198" cy="183" r="2.8" fill="#185b96"/>
+    <circle cx="224" cy="105" r="2.8" fill="#185b96"/>
+    <circle cx="224" cy="131" r="2.8" fill="#185b96"/>
+    <circle cx="224" cy="157" r="2.8" fill="#185b96"/>
+    <circle cx="224" cy="183" r="2.8" fill="#185b96"/>
+    <circle cx="224" cy="209" r="2.8" fill="#185b96"/>
+    <circle cx="250" cy="105" r="2.8" fill="#185b96"/>
+    <circle cx="250" cy="131" r="2.8" fill="#185b96"/>
+    <circle cx="250" cy="157" r="2.8" fill="#185b96"/>
+    <circle cx="250" cy="183" r="2.8" fill="#185b96"/>
+    <circle cx="250" cy="209" r="2.8" fill="#185b96"/>
+    <circle cx="276" cy="105" r="2.8" fill="#185b96"/>
+    <circle cx="276" cy="131" r="2.8" fill="#185b96"/>
+    <circle cx="276" cy="157" r="2.8" fill="#185b96"/>
+    <circle cx="276" cy="183" r="2.8" fill="#185b96"/>
+    <circle cx="276" cy="209" r="2.8" fill="#185b96"/>
+    <circle cx="302" cy="131" r="2.8" fill="#185b96"/>
+    <circle cx="302" cy="157" r="2.8" fill="#185b96"/>
+    <circle cx="302" cy="183" r="2.8" fill="#185b96"/>
+    <circle cx="250" cy="157" r="108" fill="none" stroke="#253347" stroke-width="2.2"/>
+    <g fill="none" stroke="#9f2540" stroke-width="3">
+      <path d="M250 49 A108 108 0 0 1 345 106" marker-end="url(#red)"/>
+      <path d="M250 265 A108 108 0 0 1 155 208" marker-end="url(#red)"/>
+    </g>
+    <path d="M250 157 H358 M322 150 V164 M358 150 V164"
+      fill="none" stroke="#253347" stroke-width="1.8"/>
+    <circle cx="250" cy="157" r="3.7"/>
+    <text x="286" y="178">a</text>
+    <text x="337" y="178">r</text>
+    <text x="370" y="93" fill="#9f2540">感生电场方向</text>
+    <text x="250" y="295" text-anchor="middle" fill="#185b96">点号表示磁场朝向读者</text>
+  </g>
+</svg>

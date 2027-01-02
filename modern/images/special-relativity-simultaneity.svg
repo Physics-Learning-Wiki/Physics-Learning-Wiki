@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 396" width="640" height="396" role="img" aria-labelledby="title desc">
+<title id="title">地面与列车的同时线</title>
+<desc id="desc">在地面坐标中，A 和 B 的时间相同．C 在 B 正上方一百八十米处，与 A 在列车系中同时．</desc>
+<rect width="640" height="396" fill="#f6f9fb" rx="12"/>
+<g fill="none" stroke="#24354b" stroke-width="2"><path d="M85 311V33m-7 11 7-11 7 11 M60 302H598l-11-7m11 7-11 7"/>
+<path d="M85 86H445V302" stroke="#738499" stroke-dasharray="6 6"/></g>
+<path stroke="#106f68" d="M85 302H516" stroke-width="5"/>
+<path stroke="#ac4e10" d="M85 302 517 42" stroke-width="4"/>
+<g font-size="21" font-family="sans-serif" fill="#162a43">
+<text x="28" y="29">ct / m</text><text x="540" y="338">x / m</text>
+<text x="43" y="93">180</text><text x="44" y="309">0</text>
+<text x="79" y="332">0</text><text x="427" y="333">300</text>
+<text x="113" y="115" fill="#93420e">列车同时线</text>
+<text x="113" y="143" fill="#93420e">Δt′ = 0</text>
+<path d="M206 143 267 185" stroke="#ac4e10" stroke-width="2"/>
+<text x="162" y="365" fill="#106f68">地面同时线　Δt = 0</text>
+<text x="103" y="267">A</text><text x="458" y="282">B</text><text x="462" y="105">C</text>
+<circle cx="85" cy="302" r="7"/><circle cx="445" cy="302" r="7"/><circle cx="445" cy="86" r="7"/>
+</g></svg>

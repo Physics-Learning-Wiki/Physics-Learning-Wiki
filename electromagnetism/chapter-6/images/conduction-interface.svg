@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="title desc"><title id="title">稳恒导体界面的小柱</title><desc id="desc">小柱跨过两种材料。界面法向从材料 1 指向材料 2，小柱的两个底面外法向相反。</desc>
+<rect width="720" height="380" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#475569"/></marker></defs>
+<g font-family="Arial, Microsoft YaHei, sans-serif" font-size="17" fill="#172033">
+<text x="24" y="30" fill="#172033" font-size="17">稳恒导体界面的小柱</text>
+<rect x="155" y="97" width="205" height="193" fill="#e6f1fb" stroke="#475569" stroke-width="2"/>
+<rect x="360" y="97" width="205" height="193" fill="#e4f4f0" stroke="#475569" stroke-width="2"/>
+<text x="180" y="125" fill="#172033" font-size="17">材料 1（σ₁）</text>
+<text x="394" y="125" fill="#172033" font-size="17">材料 2（σ₂）</text>
+<path d="M360 70 L419 70" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="431" y="76" fill="#172033" font-size="17">n</text>
+<path d="M360 76 L360 97" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="296" y="155" width="128" height="89" rx="4" fill="none" stroke="#155da0" stroke-width="2.5" stroke-dasharray="7 5"/>
+<path d="M205 199 L287 199" fill="none" stroke="#155da0" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="224" y="187" fill="#155da0" font-size="17">J₁ₙ</text>
+<path d="M433 199 L515 199" fill="none" stroke="#155da0" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="461" y="187" fill="#155da0" font-size="17">J₂ₙ</text>
+<path d="M296 265 L251 265" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="218" y="271" fill="#172033" font-size="17">−n</text>
+<path d="M424 265 L469 265" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="477" y="271" fill="#172033" font-size="17">+n</text>
+<text x="253" y="326" fill="#172033" font-size="17">−J₁ₙ ΔS + J₂ₙ ΔS = 0</text>
+<text x="24" y="362" fill="#475569" font-size="15">虚线框表示跨界面的小柱</text>
+</g></svg>
